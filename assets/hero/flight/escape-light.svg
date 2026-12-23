@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A ship leaves the blue limb of a planet on a wide arc, trailing a single blue thread."><title>Escape velocity</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="flight-escape-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="flight-escape-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+[data-orb-hero="flight-escape-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-flight-escape-light-track{50%{transform:translate(5px,-1px)}}
+.hero-motion [data-orb-hero="flight-escape-light"] [data-layer="flight"]{animation:aurora-flight-escape-light-track 15s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="flight-escape-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><path fill="#DEDCFF" d="M0 337Q500 438 859 227Q1022 132 1200 206V450H-20Z"/><path fill="#A5CFF5" d="M0 359Q614 494 853 251Q1014 181 1200 215V450H-20Z"/><path fill="#1965D4" data-fill="accent" d="M0 370Q581 493 869 269Q981 181 1200 253V450H-20Z"/><path fill="#558EE1" d="M0 385Q557 509 870 279Q1005 198 1200 274V450H-20Z"/><path fill="#322C6D" d="M0 396Q557 512 881 293Q1018 211 1200 280V450H-20Z"/><path fill="#5844AE" d="M540 440Q774 413 929 319T1200 297V440Z"/><path fill="#8F7BE6" d="M690 440Q912 354 992 318Q1076 270 1200 298L1137 309L1092 366L967 351L840 407Z"/><path fill="#192249" d="M806 440L960 401L1027 415L1200 350V440Z"/><path fill="none" stroke="#F4FFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M711 335Q820 311 896 252M1103 238L1148 245"/><path fill="#7146DA" data-fill="primary" d="M722 354Q719 99 1048 79Q768 106 762 330Z"/><g opacity="0.13"><path fill="none" stroke="#F4FFFF" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" d="M748 340Q759 104 1042 80"/></g><path fill="none" stroke="#F4FFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M748 340Q759 104 1042 80"/><g data-layer="flight"><g transform="translate(1062 79) rotate(85) scale(0.86)"><path fill="#192249" d="M-27 21L0 -38L27 21L0 9Z"/><path fill="#1965D4" data-fill="accent" d="M0 -38L27 21L0 9Z"/><path fill="#FFFFFF" d="M-11 0L0 -22L11 0L0 -4Z"/><path fill="#20B9D2" d="M-5 18L0 32L5 18L0 15Z"/></g></g><g transform="translate(715 132) scale(0.35)"><path fill="#1965D4" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#1965D4" data-fill="accent" cx="715" cy="132" rx="0.9800000000000001" ry="0.9800000000000001"/><ellipse fill="#7146DA" data-fill="primary" cx="754" cy="88" rx="3" ry="3"/><ellipse fill="#1965D4" data-fill="accent" cx="978" cy="145" rx="4" ry="4"/><g transform="translate(1156 115) scale(0.35)"><path fill="#7146DA" data-fill="primary" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#7146DA" data-fill="primary" cx="1156" cy="115" rx="0.9800000000000001" ry="0.9800000000000001"/><ellipse fill="#FFFFFF" cx="869" cy="307" rx="3" ry="3"/>
+</g>
+</svg>

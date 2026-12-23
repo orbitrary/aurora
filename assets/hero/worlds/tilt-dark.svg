@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="An ice ring cuts across a violet planet at the same angle as the rising land."><title>The ice plane</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="worlds-tilt-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="worlds-tilt-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="worlds-tilt-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+[data-orb-hero="worlds-tilt-dark"] [data-stroke="accent"]{stroke:var(--orb-accent,#78B9FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-worlds-tilt-dark-wink{50%{opacity:.48}}
+.hero-motion [data-orb-hero="worlds-tilt-dark"] [data-layer="ice-rings"]{animation:aurora-worlds-tilt-dark-wink 8s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="worlds-tilt-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="translate(757 113) scale(0.4)"><path fill="#BCA6FF" data-fill="primary" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="1068" cy="72" rx="3" ry="3"/><ellipse fill="#BCA6FF" data-fill="primary" cx="642" cy="245" rx="2" ry="2"/><g transform="translate(1145 231) scale(0.25)"><path fill="#78B9FF" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><path fill="#202045" d="M0 398C753 423 877 134 1149 0H1200V440H0Z"/><path fill="#151936" data-fill="background-secondary" d="M515 440L771 330L1090 212L1200 62V440Z"/><g transform="translate(926 214) rotate(-44)"><ellipse fill="none" stroke="#54438F" stroke-width="13" cx="0" cy="0" rx="260" ry="48"/><ellipse fill="none" stroke="#78B9FF" data-stroke="accent" stroke-width="1.7" cx="0" cy="0" rx="278" ry="56"/><ellipse fill="#7C5DD4" cx="0" cy="0" rx="112" ry="112"/><path fill="#1B2253" d="M-109 -24A112 112 0 0 0 112 0Q35 101 -25 39Z"/><path fill="#5ED5ED" d="M-96 -45Q7 -80 103 -39Q23 -65 -96 -45Z"/><path fill="none" stroke="#317ACE" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" d="M-222 24Q-20 82 211 27"/><path fill="none" stroke="#5ED5ED" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M-245 16Q0 83 234 20"/><path fill="none" stroke="#78B9FF" data-stroke="accent" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M-201 39Q-12 77 209 37"/><g data-layer="ice-rings"><g transform="translate(-129 45) scale(0.65)"><path fill="#DFEAFF" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><g transform="translate(61 55) scale(0.35)"><path fill="#FDFBFF" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><g transform="translate(199 36) scale(0.4)"><path fill="#FDFBFF" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g></g></g><path fill="#31295E" d="M0 411L566 334L726 379L977 336L1200 166V440H0Z"/><path fill="#31518E" d="M0 429L474 390L773 411L919 390L1200 251V440H0Z"/><path fill="#1B2253" d="M0 423L753 420L901 402L1072 339L1200 219V440H0Z"/><path fill="#090D28" d="M843 440L1037 388L1180 291L1106 376L1200 318V440Z"/>
+</g>
+</svg>

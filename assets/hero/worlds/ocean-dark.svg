@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Waterfalls pour from two floating islands beneath a blue ocean world."><title>Broken shores</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="worlds-ocean-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="worlds-ocean-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="worlds-ocean-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-worlds-ocean-dark-wash{50%{transform:translateX(4px)}}
+.hero-motion [data-orb-hero="worlds-ocean-dark"] [data-layer="surf"]{animation:aurora-worlds-ocean-dark-wash 13s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="worlds-ocean-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="translate(731 133) scale(0.4)"><path fill="#BCA6FF" data-fill="primary" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="993" cy="37" rx="2" ry="2"/><g transform="translate(1133 175) scale(0.4)"><path fill="#78B9FF" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="621" cy="220" rx="3" ry="3"/><ellipse fill="#31295E" cx="918" cy="184" rx="147" ry="147"/><ellipse fill="#317ACE" cx="918" cy="184" rx="126" ry="126"/><path fill="#5ED5ED" d="M796 154Q844 106 886 120L908 145L970 169L901 189L922 220L878 227L865 193L795 203Z M1020 113L1042 177L987 168L996 140Z"/><path fill="#DFEAFF" d="M788 180L855 175L870 183L813 185Z M922 115L961 108L995 112L984 119L941 121Z"/><path fill="#1B3562" d="M0 394Q536 346 779 263Q986 249 1200 168V440H0Z"/><path fill="#31518E" d="M0 423C620 401 623 283 873 292Q1088 305 1200 244V440H0Z"/><path fill="#7C5DD4" d="M739 233L760 187L828 219L856 203L918 249L849 291L821 337L773 299L749 268Z M982 252L1061 181L1174 202L1129 271L1078 312Z"/><path fill="#1B2253" d="M730 248L817 239L918 249L834 312L821 337L742 273Z M982 252L1174 202L1108 255L1078 312Z"/><path fill="#5ED5ED" d="M753 241L783 213L842 240L915 246L820 253Z M1033 232L1060 192L1170 201L1072 223Z"/><path fill="#DFEAFF" d="M815 243L851 249L847 413L824 408L840 347L836 260Z M1058 225L1071 224L1064 391L1058 336Z"/><path fill="#317ACE" d="M0 411Q542 453 800 377Q911 334 1200 368V440H0Z"/><g data-layer="surf"><g transform="translate(837 389) scale(0.8)"><path fill="#FDFBFF" d="M-49 0L45 -1L22 1H5L20 3L-29 4L-15 2Z"/></g><g transform="translate(867 403) scale(1.32)"><path fill="#5ED5ED" d="M-49 0L45 -1L22 1H5L20 3L-29 4L-15 2Z"/></g><g transform="translate(1068 373) scale(1.03)"><path fill="#FDFBFF" d="M-49 0L45 -1L22 1H5L20 3L-29 4L-15 2Z"/></g></g><path fill="#090D28" d="M0 422L542 368L748 410L829 440H1070L1200 366V440H0Z"/>
+</g>
+</svg>

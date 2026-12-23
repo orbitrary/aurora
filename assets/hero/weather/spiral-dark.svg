@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A spiral storm turns in the channel between two headlands."><title>A quiet eye</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="weather-spiral-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="weather-spiral-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="weather-spiral-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-weather-spiral-dark-turn{50%{transform:rotate(3deg)}}
+.hero-motion [data-orb-hero="weather-spiral-dark"] [data-layer="eye"]{transform-box:fill-box;transform-origin:50% 50%;animation:aurora-weather-spiral-dark-turn 17s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="weather-spiral-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><ellipse fill="#BCA6FF" data-fill="primary" cx="663" cy="174" rx="3" ry="3"/><g transform="translate(769 99) scale(0.35)"><path fill="#78B9FF" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="1054" cy="42" rx="3" ry="3"/><path fill="#202045" d="M0 405Q581 435 875 136Q1054 -7 1200 114V440H0Z"/><path fill="#31518E" d="M0 409C614 467 823 103 1053 164Q1148 175 1200 85V440H0Z"/><path fill="#090D28" d="M0 440Q541 363 701 355L822 279L833 282L769 361L784 378L724 381L749 399L616 413L601 440Z M1200 440H973L1054 397L1109 381L1132 310L1154 323L1200 195Z"/><path fill="#5ED5ED" d="M715 369L813 288L741 369L769 383Z M1132 310L1111 377L1097 388L1102 361Z"/><g transform="translate(947 214) rotate(-17)"><g data-layer="eye"><path fill="#7C5DD4" d="M-15 -15C96 -105 212 17 143 163C191 32 108 -26 11 11Z M-15 6C-118 -81 -225 54 -214 128C-277 -16 -128 -130 -11 -28Z"/><path fill="#317ACE" d="M19 11C-6 164 -161 100 -175 7Q-142 175 4 136Q111 86 19 11Z M-15 -13C-10 -141 165 -147 208 -48Q136 -216 -21 -128Q-80 -85 -15 -13Z"/><path fill="#FDFBFF" d="M8 32C94 8 18 -114 -77 -16Q12 -126 73 -45Q105 -2 8 32Z M7 -35Q-97 -34 -19 44Q-112 4 -50 -35Z"/><ellipse fill="#090D28" cx="0" cy="0" rx="22" ry="22"/><g transform="translate(0 0) scale(0.75)"><path fill="#5ED5ED" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g></g></g>
+</g>
+</svg>

@@ -1,0 +1,13 @@
+{% set record = orb_entry('states',state|default('empty')) %}
+{% if record %}
+<div class="orb-empty">
+<div aria-hidden="true">
+{% if record.comet and style|default(config.theme.empty_style) in ['mascot','comet'] %}
+{{ orb_svg('states',record.id,config.theme.svg_motion ? 'comet' : 'static')|raw }}
+{% else %}{{ orb_svg('states',record.id)|raw }}{% endif %}
+</div>
+{% if standalone %}<h1 class="orb-title">{{ heading|default(record.title)|e }}</h1>{% else %}<h2 class="orb-subhead">{{ heading|default(record.title)|e }}</h2>{% endif %}
+<p>{{ body|default(record.body)|e }}</p>
+{% if target %}<a class="orb-button" href="{{ orb_url(target)|e }}">{{ action|default(record.action)|e }}</a>{% endif %}
+</div>
+{% endif %}

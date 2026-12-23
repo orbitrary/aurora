@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Two dark worlds approach until only a sliver of light remains between them."><title>Close approach</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="worlds-twins-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="worlds-twins-dark"] [data-stroke="accent"]{stroke:var(--orb-accent,#78B9FF)}
+[data-orb-hero="worlds-twins-dark"] [data-stroke="primary"]{stroke:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="worlds-twins-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+[data-orb-hero="worlds-twins-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-worlds-twins-dark-pulse{50%{opacity:.79}}
+.hero-motion [data-orb-hero="worlds-twins-dark"] [data-layer="contact"]{animation:aurora-worlds-twins-dark-pulse 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="worlds-twins-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><ellipse fill="#202045" cx="972" cy="233" rx="200" ry="200"/><ellipse fill="#54438F" cx="945" cy="219" rx="145" ry="145"/><path fill="#31295E" d="M0 399C676 454 773 157 1086 158Q590 229 791 440H0Z"/><g transform="translate(918 218) rotate(-21)"><ellipse fill="none" stroke="#78B9FF" data-stroke="accent" stroke-width="2" cx="0" cy="0" rx="224" ry="121"/><ellipse fill="none" stroke="#54438F" stroke-width="4" cx="0" cy="0" rx="237" ry="131"/><ellipse fill="#7C5DD4" cx="-104" cy="0" rx="106" ry="106"/><ellipse fill="#1B2253" cx="-116" cy="5" rx="92" ry="92"/><path fill="#5ED5ED" d="M-103 -106Q86 1 -104 106A106 106 0 0 0 -103 -106Z"/><ellipse fill="#317ACE" cx="107" cy="0" rx="84" ry="84"/><ellipse fill="#090D28" cx="123" cy="0" rx="67" ry="67"/><path fill="#DFEAFF" d="M105 -84Q-22 0 102 83A84 84 0 0 1 105 -84Z"/><path fill="none" stroke="#BCA6FF" data-stroke="primary" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M-220 22Q-146 161 143 96"/><g data-layer="contact"><g transform="translate(12 0) scale(2.2)"><path fill="#FDFBFF" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><g transform="translate(12 0) scale(0.75)"><path fill="#5ED5ED" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g></g></g><g transform="translate(653 102) scale(0.35)"><path fill="#78B9FF" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="1101" cy="302" rx="4" ry="4"/><ellipse fill="#BCA6FF" data-fill="primary" cx="813" cy="107" rx="3" ry="3"/><g transform="translate(1184 131) scale(0.25)"><path fill="#BCA6FF" data-fill="primary" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><path fill="#31518E" d="M0 401Q612 411 929 382Q1081 372 1200 318V440H0Z"/><path fill="#1B2253" d="M0 427Q729 454 1200 362V440H0Z"/>
+</g>
+</svg>

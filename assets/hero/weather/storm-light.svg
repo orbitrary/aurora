@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A fork of light connects two cloud banks to the ridge below."><title>Across the ravine</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="weather-storm-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="weather-storm-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="weather-storm-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-weather-storm-light-soft{50%{opacity:.93}}
+.hero-motion [data-orb-hero="weather-storm-light"] [data-layer="fork"]{animation:aurora-weather-storm-light-soft 12s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="weather-storm-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><ellipse fill="#7146DA" data-fill="primary" cx="660" cy="138" rx="4" ry="4"/><g transform="translate(728 66) scale(0.4)"><path fill="#1965D4" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#7146DA" data-fill="primary" cx="1102" cy="43" rx="3" ry="3"/><path fill="#D7D1FF" d="M0 425Q676 430 743 157Q804 94 869 134Q912 29 1016 78Q1084 94 1200 32V440H0Z"/><path fill="#B7AAFB" d="M0 433C711 419 768 198 842 128Q947 101 1200 80V440H0Z"/><path fill="#8051E2" d="M651 238Q770 114 837 151Q909 53 990 105Q1095 54 1200 71V276L1020 217L921 271L797 232Z"/><path fill="#373479" d="M692 208Q763 141 860 177Q906 101 994 140Q1053 91 1200 99V204Q1093 165 1034 226Q950 257 896 205Q830 243 778 203Z"/><path fill="#7EB8FA" d="M0 385Q374 370 682 334L830 286L914 341L996 310L1097 314L1200 214V440H0Z"/><path fill="#1965D4" data-fill="accent" d="M745 344L872 234L980 333L829 290Z"/><path fill="#6864BE" d="M0 405L490 354L667 361L811 311L853 344L930 299L1015 355L1200 213V440H0Z"/><g data-layer="fork"><path fill="#6BE1E9" d="M999 145L878 249L947 238L868 359L1024 208L925 225Z"/><path fill="#FCFAFF" d="M990 157L892 242L972 229L870 357L1002 216L918 230Z M939 265L1058 248L1012 274L1096 270L986 287L1031 253L926 274Z"/><g transform="translate(879 344) scale(1.15)"><path fill="#FFFFFF" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g></g><path fill="#18183E" d="M0 432L546 368L693 389L794 344L824 376L882 338L1082 430L1200 350V440H0Z"/>
+</g>
+</svg>

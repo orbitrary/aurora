@@ -1,0 +1,77 @@
+/* Plugins behalten ihre eigenen Interaktionen, Formulare und Zustandsklassen.
+   Das Portal verwendet seine veröffentlichte Schnittstelle für CSS-Variablen. */
+.orb-body .helpdesk {
+  --helpdesk-accent: var(--orb-accent);
+  --helpdesk-accent-contrast: var(--orb-on-accent);
+  --helpdesk-text: var(--orb-text-primary);
+  --helpdesk-muted: var(--orb-text-secondary);
+  --helpdesk-border: var(--orb-border);
+  --helpdesk-surface: var(--orb-background-primary);
+  --helpdesk-subtle: var(--orb-background-secondary);
+  --helpdesk-team: var(--orb-background-accent);
+  --helpdesk-radius: var(--orb-radius);
+  --helpdesk-gap: calc(3 * var(--orb-unit));
+  --helpdesk-success: var(--orb-success);
+  --helpdesk-warning: var(--orb-warning);
+  --helpdesk-danger: var(--orb-error);
+  font-family: var(--orb-font-sans);
+}
+
+/* Die eingebetteten Ansichten liegen außerhalb der Prosa. */
+.orb-integration {
+  min-inline-size: 0;
+  max-inline-size: 100%;
+  margin-block: clamp(1.5rem, 3vw, 2.5rem);
+  color: var(--orb-text-primary);
+  font: var(--orb-weight-body) var(--orb-size-body)/var(--orb-leading-body) var(--orb-font-sans);
+}
+.orb-comments {
+  max-inline-size: 54rem;
+  padding-block-start: 1.5rem;
+  border-block-start: 1px solid var(--orb-border);
+}
+.orb-comments :where(input, textarea, select, button) { font-family: inherit; }
+.orb-comments :where(textarea, pre) { max-inline-size: 100%; }
+.orb-comments :where(pre) { overflow-x: auto; }
+
+/* Breite Dateitabellen bleiben lokal scrollbar. Grid- und Listenansichten
+   erhalten ihre Struktur vom Plugin, einschließlich Versions- und ACL-Logik. */
+.orb-downloads {
+  overflow-x: auto;
+  padding: clamp(.75rem, 1.8vw, 1.5rem);
+  background: var(--orb-background-secondary);
+  border: 1px solid var(--orb-border);
+  border-radius: var(--orb-radius);
+}
+.orb-downloads :where(table) {
+  inline-size: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+.orb-downloads :where(th, td) {
+  padding: .8rem .65rem;
+  text-align: start;
+  border-block-end: 1px solid var(--orb-border);
+}
+.orb-downloads :where(th) {
+  font-size: var(--orb-size-label);
+  font-weight: var(--orb-weight-label);
+  color: var(--orb-text-secondary);
+}
+.orb-downloads :where(tbody > tr:last-child > td) { border-block-end: 0; }
+.orb-downloads :where(a:not([class])) {
+  color: var(--orb-text-accent);
+  text-decoration: underline;
+  text-underline-offset: .16em;
+  overflow-wrap: anywhere;
+}
+.orb-integration :where(a, button, input, textarea, select):focus-visible {
+  outline: var(--orb-focus-width) solid var(--orb-focus);
+  outline-offset: .17em;
+}
+@media print {
+  .orb-integration :where(form, button) { display: none; }
+  .orb-downloads { overflow: visible; border: 0; padding: 0; }
+  .orb-downloads :where(table) { table-layout: fixed; }
+  .orb-downloads :where(th, td) { overflow-wrap: anywhere; }
+}

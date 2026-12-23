@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A column of dust curls across the rim of a blue star and dissolves into smaller ridges."><title>Dark pillar</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="veil-horsehead-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="veil-horsehead-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+[data-orb-hero="veil-horsehead-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-veil-horsehead-light-pulse{50%{opacity:.79}}
+.hero-motion [data-orb-hero="veil-horsehead-light"] [data-layer="embers"]{animation:aurora-veil-horsehead-light-pulse 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="veil-horsehead-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><ellipse fill="#DEDCFF" cx="949" cy="211" rx="167" ry="167"/><ellipse fill="#A5CFF5" cx="949" cy="211" rx="136" ry="136"/><ellipse fill="#1965D4" data-fill="accent" cx="949" cy="211" rx="124" ry="124"/><ellipse fill="#F4FFFF" cx="949" cy="211" rx="109" ry="109"/><path fill="#AA90F7" d="M632 405Q868 111 896 296C923 431 1085 164 1200 157V440H632Z"/><path fill="#7146DA" data-fill="primary" d="M0 401Q571 433 804 258C878 204 969 341 1066 248Q1130 178 1200 179V450H-20Z"/><path fill="#322C6D" d="M323 440C754 393 780 311 809 262C836 212 892 246 886 178Q889 113 969 127L985 113L986 138L1001 146L1017 179L1005 191L960 181Q946 208 994 256Q1046 340 1174 336V440Z"/><path fill="#192249" d="M552 440Q788 385 824 300Q841 253 882 242Q909 229 914 198Q908 272 984 303L1084 389L1200 352V440Z"/><path fill="none" stroke="#5844AE" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M709 399C950 308 825 255 939 252"/><path fill="#322C6D" d="M985 440Q1157 379 1148 304Q1151 251 1200 243V440Z"/><g data-layer="embers"><g transform="translate(1009 144) scale(0.3)"><path fill="#F4FFFF" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#F4FFFF" cx="1009" cy="144" rx="0.8400000000000001" ry="0.8400000000000001"/><ellipse fill="#FFFFFF" cx="996" cy="114" rx="3" ry="3"/><g transform="translate(1053 222) scale(0.5)"><path fill="#FFFFFF" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#FFFFFF" cx="1053" cy="222" rx="1.4000000000000001" ry="1.4000000000000001"/><ellipse fill="#FFFFFF" cx="1089" cy="199" rx="3" ry="3"/></g><g transform="translate(658 288) scale(0.3)"><path fill="#7146DA" data-fill="primary" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#7146DA" data-fill="primary" cx="658" cy="288" rx="0.8400000000000001" ry="0.8400000000000001"/><ellipse fill="#1965D4" data-fill="accent" cx="800" cy="90" rx="3" ry="3"/><g transform="translate(1134 101) scale(0.35)"><path fill="#7146DA" data-fill="primary" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#7146DA" data-fill="primary" cx="1134" cy="101" rx="0.9800000000000001" ry="0.9800000000000001"/><ellipse fill="#8F7BE6" cx="881" cy="306" rx="4" ry="4"/>
+</g>
+</svg>

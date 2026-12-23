@@ -1,0 +1,22 @@
+{% extends 'layouts/static.html.twig' %}
+{# Nur explizite Ziele aus dem Seitenkopf. Parameter der aktuellen URL bleiben unberücksichtigt. #}
+{% set sheet = page.header.sheet|default({}) %}
+{% set source = sheet.target is iterable ? '' : sheet.target|default('')|trim %}
+{% set allowed = source matches '~^(?:/(?!/)|https?://[a-z0-9.-]+(?::[0-9]+)?(?:[/?#]|$))~i' %}
+{% set destination = allowed ? orb_url(source) : '' %}
+{% set route = destination|split('#')|first|split('?')|first|trim('/', 'right') %}
+{% set self = [page.url|trim('/', 'right'), page.url(true)|trim('/', 'right')] %}
+{% set target = destination and route not in self ? destination : '' %}
+{% block extra_head %}
+{% if target and (sheet.automatic is same as(true) or sheet.automatic is same as(1)) %}<meta http-equiv="refresh" content="0; url={{ target|e }}">{% endif %}
+{% endblock %}
+{% block content %}
+  
+    {{ page.content|raw }}
+    {% if target %}
+      <p><a href="{{ target|e }}">{{ sheet.label|default(target)|e }}</a></p>
+    {% else %}
+      <p><a href="{{ orb_url('/')|e }}">{{ 'ORB.HOME'|t|e }}</a></p>
+    {% endif %}
+  
+{% endblock %}

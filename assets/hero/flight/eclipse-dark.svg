@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A small wedge of light and a shuttle cross a dark solar disc on the same shallow diagonal."><title>A few seconds of night</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="flight-eclipse-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="flight-eclipse-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="flight-eclipse-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-flight-eclipse-dark-glide{50%{transform:translate(6px,-3px)}}
+.hero-motion [data-orb-hero="flight-eclipse-dark"] [data-layer="transit"]{animation:aurora-flight-eclipse-dark-glide 17s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="flight-eclipse-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><path fill="#292954" d="M0 440Q624 424 831 97Q904 15 1200 78V251Q905 349 746 440Z"/><ellipse fill="#21366C" cx="916" cy="224" rx="175" ry="175"/><ellipse fill="#4E448E" cx="916" cy="224" rx="158" ry="158"/><ellipse fill="#BCA6FF" data-fill="primary" cx="916" cy="224" rx="148" ry="148"/><ellipse fill="#A6DAF5" cx="916" cy="224" rx="136" ry="136"/><ellipse fill="#090F29" cx="915" cy="227" rx="130" ry="130"/><path fill="#78B9FF" data-fill="accent" d="M189 440L984 204L243 440Z"/><path fill="#68E3EF" d="M282 440L990 203L450 440Z"/><path fill="#A6DAF5" d="M358 440L991 202L389 440Z"/><g data-layer="transit"><g transform="translate(1006 197)"><g transform="translate(0 0) rotate(73) scale(0.78)"><path fill="none" stroke="#A6DAF5" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" d="M-27 21L0 -38L27 21L0 9Z"/><path fill="#090F29" d="M-27 21L0 -38L27 21L0 9Z"/><path fill="#78B9FF" data-fill="accent" d="M0 -38L27 21L0 9Z"/><path fill="#FDFBFF" d="M-11 0L0 -22L11 0L0 -4Z"/><path fill="#68E3EF" d="M-5 18L0 32L5 18L0 15Z"/></g><path fill="#A6DAF5" d="M23 -19L33 -1L4 22L22 0Z"/></g></g><path fill="none" stroke="#FDFBFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 7" d="M1031 188L1185 144"/><path fill="#352B71" d="M0 414L418 429L600 393L740 412L903 343L994 361L1200 254V450H-20Z"/><path fill="#090F29" d="M0 415L466 441L854 405L996 344L1021 359L1200 310V450H-20Z"/><g transform="translate(660 210) scale(0.3)"><path fill="#78B9FF" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#78B9FF" data-fill="accent" cx="660" cy="210" rx="0.8400000000000001" ry="0.8400000000000001"/><ellipse fill="#BCA6FF" data-fill="primary" cx="723" cy="92" rx="3" ry="3"/><g transform="translate(1077 68) scale(0.3)"><path fill="#78B9FF" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#78B9FF" data-fill="accent" cx="1077" cy="68" rx="0.8400000000000001" ry="0.8400000000000001"/><ellipse fill="#FDFBFF" cx="1054" cy="131" rx="3" ry="3"/><ellipse fill="#FDFBFF" cx="974" cy="313" rx="3" ry="3"/>
+</g>
+</svg>

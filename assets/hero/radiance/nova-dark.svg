@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="The first ray of a nova passes through a cleft in the rock and crosses the valley floor."><title>First light</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="radiance-nova-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="radiance-nova-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+[data-orb-hero="radiance-nova-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-radiance-nova-dark-pulse{50%{opacity:.79}}
+.hero-motion [data-orb-hero="radiance-nova-dark"] [data-layer="dawn"]{animation:aurora-radiance-nova-dark-pulse 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="radiance-nova-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><ellipse fill="#292954" cx="897" cy="198" rx="135" ry="135"/><ellipse fill="#21366C" cx="897" cy="198" rx="119" ry="119"/><ellipse fill="#4E448E" cx="897" cy="198" rx="102" ry="102"/><ellipse fill="#78B9FF" data-fill="accent" cx="897" cy="198" rx="87" ry="87"/><path fill="#A6DAF5" d="M772 205L862 190L897 110L908 183L1150 194L910 206L889 329L882 208Z"/><g data-layer="dawn"><ellipse fill="#FDFBFF" cx="897" cy="198" rx="29" ry="29"/><g opacity="0.18"><ellipse fill="#FDFBFF" cx="897" cy="198" rx="44.08" ry="44.08"/></g><g transform="translate(897 198) scale(3.4)"><path fill="#FDFBFF" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#FDFBFF" cx="897" cy="198" rx="9.520000000000001" ry="9.520000000000001"/></g><path fill="#BCA6FF" data-fill="primary" d="M0 380L538 360L666 280L792 239L886 253L1035 195L1144 258L1200 210V450H-20Z"/><path fill="#141B42" d="M0 364L582 336L703 214L763 193L795 131L839 160L861 265L900 287L942 250L971 116L1021 77L1050 90L1094 173L1200 110V450H-20Z"/><path fill="#4E448E" d="M795 131L839 160L861 265L900 287L845 273L839 227L827 238Z M971 116L1021 77L990 122L978 188L963 208L942 250Z"/><path fill="#21366C" d="M899 277L1042 404L474 440L885 281Z"/><path fill="#A6DAF5" d="M900 278L926 391L745 425L878 294Z"/><path fill="#090F29" d="M0 397L649 312L788 319L837 361L701 385L806 405L661 440H876L1144 372L1038 365L1021 295L1200 220V450H-20Z"/><g data-layer="sky"><g transform="translate(715 132) scale(0.35)"><path fill="#78B9FF" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#78B9FF" data-fill="accent" cx="715" cy="132" rx="0.9800000000000001" ry="0.9800000000000001"/><ellipse fill="#BCA6FF" data-fill="primary" cx="783" cy="74" rx="3" ry="3"/><g transform="translate(1123 72) scale(0.25)"><path fill="#BCA6FF" data-fill="primary" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="1123" cy="72" rx="0.7000000000000001" ry="0.7000000000000001"/><ellipse fill="#78B9FF" data-fill="accent" cx="1166" cy="105" rx="2" ry="2"/></g>
+</g>
+</svg>

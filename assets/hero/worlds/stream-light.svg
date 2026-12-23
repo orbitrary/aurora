@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A violet world leaves a bright white trail across the blue horizon."><title>Ion wake</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="worlds-stream-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="worlds-stream-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="worlds-stream-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-worlds-stream-light-pulse{50%{opacity:.79}}
+.hero-motion [data-orb-hero="worlds-stream-light"] [data-layer="ion-tail"]{animation:aurora-worlds-stream-light-pulse 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="worlds-stream-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><ellipse fill="#7146DA" data-fill="primary" cx="743" cy="102" rx="3" ry="3"/><g transform="translate(645 218) scale(0.3)"><path fill="#1965D4" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#7146DA" data-fill="primary" cx="1143" cy="162" rx="3" ry="3"/><path fill="#E7E4FF" d="M0 396C673 421 559 238 1200 60V175Q843 373 0 433Z"/><path fill="#B7AAFB" d="M0 415Q612 392 821 248L1095 97L948 266L542 402L0 425Z"/><path fill="#295AC5" d="M0 429Q632 437 985 39L1088 196L603 410Z"/><path fill="#6BE1E9" d="M99 440Q757 351 991 107L1087 181L728 358L611 381Z"/><g data-layer="ion-tail"><path fill="#FFFFFF" d="M478 391Q858 285 1033 82L1062 209Q818 291 478 391Z"/><g transform="translate(894 209) scale(1.45)"><path fill="#FFFFFF" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><g transform="translate(777 304) scale(0.7)"><path fill="#FFFFFF" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g></g><ellipse fill="#8051E2" cx="1033" cy="135" rx="105" ry="105"/><ellipse fill="#7146DA" data-fill="primary" cx="1048" cy="119" rx="78" ry="78"/><path fill="#373479" d="M967 68Q1062 11 1125 126Q1101 229 988 212Q1047 181 1016 149Z"/><path fill="#7EB8FA" d="M0 423Q597 395 845 325Q1093 278 1200 214V440H0Z"/><path fill="#6864BE" d="M0 433Q659 476 980 356L1200 271V440H0Z"/><path fill="#18183E" d="M0 438L559 433L896 395L1200 346V440H0Z"/>
+</g>
+</svg>

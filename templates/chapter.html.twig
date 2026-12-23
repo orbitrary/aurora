@@ -1,0 +1,22 @@
+{% extends 'doc.html.twig' %}
+{% macro cards(entries,current) %}
+{% for entry in entries %}
+  {% set child = entry.page %}
+  {% if child.parent.route == current %}
+    {% set method = child.header.method ?: child.header.api.method %}
+    {% set description = child.header.orb.description ?: child.header.api.description %}
+    <a href="{{ child.url|e }}">
+    {% if method %}<span class="orb-kicker">{{ method|e }}</span>{% endif %}
+    <strong>{{ child.title|e }} ↗</strong>
+    {% if description %}<p>{{ description|e }}</p>{% endif %}
+    </a>
+  {% elseif entry.children %}
+    {{ _self.cards(entry.children,current) }}
+  {% endif %}
+{% endfor %}
+{% endmacro %}
+{% block after_doc %}
+<div class="chapter-grid">
+{{ _self.cards(handbook.chapters,page.route) }}
+</div>
+{% endblock %}

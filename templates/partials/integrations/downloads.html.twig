@@ -1,0 +1,11 @@
+{# Dateien, Unterordner, URLs und Berechtigungen verbleiben bei Downloads Pro. #}
+{% if (config.plugins['downloads-pro'].enabled ?? false) and (grav.downloads ?? null) %}
+  {% set files = grav.downloads.getPage(page) %}
+  {% if files and files.isEnabled() and files.hasAccess() and not files.isRenderedIn(page.content ?? '') %}
+    {% set choice = page.header.orb.downloads.layout ?? 'list' %}
+    {% set layout = choice in ['list', 'list-files', 'list-folders', 'grid', 'grid-files'] ? choice : 'list' %}
+    <div class="orb-integration orb-downloads not-prose">
+      {% render files layout: layout %}
+    </div>
+  {% endif %}
+{% endif %}

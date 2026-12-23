@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A tuning fork grows from two basalt pillars. Echoes travel out across the valley walls."><title>Valley in tune</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="waves-tuning-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="waves-tuning-dark"] [data-stroke="accent"]{stroke:var(--orb-accent,#78B9FF)}
+[data-orb-hero="waves-tuning-dark"] [data-stroke="primary"]{stroke:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="waves-tuning-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="waves-tuning-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-waves-tuning-dark-pulse{50%{opacity:.79}}
+.hero-motion [data-orb-hero="waves-tuning-dark"] [data-layer="echoes"]{animation:aurora-waves-tuning-dark-pulse 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="waves-tuning-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><path fill="#292954" d="M0 382Q521 398 755 187Q987 14 1200 178V450H-20Z"/><ellipse fill="#21366C" cx="938" cy="191" rx="145" ry="145"/><ellipse fill="#4E448E" cx="938" cy="191" rx="97" ry="97"/><g data-layer="echoes"><g transform="translate(0 0)"><path fill="none" stroke="#78B9FF" data-stroke="accent" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M821 79q-62 73 0 146M1055 79q62 73 0 146"/></g><g transform="translate(0 0)"><path fill="none" stroke="#78B9FF" data-stroke="accent" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M787 79q-62 73 0 146M1089 79q62 73 0 146"/></g><g transform="translate(0 0)"><path fill="none" stroke="#78B9FF" data-stroke="accent" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M753 79q-62 73 0 146M1123 79q62 73 0 146"/></g></g><path fill="#365E96" d="M0 377L666 280L757 329L889 290L1048 342L1200 240V450H-20Z"/><path fill="#141B42" d="M753 440L857 284L849 129L891 198L913 266L938 271L988 213L1027 129L1014 311L1134 440Z"/><path fill="#352B71" d="M808 413L863 254L906 291L927 440Z M1007 217L955 316L1022 381Z"/><path fill="none" stroke="#BCA6FF" data-stroke="primary" stroke-width="25" stroke-linecap="round" stroke-linejoin="round" d="M862 83V199A76 76 0 0 0 1014 199V83M938 275V366"/><path fill="none" stroke="#A6DAF5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M862 83V196A75 75 0 0 0 1014 196V83"/><g transform="translate(938 191) scale(1.55)"><path fill="#FDFBFF" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#FDFBFF" cx="938" cy="191" rx="4.340000000000001" ry="4.340000000000001"/><g transform="translate(699 96) scale(0.25)"><path fill="#BCA6FF" data-fill="primary" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="699" cy="96" rx="0.7000000000000001" ry="0.7000000000000001"/><ellipse fill="#78B9FF" data-fill="accent" cx="737" cy="57" rx="3" ry="3"/><ellipse fill="#BCA6FF" data-fill="primary" cx="1158" cy="238" rx="3" ry="3"/><path fill="#4E448E" d="M0 355L627 366L794 330L937 357L1200 321V450H-20Z"/><path fill="#141B42" d="M0 408L583 389L855 342L1012 388L1200 312V450H-20Z"/><path fill="#090F29" d="M0 388L472 402L888 429L1200 375V450H-20Z"/>
+</g>
+</svg>

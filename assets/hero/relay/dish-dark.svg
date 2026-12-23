@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A dish tilted into a cold violet sky catches the faint pulse of a single star above the pass."><title>Listening post</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="relay-dish-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="relay-dish-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="relay-dish-dark"] [data-stroke="accent"]{stroke:var(--orb-accent,#78B9FF)}
+[data-orb-hero="relay-dish-dark"] [data-stroke="primary"]{stroke:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="relay-dish-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-relay-dish-dark-pulse{50%{opacity:.79}}
+.hero-motion [data-orb-hero="relay-dish-dark"] [data-layer="signal"]{animation:aurora-relay-dish-dark-pulse 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="relay-dish-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><path fill="#292954" d="M0 337Q682 439 824 248T1200 149V450H-20Z"/><path fill="#21366C" d="M0 382Q477 344 809 313Q1059 309 1200 171V450H-20Z"/><path fill="#815CD9" d="M613 123Q637 6 733 110Q811 214 957 220Q817 214 703 126Q650 74 613 123"/><g data-layer="signal"><g transform="translate(705 95) scale(1.2)"><path fill="#BCA6FF" data-fill="primary" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="705" cy="95" rx="3.3600000000000003" ry="3.3600000000000003"/><ellipse fill="#FDFBFF" cx="705" cy="95" rx="3" ry="3"/><g transform="translate(705 95) rotate(32)"><path fill="none" stroke="#78B9FF" data-stroke="accent" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M47 -25Q68 0 47 25M83 -45Q120 0 83 45M117 -65Q168 0 117 65"/></g></g><path fill="#4E448E" d="M0 419L513 378L660 263L732 323L823 299L907 330L1020 351L1117 245L1200 281V450H-20Z"/><path fill="#A6DAF5" d="M574 333L660 263L698 295L671 287L649 316L642 304L633 312Z"/><path fill="#141B42" d="M888 358L941 238L996 349Z"/><path fill="none" stroke="#BCA6FF" data-stroke="primary" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" d="M903 337L942 270L981 337M927 286L960 316L923 338"/><g transform="translate(954 240) rotate(-58)"><path fill="#090F29" d="M-117 -36Q-90 46 0 46Q90 46 117 -36Z"/><path fill="#352B71" d="M-117 -36Q-92 34 8 32L35 2Z"/><ellipse fill="#78B9FF" data-fill="accent" cx="0" cy="-36" rx="117" ry="18"/><ellipse fill="#365E96" cx="0" cy="-40" rx="106" ry="12"/><path fill="none" stroke="#4E448E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="M-83 -36L0 -143L84 -36M0 -138V-36"/><ellipse fill="#090F29" cx="0" cy="-144" rx="11" ry="11"/><ellipse fill="#68E3EF" cx="-2" cy="-147" rx="6" ry="6"/><path fill="none" stroke="#A6DAF5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M-108 -31Q-24 -21 19 -29"/></g><path fill="#141B42" d="M0 391L655 355L788 370L865 332L1014 332L1089 297L1200 252V450H-20Z"/><path fill="none" stroke="#A6DAF5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M871 332H1011"/><path fill="#090F29" d="M0 425L666 395L784 402L883 364L1062 358L1200 321V450H-20Z"/><ellipse fill="#78B9FF" data-fill="accent" cx="882" cy="73" rx="3" ry="3"/><g transform="translate(1116 159) scale(0.35)"><path fill="#78B9FF" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#78B9FF" data-fill="accent" cx="1116" cy="159" rx="0.9800000000000001" ry="0.9800000000000001"/><ellipse fill="#BCA6FF" data-fill="primary" cx="1154" cy="121" rx="3" ry="3"/>
+</g>
+</svg>

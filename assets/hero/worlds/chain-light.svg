@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Five planets rise in a line from the valley floor."><title>Five in a line</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="worlds-chain-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="worlds-chain-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+[data-orb-hero="worlds-chain-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-worlds-chain-light-wink{50%{opacity:.48}}
+.hero-motion [data-orb-hero="worlds-chain-light"] [data-layer="alignment"]{animation:aurora-worlds-chain-light-wink 8s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="worlds-chain-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="translate(793 101) scale(0.25)"><path fill="#1965D4" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#7146DA" data-fill="primary" cx="682" cy="141" rx="2" ry="2"/><ellipse fill="#7146DA" data-fill="primary" cx="1008" cy="104" rx="4" ry="4"/><g transform="translate(1142 78) scale(0.4)"><path fill="#7146DA" data-fill="primary" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><path fill="#E7E4FF" d="M0 386Q619 437 868 258Q1104 88 1200 103V440H0Z"/><path fill="#ACD7FF" d="M0 419Q708 367 925 268L1200 163V440H0Z"/><path fill="#F2F1FF" data-fill="background-secondary" d="M701 440L1200 224V440Z"/><path fill="none" stroke="#8051E2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M587 369Q930 190 1200 93"/><ellipse fill="#1965D4" data-fill="accent" cx="665" cy="329" rx="10" ry="10"/><ellipse fill="#8051E2" cx="747" cy="288" rx="20" ry="20"/><g transform="translate(747 288) scale(0.2)"><path fill="#373479" d="M0 -100A100 100 0 1 0 100 0A86 86 0 0 1 0 -100"/></g><ellipse fill="#295AC5" cx="841" cy="245" rx="33" ry="33"/><g transform="translate(841 245) scale(0.33)"><path fill="#18183E" d="M0 -100A100 100 0 1 0 100 0A86 86 0 0 1 0 -100"/></g><ellipse fill="#7146DA" data-fill="primary" cx="958" cy="190" rx="51" ry="51"/><g transform="translate(958 190) scale(0.51)"><path fill="#8051E2" d="M0 -100A100 100 0 1 0 100 0A86 86 0 0 1 0 -100"/></g><ellipse fill="#8051E2" cx="1105" cy="125" rx="76" ry="76"/><g transform="translate(1105 125) scale(0.76)"><path fill="#295AC5" d="M0 -100A100 100 0 1 0 100 0A86 86 0 0 1 0 -100"/></g><g data-layer="alignment"><g transform="translate(1040 155) scale(0.9)"><path fill="#FFFFFF" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><g transform="translate(881 226) scale(0.55)"><path fill="#FFFFFF" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><g transform="translate(696 314) scale(0.35)"><path fill="#FFFFFF" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g></g><path fill="#7EB8FA" d="M0 396L615 343L806 394L1200 260V440H0Z"/><path fill="#373479" d="M0 414L620 379L723 344L894 389L1200 323V440H0Z"/><path fill="#18183E" d="M0 440L552 396L935 430L1200 329V440H0Z"/>
+</g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Veins of ice trace the inside of a passage that opens on a single star."><title>Blue corridor</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="veil-tunnel-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="veil-tunnel-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+[data-orb-hero="veil-tunnel-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-veil-tunnel-light-pulse{50%{opacity:.79}}
+.hero-motion [data-orb-hero="veil-tunnel-light"] [data-layer="gate"]{animation:aurora-veil-tunnel-light-pulse 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="veil-tunnel-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><path fill="#DEDCFF" d="M0 419C829 396 569 83 937 58Q1099 47 1200 5V450H-20Z"/><path fill="#A5CFF5" d="M0 440C853 423 614 142 900 106Q1121 81 1200 39V450H-20Z"/><path fill="#558EE1" d="M317 444C887 408 736 167 915 142Q1090 113 1200 84V450H-20Z"/><path fill="#1965D4" data-fill="accent" d="M491 449C850 387 778 195 947 172Q1115 154 1200 103V450H-20Z"/><path fill="#5844AE" d="M572 440C895 381 809 234 940 214Q1111 186 1200 145V450H-20Z"/><path fill="#322C6D" d="M645 440C947 336 852 280 990 245Q1113 214 1200 197V450H-20Z"/><path fill="#192249" d="M688 440Q882 373 958 286Q1164 209 1200 212V440Z"/><path fill="#7146DA" data-fill="primary" d="M772 440L919 326L999 282L952 322L1177 223L903 369L871 387L1200 293L843 440Z"/><path fill="none" stroke="#F4FFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M731 254L800 230L836 206L846 208L921 167M1081 154L1109 139L1146 130L1200 100"/><g data-layer="gate"><ellipse fill="#FFFFFF" cx="981" cy="279" rx="8" ry="8"/><g opacity="0.18"><ellipse fill="#FFFFFF" cx="981" cy="279" rx="12.16" ry="12.16"/></g><g transform="translate(981 279) scale(1.55)"><path fill="#FFFFFF" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#FFFFFF" cx="981" cy="279" rx="4.340000000000001" ry="4.340000000000001"/></g><g transform="translate(820 101) scale(0.25)"><path fill="#1965D4" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#1965D4" data-fill="accent" cx="820" cy="101" rx="0.7000000000000001" ry="0.7000000000000001"/><ellipse fill="#7146DA" data-fill="primary" cx="714" cy="182" rx="2" ry="2"/><g transform="translate(884 276) scale(0.3)"><path fill="#FFFFFF" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#FFFFFF" cx="884" cy="276" rx="0.8400000000000001" ry="0.8400000000000001"/><g transform="translate(1127 363) scale(0.3)"><path fill="#FFFFFF" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#FFFFFF" cx="1127" cy="363" rx="0.8400000000000001" ry="0.8400000000000001"/><ellipse fill="#FFFFFF" cx="1039" cy="248" rx="3" ry="3"/>
+</g>
+</svg>

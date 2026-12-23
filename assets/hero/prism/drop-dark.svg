@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A faceted drop hangs above a pool at the tip of a stalactite."><title>A moment before</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="prism-drop-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="prism-drop-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+[data-orb-hero="prism-drop-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-prism-drop-dark-rise{50%{transform:translateY(-3px)}}
+.hero-motion [data-orb-hero="prism-drop-dark"] [data-layer="briolette"]{animation:aurora-prism-drop-dark-rise 24s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="prism-drop-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="translate(673 102) scale(0.35)"><path fill="#78B9FF" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="734" cy="203" rx="2" ry="2"/><ellipse fill="#BCA6FF" data-fill="primary" cx="1141" cy="135" rx="3" ry="3"/><path fill="#202045" d="M0 392Q635 418 783 259L935 160L1200 33V440H0Z"/><path fill="#31295E" d="M0 423L676 334L873 197L1200 290V440H0Z"/><path fill="#45498B" d="M744 0L821 49L891 40L936 118L951 48L1035 76L1091 23L1200 94V0Z"/><path fill="#090D28" d="M835 0L893 32L936 118L929 43L967 19L1039 57L1140 0Z"/><path fill="#317ACE" d="M911 0L937 96L970 25L991 27L965 16Z"/><path fill="#31518E" d="M0 427L435 368L761 342L1200 311V440H0Z"/><ellipse fill="#54438F" cx="932" cy="351" rx="192" ry="25"/><ellipse fill="#7C5DD4" cx="932" cy="349" rx="109" ry="14"/><ellipse fill="#5ED5ED" cx="932" cy="346" rx="75" ry="7"/><g data-layer="briolette"><path fill="#7C5DD4" d="M936 132L1016 252L978 313L897 313L858 252Z"/><path fill="#78B9FF" data-fill="accent" d="M936 132L1016 252L978 313L950 247Z"/><path fill="#5ED5ED" d="M936 132L858 252L948 247L901 225Z"/><path fill="#1B2253" d="M858 252L950 247L978 313Z"/><g transform="translate(906 222) scale(1.05)"><path fill="#FDFBFF" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g></g><path fill="#1B2253" d="M0 434L600 371L741 394L613 431L1002 440L1103 389L1200 373V440H0Z"/>
+</g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A luminous pearl rests in a shell of folded crystal."><title>Shell of light</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="prism-pearl-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="prism-pearl-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+[data-orb-hero="prism-pearl-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-prism-pearl-dark-pulse{50%{opacity:.79}}
+.hero-motion [data-orb-hero="prism-pearl-dark"] [data-layer="opalescence"]{animation:aurora-prism-pearl-dark-pulse 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="prism-pearl-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="translate(741 111) scale(0.4)"><path fill="#78B9FF" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="1106" cy="67" rx="3" ry="3"/><ellipse fill="#BCA6FF" data-fill="primary" cx="819" cy="222" rx="2" ry="2"/><g transform="translate(1164 213) scale(0.35)"><path fill="#BCA6FF" data-fill="primary" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><path fill="#202045" d="M0 396C388 378 714 377 818 158Q917 43 1122 42Q983 121 995 256Q1044 323 1200 173V440H0Z"/><path fill="#54438F" d="M0 428Q559 411 788 287Q922 229 1083 248T1200 164V440H0Z"/><ellipse fill="#31518E" cx="934" cy="188" rx="109" ry="109"/><ellipse fill="#317ACE" cx="934" cy="188" rx="87" ry="87"/><ellipse fill="#DFEAFF" cx="934" cy="188" rx="70" ry="70"/><path fill="#5ED5ED" d="M865 179Q878 245 965 236Q990 225 1003 187Q1000 248 942 258Q853 255 865 179Z"/><g data-layer="opalescence"><g transform="translate(886 144) scale(1.4)"><path fill="#FDFBFF" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#7C5DD4" cx="965" cy="211" rx="4" ry="4"/><ellipse fill="#BCA6FF" data-fill="primary" cx="954" cy="220" rx="2" ry="2"/></g><path fill="#45498B" d="M677 201L799 273L937 302L1072 266L1200 128V440L744 410Z"/><path fill="#317ACE" d="M677 201L806 332L781 265L902 400L1009 307L1144 244L1200 128V440L827 440Z"/><path fill="#7C5DD4" d="M775 234L935 315L1127 189L1006 342L914 391Z"/><path fill="#5ED5ED" d="M775 234L937 339L1127 189L935 315Z"/><path fill="#090D28" d="M0 406L534 413L676 372L851 399L803 327L930 398L1095 289L1075 347L1200 264V440H0Z"/>
+</g>
+</svg>

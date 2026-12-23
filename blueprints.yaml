@@ -1,0 +1,159 @@
+name: Aurora
+slug: aurora
+type: theme
+version: 0.3.0-rc.2
+description: Responsive publishing, documentation and full-page layouts for Grav 2.
+icon: rocket
+author:
+  name: Orbitrary
+keywords: grav, tailwind4, documentation, blog
+license: MIT
+compatibility:
+  grav: ["2.0"]
+dependencies:
+  - { name: grav, version: ">=2.0.0 <3.0.0" }
+form:
+  validation: loose
+  fields:
+    tabs:
+      type: tabs
+      fields:
+        group0:
+          type: tab
+          title: ORB.UI.IDENTITY
+          fields:
+            brand: {"type":"text","label":"ORB.UI.SITE_LABEL","placeholder":""}
+            palette: {"type":"select","label":"Palette","default":"aurora","options":{"aurora":"Aurora","polarlicht":"ORB.UI.POLAR_LIGHT","sonnenwind":"ORB.UI.SOLAR_WIND","sternatlas":"ORB.UI.STAR_ATLAS","pixelmond":"ORB.UI.PIXEL_MOON","caldera":"Caldera","lagoon":"Lagoon","umbra":"Umbra","wisteria":"Wisteria","solstice":"Solstice","kelp":"Kelp","glacier":"Glacier","orchid":"Orchid","cobalt":"Cobalt","graphite":"Graphite","papyrus":"Papyrus","vega":"Vega","lichen":"Lichen","meridian":"Meridian","zenith":"Zenith","ember":"Ember"}}
+            mode: {"type":"select","label":"ORB.UI.COLOUR_MODE","default":"system","options":{"system":"System","light":"ORB.UI.LIGHT","dark":"ORB.UI.DARK"}}
+            allow_mode: {"type":"toggle","label":"ORB.UI.ALLOW_BRIGHTNESS_SWITCH","highlight":1,"default":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
+            profile: {"type":"select","label":"ORB.UI.TYPOGRAPHY","default":"standard","options":{"standard":"Standard","compact":"ORB.UI.COMPACT","reading":"ORB.UI.READING"}}
+            home_hero: {"type":"select","label":"ORB.UI.HOME_PANORAMA","default":"","options":{"":"–","veil-lagoon":"ORB.UI.HERO_VEIL_LAGOON","veil-rosette":"ORB.UI.HERO_VEIL_ROSETTE","veil-filament":"ORB.UI.HERO_VEIL_FILAMENT","veil-plume":"ORB.UI.HERO_VEIL_PLUME","veil-jelly":"ORB.UI.HERO_VEIL_JELLY","veil-tunnel":"ORB.UI.HERO_VEIL_TUNNEL","veil-horsehead":"ORB.UI.HERO_VEIL_HORSEHEAD","veil-bow":"ORB.UI.HERO_VEIL_BOW","veil-beacon":"ORB.UI.HERO_VEIL_BEACON","veil-iris":"ORB.UI.HERO_VEIL_IRIS","radiance-nova":"ORB.UI.HERO_RADIANCE_NOVA","radiance-binary":"ORB.UI.HERO_RADIANCE_BINARY","radiance-flare":"ORB.UI.HERO_RADIANCE_FLARE","radiance-pulsar":"ORB.UI.HERO_RADIANCE_PULSAR","radiance-spark":"ORB.UI.HERO_RADIANCE_SPARK","radiance-diamond":"ORB.UI.HERO_RADIANCE_DIAMOND","radiance-crown":"ORB.UI.HERO_RADIANCE_CROWN","radiance-parallel":"ORB.UI.HERO_RADIANCE_PARALLEL","radiance-haze":"ORB.UI.HERO_RADIANCE_HAZE","radiance-lantern":"ORB.UI.HERO_RADIANCE_LANTERN","seasons-tandem":"ORB.UI.HERO_SEASONS_TANDEM","seasons-syzygy":"ORB.UI.HERO_SEASONS_SYZYGY","seasons-cradle":"ORB.UI.HERO_SEASONS_CRADLE","seasons-shadow":"ORB.UI.HERO_SEASONS_SHADOW","seasons-tide":"ORB.UI.HERO_SEASONS_TIDE","seasons-quarters":"ORB.UI.HERO_SEASONS_QUARTERS","seasons-crater":"ORB.UI.HERO_SEASONS_CRATER","seasons-ring":"ORB.UI.HERO_SEASONS_RING","seasons-veil":"ORB.UI.HERO_SEASONS_VEIL","seasons-blue":"ORB.UI.HERO_SEASONS_BLUE","flight-gate":"ORB.UI.HERO_FLIGHT_GATE","flight-slalom":"ORB.UI.HERO_FLIGHT_SLALOM","flight-dock":"ORB.UI.HERO_FLIGHT_DOCK","flight-pair":"ORB.UI.HERO_FLIGHT_PAIR","flight-climb":"ORB.UI.HERO_FLIGHT_CLIMB","flight-escape":"ORB.UI.HERO_FLIGHT_ESCAPE","flight-eclipse":"ORB.UI.HERO_FLIGHT_ECLIPSE","flight-detour":"ORB.UI.HERO_FLIGHT_DETOUR","flight-slipstream":"ORB.UI.HERO_FLIGHT_SLIPSTREAM","flight-beyond":"ORB.UI.HERO_FLIGHT_BEYOND","relay-array":"ORB.UI.HERO_RELAY_ARRAY","relay-dish":"ORB.UI.HERO_RELAY_DISH","relay-scope":"ORB.UI.HERO_RELAY_SCOPE","relay-capsule":"ORB.UI.HERO_RELAY_CAPSULE","relay-pulse":"ORB.UI.HERO_RELAY_PULSE","relay-wing":"ORB.UI.HERO_RELAY_WING","relay-ring":"ORB.UI.HERO_RELAY_RING","relay-lander":"ORB.UI.HERO_RELAY_LANDER","relay-cylinder":"ORB.UI.HERO_RELAY_CYLINDER","relay-buoy":"ORB.UI.HERO_RELAY_BUOY","places-harbour":"ORB.UI.HERO_PLACES_HARBOUR","places-spheres":"ORB.UI.HERO_PLACES_SPHERES","places-moon-arch":"ORB.UI.HERO_PLACES_MOON_ARCH","places-obelisk":"ORB.UI.HERO_PLACES_OBELISK","places-bridge":"ORB.UI.HERO_PLACES_BRIDGE","places-lighthouse":"ORB.UI.HERO_PLACES_LIGHTHOUSE","places-domes":"ORB.UI.HERO_PLACES_DOMES","places-ruins":"ORB.UI.HERO_PLACES_RUINS","places-helix":"ORB.UI.HERO_PLACES_HELIX","places-island":"ORB.UI.HERO_PLACES_ISLAND","flora-sprout":"ORB.UI.HERO_FLORA_SPROUT","flora-bloom":"ORB.UI.HERO_FLORA_BLOOM","flora-fern":"ORB.UI.HERO_FLORA_FERN","flora-lotus":"ORB.UI.HERO_FLORA_LOTUS","flora-seed":"ORB.UI.HERO_FLORA_SEED","flora-orchard":"ORB.UI.HERO_FLORA_ORCHARD","flora-vine":"ORB.UI.HERO_FLORA_VINE","flora-fan":"ORB.UI.HERO_FLORA_FAN","flora-pollen":"ORB.UI.HERO_FLORA_POLLEN","flora-trio":"ORB.UI.HERO_FLORA_TRIO","fauna-moth":"ORB.UI.HERO_FAUNA_MOTH","fauna-swallow":"ORB.UI.HERO_FAUNA_SWALLOW","fauna-whale":"ORB.UI.HERO_FAUNA_WHALE","fauna-jelly":"ORB.UI.HERO_FAUNA_JELLY","fauna-crane":"ORB.UI.HERO_FAUNA_CRANE","fauna-fox":"ORB.UI.HERO_FAUNA_FOX","fauna-ray":"ORB.UI.HERO_FAUNA_RAY","fauna-fish":"ORB.UI.HERO_FAUNA_FISH","fauna-owl":"ORB.UI.HERO_FAUNA_OWL","fauna-swan":"ORB.UI.HERO_FAUNA_SWAN","prism-quartz":"ORB.UI.HERO_PRISM_QUARTZ","prism-cavity":"ORB.UI.HERO_PRISM_CAVITY","prism-drop":"ORB.UI.HERO_PRISM_DROP","prism-pearl":"ORB.UI.HERO_PRISM_PEARL","prism-gem":"ORB.UI.HERO_PRISM_GEM","prism-stream":"ORB.UI.HERO_PRISM_STREAM","prism-prism":"ORB.UI.HERO_PRISM_PRISM","prism-cube":"ORB.UI.HERO_PRISM_CUBE","prism-salt":"ORB.UI.HERO_PRISM_SALT","prism-grain":"ORB.UI.HERO_PRISM_GRAIN","charts-ship":"ORB.UI.HERO_CHARTS_SHIP","charts-crown":"ORB.UI.HERO_CHARTS_CROWN","charts-dove":"ORB.UI.HERO_CHARTS_DOVE","charts-key":"ORB.UI.HERO_CHARTS_KEY","charts-cup":"ORB.UI.HERO_CHARTS_CUP","charts-peak":"ORB.UI.HERO_CHARTS_PEAK","charts-hare":"ORB.UI.HERO_CHARTS_HARE","charts-harp":"ORB.UI.HERO_CHARTS_HARP","charts-kite":"ORB.UI.HERO_CHARTS_KITE","charts-tent":"ORB.UI.HERO_CHARTS_TENT","field-compass":"ORB.UI.HERO_FIELD_COMPASS","field-radar":"ORB.UI.HERO_FIELD_RADAR","field-sextant":"ORB.UI.HERO_FIELD_SEXTANT","field-lens":"ORB.UI.HERO_FIELD_LENS","field-dial":"ORB.UI.HERO_FIELD_DIAL","field-chronograph":"ORB.UI.HERO_FIELD_CHRONOGRAPH","field-gyroscope":"ORB.UI.HERO_FIELD_GYROSCOPE","field-balance":"ORB.UI.HERO_FIELD_BALANCE","field-clock":"ORB.UI.HERO_FIELD_CLOCK","field-aperture":"ORB.UI.HERO_FIELD_APERTURE","waves-sine":"ORB.UI.HERO_WAVES_SINE","waves-pulse":"ORB.UI.HERO_WAVES_PULSE","waves-strings":"ORB.UI.HERO_WAVES_STRINGS","waves-chimes":"ORB.UI.HERO_WAVES_CHIMES","waves-equalizer":"ORB.UI.HERO_WAVES_EQUALIZER","waves-record":"ORB.UI.HERO_WAVES_RECORD","waves-staff":"ORB.UI.HERO_WAVES_STAFF","waves-ripple":"ORB.UI.HERO_WAVES_RIPPLE","waves-tuning":"ORB.UI.HERO_WAVES_TUNING","waves-pendulum":"ORB.UI.HERO_WAVES_PENDULUM","worlds-band":"ORB.UI.HERO_WORLDS_BAND","worlds-triple":"ORB.UI.HERO_WORLDS_TRIPLE","worlds-tilt":"ORB.UI.HERO_WORLDS_TILT","worlds-belt":"ORB.UI.HERO_WORLDS_BELT","worlds-ocean":"ORB.UI.HERO_WORLDS_OCEAN","worlds-twins":"ORB.UI.HERO_WORLDS_TWINS","worlds-ice":"ORB.UI.HERO_WORLDS_ICE","worlds-stream":"ORB.UI.HERO_WORLDS_STREAM","worlds-dust":"ORB.UI.HERO_WORLDS_DUST","worlds-chain":"ORB.UI.HERO_WORLDS_CHAIN","weather-rain":"ORB.UI.HERO_WEATHER_RAIN","weather-storm":"ORB.UI.HERO_WEATHER_STORM","weather-snow":"ORB.UI.HERO_WEATHER_SNOW","weather-front":"ORB.UI.HERO_WEATHER_FRONT","weather-fog":"ORB.UI.HERO_WEATHER_FOG","weather-rainbow":"ORB.UI.HERO_WEATHER_RAINBOW","weather-spiral":"ORB.UI.HERO_WEATHER_SPIRAL","weather-gust":"ORB.UI.HERO_WEATHER_GUST","weather-haze":"ORB.UI.HERO_WEATHER_HAZE","weather-fan":"ORB.UI.HERO_WEATHER_FAN","distance-valley":"ORB.UI.HERO_DISTANCE_VALLEY","distance-canyon":"ORB.UI.HERO_DISTANCE_CANYON","distance-towers":"ORB.UI.HERO_DISTANCE_TOWERS","distance-fjord":"ORB.UI.HERO_DISTANCE_FJORD","distance-lakes":"ORB.UI.HERO_DISTANCE_LAKES","distance-arch":"ORB.UI.HERO_DISTANCE_ARCH","distance-desert":"ORB.UI.HERO_DISTANCE_DESERT","distance-needles":"ORB.UI.HERO_DISTANCE_NEEDLES","distance-mesa":"ORB.UI.HERO_DISTANCE_MESA","distance-sphere":"ORB.UI.HERO_DISTANCE_SPHERE"}}
+            default_art: {"type":"select","label":"ORB.UI.DEFAULT_PANORAMA","default":"veil-lagoon","options":{"veil-lagoon":"ORB.UI.HERO_VEIL_LAGOON","veil-rosette":"ORB.UI.HERO_VEIL_ROSETTE","veil-filament":"ORB.UI.HERO_VEIL_FILAMENT","veil-plume":"ORB.UI.HERO_VEIL_PLUME","veil-jelly":"ORB.UI.HERO_VEIL_JELLY","veil-tunnel":"ORB.UI.HERO_VEIL_TUNNEL","veil-horsehead":"ORB.UI.HERO_VEIL_HORSEHEAD","veil-bow":"ORB.UI.HERO_VEIL_BOW","veil-beacon":"ORB.UI.HERO_VEIL_BEACON","veil-iris":"ORB.UI.HERO_VEIL_IRIS","radiance-nova":"ORB.UI.HERO_RADIANCE_NOVA","radiance-binary":"ORB.UI.HERO_RADIANCE_BINARY","radiance-flare":"ORB.UI.HERO_RADIANCE_FLARE","radiance-pulsar":"ORB.UI.HERO_RADIANCE_PULSAR","radiance-spark":"ORB.UI.HERO_RADIANCE_SPARK","radiance-diamond":"ORB.UI.HERO_RADIANCE_DIAMOND","radiance-crown":"ORB.UI.HERO_RADIANCE_CROWN","radiance-parallel":"ORB.UI.HERO_RADIANCE_PARALLEL","radiance-haze":"ORB.UI.HERO_RADIANCE_HAZE","radiance-lantern":"ORB.UI.HERO_RADIANCE_LANTERN","seasons-tandem":"ORB.UI.HERO_SEASONS_TANDEM","seasons-syzygy":"ORB.UI.HERO_SEASONS_SYZYGY","seasons-cradle":"ORB.UI.HERO_SEASONS_CRADLE","seasons-shadow":"ORB.UI.HERO_SEASONS_SHADOW","seasons-tide":"ORB.UI.HERO_SEASONS_TIDE","seasons-quarters":"ORB.UI.HERO_SEASONS_QUARTERS","seasons-crater":"ORB.UI.HERO_SEASONS_CRATER","seasons-ring":"ORB.UI.HERO_SEASONS_RING","seasons-veil":"ORB.UI.HERO_SEASONS_VEIL","seasons-blue":"ORB.UI.HERO_SEASONS_BLUE","flight-gate":"ORB.UI.HERO_FLIGHT_GATE","flight-slalom":"ORB.UI.HERO_FLIGHT_SLALOM","flight-dock":"ORB.UI.HERO_FLIGHT_DOCK","flight-pair":"ORB.UI.HERO_FLIGHT_PAIR","flight-climb":"ORB.UI.HERO_FLIGHT_CLIMB","flight-escape":"ORB.UI.HERO_FLIGHT_ESCAPE","flight-eclipse":"ORB.UI.HERO_FLIGHT_ECLIPSE","flight-detour":"ORB.UI.HERO_FLIGHT_DETOUR","flight-slipstream":"ORB.UI.HERO_FLIGHT_SLIPSTREAM","flight-beyond":"ORB.UI.HERO_FLIGHT_BEYOND","relay-array":"ORB.UI.HERO_RELAY_ARRAY","relay-dish":"ORB.UI.HERO_RELAY_DISH","relay-scope":"ORB.UI.HERO_RELAY_SCOPE","relay-capsule":"ORB.UI.HERO_RELAY_CAPSULE","relay-pulse":"ORB.UI.HERO_RELAY_PULSE","relay-wing":"ORB.UI.HERO_RELAY_WING","relay-ring":"ORB.UI.HERO_RELAY_RING","relay-lander":"ORB.UI.HERO_RELAY_LANDER","relay-cylinder":"ORB.UI.HERO_RELAY_CYLINDER","relay-buoy":"ORB.UI.HERO_RELAY_BUOY","places-harbour":"ORB.UI.HERO_PLACES_HARBOUR","places-spheres":"ORB.UI.HERO_PLACES_SPHERES","places-moon-arch":"ORB.UI.HERO_PLACES_MOON_ARCH","places-obelisk":"ORB.UI.HERO_PLACES_OBELISK","places-bridge":"ORB.UI.HERO_PLACES_BRIDGE","places-lighthouse":"ORB.UI.HERO_PLACES_LIGHTHOUSE","places-domes":"ORB.UI.HERO_PLACES_DOMES","places-ruins":"ORB.UI.HERO_PLACES_RUINS","places-helix":"ORB.UI.HERO_PLACES_HELIX","places-island":"ORB.UI.HERO_PLACES_ISLAND","flora-sprout":"ORB.UI.HERO_FLORA_SPROUT","flora-bloom":"ORB.UI.HERO_FLORA_BLOOM","flora-fern":"ORB.UI.HERO_FLORA_FERN","flora-lotus":"ORB.UI.HERO_FLORA_LOTUS","flora-seed":"ORB.UI.HERO_FLORA_SEED","flora-orchard":"ORB.UI.HERO_FLORA_ORCHARD","flora-vine":"ORB.UI.HERO_FLORA_VINE","flora-fan":"ORB.UI.HERO_FLORA_FAN","flora-pollen":"ORB.UI.HERO_FLORA_POLLEN","flora-trio":"ORB.UI.HERO_FLORA_TRIO","fauna-moth":"ORB.UI.HERO_FAUNA_MOTH","fauna-swallow":"ORB.UI.HERO_FAUNA_SWALLOW","fauna-whale":"ORB.UI.HERO_FAUNA_WHALE","fauna-jelly":"ORB.UI.HERO_FAUNA_JELLY","fauna-crane":"ORB.UI.HERO_FAUNA_CRANE","fauna-fox":"ORB.UI.HERO_FAUNA_FOX","fauna-ray":"ORB.UI.HERO_FAUNA_RAY","fauna-fish":"ORB.UI.HERO_FAUNA_FISH","fauna-owl":"ORB.UI.HERO_FAUNA_OWL","fauna-swan":"ORB.UI.HERO_FAUNA_SWAN","prism-quartz":"ORB.UI.HERO_PRISM_QUARTZ","prism-cavity":"ORB.UI.HERO_PRISM_CAVITY","prism-drop":"ORB.UI.HERO_PRISM_DROP","prism-pearl":"ORB.UI.HERO_PRISM_PEARL","prism-gem":"ORB.UI.HERO_PRISM_GEM","prism-stream":"ORB.UI.HERO_PRISM_STREAM","prism-prism":"ORB.UI.HERO_PRISM_PRISM","prism-cube":"ORB.UI.HERO_PRISM_CUBE","prism-salt":"ORB.UI.HERO_PRISM_SALT","prism-grain":"ORB.UI.HERO_PRISM_GRAIN","charts-ship":"ORB.UI.HERO_CHARTS_SHIP","charts-crown":"ORB.UI.HERO_CHARTS_CROWN","charts-dove":"ORB.UI.HERO_CHARTS_DOVE","charts-key":"ORB.UI.HERO_CHARTS_KEY","charts-cup":"ORB.UI.HERO_CHARTS_CUP","charts-peak":"ORB.UI.HERO_CHARTS_PEAK","charts-hare":"ORB.UI.HERO_CHARTS_HARE","charts-harp":"ORB.UI.HERO_CHARTS_HARP","charts-kite":"ORB.UI.HERO_CHARTS_KITE","charts-tent":"ORB.UI.HERO_CHARTS_TENT","field-compass":"ORB.UI.HERO_FIELD_COMPASS","field-radar":"ORB.UI.HERO_FIELD_RADAR","field-sextant":"ORB.UI.HERO_FIELD_SEXTANT","field-lens":"ORB.UI.HERO_FIELD_LENS","field-dial":"ORB.UI.HERO_FIELD_DIAL","field-chronograph":"ORB.UI.HERO_FIELD_CHRONOGRAPH","field-gyroscope":"ORB.UI.HERO_FIELD_GYROSCOPE","field-balance":"ORB.UI.HERO_FIELD_BALANCE","field-clock":"ORB.UI.HERO_FIELD_CLOCK","field-aperture":"ORB.UI.HERO_FIELD_APERTURE","waves-sine":"ORB.UI.HERO_WAVES_SINE","waves-pulse":"ORB.UI.HERO_WAVES_PULSE","waves-strings":"ORB.UI.HERO_WAVES_STRINGS","waves-chimes":"ORB.UI.HERO_WAVES_CHIMES","waves-equalizer":"ORB.UI.HERO_WAVES_EQUALIZER","waves-record":"ORB.UI.HERO_WAVES_RECORD","waves-staff":"ORB.UI.HERO_WAVES_STAFF","waves-ripple":"ORB.UI.HERO_WAVES_RIPPLE","waves-tuning":"ORB.UI.HERO_WAVES_TUNING","waves-pendulum":"ORB.UI.HERO_WAVES_PENDULUM","worlds-band":"ORB.UI.HERO_WORLDS_BAND","worlds-triple":"ORB.UI.HERO_WORLDS_TRIPLE","worlds-tilt":"ORB.UI.HERO_WORLDS_TILT","worlds-belt":"ORB.UI.HERO_WORLDS_BELT","worlds-ocean":"ORB.UI.HERO_WORLDS_OCEAN","worlds-twins":"ORB.UI.HERO_WORLDS_TWINS","worlds-ice":"ORB.UI.HERO_WORLDS_ICE","worlds-stream":"ORB.UI.HERO_WORLDS_STREAM","worlds-dust":"ORB.UI.HERO_WORLDS_DUST","worlds-chain":"ORB.UI.HERO_WORLDS_CHAIN","weather-rain":"ORB.UI.HERO_WEATHER_RAIN","weather-storm":"ORB.UI.HERO_WEATHER_STORM","weather-snow":"ORB.UI.HERO_WEATHER_SNOW","weather-front":"ORB.UI.HERO_WEATHER_FRONT","weather-fog":"ORB.UI.HERO_WEATHER_FOG","weather-rainbow":"ORB.UI.HERO_WEATHER_RAINBOW","weather-spiral":"ORB.UI.HERO_WEATHER_SPIRAL","weather-gust":"ORB.UI.HERO_WEATHER_GUST","weather-haze":"ORB.UI.HERO_WEATHER_HAZE","weather-fan":"ORB.UI.HERO_WEATHER_FAN","distance-valley":"ORB.UI.HERO_DISTANCE_VALLEY","distance-canyon":"ORB.UI.HERO_DISTANCE_CANYON","distance-towers":"ORB.UI.HERO_DISTANCE_TOWERS","distance-fjord":"ORB.UI.HERO_DISTANCE_FJORD","distance-lakes":"ORB.UI.HERO_DISTANCE_LAKES","distance-arch":"ORB.UI.HERO_DISTANCE_ARCH","distance-desert":"ORB.UI.HERO_DISTANCE_DESERT","distance-needles":"ORB.UI.HERO_DISTANCE_NEEDLES","distance-mesa":"ORB.UI.HERO_DISTANCE_MESA","distance-sphere":"ORB.UI.HERO_DISTANCE_SPHERE"}}
+            svg_motion: {"type":"toggle","label":"ORB.UI.ENABLE_SVG_ANIMATIONS","highlight":1,"default":0,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"},"help":"ORB.UI.LOOP_THEME_ARTWORK_AND_ALLOW_SUPPORTED_INLINE_SVG_ANIMATIONS_RESPECTS_REDUCED_MOTION"}
+            empty_style: {"type":"select","label":"ORB.UI.EMPTY_STATES","default":"illustration","options":{"illustration":"Illustration"}}
+            show_title: {"type":"toggle","label":"ORB.UI.SHOW_PAGE_TITLE","highlight":1,"default":0,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
+        group1:
+          type: tab
+          title: ORB.UI.LOGOS_AND_ICONS
+          fields:
+            brand_text: {"type":"text","label":"ORB.UI.LOGO_TEXT","placeholder":"","help":"ORB.UI.APPEARS_TO_THE_RIGHT_OF_THE_LOGO_LEAVE_EMPTY_TO_USE_THE_SITE_LABEL"}
+            brand_font: {"type":"select","label":"ORB.UI.LOGO_FONT","default":"space","options":{"heading":"ORB.UI.THEME_HEADING","space":"Space Grotesk","nunito":"Nunito Sans","sora":"Sora","bricolage":"Bricolage Grotesque","serif":"Cormorant Garamond","noto":"Noto Sans","mono":"IBM Plex Mono","pixels":"Silkscreen"}}
+            brand_layout: {"type":"select","label":"ORB.UI.HEADER_BRANDING","default":"auto","options":{"auto":"ORB.UI.AUTOMATIC","logo":"Logo","wordmark":"ORB.UI.WORDMARK","both":"ORB.UI.LOGO_AND_WORDMARK","label":"ORB.UI.LOGO_AND_TEXT","text":"Text"}}
+            brand_height: {"type":"number","label":"ORB.UI.IMAGE_HEIGHT_IN_PX","validate":{"type":"int","min":16,"max":64,"required":false},"default":34}
+            brand_files.logo: {"type":"file","label":"Logo","destination":"user://images/aurora/brand/logo","multiple":false,"avoid_overwriting":true,"filesize":2,"accept":[".svg",".png",".webp",".jpg",".jpeg"]}
+            brand_files.wordmark: {"type":"file","label":"ORB.UI.WORDMARK","destination":"user://images/aurora/brand/wordmark","multiple":false,"avoid_overwriting":true,"filesize":2,"accept":[".svg",".png",".webp",".jpg",".jpeg"]}
+            brand_files.logo_dark: {"type":"file","label":"ORB.UI.LOGO_IN_DARK_MODE","destination":"user://images/aurora/brand/logo_dark","multiple":false,"avoid_overwriting":true,"filesize":2,"accept":[".svg",".png",".webp",".jpg",".jpeg"]}
+            brand_files.wordmark_dark: {"type":"file","label":"ORB.UI.WORDMARK_IN_DARK_MODE","destination":"user://images/aurora/brand/wordmark_dark","multiple":false,"avoid_overwriting":true,"filesize":2,"accept":[".svg",".png",".webp",".jpg",".jpeg"]}
+            brand_files.favicon: {"type":"file","label":"Favicon","destination":"user://images/aurora/brand/favicon","multiple":false,"avoid_overwriting":true,"filesize":2,"accept":[".svg",".png",".ico"]}
+            brand_files.apple_touch: {"type":"file","label":"Apple Touch Icon","destination":"user://images/aurora/brand/apple_touch","multiple":false,"avoid_overwriting":true,"filesize":2,"accept":[".png"]}
+            brand_wordmark: {"type":"toggle","label":"ORB.UI.USE_BUILT_IN_WORDMARK_AS_FALLBACK","highlight":1,"default":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
+            logo: {"type":"text","label":"ORB.UI.LEGACY_LOGO_PATH","placeholder":"/images/logo.svg"}
+        group2:
+          type: tab
+          title: Navigation
+          fields:
+            announcement: {"type":"text","label":"ORB.UI.ANNOUNCEMENT","placeholder":""}
+            header_sticky: {"type":"toggle","label":"ORB.UI.STICKY_HEADER","highlight":1,"default":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
+            nav_depth: {"type":"select","label":"ORB.UI.DEPTH","default":3,"options":{"1":"1","2":"2","3":"3","4":"4","5":"5"}}
+            hover_menu: {"type":"toggle","label":"ORB.UI.EXPAND_ON_HOVER","highlight":1,"default":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
+            show_languages: {"type":"toggle","label":"ORB.UI.LANGUAGE_MENU","highlight":1,"default":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
+            search: {"type":"select","label":"ORB.UI.SEARCH","default":"auto","options":{"auto":"ORB.UI.AUTOMATIC","yeti":"YetiSearch Pro","simplesearch":"SimpleSearch","tntsearch":"TNTSearch","local":"Navigation","off":"ORB.UI.OFF"}}
+            breadcrumbs: {"type":"toggle","label":"ORB.UI.BREADCRUMBS","highlight":1,"default":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
+        group3:
+          type: tab
+          title: ORB.UI.FOOTER
+          fields:
+            footer.enabled: {"type":"toggle","label":"ORB.UI.ENABLE_FOOTER","highlight":1,"default":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
+            footer.since: {"type":"number","label":"ORB.UI.FIRST_YEAR","validate":{"type":"int","min":1,"max":9999,"required":false}}
+            footer.content: {"type":"textarea","label":"ORB.UI.CONTENT_WITH_TWIG_VARIABLES","rows":4}
+            footer.format: {"type":"select","label":"Format","default":"markdown","options":{"markdown":"Markdown","html":"HTML"}}
+            footer.route: {"type":"text","label":"ORB.UI.PAGE_ROUTE","placeholder":"/footer"}
+            footer.partial: {"type":"text","label":"ORB.UI.TWIG_PARTIAL","placeholder":"partials/credits.html.twig"}
+            footer_links: {"type":"list","label":"Links","fields":{".title":{"type":"text","label":"ORB.UI.TITLE","placeholder":""},".url":{"type":"text","label":"URL","placeholder":""}}}
+        group4:
+          type: tab
+          title: ORB.UI.DOCUMENTATION
+          fields:
+            docs_root: {"type":"text","label":"ORB.UI.ROOT_ROUTE","placeholder":""}
+            docs_toc: {"type":"toggle","label":"ORB.UI.TABLE_OF_CONTENTS","highlight":1,"default":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
+            docs_versions: {"type":"list","label":"ORB.UI.VERSIONS","fields":{".title":{"type":"text","label":"ORB.UI.TITLE","placeholder":""},".url":{"type":"text","label":"URL","placeholder":""}}}
+            edit_url: {"type":"text","label":"ORB.UI.EDIT_BASE_URL","placeholder":""}
+            copy_code: {"type":"toggle","label":"ORB.UI.COPY_CODE","highlight":1,"default":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
+        group5:
+          type: tab
+          title: Plugins
+          fields:
+            comments: {"type":"select","label":"ORB.UI.COMMENTS","default":"auto","options":{"auto":"ORB.UI.AUTOMATIC","manual":"Comments Pro","free":"Comments"}}
+            widgets.archives: {"type":"toggle","label":"ORB.UI.ARCHIVES","highlight":1,"default":0,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
+            widgets.taxonomy: {"type":"toggle","label":"ORB.UI.TAGS","highlight":1,"default":0,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
+            widgets.related: {"type":"toggle","label":"ORB.UI.RELATED_PAGES","highlight":1,"default":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
+            widgets.readingtime: {"type":"toggle","label":"ORB.UI.READING_TIME","highlight":1,"default":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
+            widgets.feeds: {"type":"toggle","label":"ORB.UI.RSS_DISCOVERY","highlight":1,"default":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
+            tabler: {"type":"toggle","label":"ORB.UI.LOAD_TABLER_FONT","highlight":1,"default":0,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
+            custom_css: {"type":"text","label":"ORB.UI.ADDITIONAL_CSS","placeholder":"user://assets/custom.css"}
+        group6:
+          type: tab
+          title: ORB.UI.CUSTOMISATION
+          fields:
+            overrides.width: {"type":"number","label":"ORB.UI.CONTENT_WIDTH_IN_REM","validate":{"type":"int","min":35,"max":112,"required":false}}
+            overrides.scale: {"type":"number","label":"ORB.UI.TYPE_SCALE_IN_PERCENT","validate":{"type":"int","min":85,"max":140,"required":false}}
+            overrides.radius: {"type":"number","label":"ORB.UI.CORNER_RADIUS_IN_PX","validate":{"type":"int","min":0,"max":48,"required":false}}
+            overrides.fonts.sans: {"type":"text","label":"ORB.UI.FONT_SANS","placeholder":""}
+            overrides.fonts.heading: {"type":"text","label":"ORB.UI.FONT_HEADING","placeholder":""}
+            overrides.fonts.heading-hero: {"type":"text","label":"ORB.UI.FONT_HEADING_HERO","placeholder":""}
+            overrides.fonts.serif: {"type":"text","label":"ORB.UI.FONT_SERIF","placeholder":""}
+            overrides.fonts.mono: {"type":"text","label":"ORB.UI.FONT_MONO","placeholder":""}
+        group7:
+          type: tab
+          title: ORB.UI.LIGHT
+          fields:
+            overrides.light.primary: {"type":"text","label":"--color-primary","placeholder":"#RRGGBB"}
+            overrides.light.secondary: {"type":"text","label":"--color-secondary","placeholder":"#RRGGBB"}
+            overrides.light.tertiary: {"type":"text","label":"--color-tertiary","placeholder":"#RRGGBB"}
+            overrides.light.accent: {"type":"text","label":"--color-accent","placeholder":"#RRGGBB"}
+            overrides.light.text-primary: {"type":"text","label":"--color-text-primary","placeholder":"#RRGGBB"}
+            overrides.light.text-secondary: {"type":"text","label":"--color-text-secondary","placeholder":"#RRGGBB"}
+            overrides.light.text-tertiary: {"type":"text","label":"--color-text-tertiary","placeholder":"#RRGGBB"}
+            overrides.light.text-accent: {"type":"text","label":"--color-text-accent","placeholder":"#RRGGBB"}
+            overrides.light.background-primary: {"type":"text","label":"--color-background-primary","placeholder":"#RRGGBB"}
+            overrides.light.background-secondary: {"type":"text","label":"--color-background-secondary","placeholder":"#RRGGBB"}
+            overrides.light.background-tertiary: {"type":"text","label":"--color-background-tertiary","placeholder":"#RRGGBB"}
+            overrides.light.background-accent: {"type":"text","label":"--color-background-accent","placeholder":"#RRGGBB"}
+            overrides.light.on-primary: {"type":"text","label":"--color-on-primary","placeholder":"#RRGGBB"}
+            overrides.light.on-secondary: {"type":"text","label":"--color-on-secondary","placeholder":"#RRGGBB"}
+            overrides.light.on-tertiary: {"type":"text","label":"--color-on-tertiary","placeholder":"#RRGGBB"}
+            overrides.light.on-accent: {"type":"text","label":"--color-on-accent","placeholder":"#RRGGBB"}
+            overrides.light.border: {"type":"text","label":"--color-border","placeholder":"#RRGGBB"}
+            overrides.light.control: {"type":"text","label":"--color-control","placeholder":"#RRGGBB"}
+            overrides.light.focus: {"type":"text","label":"--color-focus","placeholder":"#RRGGBB"}
+            overrides.light.info: {"type":"text","label":"--color-info","placeholder":"#RRGGBB"}
+            overrides.light.success: {"type":"text","label":"--color-success","placeholder":"#RRGGBB"}
+            overrides.light.warning: {"type":"text","label":"--color-warning","placeholder":"#RRGGBB"}
+            overrides.light.error: {"type":"text","label":"--color-error","placeholder":"#RRGGBB"}
+        group8:
+          type: tab
+          title: ORB.UI.DARK
+          fields:
+            overrides.dark.primary: {"type":"text","label":"--color-primary","placeholder":"#RRGGBB"}
+            overrides.dark.secondary: {"type":"text","label":"--color-secondary","placeholder":"#RRGGBB"}
+            overrides.dark.tertiary: {"type":"text","label":"--color-tertiary","placeholder":"#RRGGBB"}
+            overrides.dark.accent: {"type":"text","label":"--color-accent","placeholder":"#RRGGBB"}
+            overrides.dark.text-primary: {"type":"text","label":"--color-text-primary","placeholder":"#RRGGBB"}
+            overrides.dark.text-secondary: {"type":"text","label":"--color-text-secondary","placeholder":"#RRGGBB"}
+            overrides.dark.text-tertiary: {"type":"text","label":"--color-text-tertiary","placeholder":"#RRGGBB"}
+            overrides.dark.text-accent: {"type":"text","label":"--color-text-accent","placeholder":"#RRGGBB"}
+            overrides.dark.background-primary: {"type":"text","label":"--color-background-primary","placeholder":"#RRGGBB"}
+            overrides.dark.background-secondary: {"type":"text","label":"--color-background-secondary","placeholder":"#RRGGBB"}
+            overrides.dark.background-tertiary: {"type":"text","label":"--color-background-tertiary","placeholder":"#RRGGBB"}
+            overrides.dark.background-accent: {"type":"text","label":"--color-background-accent","placeholder":"#RRGGBB"}
+            overrides.dark.on-primary: {"type":"text","label":"--color-on-primary","placeholder":"#RRGGBB"}
+            overrides.dark.on-secondary: {"type":"text","label":"--color-on-secondary","placeholder":"#RRGGBB"}
+            overrides.dark.on-tertiary: {"type":"text","label":"--color-on-tertiary","placeholder":"#RRGGBB"}
+            overrides.dark.on-accent: {"type":"text","label":"--color-on-accent","placeholder":"#RRGGBB"}
+            overrides.dark.border: {"type":"text","label":"--color-border","placeholder":"#RRGGBB"}
+            overrides.dark.control: {"type":"text","label":"--color-control","placeholder":"#RRGGBB"}
+            overrides.dark.focus: {"type":"text","label":"--color-focus","placeholder":"#RRGGBB"}
+            overrides.dark.info: {"type":"text","label":"--color-info","placeholder":"#RRGGBB"}
+            overrides.dark.success: {"type":"text","label":"--color-success","placeholder":"#RRGGBB"}
+            overrides.dark.warning: {"type":"text","label":"--color-warning","placeholder":"#RRGGBB"}
+            overrides.dark.error: {"type":"text","label":"--color-error","placeholder":"#RRGGBB"}

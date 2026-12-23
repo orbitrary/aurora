@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="An arc of polar light traces the edge of a planet’s snowy cap above an ice field."><title>Crown of frost</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="worlds-ice-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="worlds-ice-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+[data-orb-hero="worlds-ice-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-worlds-ice-dark-soft{50%{opacity:.93}}
+.hero-motion [data-orb-hero="worlds-ice-dark"] [data-layer="lights"]{animation:aurora-worlds-ice-dark-soft 12s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="worlds-ice-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="translate(709 141) scale(0.35)"><path fill="#78B9FF" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="1118" cy="98" rx="2" ry="2"/><ellipse fill="#BCA6FF" data-fill="primary" cx="786" cy="90" rx="3" ry="3"/><g transform="translate(1030 51) scale(0.3)"><path fill="#BCA6FF" data-fill="primary" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#31295E" cx="899" cy="216" rx="157" ry="157"/><ellipse fill="#317ACE" cx="899" cy="216" rx="141" ry="141"/><path fill="#FDFBFF" d="M775 151A141 141 0 0 1 1028 164L1001 139L985 143L955 122L913 144L886 136L827 167L813 147Z"/><path fill="#5ED5ED" d="M791 149L809 122L858 97L838 146L871 135L830 174Z M905 144L955 122L983 164L956 148L927 168Z"/><g data-layer="lights"><path fill="#BCA6FF" data-fill="primary" d="M729 199Q903 232 1054 102Q1060 125 1107 89Q899 259 729 199Z"/><path fill="none" stroke="#DFEAFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M702 183Q898 283 1124 80"/></g><path fill="#1B3562" d="M0 427L609 313L760 328L827 255L890 318L1031 246L1200 197V440H0Z"/><path fill="#54438F" d="M0 424L548 368L692 302L778 352L1200 229V440H0Z"/><path fill="#FDFBFF" d="M777 352L1197 233L1075 319L1138 259L869 353L923 329L810 372Z"/><path fill="#78B9FF" data-fill="accent" d="M0 427L736 364L838 409L1200 308V440H0Z"/><path fill="#1B2253" d="M0 410L317 399L803 427L1200 348V440H0Z"/>
+</g>
+</svg>

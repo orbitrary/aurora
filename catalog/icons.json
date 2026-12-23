@@ -1,0 +1,1682 @@
+[
+  {
+    "id": "home",
+    "title": "Home",
+    "title_de": "Startseite",
+    "category": "Navigation",
+    "category_de": "Navigation",
+    "path": "assets/icons/home.svg"
+  },
+  {
+    "id": "menu",
+    "title": "Menu",
+    "title_de": "Menü",
+    "category": "Navigation",
+    "category_de": "Navigation",
+    "path": "assets/icons/menu.svg"
+  },
+  {
+    "id": "close",
+    "title": "Close",
+    "title_de": "Schließen",
+    "category": "Navigation",
+    "category_de": "Navigation",
+    "path": "assets/icons/close.svg"
+  },
+  {
+    "id": "search",
+    "title": "Search",
+    "title_de": "Suche",
+    "category": "Navigation",
+    "category_de": "Navigation",
+    "path": "assets/icons/search.svg"
+  },
+  {
+    "id": "more",
+    "title": "More",
+    "title_de": "Mehr",
+    "category": "Navigation",
+    "category_de": "Navigation",
+    "path": "assets/icons/more.svg"
+  },
+  {
+    "id": "arrow-left",
+    "title": "Back",
+    "title_de": "Zurück",
+    "category": "Navigation",
+    "category_de": "Navigation",
+    "path": "assets/icons/arrow-left.svg"
+  },
+  {
+    "id": "arrow-right",
+    "title": "Next",
+    "title_de": "Weiter",
+    "category": "Navigation",
+    "category_de": "Navigation",
+    "path": "assets/icons/arrow-right.svg"
+  },
+  {
+    "id": "arrow-up",
+    "title": "Up",
+    "title_de": "Nach oben",
+    "category": "Navigation",
+    "category_de": "Navigation",
+    "path": "assets/icons/arrow-up.svg"
+  },
+  {
+    "id": "arrow-down",
+    "title": "Down",
+    "title_de": "Nach unten",
+    "category": "Navigation",
+    "category_de": "Navigation",
+    "path": "assets/icons/arrow-down.svg"
+  },
+  {
+    "id": "chevron",
+    "title": "Expand",
+    "title_de": "Aufklappen",
+    "category": "Navigation",
+    "category_de": "Navigation",
+    "path": "assets/icons/chevron.svg"
+  },
+  {
+    "id": "chevron-left",
+    "title": "Collapse",
+    "title_de": "Einklappen",
+    "category": "Navigation",
+    "category_de": "Navigation",
+    "path": "assets/icons/chevron-left.svg"
+  },
+  {
+    "id": "chevron-down",
+    "title": "Select",
+    "title_de": "Auswählen",
+    "category": "Navigation",
+    "category_de": "Navigation",
+    "path": "assets/icons/chevron-down.svg"
+  },
+  {
+    "id": "chevron-up",
+    "title": "Close panel",
+    "title_de": "Zuklappen",
+    "category": "Navigation",
+    "category_de": "Navigation",
+    "path": "assets/icons/chevron-up.svg"
+  },
+  {
+    "id": "external",
+    "title": "Open externally",
+    "title_de": "Extern öffnen",
+    "category": "Navigation",
+    "category_de": "Navigation",
+    "path": "assets/icons/external.svg"
+  },
+  {
+    "id": "add",
+    "title": "Add",
+    "title_de": "Hinzufügen",
+    "category": "Actions",
+    "category_de": "Aktionen",
+    "path": "assets/icons/add.svg"
+  },
+  {
+    "id": "remove",
+    "title": "Remove",
+    "title_de": "Entfernen",
+    "category": "Actions",
+    "category_de": "Aktionen",
+    "path": "assets/icons/remove.svg"
+  },
+  {
+    "id": "check",
+    "title": "Confirm",
+    "title_de": "Bestätigen",
+    "category": "Actions",
+    "category_de": "Aktionen",
+    "path": "assets/icons/check.svg"
+  },
+  {
+    "id": "edit",
+    "title": "Edit",
+    "title_de": "Bearbeiten",
+    "category": "Actions",
+    "category_de": "Aktionen",
+    "path": "assets/icons/edit.svg"
+  },
+  {
+    "id": "copy",
+    "title": "Copy",
+    "title_de": "Kopieren",
+    "category": "Actions",
+    "category_de": "Aktionen",
+    "path": "assets/icons/copy.svg"
+  },
+  {
+    "id": "cut",
+    "title": "Cut",
+    "title_de": "Ausschneiden",
+    "category": "Actions",
+    "category_de": "Aktionen",
+    "path": "assets/icons/cut.svg"
+  },
+  {
+    "id": "paste",
+    "title": "Paste",
+    "title_de": "Einfügen",
+    "category": "Actions",
+    "category_de": "Aktionen",
+    "path": "assets/icons/paste.svg"
+  },
+  {
+    "id": "save",
+    "title": "Save",
+    "title_de": "Speichern",
+    "category": "Actions",
+    "category_de": "Aktionen",
+    "path": "assets/icons/save.svg"
+  },
+  {
+    "id": "trash",
+    "title": "Delete",
+    "title_de": "Löschen",
+    "category": "Actions",
+    "category_de": "Aktionen",
+    "path": "assets/icons/trash.svg"
+  },
+  {
+    "id": "undo",
+    "title": "Undo",
+    "title_de": "Rückgängig",
+    "category": "Actions",
+    "category_de": "Aktionen",
+    "path": "assets/icons/undo.svg"
+  },
+  {
+    "id": "redo",
+    "title": "Redo",
+    "title_de": "Wiederholen",
+    "category": "Actions",
+    "category_de": "Aktionen",
+    "path": "assets/icons/redo.svg"
+  },
+  {
+    "id": "update",
+    "title": "Refresh",
+    "title_de": "Aktualisieren",
+    "category": "Actions",
+    "category_de": "Aktionen",
+    "path": "assets/icons/update.svg"
+  },
+  {
+    "id": "filter",
+    "title": "Filter",
+    "title_de": "Filtern",
+    "category": "Actions",
+    "category_de": "Aktionen",
+    "path": "assets/icons/filter.svg"
+  },
+  {
+    "id": "sort",
+    "title": "Sort",
+    "title_de": "Sortieren",
+    "category": "Actions",
+    "category_de": "Aktionen",
+    "path": "assets/icons/sort.svg"
+  },
+  {
+    "id": "file",
+    "title": "File",
+    "title_de": "Datei",
+    "category": "Files",
+    "category_de": "Dateien",
+    "path": "assets/icons/file.svg"
+  },
+  {
+    "id": "doc",
+    "title": "Document",
+    "title_de": "Dokument",
+    "category": "Files",
+    "category_de": "Dateien",
+    "path": "assets/icons/doc.svg"
+  },
+  {
+    "id": "folder",
+    "title": "Folder",
+    "title_de": "Ordner",
+    "category": "Files",
+    "category_de": "Dateien",
+    "path": "assets/icons/folder.svg"
+  },
+  {
+    "id": "folder-open",
+    "title": "Open folder",
+    "title_de": "Offener Ordner",
+    "category": "Files",
+    "category_de": "Dateien",
+    "path": "assets/icons/folder-open.svg"
+  },
+  {
+    "id": "archive",
+    "title": "Archive",
+    "title_de": "Archiv",
+    "category": "Files",
+    "category_de": "Dateien",
+    "path": "assets/icons/archive.svg"
+  },
+  {
+    "id": "upload",
+    "title": "Upload",
+    "title_de": "Hochladen",
+    "category": "Files",
+    "category_de": "Dateien",
+    "path": "assets/icons/upload.svg"
+  },
+  {
+    "id": "download",
+    "title": "Download",
+    "title_de": "Herunterladen",
+    "category": "Files",
+    "category_de": "Dateien",
+    "path": "assets/icons/download.svg"
+  },
+  {
+    "id": "print",
+    "title": "Print",
+    "title_de": "Drucken",
+    "category": "Files",
+    "category_de": "Dateien",
+    "path": "assets/icons/print.svg"
+  },
+  {
+    "id": "link",
+    "title": "Link",
+    "title_de": "Verknüpfen",
+    "category": "Files",
+    "category_de": "Dateien",
+    "path": "assets/icons/link.svg"
+  },
+  {
+    "id": "attachment",
+    "title": "Attach",
+    "title_de": "Anhängen",
+    "category": "Files",
+    "category_de": "Dateien",
+    "path": "assets/icons/attachment.svg"
+  },
+  {
+    "id": "share",
+    "title": "Share",
+    "title_de": "Teilen",
+    "category": "Files",
+    "category_de": "Dateien",
+    "path": "assets/icons/share.svg"
+  },
+  {
+    "id": "cloud",
+    "title": "Cloud",
+    "title_de": "Cloud",
+    "category": "Files",
+    "category_de": "Dateien",
+    "path": "assets/icons/cloud.svg"
+  },
+  {
+    "id": "drive",
+    "title": "Drive",
+    "title_de": "Laufwerk",
+    "category": "Files",
+    "category_de": "Dateien",
+    "path": "assets/icons/drive.svg"
+  },
+  {
+    "id": "synchronize",
+    "title": "Sync",
+    "title_de": "Abgleichen",
+    "category": "Files",
+    "category_de": "Dateien",
+    "path": "assets/icons/synchronize.svg"
+  },
+  {
+    "id": "user",
+    "title": "Profile",
+    "title_de": "Profil",
+    "category": "People and access",
+    "category_de": "Menschen und Zugang",
+    "path": "assets/icons/user.svg"
+  },
+  {
+    "id": "users",
+    "title": "Group",
+    "title_de": "Gruppe",
+    "category": "People and access",
+    "category_de": "Menschen und Zugang",
+    "path": "assets/icons/users.svg"
+  },
+  {
+    "id": "user-add",
+    "title": "Invite",
+    "title_de": "Einladen",
+    "category": "People and access",
+    "category_de": "Menschen und Zugang",
+    "path": "assets/icons/user-add.svg"
+  },
+  {
+    "id": "badge",
+    "title": "ID card",
+    "title_de": "Ausweis",
+    "category": "People and access",
+    "category_de": "Menschen und Zugang",
+    "path": "assets/icons/badge.svg"
+  },
+  {
+    "id": "lock",
+    "title": "Locked",
+    "title_de": "Gesperrt",
+    "category": "People and access",
+    "category_de": "Menschen und Zugang",
+    "path": "assets/icons/lock.svg"
+  },
+  {
+    "id": "unlock",
+    "title": "Unlocked",
+    "title_de": "Entsperrt",
+    "category": "People and access",
+    "category_de": "Menschen und Zugang",
+    "path": "assets/icons/unlock.svg"
+  },
+  {
+    "id": "key",
+    "title": "Key",
+    "title_de": "Schlüssel",
+    "category": "People and access",
+    "category_de": "Menschen und Zugang",
+    "path": "assets/icons/key.svg"
+  },
+  {
+    "id": "login",
+    "title": "Sign in",
+    "title_de": "Anmelden",
+    "category": "People and access",
+    "category_de": "Menschen und Zugang",
+    "path": "assets/icons/login.svg"
+  },
+  {
+    "id": "logout",
+    "title": "Sign out",
+    "title_de": "Abmelden",
+    "category": "People and access",
+    "category_de": "Menschen und Zugang",
+    "path": "assets/icons/logout.svg"
+  },
+  {
+    "id": "shield",
+    "title": "Protection",
+    "title_de": "Schutz",
+    "category": "People and access",
+    "category_de": "Menschen und Zugang",
+    "path": "assets/icons/shield.svg"
+  },
+  {
+    "id": "eye",
+    "title": "Show",
+    "title_de": "Anzeigen",
+    "category": "People and access",
+    "category_de": "Menschen und Zugang",
+    "path": "assets/icons/eye.svg"
+  },
+  {
+    "id": "hidden",
+    "title": "Hide",
+    "title_de": "Ausblenden",
+    "category": "People and access",
+    "category_de": "Menschen und Zugang",
+    "path": "assets/icons/hidden.svg"
+  },
+  {
+    "id": "fingerprint",
+    "title": "Fingerprint",
+    "title_de": "Fingerabdruck",
+    "category": "People and access",
+    "category_de": "Menschen und Zugang",
+    "path": "assets/icons/fingerprint.svg"
+  },
+  {
+    "id": "ticket",
+    "title": "Ticket",
+    "title_de": "Ticket",
+    "category": "People and access",
+    "category_de": "Menschen und Zugang",
+    "path": "assets/icons/ticket.svg"
+  },
+  {
+    "id": "mail",
+    "title": "Message",
+    "title_de": "Nachricht",
+    "category": "Communication",
+    "category_de": "Kommunikation",
+    "path": "assets/icons/mail.svg"
+  },
+  {
+    "id": "inbox",
+    "title": "Inbox",
+    "title_de": "Posteingang",
+    "category": "Communication",
+    "category_de": "Kommunikation",
+    "path": "assets/icons/inbox.svg"
+  },
+  {
+    "id": "send",
+    "title": "Send",
+    "title_de": "Senden",
+    "category": "Communication",
+    "category_de": "Kommunikation",
+    "path": "assets/icons/send.svg"
+  },
+  {
+    "id": "chat",
+    "title": "Conversation",
+    "title_de": "Unterhaltung",
+    "category": "Communication",
+    "category_de": "Kommunikation",
+    "path": "assets/icons/chat.svg"
+  },
+  {
+    "id": "comment",
+    "title": "Comment",
+    "title_de": "Kommentar",
+    "category": "Communication",
+    "category_de": "Kommunikation",
+    "path": "assets/icons/comment.svg"
+  },
+  {
+    "id": "bell",
+    "title": "Notifications",
+    "title_de": "Benachrichtigungen",
+    "category": "Communication",
+    "category_de": "Kommunikation",
+    "path": "assets/icons/bell.svg"
+  },
+  {
+    "id": "phone",
+    "title": "Call",
+    "title_de": "Anruf",
+    "category": "Communication",
+    "category_de": "Kommunikation",
+    "path": "assets/icons/phone.svg"
+  },
+  {
+    "id": "at",
+    "title": "Mention",
+    "title_de": "Erwähnung",
+    "category": "Communication",
+    "category_de": "Kommunikation",
+    "path": "assets/icons/at.svg"
+  },
+  {
+    "id": "hash",
+    "title": "Channel",
+    "title_de": "Kanal",
+    "category": "Communication",
+    "category_de": "Kommunikation",
+    "path": "assets/icons/hash.svg"
+  },
+  {
+    "id": "headset",
+    "title": "Support",
+    "title_de": "Support",
+    "category": "Communication",
+    "category_de": "Kommunikation",
+    "path": "assets/icons/headset.svg"
+  },
+  {
+    "id": "rss",
+    "title": "News feed",
+    "title_de": "Nachrichtenfeed",
+    "category": "Communication",
+    "category_de": "Kommunikation",
+    "path": "assets/icons/rss.svg"
+  },
+  {
+    "id": "flag",
+    "title": "Flag",
+    "title_de": "Markierung",
+    "category": "Communication",
+    "category_de": "Kommunikation",
+    "path": "assets/icons/flag.svg"
+  },
+  {
+    "id": "heart",
+    "title": "Like",
+    "title_de": "Gefällt mir",
+    "category": "Communication",
+    "category_de": "Kommunikation",
+    "path": "assets/icons/heart.svg"
+  },
+  {
+    "id": "reply",
+    "title": "Reply",
+    "title_de": "Antworten",
+    "category": "Communication",
+    "category_de": "Kommunikation",
+    "path": "assets/icons/reply.svg"
+  },
+  {
+    "id": "info",
+    "title": "Information",
+    "title_de": "Information",
+    "category": "Status and time",
+    "category_de": "Hinweise und Zeit",
+    "path": "assets/icons/info.svg"
+  },
+  {
+    "id": "warning",
+    "title": "Warning",
+    "title_de": "Warnung",
+    "category": "Status and time",
+    "category_de": "Hinweise und Zeit",
+    "path": "assets/icons/warning.svg"
+  },
+  {
+    "id": "error",
+    "title": "Error",
+    "title_de": "Fehler",
+    "category": "Status and time",
+    "category_de": "Hinweise und Zeit",
+    "path": "assets/icons/error.svg"
+  },
+  {
+    "id": "success",
+    "title": "Success",
+    "title_de": "Erfolg",
+    "category": "Status and time",
+    "category_de": "Hinweise und Zeit",
+    "path": "assets/icons/success.svg"
+  },
+  {
+    "id": "help",
+    "title": "Help",
+    "title_de": "Hilfe",
+    "category": "Status and time",
+    "category_de": "Hinweise und Zeit",
+    "path": "assets/icons/help.svg"
+  },
+  {
+    "id": "blocked",
+    "title": "Blocked",
+    "title_de": "Blockiert",
+    "category": "Status and time",
+    "category_de": "Hinweise und Zeit",
+    "path": "assets/icons/blocked.svg"
+  },
+  {
+    "id": "clock",
+    "title": "Clock",
+    "title_de": "Uhr",
+    "category": "Status and time",
+    "category_de": "Hinweise und Zeit",
+    "path": "assets/icons/clock.svg"
+  },
+  {
+    "id": "calendar",
+    "title": "Calendar",
+    "title_de": "Kalender",
+    "category": "Status and time",
+    "category_de": "Hinweise und Zeit",
+    "path": "assets/icons/calendar.svg"
+  },
+  {
+    "id": "hourglass",
+    "title": "Hourglass",
+    "title_de": "Sanduhr",
+    "category": "Status and time",
+    "category_de": "Hinweise und Zeit",
+    "path": "assets/icons/hourglass.svg"
+  },
+  {
+    "id": "history",
+    "title": "History",
+    "title_de": "Verlauf",
+    "category": "Status and time",
+    "category_de": "Hinweise und Zeit",
+    "path": "assets/icons/history.svg"
+  },
+  {
+    "id": "timer",
+    "title": "Stopwatch",
+    "title_de": "Stoppuhr",
+    "category": "Status and time",
+    "category_de": "Hinweise und Zeit",
+    "path": "assets/icons/timer.svg"
+  },
+  {
+    "id": "progress",
+    "title": "Progress",
+    "title_de": "Fortschritt",
+    "category": "Status and time",
+    "category_de": "Hinweise und Zeit",
+    "path": "assets/icons/progress.svg"
+  },
+  {
+    "id": "pin",
+    "title": "Location",
+    "title_de": "Standort",
+    "category": "Status and time",
+    "category_de": "Hinweise und Zeit",
+    "path": "assets/icons/pin.svg"
+  },
+  {
+    "id": "compass",
+    "title": "Compass",
+    "title_de": "Kompass",
+    "category": "Status and time",
+    "category_de": "Hinweise und Zeit",
+    "path": "assets/icons/compass.svg"
+  },
+  {
+    "id": "code",
+    "title": "Source code",
+    "title_de": "Quelltext",
+    "category": "Development",
+    "category_de": "Entwicklung",
+    "path": "assets/icons/code.svg"
+  },
+  {
+    "id": "terminal",
+    "title": "Console",
+    "title_de": "Konsole",
+    "category": "Development",
+    "category_de": "Entwicklung",
+    "path": "assets/icons/terminal.svg"
+  },
+  {
+    "id": "api",
+    "title": "API",
+    "title_de": "Schnittstelle",
+    "category": "Development",
+    "category_de": "Entwicklung",
+    "path": "assets/icons/api.svg"
+  },
+  {
+    "id": "branch",
+    "title": "Branch",
+    "title_de": "Verzweigung",
+    "category": "Development",
+    "category_de": "Entwicklung",
+    "path": "assets/icons/branch.svg"
+  },
+  {
+    "id": "merge",
+    "title": "Merge",
+    "title_de": "Zusammenführen",
+    "category": "Development",
+    "category_de": "Entwicklung",
+    "path": "assets/icons/merge.svg"
+  },
+  {
+    "id": "commit",
+    "title": "Commit",
+    "title_de": "Änderung",
+    "category": "Development",
+    "category_de": "Entwicklung",
+    "path": "assets/icons/commit.svg"
+  },
+  {
+    "id": "bug",
+    "title": "Bug report",
+    "title_de": "Fehlerbericht",
+    "category": "Development",
+    "category_de": "Entwicklung",
+    "path": "assets/icons/bug.svg"
+  },
+  {
+    "id": "package",
+    "title": "Package",
+    "title_de": "Paket",
+    "category": "Development",
+    "category_de": "Entwicklung",
+    "path": "assets/icons/package.svg"
+  },
+  {
+    "id": "database",
+    "title": "Database",
+    "title_de": "Datenbank",
+    "category": "Development",
+    "category_de": "Entwicklung",
+    "path": "assets/icons/database.svg"
+  },
+  {
+    "id": "server",
+    "title": "Server",
+    "title_de": "Server",
+    "category": "Development",
+    "category_de": "Entwicklung",
+    "path": "assets/icons/server.svg"
+  },
+  {
+    "id": "network",
+    "title": "Network",
+    "title_de": "Netzwerk",
+    "category": "Development",
+    "category_de": "Entwicklung",
+    "path": "assets/icons/network.svg"
+  },
+  {
+    "id": "chip",
+    "title": "Processor",
+    "title_de": "Prozessor",
+    "category": "Development",
+    "category_de": "Entwicklung",
+    "path": "assets/icons/chip.svg"
+  },
+  {
+    "id": "settings",
+    "title": "Settings",
+    "title_de": "Einstellungen",
+    "category": "Development",
+    "category_de": "Entwicklung",
+    "path": "assets/icons/settings.svg"
+  },
+  {
+    "id": "wrench",
+    "title": "Tool",
+    "title_de": "Werkzeug",
+    "category": "Development",
+    "category_de": "Entwicklung",
+    "path": "assets/icons/wrench.svg"
+  },
+  {
+    "id": "image",
+    "title": "Image",
+    "title_de": "Bild",
+    "category": "Media",
+    "category_de": "Medien",
+    "path": "assets/icons/image.svg"
+  },
+  {
+    "id": "camera",
+    "title": "Camera",
+    "title_de": "Kamera",
+    "category": "Media",
+    "category_de": "Medien",
+    "path": "assets/icons/camera.svg"
+  },
+  {
+    "id": "video",
+    "title": "Video",
+    "title_de": "Video",
+    "category": "Media",
+    "category_de": "Medien",
+    "path": "assets/icons/video.svg"
+  },
+  {
+    "id": "play",
+    "title": "Play",
+    "title_de": "Abspielen",
+    "category": "Media",
+    "category_de": "Medien",
+    "path": "assets/icons/play.svg"
+  },
+  {
+    "id": "pause",
+    "title": "Pause",
+    "title_de": "Pause",
+    "category": "Media",
+    "category_de": "Medien",
+    "path": "assets/icons/pause.svg"
+  },
+  {
+    "id": "stop",
+    "title": "Stop",
+    "title_de": "Stopp",
+    "category": "Media",
+    "category_de": "Medien",
+    "path": "assets/icons/stop.svg"
+  },
+  {
+    "id": "next",
+    "title": "Next track",
+    "title_de": "Nächster Titel",
+    "category": "Media",
+    "category_de": "Medien",
+    "path": "assets/icons/next.svg"
+  },
+  {
+    "id": "previous",
+    "title": "Previous track",
+    "title_de": "Vorheriger Titel",
+    "category": "Media",
+    "category_de": "Medien",
+    "path": "assets/icons/previous.svg"
+  },
+  {
+    "id": "music",
+    "title": "Music",
+    "title_de": "Musik",
+    "category": "Media",
+    "category_de": "Medien",
+    "path": "assets/icons/music.svg"
+  },
+  {
+    "id": "microphone",
+    "title": "Microphone",
+    "title_de": "Mikrofon",
+    "category": "Media",
+    "category_de": "Medien",
+    "path": "assets/icons/microphone.svg"
+  },
+  {
+    "id": "volume",
+    "title": "Volume",
+    "title_de": "Lautstärke",
+    "category": "Media",
+    "category_de": "Medien",
+    "path": "assets/icons/volume.svg"
+  },
+  {
+    "id": "mute",
+    "title": "Mute",
+    "title_de": "Stummschalten",
+    "category": "Media",
+    "category_de": "Medien",
+    "path": "assets/icons/mute.svg"
+  },
+  {
+    "id": "full-screen",
+    "title": "Fullscreen",
+    "title_de": "Vollbild",
+    "category": "Media",
+    "category_de": "Medien",
+    "path": "assets/icons/full-screen.svg"
+  },
+  {
+    "id": "subtitles",
+    "title": "Subtitles",
+    "title_de": "Untertitel",
+    "category": "Media",
+    "category_de": "Medien",
+    "path": "assets/icons/subtitles.svg"
+  },
+  {
+    "id": "book",
+    "title": "Handbook",
+    "title_de": "Handbuch",
+    "category": "Editing",
+    "category_de": "Redaktion",
+    "path": "assets/icons/book.svg"
+  },
+  {
+    "id": "bookmark",
+    "title": "Bookmark",
+    "title_de": "Lesezeichen",
+    "category": "Editing",
+    "category_de": "Redaktion",
+    "path": "assets/icons/bookmark.svg"
+  },
+  {
+    "id": "list",
+    "title": "List",
+    "title_de": "Liste",
+    "category": "Editing",
+    "category_de": "Redaktion",
+    "path": "assets/icons/list.svg"
+  },
+  {
+    "id": "table",
+    "title": "Table",
+    "title_de": "Tabelle",
+    "category": "Editing",
+    "category_de": "Redaktion",
+    "path": "assets/icons/table.svg"
+  },
+  {
+    "id": "grid",
+    "title": "Grid",
+    "title_de": "Kacheln",
+    "category": "Editing",
+    "category_de": "Redaktion",
+    "path": "assets/icons/grid.svg"
+  },
+  {
+    "id": "columns",
+    "title": "Columns",
+    "title_de": "Spalten",
+    "category": "Editing",
+    "category_de": "Redaktion",
+    "path": "assets/icons/columns.svg"
+  },
+  {
+    "id": "quote",
+    "title": "Quotation",
+    "title_de": "Zitat",
+    "category": "Editing",
+    "category_de": "Redaktion",
+    "path": "assets/icons/quote.svg"
+  },
+  {
+    "id": "bold",
+    "title": "Bold",
+    "title_de": "Fett",
+    "category": "Editing",
+    "category_de": "Redaktion",
+    "path": "assets/icons/bold.svg"
+  },
+  {
+    "id": "italic",
+    "title": "Italic",
+    "title_de": "Kursiv",
+    "category": "Editing",
+    "category_de": "Redaktion",
+    "path": "assets/icons/italic.svg"
+  },
+  {
+    "id": "heading",
+    "title": "Heading",
+    "title_de": "Überschrift",
+    "category": "Editing",
+    "category_de": "Redaktion",
+    "path": "assets/icons/heading.svg"
+  },
+  {
+    "id": "paragraph",
+    "title": "Paragraph",
+    "title_de": "Absatz",
+    "category": "Editing",
+    "category_de": "Redaktion",
+    "path": "assets/icons/paragraph.svg"
+  },
+  {
+    "id": "tag",
+    "title": "Tag",
+    "title_de": "Schlagwort",
+    "category": "Editing",
+    "category_de": "Redaktion",
+    "path": "assets/icons/tag.svg"
+  },
+  {
+    "id": "language",
+    "title": "Language",
+    "title_de": "Sprache",
+    "category": "Editing",
+    "category_de": "Redaktion",
+    "path": "assets/icons/language.svg"
+  },
+  {
+    "id": "layers",
+    "title": "Layers",
+    "title_de": "Ebenen",
+    "category": "Editing",
+    "category_de": "Redaktion",
+    "path": "assets/icons/layers.svg"
+  },
+  {
+    "id": "globe",
+    "title": "Globe",
+    "title_de": "Globus",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/icons/globe.svg"
+  },
+  {
+    "id": "moon",
+    "title": "Moon",
+    "title_de": "Mond",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/icons/moon.svg"
+  },
+  {
+    "id": "sun",
+    "title": "Sun",
+    "title_de": "Sonne",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/icons/sun.svg"
+  },
+  {
+    "id": "star",
+    "title": "Star",
+    "title_de": "Stern",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/icons/star.svg"
+  },
+  {
+    "id": "orbit",
+    "title": "Orbit",
+    "title_de": "Umlaufbahn",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/icons/orbit.svg"
+  },
+  {
+    "id": "rocket",
+    "title": "Rocket",
+    "title_de": "Rakete",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/icons/rocket.svg"
+  },
+  {
+    "id": "satellite",
+    "title": "Satellite",
+    "title_de": "Satellit",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/icons/satellite.svg"
+  },
+  {
+    "id": "radar",
+    "title": "Radar",
+    "title_de": "Radar",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/icons/radar.svg"
+  },
+  {
+    "id": "telescope",
+    "title": "Telescope",
+    "title_de": "Teleskop",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/icons/telescope.svg"
+  },
+  {
+    "id": "comet",
+    "title": "Comet",
+    "title_de": "Komet",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/icons/comet.svg"
+  },
+  {
+    "id": "planet",
+    "title": "Planet",
+    "title_de": "Planet",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/icons/planet.svg"
+  },
+  {
+    "id": "eclipse",
+    "title": "Eclipse",
+    "title_de": "Finsternis",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/icons/eclipse.svg"
+  },
+  {
+    "id": "constellation",
+    "title": "Constellation",
+    "title_de": "Sternbild",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/icons/constellation.svg"
+  },
+  {
+    "id": "signal",
+    "title": "Radio signal",
+    "title_de": "Funksignal",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/icons/signal.svg"
+  },
+  {
+    "id": "desktop",
+    "title": "Desktop",
+    "title_de": "Desktop",
+    "category": "Display and controls",
+    "category_de": "Ansicht und Bedienung",
+    "path": "assets/icons/desktop.svg"
+  },
+  {
+    "id": "tablet",
+    "title": "Tablet",
+    "title_de": "Tablet",
+    "category": "Display and controls",
+    "category_de": "Ansicht und Bedienung",
+    "path": "assets/icons/tablet.svg"
+  },
+  {
+    "id": "mobile",
+    "title": "Phone",
+    "title_de": "Smartphone",
+    "category": "Display and controls",
+    "category_de": "Ansicht und Bedienung",
+    "path": "assets/icons/mobile.svg"
+  },
+  {
+    "id": "contrast",
+    "title": "Contrast",
+    "title_de": "Kontrast",
+    "category": "Display and controls",
+    "category_de": "Ansicht und Bedienung",
+    "path": "assets/icons/contrast.svg"
+  },
+  {
+    "id": "palette",
+    "title": "Palette",
+    "title_de": "Farbpalette",
+    "category": "Display and controls",
+    "category_de": "Ansicht und Bedienung",
+    "path": "assets/icons/palette.svg"
+  },
+  {
+    "id": "accessibility",
+    "title": "Accessibility",
+    "title_de": "Barrierefreiheit",
+    "category": "Display and controls",
+    "category_de": "Ansicht und Bedienung",
+    "path": "assets/icons/accessibility.svg"
+  },
+  {
+    "id": "zoom-in",
+    "title": "Zoom in",
+    "title_de": "Vergrößern",
+    "category": "Display and controls",
+    "category_de": "Ansicht und Bedienung",
+    "path": "assets/icons/zoom-in.svg"
+  },
+  {
+    "id": "zoom-out",
+    "title": "Zoom out",
+    "title_de": "Verkleinern",
+    "category": "Display and controls",
+    "category_de": "Ansicht und Bedienung",
+    "path": "assets/icons/zoom-out.svg"
+  },
+  {
+    "id": "collapse",
+    "title": "Exit fullscreen",
+    "title_de": "Verkleinern auf Fenster",
+    "category": "Display and controls",
+    "category_de": "Ansicht und Bedienung",
+    "path": "assets/icons/collapse.svg"
+  },
+  {
+    "id": "sidebar",
+    "title": "Sidebar",
+    "title_de": "Seitenleiste",
+    "category": "Display and controls",
+    "category_de": "Ansicht und Bedienung",
+    "path": "assets/icons/sidebar.svg"
+  },
+  {
+    "id": "drag",
+    "title": "Drag",
+    "title_de": "Verschieben",
+    "category": "Display and controls",
+    "category_de": "Ansicht und Bedienung",
+    "path": "assets/icons/drag.svg"
+  },
+  {
+    "id": "sliders",
+    "title": "Adjust",
+    "title_de": "Anpassen",
+    "category": "Display and controls",
+    "category_de": "Ansicht und Bedienung",
+    "path": "assets/icons/sliders.svg"
+  },
+  {
+    "id": "scroll",
+    "title": "Scroll",
+    "title_de": "Scrollen",
+    "category": "Display and controls",
+    "category_de": "Ansicht und Bedienung",
+    "path": "assets/icons/scroll.svg"
+  },
+  {
+    "id": "keyboard",
+    "title": "Keyboard",
+    "title_de": "Tastatur",
+    "category": "Display and controls",
+    "category_de": "Ansicht und Bedienung",
+    "path": "assets/icons/keyboard.svg"
+  },
+  {
+    "id": "form",
+    "title": "Form",
+    "title_de": "Formular",
+    "category": "Content and forms",
+    "category_de": "Inhalte und Formulare",
+    "path": "assets/icons/form.svg"
+  },
+  {
+    "id": "select",
+    "title": "Select menu",
+    "title_de": "Auswahlliste",
+    "category": "Content and forms",
+    "category_de": "Inhalte und Formulare",
+    "path": "assets/icons/select.svg"
+  },
+  {
+    "id": "radio",
+    "title": "Radio button",
+    "title_de": "Einzelauswahl",
+    "category": "Content and forms",
+    "category_de": "Inhalte und Formulare",
+    "path": "assets/icons/radio.svg"
+  },
+  {
+    "id": "checkbox",
+    "title": "Checkbox",
+    "title_de": "Kontrollkästchen",
+    "category": "Content and forms",
+    "category_de": "Inhalte und Formulare",
+    "path": "assets/icons/checkbox.svg"
+  },
+  {
+    "id": "toggle",
+    "title": "Toggle",
+    "title_de": "Schalter",
+    "category": "Content and forms",
+    "category_de": "Inhalte und Formulare",
+    "path": "assets/icons/toggle.svg"
+  },
+  {
+    "id": "password",
+    "title": "Password",
+    "title_de": "Passwort",
+    "category": "Content and forms",
+    "category_de": "Inhalte und Formulare",
+    "path": "assets/icons/password.svg"
+  },
+  {
+    "id": "signature",
+    "title": "Signature",
+    "title_de": "Unterschrift",
+    "category": "Content and forms",
+    "category_de": "Inhalte und Formulare",
+    "path": "assets/icons/signature.svg"
+  },
+  {
+    "id": "indent",
+    "title": "Indent",
+    "title_de": "Einrücken",
+    "category": "Content and forms",
+    "category_de": "Inhalte und Formulare",
+    "path": "assets/icons/indent.svg"
+  },
+  {
+    "id": "align-left",
+    "title": "Align left",
+    "title_de": "Linksbündig",
+    "category": "Content and forms",
+    "category_de": "Inhalte und Formulare",
+    "path": "assets/icons/align-left.svg"
+  },
+  {
+    "id": "align-center",
+    "title": "Center",
+    "title_de": "Zentriert",
+    "category": "Content and forms",
+    "category_de": "Inhalte und Formulare",
+    "path": "assets/icons/align-center.svg"
+  },
+  {
+    "id": "align-right",
+    "title": "Align right",
+    "title_de": "Rechtsbündig",
+    "category": "Content and forms",
+    "category_de": "Inhalte und Formulare",
+    "path": "assets/icons/align-right.svg"
+  },
+  {
+    "id": "underline",
+    "title": "Underline",
+    "title_de": "Unterstrichen",
+    "category": "Content and forms",
+    "category_de": "Inhalte und Formulare",
+    "path": "assets/icons/underline.svg"
+  },
+  {
+    "id": "strike",
+    "title": "Strikethrough",
+    "title_de": "Durchgestrichen",
+    "category": "Content and forms",
+    "category_de": "Inhalte und Formulare",
+    "path": "assets/icons/strike.svg"
+  },
+  {
+    "id": "markdown",
+    "title": "Markdown",
+    "title_de": "Markdown",
+    "category": "Content and forms",
+    "category_de": "Inhalte und Formulare",
+    "path": "assets/icons/markdown.svg"
+  },
+  {
+    "id": "draft",
+    "title": "Draft",
+    "title_de": "Entwurf",
+    "category": "Publishing",
+    "category_de": "Veröffentlichung",
+    "path": "assets/icons/draft.svg"
+  },
+  {
+    "id": "publish",
+    "title": "Publish",
+    "title_de": "Veröffentlichen",
+    "category": "Publishing",
+    "category_de": "Veröffentlichung",
+    "path": "assets/icons/publish.svg"
+  },
+  {
+    "id": "private",
+    "title": "Private",
+    "title_de": "Privat",
+    "category": "Publishing",
+    "category_de": "Veröffentlichung",
+    "path": "assets/icons/private.svg"
+  },
+  {
+    "id": "calendar-plus",
+    "title": "Add event",
+    "title_de": "Termin hinzufügen",
+    "category": "Publishing",
+    "category_de": "Veröffentlichung",
+    "path": "assets/icons/calendar-plus.svg"
+  },
+  {
+    "id": "feed",
+    "title": "Article feed",
+    "title_de": "Artikelstrom",
+    "category": "Publishing",
+    "category_de": "Veröffentlichung",
+    "path": "assets/icons/feed.svg"
+  },
+  {
+    "id": "archive-box",
+    "title": "Filing tray",
+    "title_de": "Ablage",
+    "category": "Publishing",
+    "category_de": "Veröffentlichung",
+    "path": "assets/icons/archive-box.svg"
+  },
+  {
+    "id": "subscribe",
+    "title": "Subscribe",
+    "title_de": "Abonnieren",
+    "category": "Publishing",
+    "category_de": "Veröffentlichung",
+    "path": "assets/icons/subscribe.svg"
+  },
+  {
+    "id": "unread",
+    "title": "Unread",
+    "title_de": "Ungelesen",
+    "category": "Publishing",
+    "category_de": "Veröffentlichung",
+    "path": "assets/icons/unread.svg"
+  },
+  {
+    "id": "thread",
+    "title": "Discussion",
+    "title_de": "Diskussion",
+    "category": "Publishing",
+    "category_de": "Veröffentlichung",
+    "path": "assets/icons/thread.svg"
+  },
+  {
+    "id": "pin-note",
+    "title": "Pin note",
+    "title_de": "Anheften",
+    "category": "Publishing",
+    "category_de": "Veröffentlichung",
+    "path": "assets/icons/pin-note.svg"
+  },
+  {
+    "id": "report",
+    "title": "Report",
+    "title_de": "Melden",
+    "category": "Publishing",
+    "category_de": "Veröffentlichung",
+    "path": "assets/icons/report.svg"
+  },
+  {
+    "id": "directory",
+    "title": "Directory",
+    "title_de": "Verzeichnis",
+    "category": "Publishing",
+    "category_de": "Veröffentlichung",
+    "path": "assets/icons/directory.svg"
+  },
+  {
+    "id": "pages",
+    "title": "Pages",
+    "title_de": "Seitenstapel",
+    "category": "Publishing",
+    "category_de": "Veröffentlichung",
+    "path": "assets/icons/pages.svg"
+  },
+  {
+    "id": "breadcrumbs",
+    "title": "Breadcrumbs",
+    "title_de": "Brotkrumennavigation",
+    "category": "Publishing",
+    "category_de": "Veröffentlichung",
+    "path": "assets/icons/breadcrumbs.svg"
+  },
+  {
+    "id": "plug",
+    "title": "Plugin",
+    "title_de": "Erweiterung",
+    "category": "Data and infrastructure",
+    "category_de": "Daten und Infrastruktur",
+    "path": "assets/icons/plug.svg"
+  },
+  {
+    "id": "download-cloud",
+    "title": "Download from cloud",
+    "title_de": "Aus Cloud laden",
+    "category": "Data and infrastructure",
+    "category_de": "Daten und Infrastruktur",
+    "path": "assets/icons/download-cloud.svg"
+  },
+  {
+    "id": "router",
+    "title": "Router",
+    "title_de": "Router",
+    "category": "Data and infrastructure",
+    "category_de": "Daten und Infrastruktur",
+    "path": "assets/icons/router.svg"
+  },
+  {
+    "id": "wifi",
+    "title": "Wi-Fi",
+    "title_de": "WLAN",
+    "category": "Data and infrastructure",
+    "category_de": "Daten und Infrastruktur",
+    "path": "assets/icons/wifi.svg"
+  },
+  {
+    "id": "offline",
+    "title": "Offline",
+    "title_de": "Offline",
+    "category": "Data and infrastructure",
+    "category_de": "Daten und Infrastruktur",
+    "path": "assets/icons/offline.svg"
+  },
+  {
+    "id": "terminal-window",
+    "title": "Terminal window",
+    "title_de": "Terminalfenster",
+    "category": "Data and infrastructure",
+    "category_de": "Daten und Infrastruktur",
+    "path": "assets/icons/terminal-window.svg"
+  },
+  {
+    "id": "package-open",
+    "title": "Open package",
+    "title_de": "Paket öffnen",
+    "category": "Data and infrastructure",
+    "category_de": "Daten und Infrastruktur",
+    "path": "assets/icons/package-open.svg"
+  },
+  {
+    "id": "version",
+    "title": "Version",
+    "title_de": "Version",
+    "category": "Data and infrastructure",
+    "category_de": "Daten und Infrastruktur",
+    "path": "assets/icons/version.svg"
+  },
+  {
+    "id": "git-pull",
+    "title": "Pull request",
+    "title_de": "Änderung anfordern",
+    "category": "Data and infrastructure",
+    "category_de": "Daten und Infrastruktur",
+    "path": "assets/icons/git-pull.svg"
+  },
+  {
+    "id": "brackets",
+    "title": "Brackets",
+    "title_de": "Klammern",
+    "category": "Data and infrastructure",
+    "category_de": "Daten und Infrastruktur",
+    "path": "assets/icons/brackets.svg"
+  },
+  {
+    "id": "json",
+    "title": "JSON",
+    "title_de": "JSON-Daten",
+    "category": "Data and infrastructure",
+    "category_de": "Daten und Infrastruktur",
+    "path": "assets/icons/json.svg"
+  },
+  {
+    "id": "backup",
+    "title": "Backup",
+    "title_de": "Sicherung",
+    "category": "Data and infrastructure",
+    "category_de": "Daten und Infrastruktur",
+    "path": "assets/icons/backup.svg"
+  },
+  {
+    "id": "pulse",
+    "title": "System status",
+    "title_de": "Laufzustand",
+    "category": "Data and infrastructure",
+    "category_de": "Daten und Infrastruktur",
+    "path": "assets/icons/pulse.svg"
+  },
+  {
+    "id": "logs",
+    "title": "Logs",
+    "title_de": "Protokoll",
+    "category": "Data and infrastructure",
+    "category_de": "Daten und Infrastruktur",
+    "path": "assets/icons/logs.svg"
+  },
+  {
+    "id": "map",
+    "title": "Map",
+    "title_de": "Karte",
+    "category": "Places and everyday life",
+    "category_de": "Orte und Alltag",
+    "path": "assets/icons/map.svg"
+  },
+  {
+    "id": "route",
+    "title": "Route",
+    "title_de": "Route",
+    "category": "Places and everyday life",
+    "category_de": "Orte und Alltag",
+    "path": "assets/icons/route.svg"
+  },
+  {
+    "id": "building",
+    "title": "Building",
+    "title_de": "Gebäude",
+    "category": "Places and everyday life",
+    "category_de": "Orte und Alltag",
+    "path": "assets/icons/building.svg"
+  },
+  {
+    "id": "location",
+    "title": "Directions",
+    "title_de": "Navigation starten",
+    "category": "Places and everyday life",
+    "category_de": "Orte und Alltag",
+    "path": "assets/icons/location.svg"
+  },
+  {
+    "id": "car",
+    "title": "Car",
+    "title_de": "Auto",
+    "category": "Places and everyday life",
+    "category_de": "Orte und Alltag",
+    "path": "assets/icons/car.svg"
+  },
+  {
+    "id": "train",
+    "title": "Train",
+    "title_de": "Bahn",
+    "category": "Places and everyday life",
+    "category_de": "Orte und Alltag",
+    "path": "assets/icons/train.svg"
+  },
+  {
+    "id": "plane",
+    "title": "Airplane",
+    "title_de": "Flugzeug",
+    "category": "Places and everyday life",
+    "category_de": "Orte und Alltag",
+    "path": "assets/icons/plane.svg"
+  },
+  {
+    "id": "umbrella",
+    "title": "Umbrella",
+    "title_de": "Regenschirm",
+    "category": "Places and everyday life",
+    "category_de": "Orte und Alltag",
+    "path": "assets/icons/umbrella.svg"
+  },
+  {
+    "id": "leaf",
+    "title": "Leaf",
+    "title_de": "Blatt",
+    "category": "Places and everyday life",
+    "category_de": "Orte und Alltag",
+    "path": "assets/icons/leaf.svg"
+  },
+  {
+    "id": "coffee",
+    "title": "Coffee",
+    "title_de": "Kaffee",
+    "category": "Places and everyday life",
+    "category_de": "Orte und Alltag",
+    "path": "assets/icons/coffee.svg"
+  },
+  {
+    "id": "bag",
+    "title": "Bag",
+    "title_de": "Tasche",
+    "category": "Places and everyday life",
+    "category_de": "Orte und Alltag",
+    "path": "assets/icons/bag.svg"
+  },
+  {
+    "id": "cart",
+    "title": "Cart",
+    "title_de": "Warenkorb",
+    "category": "Places and everyday life",
+    "category_de": "Orte und Alltag",
+    "path": "assets/icons/cart.svg"
+  },
+  {
+    "id": "gift",
+    "title": "Gift",
+    "title_de": "Geschenk",
+    "category": "Places and everyday life",
+    "category_de": "Orte und Alltag",
+    "path": "assets/icons/gift.svg"
+  },
+  {
+    "id": "receipt",
+    "title": "Receipt",
+    "title_de": "Beleg",
+    "category": "Places and everyday life",
+    "category_de": "Orte und Alltag",
+    "path": "assets/icons/receipt.svg"
+  }
+]

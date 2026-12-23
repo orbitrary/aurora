@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A star sends a ray across the valley, lighting one face of every pillar."><title>Luminous cloud</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="veil-beacon-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="veil-beacon-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="veil-beacon-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-veil-beacon-light-soft{50%{opacity:.93}}
+.hero-motion [data-orb-hero="veil-beacon-light"] [data-layer="core"]{animation:aurora-veil-beacon-light-soft 12s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="veil-beacon-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><path fill="#DEDCFF" d="M0 373Q614 443 749 236T1046 95Q1134 125 1200 18V450H-20Z"/><path fill="#8F7BE6" d="M0 417Q691 420 773 259C832 158 979 253 1200 99V450H-20Z"/><path fill="#7146DA" data-fill="primary" d="M720 379C953 292 828 135 1043 104Q963 148 941 244Q906 339 720 379"/><path fill="#1965D4" data-fill="accent" d="M823 305C996 229 999 52 1200 56Q1094 81 1041 194Q997 265 823 305"/><path fill="#A5CFF5" d="M549 421L1016 143L767 438H550Z"/><path fill="#F4FFFF" d="M649 433L1016 143L720 420Z"/><g data-layer="core"><g transform="translate(1016 143) scale(1.55)"><path fill="#FFFFFF" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#FFFFFF" cx="1016" cy="143" rx="4.340000000000001" ry="4.340000000000001"/><ellipse fill="#FFFFFF" cx="1016" cy="143" rx="9" ry="9"/><g opacity="0.18"><ellipse fill="#FFFFFF" cx="1016" cy="143" rx="13.68" ry="13.68"/></g></g><path fill="#5844AE" d="M765 383L777 261L803 251L841 349L850 440H701Z M931 390L973 239L1006 225L1025 361Z"/><path fill="#F4FFFF" d="M777 261L803 251L822 299L799 268L790 293Z M973 239L1006 225L972 310Z"/><path fill="#322C6D" d="M0 393L511 360L673 383L875 337L907 273L937 254L961 354L1121 307L1144 166L1200 130V450H-20Z"/><path fill="#A5CFF5" d="M907 273L937 254L945 287L930 278L922 303L900 300Z"/><path fill="#192249" d="M0 424L631 403L769 371L934 435L1200 268V450H-20Z"/><g transform="translate(796 143) scale(0.3)"><path fill="#1965D4" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#1965D4" data-fill="accent" cx="796" cy="143" rx="0.8400000000000001" ry="0.8400000000000001"/><g transform="translate(1154 79) scale(0.3)"><path fill="#7146DA" data-fill="primary" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#7146DA" data-fill="primary" cx="1154" cy="79" rx="0.8400000000000001" ry="0.8400000000000001"/><ellipse fill="#FFFFFF" cx="859" cy="232" rx="3" ry="3"/><ellipse fill="#7146DA" data-fill="primary" cx="718" cy="212" rx="2" ry="2"/>
+</g>
+</svg>

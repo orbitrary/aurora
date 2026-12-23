@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A drop hangs from the tip of a luminous cloud. Rings fan out across the mirror beneath it."><title>The first drop</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="waves-ripple-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="waves-ripple-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+[data-orb-hero="waves-ripple-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="waves-ripple-light"] [data-stroke="accent"]{stroke:var(--orb-accent,#1965D4)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-waves-ripple-light-expand{50%{transform:scale(1.04)}}
+.hero-motion [data-orb-hero="waves-ripple-light"] [data-layer="drop"]{transform-box:fill-box;transform-origin:50% 50%;animation:aurora-waves-ripple-light-expand 18s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="waves-ripple-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><path fill="#DEDCFF" d="M640 0C746 99 849 49 969 183Q1058 67 1200 102V0Z"/><path fill="#8F7BE6" d="M735 0Q776 44 906 67L967 143Q1027 37 1200 73V0Z"/><path fill="#5844AE" d="M856 0Q948 27 968 95Q1052 11 1200 25V0Z"/><path fill="#1965D4" data-fill="accent" d="M888 0C1017 48 927 73 969 153Q964 98 1026 44L1102 0Z"/><path fill="#7146DA" data-fill="primary" d="M968 128C958 179 920 181 932 214C948 252 1003 239 1002 205Q994 175 968 128Z"/><path fill="#F4FFFF" d="M946 185Q926 218 965 229Q945 217 946 185Z"/><g transform="translate(716 121) scale(0.35)"><path fill="#7146DA" data-fill="primary" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#7146DA" data-fill="primary" cx="716" cy="121" rx="0.9800000000000001" ry="0.9800000000000001"/><ellipse fill="#1965D4" data-fill="accent" cx="824" cy="160" rx="2" ry="2"/><g transform="translate(1068 198) scale(0.25)"><path fill="#7146DA" data-fill="primary" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#7146DA" data-fill="primary" cx="1068" cy="198" rx="0.7000000000000001" ry="0.7000000000000001"/><ellipse fill="#1965D4" data-fill="accent" cx="1124" cy="142" rx="3" ry="3"/><path fill="#A5CFF5" d="M0 382Q567 358 724 301Q947 272 1200 302V450H-20Z"/><path fill="#558EE1" d="M0 400Q628 362 788 328Q985 289 1200 324V450H-20Z"/><ellipse fill="none" stroke="#F4FFFF" stroke-width="2.4" cx="967" cy="333" rx="27" ry="5"/><ellipse fill="none" stroke="#1965D4" data-stroke="accent" stroke-width="2.4" cx="967" cy="333" rx="89" ry="18"/><ellipse fill="none" stroke="#F4FFFF" stroke-width="2.4" cx="967" cy="333" rx="151" ry="31"/><ellipse fill="none" stroke="#1965D4" data-stroke="accent" stroke-width="2.4" cx="967" cy="333" rx="213" ry="44"/><ellipse fill="none" stroke="#F4FFFF" stroke-width="2.4" cx="967" cy="333" rx="275" ry="57"/><g data-layer="drop"><ellipse fill="#FFFFFF" cx="967" cy="332" rx="6" ry="6"/><g opacity="0.18"><ellipse fill="#FFFFFF" cx="967" cy="332" rx="9.120000000000001" ry="9.120000000000001"/></g><g transform="translate(967 332) scale(1.65)"><path fill="#FFFFFF" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#FFFFFF" cx="967" cy="332" rx="4.62" ry="4.62"/><ellipse fill="#F4FFFF" cx="967" cy="274" rx="4" ry="4"/></g><path fill="#8F7BE6" d="M0 375Q546 348 812 434L1200 440V450H-20Z"/><path fill="#192249" d="M0 406L551 392L825 440H1045L1200 372V450H-20Z"/>
+</g>
+</svg>

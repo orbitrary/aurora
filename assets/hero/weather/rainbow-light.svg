@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A band of colour arches over a gap in the clouds."><title>Bridge of colour</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="weather-rainbow-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="weather-rainbow-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="weather-rainbow-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+[data-orb-hero="weather-rainbow-light"] [data-stroke="accent"]{stroke:var(--orb-accent,#1965D4)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-weather-rainbow-light-soft{50%{opacity:.93}}
+.hero-motion [data-orb-hero="weather-rainbow-light"] [data-layer="bow"]{animation:aurora-weather-rainbow-light-soft 12s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="weather-rainbow-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><ellipse fill="#7146DA" data-fill="primary" cx="678" cy="171" rx="4" ry="4"/><g transform="translate(813 108) scale(0.25)"><path fill="#1965D4" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#7146DA" data-fill="primary" cx="1153" cy="140" rx="3" ry="3"/><ellipse fill="#D7D1FF" cx="942" cy="330" rx="200" ry="200"/><g data-layer="bow"><path fill="none" stroke="#8051E2" stroke-width="19" stroke-linecap="round" stroke-linejoin="round" d="M746 330a196 196 0 0 1 392 0"/><path fill="none" stroke="#1965D4" data-stroke="accent" stroke-width="19" stroke-linecap="round" stroke-linejoin="round" d="M768 330a174 174 0 0 1 348 0"/><path fill="none" stroke="#6BE1E9" stroke-width="19" stroke-linecap="round" stroke-linejoin="round" d="M790 330a152 152 0 0 1 304 0"/><path fill="none" stroke="#FFFFFF" stroke-width="19" stroke-linecap="round" stroke-linejoin="round" d="M812 330a130 130 0 0 1 260 0"/></g><path fill="#ACD7FF" d="M0 412Q541 337 679 301Q782 162 871 301Q950 231 1020 285Q1146 205 1200 223V440H0Z"/><path fill="#FFFFFF" d="M630 328Q754 187 857 298Q775 242 733 287Q779 275 802 280Z"/><path fill="#B7AAFB" d="M0 394Q653 327 751 325Q871 245 939 347Q1000 263 1070 293Q1122 226 1200 273V440H0Z"/><path fill="#7EB8FA" d="M0 400Q487 395 676 353Q817 307 952 382Q1087 316 1200 325V440H0Z"/><path fill="#FCFAFF" d="M828 440Q950 379 965 297Q974 377 1118 440Z"/><path fill="#7146DA" data-fill="primary" d="M931 440Q976 373 973 313L1011 440Z"/><path fill="#373479" d="M0 427Q527 461 773 367Q881 410 899 440H1099Q1125 369 1200 340V440H0Z"/>
+</g>
+</svg>

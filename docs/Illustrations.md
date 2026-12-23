@@ -1,0 +1,90 @@
+# Illustrations and icons
+
+Use an illustration to explain a subject and an icon to label an action. Aurora includes [200 illustrations](../catalog/illustrations.json) across 20 series and [210 icons](../catalog/icons.json) across 15 categories. Each record supplies an `id`, a relative file path and titles and categories in English and German.
+
+## Place a drawing
+
+On a default page, choose **Illustration** in the editor or add `orb.art` in front matter. The drawing appears above the article.
+
+~~~yaml
+---
+title: A shuttle in orbit
+orb:
+  show_title: true
+  art: flight-shuttlecraft
+---
+~~~
+
+An article or text module uses the top-level `illustration` key instead. A text module can use `side: left` or `side: right` and a descriptive `alt` value. Page media in `image` takes precedence there. A features module uses `icon` in each feature entry.
+
+| Subject | ID | Source |
+| --- | --- | --- |
+| Shuttle | `flight-shuttlecraft` | [Spaceflight](../assets/illustrations/flight/shuttlecraft.svg) |
+| Owl | `fauna-owl` | [Wildlife](../assets/illustrations/fauna/owl.svg) |
+| Dashboard | `interface-dashboard` | [Interface](../assets/illustrations/interface/dashboard.svg) |
+| Headphones | `sound-phones` | [Music](../assets/illustrations/sound/phones.svg) |
+
+For a template, use `orb_entry` to look up translated metadata and `orb_svg` to embed catalogue artwork. Use these helpers only for trusted files. In Markdown, [Shortcode Builder](PLUGINS.md#shortcode-builder) provides another way to place artwork.
+
+~~~twig
+{{ orb_svg('illustrations', 'flight-shuttlecraft')|raw }}
+<a href="{{ orb_url('/')|e }}">
+  {{ orb_svg('icons', 'home')|raw }}
+  {{ 'ORB.HOME'|t }}
+</a>
+~~~
+
+Icons inherit `currentColor` and are hidden from assistive technology. Give an icon-only button an accessible name in the page language. For standalone images, use a localised `alt` description for meaningful content and `alt=""` for decoration.
+
+## Fit the surrounding surface
+
+Inline drawings inherit the page palette. External SVG images use the colours stored in the file. The cutouts in an illustration use the page background. On a card, match those cutouts to the card’s surface.
+
+~~~css
+.art-on-card {
+  --orb-background-primary: var(--color-background-secondary);
+}
+.art-on-card > svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+~~~
+
+## Draw a matching illustration
+
+1. Compare two neighbouring pieces in the same series at the size readers will see. Match their visual weight, rounded ends, spacing and amount of detail.
+2. Sketch a recognisable silhouette on the local 100 × 100 grid. Use the primary violet for the main form, blue for a smaller detail and paper-coloured cuts to separate overlapping shapes.
+3. Frame the subject on a transparent 320 × 200 canvas. Choose a nebula whose movement supports the silhouette. Leave space around the focal detail. The layers are `nebula`, `stars` and `subject`. Hide the first two to check the silhouette on its own.
+4. Check light and dark surfaces, a card, a small preview and a print proof. Preserve explicit fill and stroke attributes for standalone use.
+
+Edit the appropriate numbered series file under [tools/illustrations](../tools/illustrations/). Follow [01-flight.cjs](../tools/illustrations/01-flight.cjs) and the [drawing primitives](../tools/illustrations/primitives.cjs). Each entry supplies a slug, English and German titles, a nebula index from 0 to 19, geometry, and optional rotation and scale. The filename after the number determines the directory and ID prefix. Keep that prefix and all published IDs stable.
+
+## Draw a matching icon
+
+Use a 24 × 24 grid, a 1.8-unit stroke, rounded ends and consistent margins. Check recognition at small sizes. Add an entry to [icons.txt](../tools/icons/icons.txt) in the appropriate category. Separate ID, English title, German title and geometry with vertical bars. Separate individual shapes with semicolons. Use SVG paths beginning with `M` or these shortcuts.
+
+| Syntax | Geometry |
+| --- | --- |
+| `@x y radius` | Circle |
+| `!x y radius` | Solid dot |
+| `#x y width height radius` | Rounded rectangle |
+| `~x y rx ry` | Ellipse |
+
+## Export and verify
+
+Run the builder for the collection you changed in the Aurora directory. The first command in each pair writes the SVGs and catalogue. The second compares them without writing.
+
+~~~sh
+node tools/illustrations/build.cjs
+node tools/illustrations/build.cjs --check
+~~~
+
+~~~sh
+node tools/icons/build.cjs
+node tools/icons/build.cjs --check
+~~~
+
+Refresh editor lists with `npm run blueprints` when the available options or labels change. Review the generated files alongside the source.
+
+[Panoramas](Hero.md) · [Empty states](States.md) · [Back to Aurora](../README.md)

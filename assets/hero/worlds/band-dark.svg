@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A violet storm turns in the blue cloud bands above a rocky shore."><title>Gas giant at dawn</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="worlds-band-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="worlds-band-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+[data-orb-hero="worlds-band-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="worlds-band-dark"] [data-stroke="accent"]{stroke:var(--orb-accent,#78B9FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-worlds-band-dark-pulse{50%{opacity:.79}}
+.hero-motion [data-orb-hero="worlds-band-dark"] [data-layer="storm"]{animation:aurora-worlds-band-dark-pulse 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="worlds-band-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="translate(732 106) scale(0.25)"><path fill="#78B9FF" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="1183" cy="67" rx="3" ry="3"/><ellipse fill="#BCA6FF" data-fill="primary" cx="834" cy="49" rx="2" ry="2"/><ellipse fill="#BCA6FF" data-fill="primary" cx="661" cy="231" rx="3" ry="3"/><path fill="#202045" d="M0 413C609 390 691 266 774 172S1058 30 1200 52V440H0Z"/><g transform="translate(967 249) rotate(-13)"><ellipse fill="#31295E" cx="0" cy="0" rx="202" ry="202"/><ellipse fill="#31518E" cx="0" cy="0" rx="182" ry="182"/><ellipse fill="#317ACE" cx="0" cy="0" rx="171" ry="171"/><path fill="#54438F" d="M-151 -81C-66 -58 8 -127 143 -93L156 -71C-6 -90 -50 -25 -160 -61Z"/><path fill="#7C5DD4" d="M-167 -37Q-116 -18 50 -54Q123 -67 163 -47L169 -22Q73 -60 -19 -20T-171 -1Z"/><path fill="#5ED5ED" d="M-170 -12Q-113 8 -2 -32Q66 -56 156 -37Q113 -36 84 -34Q-26 -34 -63 -8Q-117 12 -171 -1Z"/><path fill="#1B2253" d="M-171 8Q-32 58 47 -1Q130 -34 171 6L165 42L88 57L-158 62Z"/><path fill="#DFEAFF" d="M-142 -62Q-101 -41 -36 -72Q-98 -51 -142 -62 M-25 -92Q26 -108 109 -96Q38 -101 -25 -92"/><g data-layer="storm"><ellipse fill="#BCA6FF" data-fill="primary" cx="44" cy="21" rx="52" ry="19"/><ellipse fill="#5ED5ED" cx="54" cy="18" rx="26" ry="8"/><ellipse fill="#317ACE" cx="61" cy="17" rx="14" ry="4"/></g></g><path fill="#54438F" d="M0 418L609 325L728 322L806 292L906 306L1200 230V440H0Z"/><path fill="#45498B" d="M0 385Q536 456 708 320L813 307L967 333L1110 291L1200 307V440H0Z"/><path fill="#1B3562" d="M625 440L773 344L916 335L1087 304L1001 355L956 352L1085 385L883 440Z"/><path fill="#090D28" d="M0 414L616 365L843 386L730 411L801 440H973L1099 363L1200 327V440H0Z"/><path fill="none" stroke="#78B9FF" data-stroke="accent" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M549 404L701 385L747 392"/>
+</g>
+</svg>

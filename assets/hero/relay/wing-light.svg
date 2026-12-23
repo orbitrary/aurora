@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A sail bends away from a white star. The edge of the sail catches its light."><title>Light sail</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="relay-wing-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="relay-wing-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="relay-wing-light"] [data-stroke="accent"]{stroke:var(--orb-accent,#1965D4)}
+[data-orb-hero="relay-wing-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-relay-wing-light-soft{50%{opacity:.93}}
+.hero-motion [data-orb-hero="relay-wing-light"] [data-layer="wind"]{animation:aurora-relay-wing-light-soft 12s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="relay-wing-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><path fill="#DEDCFF" d="M0 414Q755 418 1021 83L1200 45V309Q1021 282 627 440H0Z"/><path fill="#A5CFF5" d="M0 431Q681 464 936 204L1200 65V164L745 440H0Z"/><ellipse fill="#8F7BE6" cx="1118" cy="98" rx="62" ry="62"/><ellipse fill="#7146DA" data-fill="primary" cx="1118" cy="98" rx="49" ry="49"/><ellipse fill="#F4FFFF" cx="1118" cy="98" rx="38" ry="38"/><g data-layer="wind"><path fill="#F4FFFF" d="M1120 98L828 283L829 336Z M1120 98L804 166L789 201Z"/><g transform="translate(1118 98) scale(2.7)"><path fill="#FFFFFF" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#FFFFFF" cx="1118" cy="98" rx="7.5600000000000005" ry="7.5600000000000005"/></g><path fill="none" stroke="#1965D4" data-stroke="accent" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="14 7" d="M1079 120L900 223M1048 104L867 145"/><path fill="#322C6D" d="M794 86Q816 219 711 378Q897 297 1064 322Q897 241 794 86"/><path fill="#7146DA" data-fill="primary" d="M796 95Q815 217 720 371L872 239Z"/><path fill="#1965D4" data-fill="accent" d="M872 239L720 371Q882 293 1053 318Z"/><path fill="#8F7BE6" d="M796 95L872 239L1053 318Q895 232 796 95"/><path fill="none" stroke="#F4FFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M795 99L872 239L1042 314M872 239L726 365"/><path fill="none" stroke="#192249" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M799 110L764 273L1038 317M764 273L719 367"/><g transform="translate(764 273) rotate(-17)"><path fill="#192249" d="M-25 -8H20V8H-25Z"/><path fill="#F4FFFF" d="M-14 -5H8V-1H-14Z"/><ellipse fill="#20B9D2" cx="15" cy="0" rx="3" ry="3"/></g><path fill="#5844AE" d="M646 440Q1011 403 1200 227V440Z"/><path fill="#192249" d="M912 440Q1118 399 1200 345V440Z"/><g transform="translate(693 141) scale(0.35)"><path fill="#1965D4" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#1965D4" data-fill="accent" cx="693" cy="141" rx="0.9800000000000001" ry="0.9800000000000001"/><ellipse fill="#7146DA" data-fill="primary" cx="734" cy="180" rx="4" ry="4"/><g transform="translate(1042 360) scale(0.35)"><path fill="#FFFFFF" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#FFFFFF" cx="1042" cy="360" rx="0.9800000000000001" ry="0.9800000000000001"/><ellipse fill="#1965D4" data-fill="accent" cx="1107" cy="197" rx="4" ry="4"/>
+</g>
+</svg>

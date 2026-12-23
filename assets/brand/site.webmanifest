@@ -1,0 +1,26 @@
+{
+  "name": "Aurora",
+  "short_name": "Aurora",
+  "background_color": "#FAF9FF",
+  "theme_color": "#FAF9FF",
+  "icons": [
+    {
+      "src": "./app-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any"
+    },
+    {
+      "src": "./app-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any"
+    },
+    {
+      "src": "./maskable-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "maskable"
+    }
+  ]
+}

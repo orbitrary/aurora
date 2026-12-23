@@ -1,0 +1,9 @@
+<aside class="orb-wrap ob-module">
+  <div class="ob-note" data-tone="{{ header.tone in ['warning','plain'] ? header.tone|e : 'info' }}">
+    <div aria-hidden="true">{{ orb_svg('icons',header.icon|default(header.tone == 'warning' ? 'warning' : 'info'))|raw }}</div>
+    <div class="ob-copy">
+      {% include 'partials/modules/copy.html.twig' %}
+      {% include 'partials/modules/action.html.twig' with {link:header} only %}
+    </div>
+  </div>
+</aside>

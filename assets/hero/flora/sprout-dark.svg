@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Two leaves unfold above a luminous crack in the crust."><title>First light</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="flora-sprout-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="flora-sprout-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="flora-sprout-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-flora-sprout-dark-pulse{50%{opacity:.79}}
+.hero-motion [data-orb-hero="flora-sprout-dark"] [data-layer="first-light"]{animation:aurora-flora-sprout-dark-pulse 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="flora-sprout-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><ellipse fill="#BCA6FF" data-fill="primary" cx="680" cy="191" rx="2" ry="2"/><g transform="translate(813 107) scale(0.4)"><path fill="#78B9FF" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="1110" cy="92" rx="3" ry="3"/><ellipse fill="#BCA6FF" data-fill="primary" cx="1145" cy="189" rx="2" ry="2"/><ellipse fill="#202045" cx="931" cy="219" rx="179" ry="179"/><ellipse fill="#31295E" cx="931" cy="219" rx="132" ry="132"/><ellipse fill="#54438F" cx="931" cy="219" rx="92" ry="92"/><path fill="#31518E" d="M0 398Q417 411 715 307Q938 232 1200 315V440H0Z"/><path fill="#1B2253" d="M0 432Q406 436 740 328L870 303L909 310L965 287L1062 296L1200 276V440H0Z"/><path fill="#090D28" d="M0 440L467 416L816 333L913 316L887 345L972 378L954 440Z M1200 440V319L1010 332L958 359L1014 384L967 440Z"/><path fill="#5ED5ED" d="M927 309L948 311L913 345L981 378L926 440H885L963 381L899 344Z"/><path fill="none" stroke="#317ACE" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" d="M937 310Q910 221 944 161"/><path fill="#7C5DD4" d="M929 282Q821 288 752 183Q916 169 929 282Z"/><path fill="#BCA6FF" data-fill="primary" d="M927 277Q926 178 753 183L848 211Z"/><path fill="#317ACE" d="M927 242Q924 141 1093 134Q1023 225 927 242Z"/><path fill="none" stroke="#DFEAFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M788 201Q885 222 925 273M930 235Q978 182 1053 150"/><g data-layer="first-light"><g transform="translate(953 127) scale(2.35)"><path fill="#BCA6FF" data-fill="primary" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><g transform="translate(953 127) scale(1.1)"><path fill="#DFEAFF" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#78B9FF" data-fill="accent" cx="984" cy="99" rx="3" ry="3"/></g>
+</g>
+</svg>

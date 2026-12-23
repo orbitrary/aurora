@@ -1,0 +1,19 @@
+{% set art = post.header.illustration|default('') %}
+{% set cover = post.header.cover ? post.media.images[post.header.cover]|default(null) : null %}
+{% set teaser = post.header.teaser ?: post.summary(210, true)|striptags|trim %}
+<article class="ob-post">
+  {% if cover or (art and orb_entry('illustrations',art)) %}
+    <div class="ob-figure" aria-hidden="true">
+      {% if cover %}
+        <img src="{{ cover.url|e }}" loading="lazy" decoding="async" alt="">
+      {% else %}
+        {{ orb_svg('illustrations',art)|raw }}
+      {% endif %}
+    </div>
+  {% endif %}
+  <div class="ob-post-copy">
+    {% include 'partials/modules/byline.html.twig' with {post:post} only %}
+    <h2 class="orb-section"><a href="{{ post.url|e }}">{{ post.title|e }}</a></h2>
+    {% if teaser %}<p>{{ teaser|e }}</p>{% endif %}
+  </div>
+</article>

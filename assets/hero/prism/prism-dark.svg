@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A crystal mountain splits a star’s light into three bands."><title>Split light</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="prism-prism-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="prism-prism-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="prism-prism-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-prism-prism-dark-pulse{50%{opacity:.79}}
+.hero-motion [data-orb-hero="prism-prism-dark"] [data-layer="spectrum"]{animation:aurora-prism-prism-dark-pulse 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="prism-prism-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><ellipse fill="#BCA6FF" data-fill="primary" cx="762" cy="149" rx="3" ry="3"/><g transform="translate(1060 46) scale(0.3)"><path fill="#78B9FF" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="874" cy="58" rx="2" ry="2"/><ellipse fill="#BCA6FF" data-fill="primary" cx="1141" cy="291" rx="4" ry="4"/><path fill="#202045" d="M0 422L705 303L971 203L1200 84V440H0Z"/><path fill="#54438F" d="M0 403L690 300L879 291L1200 84V440H0Z"/><path fill="#31518E" d="M0 387L654 314L901 326L1200 185V440H0Z"/><path fill="#7C5DD4" d="M701 367L908 82L1084 359Z"/><path fill="#78B9FF" data-fill="accent" d="M908 82L1084 359L870 352Z"/><path fill="#5ED5ED" d="M908 82L745 322L880 281Z"/><path fill="#1B2253" d="M880 281L1025 347L753 346Z"/><path fill="#BCA6FF" data-fill="primary" d="M981 202L1200 115V147L993 224Z"/><path fill="#317ACE" d="M994 224L1200 153V191L1007 244Z"/><path fill="#5ED5ED" d="M1008 244L1200 199V232L1021 264Z"/><g data-layer="spectrum"><path fill="#FDFBFF" d="M584 174L806 218L978 202L1020 263L802 228Z"/><g transform="translate(606 181) scale(1.1)"><path fill="#FDFBFF" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><g transform="translate(809 225) scale(0.85)"><path fill="#FDFBFF" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g></g><path fill="#1B2253" d="M0 416L579 358L715 349L857 324L992 351L1200 313V440H0Z"/><path fill="#090D28" d="M634 440L764 378L889 360L857 393L1200 363V440Z"/>
+</g>
+</svg>

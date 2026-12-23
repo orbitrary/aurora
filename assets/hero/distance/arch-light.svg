@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="The sun shines through a basalt arch onto the water below."><title>Through the basalt</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="distance-arch-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="distance-arch-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+[data-orb-hero="distance-arch-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-distance-arch-light-pulse{50%{opacity:.79}}
+.hero-motion [data-orb-hero="distance-arch-light"] [data-layer="sundown"]{animation:aurora-distance-arch-light-pulse 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="distance-arch-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="translate(714 172) scale(0.25)"><path fill="#1965D4" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#7146DA" data-fill="primary" cx="836" cy="71" rx="3" ry="3"/><g transform="translate(1138 105) scale(0.3)"><path fill="#7146DA" data-fill="primary" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><path fill="#E7E4FF" d="M0 438Q700 383 819 161Q971 76 1200 108V440H0Z"/><path fill="#D7D1FF" d="M0 391L649 316L829 231L944 263L1200 171V440H0Z"/><ellipse fill="#8051E2" cx="944" cy="279" rx="67" ry="67"/><path fill="#7EB8FA" d="M0 430L633 355L818 322L1200 315V440H0Z"/><path fill="#6BE1E9" d="M913 324L971 322L932 339L964 354L892 422L799 440L939 356L913 341Z"/><path fill="#6864BE" d="M651 368L753 271L763 197L845 126L951 86L1047 101L1117 178L1149 275L1200 266V440H1038L1041 230L1001 189L948 165L892 181L847 255L822 361Z"/><path fill="#295AC5" d="M750 199L842 126L951 86L1047 101L1106 168L987 129L888 173L822 177L743 258Z"/><path fill="#373479" d="M657 339L778 273L786 227L866 181L966 143L1068 186L1138 316L1200 271V440H1018L1039 262L1007 207L957 181L908 196L872 220L839 297L805 352Z"/><path fill="#18183E" d="M0 440V382L430 403L605 344L757 315L803 237L828 238L794 330L859 347L796 369L591 405L744 440Z M935 440L1011 337L1082 310L1044 253L1166 315L1200 284V440Z"/><g data-layer="sundown"><g transform="translate(944 327) scale(0.52)"><path fill="#FCFAFF" d="M-49 0L45 -1L22 1H5L20 3L-29 4L-15 2Z"/></g><g transform="translate(915 367) scale(0.67)"><path fill="#FFFFFF" d="M-49 0L45 -1L22 1H5L20 3L-29 4L-15 2Z"/></g><g transform="translate(845 403) scale(0.84)"><path fill="#1965D4" data-fill="accent" d="M-49 0L45 -1L22 1H5L20 3L-29 4L-15 2Z"/></g></g>
+</g>
+</svg>

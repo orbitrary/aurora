@@ -1,0 +1,20 @@
+title: ORB.UI.PRINT
+extends@:
+  type: default
+  context: blueprints://pages
+form:
+  fields:
+    tabs:
+      fields:
+        orb:
+          replace-fields@: true
+          type: tab
+          title: Aurora
+          fields:
+            header.orb.palette: {"type":"select","label":"Palette","default":"","options":{"":"ORB.UI.INHERIT","default":"ORB.UI.SITE_DEFAULT","aurora":"Aurora","polarlicht":"ORB.UI.POLAR_LIGHT","sonnenwind":"ORB.UI.SOLAR_WIND","sternatlas":"ORB.UI.STAR_ATLAS","pixelmond":"ORB.UI.PIXEL_MOON","caldera":"Caldera","lagoon":"Lagoon","umbra":"Umbra","wisteria":"Wisteria","solstice":"Solstice","kelp":"Kelp","glacier":"Glacier","orchid":"Orchid","cobalt":"Cobalt","graphite":"Graphite","papyrus":"Papyrus","vega":"Vega","lichen":"Lichen","meridian":"Meridian","zenith":"Zenith","ember":"Ember"}}
+            header.orb.inherit_palette: {"type":"toggle","label":"ORB.UI.APPLY_PIN_TO_DESCENDANTS","highlight":1,"default":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
+            header.orb.footer: {"type":"toggle","label":"ORB.UI.SHOW_FOOTER","highlight":1,"default":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
+            header.orb.profile: {"type":"select","label":"ORB.UI.TYPOGRAPHY","default":"","options":{"":"ORB.UI.INHERIT","standard":"Standard","compact":"ORB.UI.COMPACT","reading":"ORB.UI.READING"}}
+            header.sheet.lang: {"type":"text","label":"ORB.UI.DOCUMENT_LANGUAGE","placeholder":"en"}
+            header.sheet.noindex: {"type":"toggle","label":"ORB.UI.EXCLUDE_FROM_SEARCH_ENGINES","highlight":1,"default":0,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
+            header.sheet.show_title: {"type":"toggle","label":"ORB.UI.SHOW_TITLE","highlight":1,"default":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}

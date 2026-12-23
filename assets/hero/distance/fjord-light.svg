@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="An ice shelf sends blue reflections across the water of a fjord."><title>The glacier mouth</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="distance-fjord-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="distance-fjord-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+[data-orb-hero="distance-fjord-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-distance-fjord-light-wash{50%{transform:translateX(4px)}}
+.hero-motion [data-orb-hero="distance-fjord-light"] [data-layer="calving"]{animation:aurora-distance-fjord-light-wash 13s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="distance-fjord-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="translate(735 148) scale(0.25)"><path fill="#1965D4" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#7146DA" data-fill="primary" cx="862" cy="71" rx="3" ry="3"/><g transform="translate(1004 74) scale(0.35)"><path fill="#7146DA" data-fill="primary" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#7146DA" data-fill="primary" cx="1127" cy="130" rx="4" ry="4"/><path fill="#E7E4FF" d="M0 371C773 411 673 210 995 96Q1061 83 1200 31V440H0Z"/><path fill="#D7D1FF" d="M0 389L708 306L802 170L937 211L997 172L1200 143V440H0Z"/><path fill="#B7AAFB" d="M0 425L640 332L768 217L930 246L1074 178L1200 265V440H0Z"/><path fill="#7EB8FA" d="M506 440L683 302L1200 290V440Z"/><path fill="#6BE1E9" d="M721 259L816 203L916 226L980 174L1091 258L1054 316L988 306L928 317L830 301L740 316Z"/><path fill="#FCFAFF" d="M722 259L817 201L921 220L991 180L1078 257L1046 252L977 270L949 264L921 277L846 253L810 271Z"/><path fill="#295AC5" d="M811 271L832 300L835 259L848 313L895 266L868 314L928 304L947 268L953 316L1049 257L1048 299L1011 319L1066 306L1068 322L721 320L728 263Z"/><path fill="#6BE1E9" d="M720 322L1086 318L994 355L1010 348L923 366L932 353L809 387L855 367Z"/><g data-layer="calving"><g transform="translate(886 331) scale(1.13)"><path fill="#FFFFFF" d="M-49 0L45 -1L22 1H5L20 3L-29 4L-15 2Z"/></g><g transform="translate(934 356) scale(0.68)"><path fill="#295AC5" d="M-49 0L45 -1L22 1H5L20 3L-29 4L-15 2Z"/></g><g transform="translate(873 381) scale(1.48)"><path fill="#FCFAFF" d="M-49 0L45 -1L22 1H5L20 3L-29 4L-15 2Z"/></g><g transform="translate(757 402) scale(1.1)"><path fill="#FCFAFF" d="M-49 0L45 -1L22 1H5L20 3L-29 4L-15 2Z"/></g></g><path fill="#6864BE" d="M0 383L624 337L751 189L793 247L834 323L663 361L773 374L679 440H1037L1108 367L1020 330L1090 272L1160 157L1200 129V440H0Z"/><path fill="#18183E" d="M0 417L561 370L695 282L733 346L629 382L702 399L580 440H981L1158 349L1096 322L1200 220V440H0Z"/>
+</g>
+</svg>

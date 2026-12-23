@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A capsule on blue suspension lines sinks through a gap in the clouds towards the sea."><title>Last descent</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="relay-capsule-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="relay-capsule-dark"] [data-stroke="accent"]{stroke:var(--orb-accent,#78B9FF)}
+[data-orb-hero="relay-capsule-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="relay-capsule-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-relay-capsule-dark-sway{50%{transform:rotate(1.7deg)}}
+.hero-motion [data-orb-hero="relay-capsule-dark"] [data-layer="descent"]{transform-box:fill-box;transform-origin:50% 100%;animation:aurora-relay-capsule-dark-sway 12s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="relay-capsule-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><path fill="#292954" d="M0 407Q687 387 780 218Q837 143 950 200Q1026 127 1200 150V450H-20Z"/><path fill="#21366C" d="M0 420Q670 358 778 285Q810 252 931 287Q1039 312 1200 197V450H-20Z"/><path fill="#A6DAF5" d="M564 293Q736 158 842 204L896 213L789 216L835 223L691 234Z M986 254L1047 229H1095L1200 195V240Z"/><g data-layer="descent"><g transform="translate(933 154) rotate(10) scale(0.97)"><path fill="none" stroke="#78B9FF" data-stroke="accent" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M-138 -4L-13 127M-84 -4L-10 127M-27 -4L-3 127M27 -4L3 127M84 -4L10 127M138 -4L13 127"/><path fill="#BCA6FF" data-fill="primary" d="M-138 -3C-124 -151 116 -162 138 -3Q116 -17 84 -3Q61 -18 27 -3Q0 -18 -27 -3Q-62 -18 -84 -3Q-111 -16 -138 -3"/><path fill="#78B9FF" data-fill="accent" d="M-84 -3Q-76 -96 -9 -118Q-38 -78 -27 -3Q-62 -18 -84 -3M27 -3Q36 -81 0 -118Q68 -98 84 -3Q60 -18 27 -3"/><path fill="none" stroke="#A6DAF5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M-102 -68Q-29 -148 63 -95"/><path fill="#090F29" d="M-14 120H14L27 151L18 163H-18L-27 151Z"/><path fill="#4E448E" d="M-20 148L-11 124H11L20 148Z"/><path fill="none" stroke="#A6DAF5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M-18 152H18"/><ellipse fill="#68E3EF" cx="0" cy="135" rx="6" ry="6"/></g></g><path fill="#4E448E" d="M0 410L543 351L656 285L827 351L984 344L1109 305L1200 287V450H-20Z"/><path fill="#78B9FF" data-fill="accent" d="M0 397L786 350H1200V450H-20Z"/><path fill="#21366C" d="M653 440Q815 350 911 351L936 365L1021 357L1200 397V440Z"/><g transform="translate(913 372) scale(0.89)"><path fill="#FDFBFF" d="M-48 0L-8 -1L52 0L21 2L38 3H-32L-9 1Z"/></g><g transform="translate(951 389) scale(1.26)"><path fill="#FDFBFF" d="M-48 0L-8 -1L52 0L21 2L38 3H-32L-9 1Z"/></g><g transform="translate(803 408) scale(1.14)"><path fill="#78B9FF" data-fill="accent" d="M-48 0L-8 -1L52 0L21 2L38 3H-32L-9 1Z"/></g><path fill="#090F29" d="M0 383L502 361L733 333L807 367L653 386L741 395L579 440H1065L1200 388V450H-20Z"/><g transform="translate(739 120) scale(0.3)"><path fill="#BCA6FF" data-fill="primary" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="739" cy="120" rx="0.8400000000000001" ry="0.8400000000000001"/><ellipse fill="#78B9FF" data-fill="accent" cx="1133" cy="99" rx="4" ry="4"/>
+</g>
+</svg>

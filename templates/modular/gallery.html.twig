@@ -1,0 +1,34 @@
+<section class="orb-wrap ob-module">
+  <div class="ob-copy">{% include 'partials/modules/copy.html.twig' %}</div>
+  <div class="ob-grid ob-gallery" data-cols="{{ header.cols in [2,3,4] ? header.cols|e : 3 }}">
+    {% if header.gallery %}
+      {% for entry in header.gallery %}
+        {% set image = entry.image ? orb_page_image(page, entry.image) : null %}
+        {% set art = entry.illustration|default('') %}
+        {% if image or (art and orb_entry('illustrations',art)) %}
+          <figure>
+            <div class="ob-figure">
+              {% if image %}
+                <img src="{{ image.url|e }}" alt="{{ entry.alt|default('')|e }}" loading="lazy" decoding="async">
+              {% elseif entry.alt %}
+                <div role="img" aria-label="{{ entry.alt|e }}">{{ orb_svg('illustrations',art)|raw }}</div>
+              {% else %}
+                <div aria-hidden="true">{{ orb_svg('illustrations',art)|raw }}</div>
+              {% endif %}
+            </div>
+            {% if entry.caption %}<figcaption class="orb-caption">{{ entry.caption|e }}</figcaption>{% endif %}
+          </figure>
+        {% endif %}
+      {% endfor %}
+    {% else %}
+      {% for image in page.media.images %}
+        <figure>
+          <div class="ob-figure">
+            <img src="{{ image.url|e }}" alt="{{ image.meta.alt|default('')|e }}" loading="lazy" decoding="async">
+          </div>
+          {% if image.meta.caption %}<figcaption class="orb-caption">{{ image.meta.caption|e }}</figcaption>{% endif %}
+        </figure>
+      {% endfor %}
+    {% endif %}
+  </div>
+</section>

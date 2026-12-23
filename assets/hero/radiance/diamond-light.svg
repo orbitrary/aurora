@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="The last point of light at the rim of an eclipse silhouettes a mountain pass."><title>Diamond ring</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="radiance-diamond-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="radiance-diamond-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="radiance-diamond-light"] [data-stroke="accent"]{stroke:var(--orb-accent,#1965D4)}
+[data-orb-hero="radiance-diamond-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-radiance-diamond-light-pulse{50%{opacity:.79}}
+.hero-motion [data-orb-hero="radiance-diamond-light"] [data-layer="diamond"]{animation:aurora-radiance-diamond-light-pulse 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="radiance-diamond-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><ellipse fill="#DEDCFF" cx="953" cy="200" rx="176" ry="176"/><ellipse fill="#A5CFF5" cx="953" cy="200" rx="158" ry="158"/><ellipse fill="#8F7BE6" cx="953" cy="200" rx="143" ry="143"/><ellipse fill="#7146DA" data-fill="primary" cx="953" cy="200" rx="132" ry="132"/><ellipse fill="#F4FFFF" cx="953" cy="200" rx="123" ry="123"/><ellipse fill="#192249" cx="947" cy="206" rx="121" ry="121"/><path fill="#322C6D" d="M864 119Q916 76 951 87Q872 122 865 185Q865 248 920 320Q768 248 864 119"/><g data-layer="diamond"><g transform="translate(1037 115) scale(2.15)"><path fill="#FFFFFF" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#FFFFFF" cx="1037" cy="115" rx="6.0200000000000005" ry="6.0200000000000005"/><ellipse fill="#FFFFFF" cx="1037" cy="115" rx="14" ry="14"/><g opacity="0.18"><ellipse fill="#FFFFFF" cx="1037" cy="115" rx="21.28" ry="21.28"/></g><path fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M967 173L1094 66"/></g><path fill="none" stroke="#1965D4" data-stroke="accent" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1 10" d="M1079 79L1152 18"/><path fill="#AA90F7" d="M0 414L479 367L638 286L774 344L875 260L953 321L1088 218L1200 255V450H-20Z"/><path fill="#5844AE" d="M0 409L568 375L773 256L917 345L960 336L1062 248L1101 293L1200 213V450H-20Z"/><path fill="#F4FFFF" d="M773 256L837 296L815 290L797 295L781 274L751 283L718 289Z M1034 274L1062 248L1079 268L1064 263L1052 275Z"/><path fill="#192249" d="M0 390L487 375L634 327L705 332L751 316L904 379L1001 354L1043 361L1200 259V450H-20Z"/><path fill="#1965D4" data-fill="accent" d="M621 440Q751 375 943 369Q805 401 742 440Z"/><g transform="translate(699 179) scale(0.4)"><path fill="#1965D4" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#1965D4" data-fill="accent" cx="699" cy="179" rx="1.12" ry="1.12"/><ellipse fill="#7146DA" data-fill="primary" cx="744" cy="143" rx="3" ry="3"/><ellipse fill="#7146DA" data-fill="primary" cx="1151" cy="161" rx="3" ry="3"/><g transform="translate(1106 194) scale(0.25)"><path fill="#1965D4" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#1965D4" data-fill="accent" cx="1106" cy="194" rx="0.7000000000000001" ry="0.7000000000000001"/>
+</g>
+</svg>

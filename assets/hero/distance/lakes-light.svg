@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Each of two moons lights up a separate lake beyond a pine-covered spit."><title>Two reflections</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="distance-lakes-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="distance-lakes-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+[data-orb-hero="distance-lakes-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-distance-lakes-light-wash{50%{transform:translateX(4px)}}
+.hero-motion [data-orb-hero="distance-lakes-light"] [data-layer="reflections"]{animation:aurora-distance-lakes-light-wash 13s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="distance-lakes-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="translate(642 113) scale(0.35)"><path fill="#1965D4" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#7146DA" data-fill="primary" cx="909" cy="74" rx="3" ry="3"/><g transform="translate(1099 89) scale(0.3)"><path fill="#7146DA" data-fill="primary" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#D7D1FF" cx="815" cy="204" rx="115" ry="115"/><ellipse fill="#7146DA" data-fill="primary" cx="815" cy="204" rx="85" ry="85"/><ellipse fill="#ACD7FF" cx="1026" cy="157" rx="68" ry="68"/><ellipse fill="#1965D4" data-fill="accent" cx="1026" cy="157" rx="51" ry="51"/><path fill="#B7AAFB" d="M0 375L607 341L719 262L820 284L916 205L977 264L1063 247L1200 163V440H0Z"/><path fill="#7EB8FA" d="M0 412L642 325L750 285L849 315L945 244L1068 285L1200 224V440H0Z"/><path fill="#ACD7FF" d="M475 440L647 316L920 311L966 282L1200 281V440Z"/><path fill="#8051E2" d="M762 319L875 315L862 333L881 336L844 352L858 354L817 378L789 368L811 355L778 352L784 344L734 334Z"/><path fill="#295AC5" d="M989 287H1064L1044 298L1060 302L1024 313L994 305L1001 298Z"/><g data-layer="reflections"><g transform="translate(806 336) scale(1.13)"><path fill="#FFFFFF" d="M-49 0L45 -1L22 1H5L20 3L-29 4L-15 2Z"/></g><g transform="translate(827 355) scale(0.78)"><path fill="#6BE1E9" d="M-49 0L45 -1L22 1H5L20 3L-29 4L-15 2Z"/></g><g transform="translate(1027 300) scale(0.67)"><path fill="#FFFFFF" d="M-49 0L45 -1L22 1H5L20 3L-29 4L-15 2Z"/></g></g><path fill="#373479" d="M608 326L725 315L608 352L733 394L616 440H0V385Z M918 313L965 299L982 315L1125 334L931 346L968 372L1187 389L1200 295L1153 271L1200 213V440H979L899 368L928 339L884 324Z"/><g transform="translate(918 336) scale(0.43)"><path fill="#373479" d="M-4 0V-21L-30 -18L-12 -54L-23 -50L-9 -87L-15 -85L0 -133L15 -86L10 -89L23 -53L13 -55L33 -24L5 -25V0Z"/></g><g transform="translate(930 334) scale(0.55)"><path fill="#373479" d="M-4 0V-21L-30 -18L-12 -54L-23 -50L-9 -87L-15 -85L0 -133L15 -86L10 -89L23 -53L13 -55L33 -24L5 -25V0Z"/></g><g transform="translate(943 333) scale(0.31)"><path fill="#373479" d="M-4 0V-21L-30 -18L-12 -54L-23 -50L-9 -87L-15 -85L0 -133L15 -86L10 -89L23 -53L13 -55L33 -24L5 -25V0Z"/></g><path fill="#18183E" d="M0 402L514 363L726 379L822 440H962L1184 333L1200 342V440H0Z"/>
+</g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A blue moon touches a silver moon at the far end of an icebound sound."><title>Blue moon</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="seasons-blue-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="seasons-blue-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+[data-orb-hero="seasons-blue-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-seasons-blue-dark-pulse{50%{opacity:.79}}
+.hero-motion [data-orb-hero="seasons-blue-dark"] [data-layer="contact"]{animation:aurora-seasons-blue-dark-pulse 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="seasons-blue-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><path fill="#292954" d="M0 426Q604 370 764 204Q894 83 1200 246V450H-20Z"/><ellipse fill="#78B9FF" data-fill="accent" cx="874" cy="167" rx="100" ry="100"/><ellipse fill="#365E96" cx="863" cy="177" rx="84" ry="84"/><path fill="#21366C" d="M781 201Q863 112 923 124Q871 135 781 208M791 222Q862 153 962 155Q885 163 803 237"/><ellipse fill="#4E448E" cx="1022" cy="218" rx="58" ry="58"/><ellipse fill="#A6DAF5" cx="1027" cy="213" rx="51" ry="51"/><g data-layer="contact"><g transform="translate(969 200) scale(1.15)"><path fill="#FDFBFF" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#FDFBFF" cx="969" cy="200" rx="3.22" ry="3.22"/><ellipse fill="#FDFBFF" cx="969" cy="200" rx="4" ry="4"/><g opacity="0.18"><ellipse fill="#FDFBFF" cx="969" cy="200" rx="6.08" ry="6.08"/></g></g><path fill="#BCA6FF" data-fill="primary" d="M0 418L464 395L645 284L777 265L813 294L942 262L983 288L1090 250L1200 199V450H-20Z"/><path fill="#A6DAF5" d="M0 438L786 291L958 298L1041 284L1200 330V450H-20Z"/><path fill="#365E96" d="M599 440Q778 353 960 334L890 320L986 290L926 323L1049 335L842 392L1082 440Z"/><path fill="#352B71" d="M0 403L605 320L658 248L733 225L795 314L851 338L603 440H1092L1041 369L1108 314L1119 203L1200 148V450H-20Z"/><path fill="#21366C" d="M733 225L794 314L741 290L737 340L723 264L658 248Z M1119 203L1147 184L1133 288L1108 314Z"/><path fill="#090F29" d="M0 414L543 379L644 332L689 370L619 440H1104L1074 393L1200 323V450H-20Z"/><g transform="translate(692 142) scale(0.3)"><path fill="#78B9FF" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#78B9FF" data-fill="accent" cx="692" cy="142" rx="0.8400000000000001" ry="0.8400000000000001"/><g transform="translate(1039 81) scale(0.35)"><path fill="#BCA6FF" data-fill="primary" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="1039" cy="81" rx="0.9800000000000001" ry="0.9800000000000001"/><ellipse fill="#78B9FF" data-fill="accent" cx="1083" cy="125" rx="3" ry="3"/><g transform="translate(860 378) scale(1.13)"><path fill="#FDFBFF" d="M-48 0L-8 -1L52 0L21 2L38 3H-32L-9 1Z"/></g><g transform="translate(946 353) scale(0.58)"><path fill="#FDFBFF" d="M-48 0L-8 -1L52 0L21 2L38 3H-32L-9 1Z"/></g>
+</g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A sun rises over the blue atmosphere of a world still dotted with lights."><title>Beyond the night side</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="distance-sphere-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="distance-sphere-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+[data-orb-hero="distance-sphere-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-distance-sphere-light-pulse{50%{opacity:.79}}
+.hero-motion [data-orb-hero="distance-sphere-light"] [data-layer="sunrise"]{animation:aurora-distance-sphere-light-pulse 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="distance-sphere-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="translate(636 206) scale(0.3)"><path fill="#1965D4" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#7146DA" data-fill="primary" cx="776" cy="143" rx="3" ry="3"/><g transform="translate(958 62) scale(0.35)"><path fill="#7146DA" data-fill="primary" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#7146DA" data-fill="primary" cx="1124" cy="102" rx="3" ry="3"/><g transform="translate(1011 192) scale(0.3)"><path fill="#1965D4" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><path fill="#E7E4FF" d="M0 432C821 470 703 75 1200 41Q910 -13 793 138Q693 431 0 371Z"/><ellipse fill="#D7D1FF" cx="886" cy="209" rx="111" ry="111"/><ellipse fill="#7146DA" data-fill="primary" cx="886" cy="209" rx="81" ry="81"/><ellipse fill="#FCFAFF" cx="886" cy="209" rx="57" ry="57"/><g data-layer="sunrise"><path fill="#6BE1E9" d="M626 264L885 211L1127 189L886 217Z"/><g transform="translate(886 214) scale(5.95)"><path fill="#FFFFFF" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g></g><path fill="#ACD7FF" d="M0 440C636 455 733 98 1200 248V440H0Z"/><path fill="#295AC5" d="M0 440C646 461 755 113 1200 258V440H0Z"/><path fill="#18183E" d="M0 440C670 458 762 126 1200 283V440H0Z"/><path fill="#373479" d="M372 440Q780 254 946 246L876 258L932 276L793 318L810 335L636 369L539 440Z M1024 359L1111 286L1200 315V440H1144Z"/><path fill="#8051E2" d="M457 440Q716 307 875 261L806 292L799 309L733 332L664 355Z M786 308L997 282L1054 302L996 307L965 298Z"/><path fill="#6BE1E9" d="M728 251Q1014 236 1120 285L948 258Z"/><ellipse fill="#FFFFFF" cx="622" cy="336" rx="3" ry="3"/><ellipse fill="#6BE1E9" cx="641" cy="333" rx="2" ry="2"/><ellipse fill="#6BE1E9" cx="660" cy="345" rx="3" ry="3"/><ellipse fill="#FFFFFF" cx="904" cy="292" rx="2" ry="2"/><ellipse fill="#6BE1E9" cx="913" cy="291" rx="3" ry="3"/><ellipse fill="#FFFFFF" cx="950" cy="287" rx="2" ry="2"/>
+</g>
+</svg>

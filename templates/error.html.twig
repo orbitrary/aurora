@@ -1,0 +1,8 @@
+{% extends 'partials/base.html.twig' %}
+{% block content %}
+<section class="orb-wrap page-pad">
+<h1 class="orb-kicker text-center">{{ page.header.http_response_code|default(404)|e }}</h1>
+{% set status = page.header.http_response_code|default(404) %}
+{% include 'partials/state.html.twig' with {state:status == 404 ? '404' : (status == 403 ? 'locked' : 'server-error'), target:'/',action:'ORB.HOME'|t} %}
+</section>
+{% endblock %}

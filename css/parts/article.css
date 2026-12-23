@@ -1,0 +1,82 @@
+/* Profile ändern nur den Lauftext auf dem Bildschirm. */
+@media screen {
+  .orb-prose[data-orb-profile="reading"] {
+    --orb-size-prose: 1.25rem;
+    --orb-leading-prose: 1.72;
+    --orb-measure: 59ch;
+    --orb-flow: 1.15em;
+  }
+  .orb-prose[data-orb-profile="compact"] {
+    --orb-size-prose: 1rem;
+    --orb-leading-prose: 1.5;
+    --orb-measure: 72ch;
+    --orb-flow: .8em;
+  }
+}
+.orb-prose {
+  color: var(--orb-text-primary);
+  max-inline-size: var(--orb-measure);
+  overflow-wrap: anywhere;
+  font-kerning: normal;
+}
+.orb-prose > :where(*):not(.not-prose) { margin-block: 0; }
+.orb-prose > :where(* + *):not(.not-prose) { margin-block-start: var(--orb-flow); }
+.orb-prose > :is(h1,h2,h3,h4,h5,h6):not(:first-child,.not-prose) {
+  margin-block-start: calc(var(--orb-flow) * 1.65);
+}
+.orb-prose > :is(h1,h2,h3,h4,h5,h6) + :where(*):not(.not-prose) { margin-block-start: calc(var(--orb-flow) * .55); }
+.orb-prose :where(h1,h2,h3,h4,h5,h6):not(:where(.not-prose,.not-prose *)) {
+  color: var(--orb-text-primary); text-wrap: balance; break-after: avoid;
+}
+.orb-prose :where(h4,h5,h6):not(:where(.not-prose,.not-prose *)) {
+  font-family: var(--orb-font-heading); font-weight: 800; line-height: 1.3;
+}
+.orb-prose :where(h4):not(:where(.not-prose,.not-prose *)) { font-size: 1.1em; }
+.orb-prose :where(h5):not(:where(.not-prose,.not-prose *)) { font-size: 1em; }
+.orb-prose :where(h6):not(:where(.not-prose,.not-prose *)) { font-size: .94em; color: var(--orb-text-secondary); }
+.orb-prose :where(p,li):not(:where(.not-prose,.not-prose *)) { orphans: 3; widows: 3; }
+.orb-prose :where(a):not(:where(.not-prose,.not-prose *)) {
+  color: var(--orb-text-accent); text-decoration: underline; text-underline-offset: .17em;
+}
+.orb-prose :where(a:hover):not(:where(.not-prose,.not-prose *)) { text-decoration-thickness: .14em; }
+.orb-prose :where(:focus-visible):not(:where(.not-prose,.not-prose *)) {
+  outline: var(--orb-focus-width) solid var(--orb-focus); outline-offset: 3px;
+}
+.orb-prose :where(ul,ol):not(:where(.not-prose,.not-prose *)) { padding-inline-start: 1.4em; }
+.orb-prose :where(ul):not(:where(.not-prose,.not-prose *)) { list-style: disc; }
+.orb-prose :where(ol):not(:where(.not-prose,.not-prose *)) { list-style: decimal; }
+.orb-prose :where(li):not(:where(.not-prose,.not-prose *))::marker { color: var(--orb-text-accent); font-weight: 750; }
+.orb-prose :where(blockquote):not(:where(.not-prose,.not-prose *)) {
+  margin-inline: 0; padding-inline-start: .72em; border-inline-start: .12em solid var(--orb-primary);
+}
+.orb-prose :where(blockquote > p:only-child):not(:where(.not-prose,.not-prose *)) { margin: 0; }
+.orb-prose :where(hr):not(:where(.not-prose,.not-prose *)) { border: 0; border-top: 1px solid var(--orb-border); }
+.orb-prose :where(b,strong,dt):not(:where(.not-prose,.not-prose *)) { font-weight: 800; }
+.orb-prose :where(dd):not(:where(.not-prose,.not-prose *)) { margin-inline-start: 1.4em; }
+.orb-prose :where(dd + dt):not(:where(.not-prose,.not-prose *)) { margin-top: .75em; }
+.orb-prose :where(figure,figcaption):not(:where(.not-prose,.not-prose *)) { margin-inline: 0; }
+.orb-prose :where(figcaption,small,.footnotes):not(:where(.not-prose,.not-prose *)) {
+  font-size: var(--orb-size-caption); color: var(--orb-text-secondary); line-height: var(--orb-leading-caption);
+}
+.orb-prose :where(img,video):not(:where(.not-prose,.not-prose *)) { max-width: 100%; height: auto; }
+.orb-prose :where(code,kbd,samp):not(:where(.not-prose,.not-prose *)) { font-family: var(--orb-font-mono); }
+.orb-prose :where(:not(pre) > code,kbd,samp):not(:where(.not-prose,.not-prose *)) {
+  padding: .07em .29em; font-size: .88em; border-radius: .26em; background: var(--orb-background-tertiary);
+}
+.orb-prose :where(pre):not(:where(.not-prose,.not-prose *,[class*="language-"],.shiki)) {
+  overflow-x: auto; padding: 1em; background: var(--orb-background-secondary); border: 1px solid var(--orb-border);
+}
+.orb-prose :where(table):not(:where(.not-prose,.not-prose *)) {
+  border-collapse: collapse; width: 100%; font-size: .93em; font-variant-numeric: tabular-nums;
+}
+.orb-prose :where(th,td):not(:where(.not-prose,.not-prose *)) {
+  border-block-end: 1px solid var(--orb-border); padding: .55em .45em; text-align: start; vertical-align: top;
+}
+.orb-prose :where(th):not(:where(.not-prose,.not-prose *)) { font-weight: 800; background: var(--orb-background-secondary); }
+@media print {
+  .orb-prose { max-inline-size: min(var(--orb-measure),100%); color: var(--orb-text-primary); }
+  .orb-prose :where(pre):not(:where(.not-prose,.not-prose *)) { white-space: pre-wrap; overflow-wrap: anywhere; overflow: visible; }
+  .orb-prose :where(figure,blockquote,tr,pre,img):not(:where(.not-prose,.not-prose *)) { break-inside: avoid; }
+  .orb-prose :where(thead):not(:where(.not-prose,.not-prose *)) { display: table-header-group; }
+  .orb-no-print { display: none !important; }
+}

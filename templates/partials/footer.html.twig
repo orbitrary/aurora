@@ -1,0 +1,22 @@
+{% set foot = cfg.footer %}
+{% if (opts.footer ?? true) and (foot.enabled ?? true) %}
+{% set year = 'now'|date('Y') %}
+{% set years = (foot.since and foot.since > 0 and foot.since < year) ? foot.since~'–'~year : year %}
+{% set partial = foot.partial|default('') %}
+{% set source = foot.route ? page.find(foot.route) : null %}
+<footer class="site-footer orb-no-print">
+<div class="orb-wrap">
+<div class="footer-copy">
+{% if partial matches '~^partials/(?:[A-Za-z0-9_-]+/)*[A-Za-z0-9_-]+[.]html[.]twig$~' and partial != 'partials/footer.html.twig' and orb_partial(partial) %}
+{% include partial %}
+{% elseif source and source.published and source.route != page.route and not source.header.access and not source.header.login.access %}
+{{ source.content|raw }}
+{% elseif foot.content %}
+{% set copy = orb_footer(foot.content, site.title|default(''),page.title|default(''),lang,year,years) %}
+{% if foot.format == 'html' %}{{ copy|raw }}{% else %}{{ copy|markdown|raw }}{% endif %}
+{% else %}&copy;{{ years|e }} {{ site.title|e }}{% endif %}
+</div>
+{% if cfg.footer_links %}<nav>{% for link in cfg.footer_links %}<a href="{{ orb_url(link.url)|e }}">{{ link.title|e }}</a>{% endfor %}</nav>{% endif %}
+</div>
+</footer>
+{% endif %}

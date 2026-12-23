@@ -1,0 +1,20 @@
+{% set image = header.image ? orb_page_image(page, header.image) : null %}
+{% set art = header.illustration|default('') %}
+{% set illustrated = image or (art and orb_entry('illustrations',art)) %}
+<section class="orb-wrap ob-module{{ illustrated ? ' ob-split' : '' }}" data-side="{{ header.side == 'left' ? 'left' : 'right' }}">
+  <div class="ob-copy">
+    {% include 'partials/modules/copy.html.twig' %}
+    {% include 'partials/modules/action.html.twig' with {link:header, button:true} only %}
+  </div>
+  {% if illustrated %}
+    <div class="ob-figure">
+      {% if image %}
+        <img src="{{ image.url|e }}" alt="{{ header.alt|default('')|e }}" loading="lazy" decoding="async">
+      {% elseif header.alt %}
+        <div role="img" aria-label="{{ header.alt|e }}">{{ orb_svg('illustrations',art)|raw }}</div>
+      {% else %}
+        <div aria-hidden="true">{{ orb_svg('illustrations',art)|raw }}</div>
+      {% endif %}
+    </div>
+  {% endif %}
+</section>

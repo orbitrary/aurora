@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A shuttle punches a narrow opening in a bank of cloud, leaving a luminous fan below."><title>Above the cloud deck</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="flight-climb-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="flight-climb-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+[data-orb-hero="flight-climb-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-flight-climb-dark-wash{50%{transform:translateX(4px)}}
+.hero-motion [data-orb-hero="flight-climb-dark"] [data-layer="vapour"]{animation:aurora-flight-climb-dark-wash 13s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="flight-climb-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><path fill="#292954" d="M0 409Q313 390 692 247Q736 219 812 247Q901 141 1042 213Q1151 165 1200 164V450H-20Z"/><path fill="#21366C" d="M642 362Q760 130 917 238Q1050 123 1200 113V354Z"/><path fill="#78B9FF" data-fill="accent" d="M764 440L910 103L932 103L1083 440Z"/><path fill="#68E3EF" d="M824 440L919 103L931 103L993 440Z"/><path fill="#A6DAF5" d="M880 401L921 90L958 389Z"/><g transform="translate(922 79) scale(1.12)"><path fill="none" stroke="#A6DAF5" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" d="M-27 21L0 -38L27 21L0 9Z"/><path fill="#090F29" d="M-27 21L0 -38L27 21L0 9Z"/><path fill="#78B9FF" data-fill="accent" d="M0 -38L27 21L0 9Z"/><path fill="#FDFBFF" d="M-11 0L0 -22L11 0L0 -4Z"/><path fill="#68E3EF" d="M-5 18L0 32L5 18L0 15Z"/></g><g data-layer="vapour"><path fill="#4E448E" d="M661 212Q767 136 820 185Q870 176 921 206Q772 219 661 212M930 206Q997 167 1050 187L1199 202Q1138 228 930 206"/><path fill="none" stroke="#A6DAF5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M866 205H915M935 205H995M756 207H816"/></g><path fill="#BCA6FF" data-fill="primary" d="M0 421Q603 377 675 299Q767 215 877 287L896 310L782 335L1052 313L955 290Q1026 204 1200 265V450H-20Z"/><path fill="#352B71" d="M0 430C563 436 713 291 751 325Q851 346 925 322Q993 304 1109 336Q1164 276 1200 266V450H-20Z"/><path fill="#21366C" d="M631 397Q767 356 882 359L838 367L927 366L883 375Z"/><path fill="#090F29" d="M0 439Q291 397 568 442Q837 346 946 399Q1058 348 1200 329V450H-20Z"/><g transform="translate(738 102) scale(0.35)"><path fill="#BCA6FF" data-fill="primary" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="738" cy="102" rx="0.9800000000000001" ry="0.9800000000000001"/><ellipse fill="#78B9FF" data-fill="accent" cx="811" cy="65" rx="3" ry="3"/><g transform="translate(1008 76) scale(0.3)"><path fill="#78B9FF" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#78B9FF" data-fill="accent" cx="1008" cy="76" rx="0.8400000000000001" ry="0.8400000000000001"/><ellipse fill="#BCA6FF" data-fill="primary" cx="1068" cy="138" rx="3" ry="3"/><ellipse fill="#FDFBFF" cx="860" cy="272" rx="4" ry="4"/>
+</g>
+</svg>

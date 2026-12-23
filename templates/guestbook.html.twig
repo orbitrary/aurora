@@ -1,0 +1,22 @@
+{% extends 'partials/base.html.twig' %}
+{% block content %}
+<div class="orb-wrap page-pad">
+  <article class="orb-prose">{{ page.content|raw }}</article>
+  {% if config.plugins.form.enabled and page.header.form %}{% include 'forms/form.html.twig' ignore missing %}{% endif %}
+  {% set records = grav.twig.guestbookMessages %}
+  {% if config.plugins.guestbook.enabled and records %}
+    <section class="orb-prose" x-data="guestNotes" data-page="{{ page.url|e }}" data-separator="{{ config.system.param_sep|default(':')|e }}">
+      <h2>{{ 'ORB.VISITORS'|t }}</h2>
+      <div x-ref="entries" aria-live="polite">
+        {% for note in records.messages %}
+        <blockquote><p>{{ note.text|e }}</p><cite>{{ note.author|e }} · {{ note.date|e }}</cite></blockquote>
+        {% endfor %}
+      </div>
+      {% if records.totalAvailable > records.itemsPerPage %}
+      <button type="button" class="orb-button" x-show="more" x-bind:disabled="busy" x-on:click="loadPage">{{ 'ORB.MORE'|t }}</button>
+      <p x-cloak x-show="failed" role="status">{{ 'ORB.AGAIN'|t }}</p>
+      {% endif %}
+    </section>
+  {% endif %}
+</div>
+{% endblock %}

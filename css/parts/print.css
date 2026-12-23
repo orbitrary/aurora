@@ -1,0 +1,19 @@
+@media print {
+ @page {margin:19mm 18mm}
+ html,html.dark {color-scheme:light}
+ body.orb-body {display:block;background:white}
+ .orb-wrap,.orb-prose,.docs-main {width:100%;margin:0 auto}
+ .orb-no-print,.notice-strip,.copy-text,.dark .orb-night,.site-header,.site-footer,.nav-toggle,.docs-rail,.doc-toc,.pager {display:none!important}
+ .dark .orb-day,.docs-layout {display:block!important}
+ .panorama {background:white;min-height:0;display:block;break-inside:avoid}
+ .panorama-copy {width:auto;padding:0}
+ .panorama-art,.hero-media .hero-photo {display:none}
+ .panorama-copy .orb-hero {font-size:var(--orb-size-hero)}
+ .page-pad {padding-block:0}
+ .orb-prose table {display:table;overflow:visible}
+ .orb-prose a {text-decoration:underline}
+ .orb-prose p,.orb-prose li {orphans:3;widows:3}
+ .orb-prose pre {white-space:pre-wrap;overflow-wrap:anywhere;overflow:visible}
+ .orb-prose :is(h1,h2,h3,h4,h5,h6) {break-after:avoid}
+ * {box-shadow:none!important;text-shadow:none!important}
+}

@@ -1,0 +1,1 @@
+{% if params.id and orb_entry('hero',params.id) %}<span class="orb-short-hero{{ config.theme.svg_motion ? ' hero-motion' : '' }}"><span class="orb-day">{{ orb_svg('hero',params.id)|raw }}</span><span class="orb-night">{{ orb_svg('hero',params.id,'dark')|raw }}</span></span>{% endif %}

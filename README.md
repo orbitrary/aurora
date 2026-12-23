@@ -1,0 +1,68 @@
+# Aurora
+
+Aurora is a standalone Grav 2.x theme for publishing articles, documentation and full-page layouts. It includes a purple and blue illustration library, 21 colour palettes, local fonts, a compiled Tailwind stylesheet and a local Alpine.js CSP build. You can run Aurora without a parent theme, a Node.js server or a CDN.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero/veil/lagoon-dark.svg">
+  <img src="assets/hero/veil/lagoon-light.svg" alt="A violet nebula frames a star reflected in a shallow lagoon.">
+</picture>
+
+## Install the theme
+
+1. Place the theme files in `user/themes/aurora/`. Check that `user/themes/aurora/aurora.php` exists directly inside that folder.
+2. Select **Aurora** in Grav Admin or set `theme: aurora` in the existing `pages` section of `user/config/system.yaml`.
+3. Run `php bin/grav clearcache` from the Grav root and open your site.
+
+Keep site-specific settings in `user/config/themes/aurora.yaml`. Copy only the keys you want to change from the [theme defaults](aurora.yaml). For example, these settings use your site label, show the lagoon on the home page and let visitors choose their preferred brightness.
+
+~~~yaml
+brand: Field notes
+home_hero: veil-lagoon
+mode: system
+allow_mode: true
+~~~
+
+## Publish a page
+
+Create `user/pages/02.field-notes/default.md` in an unused directory, or use **Default** in the page editor. The heading and link stay editable independently of the drawing. Point the link at a route on your site.
+
+~~~markdown
+---
+title: Field notes
+hero:
+  title: The first light over the lagoon
+  art: veil-lagoon
+  body: Follow the reflection across the water.
+  action: Open the field guide
+  url: /docs
+---
+
+At dusk, look for the star between the two banks of cloud.
+~~~
+
+The panorama stays still by default. To allow subtle loops across the site, enable **Identity → Enable SVG animations** in Aurora’s settings. Print and reduced-motion preferences take priority.
+
+## Choose a layout
+
+| Use case | Page files | Example |
+| --- | --- | --- |
+| Standard page or landing page | `default.md`, `modular.md` | [Home](examples/pages/01.home/default.en.md) and [modules](examples/pages/04.modules/) |
+| Journal and articles | `blog.md`, `item.md` | [Journal](examples/pages/03.blog/) |
+| Empty or status page | `empty.md` | [Saved items](examples/pages/05.empty/empty.en.md) |
+| Versioned manual or API reference | `docs.md`, `chapter.md`, `doc.md`, `api-collection.md`, `api-endpoint.md` | [Field guide](examples/pages/02.docs/) |
+| Full-page HTML, print or redirect | `static.md`, `static-print.md`, `static-redirect.md` | [Full page](examples/pages/06.static/), [print](examples/pages/07.print/), [redirect](examples/pages/08.redirect/) |
+
+## Guides
+
+- [Set up the site](docs/Setup.md) · Logo uploads, navigation, shared footer, page layouts and versioned documentation.
+- [Colours and typography](docs/Design.md) · Pin palettes to sections, adjust spacing, apply custom CSS and compile Tailwind.
+- [Panoramas](docs/Hero.md) · Choose from 150 day and night pairs or use page media.
+- [Illustrations and icons](docs/Illustrations.md) · Place one of 200 illustrations or 210 icons in your content.
+- [Empty states](docs/States.md) · Choose a message, drawing and next step for 50 situations.
+- [SVG motion](docs/Motion.md) · Control supported inline SVGs and provide a still image for external artwork.
+- [Plugin integrations](docs/PLUGINS.md) · Configure search, forms, comments, downloads and other optional services.
+- [Testing](docs/QA.md) · Try the bilingual example site and check changes before deployment.
+
+## Support and licensing
+
+See the [security policy](SECURITY.md) for private reporting and public support. Aurora is available under the MIT licence. See [LICENSE](LICENSE) for the full terms and third-party notices.

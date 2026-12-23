@@ -1,0 +1,78 @@
+en:
+  ORB:
+    NAV: Navigation
+    SKIP: Skip to content
+    TOP: Back to top
+    HOME: Go home
+    SEARCH: Search
+    FIND: Search navigation
+    NONE: No matching menu item.
+    CLOSE: Close
+    LANG: Language
+    LOOK: Appearance
+    MODE: Brightness
+    SYSTEM: System
+    LIGHT: Light
+    DARK: Dark
+    PALETTE: Palette
+    TOC: On this page
+    PAGES: Chapters
+    EDIT: Edit page
+    VERSION: Version
+    ROOT: Overview
+    ARCHIVE: You are reading an earlier edition.
+    LATEST: Go to version
+    PREV: Previous
+    NEXT: Next
+    BLOG_EMPTY: No posts yet.
+    PARAMETERS: Parameters
+    DATE_FORMAT: Y-m-d
+    VISITORS: Guestbook
+    MORE: More entries
+    AGAIN: Could not load entries. Please try again.
+    REQUEST: Request example
+    RESPONSE: Response example
+    RESPONSES: Responses
+    BREADCRUMBS: Breadcrumbs
+    ARCHIVES: Archives
+    TAGS: Tags
+    RELATED: Related pages
+de:
+  ORB:
+    NAV: Navigation
+    SKIP: Zum Inhalt
+    TOP: Nach oben
+    HOME: Zur Startseite
+    SEARCH: Suchen
+    FIND: Navigation durchsuchen
+    NONE: Kein passender Menüeintrag.
+    CLOSE: Schließen
+    LANG: Sprache
+    LOOK: Darstellung
+    MODE: Helligkeit
+    SYSTEM: System
+    LIGHT: Hell
+    DARK: Dunkel
+    PALETTE: Farbwelt
+    TOC: Auf dieser Seite
+    PAGES: Kapitel
+    EDIT: Seite bearbeiten
+    VERSION: Version
+    ROOT: Übersicht
+    ARCHIVE: Du liest eine ältere Ausgabe.
+    LATEST: Zur Version
+    PREV: Zurück
+    NEXT: Weiter
+    BLOG_EMPTY: Noch keine Beiträge veröffentlicht.
+    PARAMETERS: Parameter
+    DATE_FORMAT: d.m.Y
+    VISITORS: Gästebuch
+    MORE: Weitere Einträge
+    AGAIN: Laden fehlgeschlagen. Bitte erneut versuchen.
+    REQUEST: Beispielanfrage
+    RESPONSE: Beispielantwort
+    RESPONSES: Antworten
+    BREADCRUMBS: Seitenpfad
+    ARCHIVES: Archiv
+    TAGS: Stichwörter
+    RELATED: Verwandte Seiten

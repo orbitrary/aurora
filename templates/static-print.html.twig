@@ -1,0 +1,8 @@
+{% extends 'layouts/static.html.twig' %}
+{% block layout_id %}print{% endblock %}
+{% block content %}
+<article class="orb-prose print-sheet" data-orb-profile="{{ page.header.orb.profile|default('standard')|e }}">
+{% if page.header.sheet.show_title ?? true %}<h1>{{ page.title|e }}</h1>{% endif %}
+{{ page.content|raw }}
+</article>
+{% endblock %}

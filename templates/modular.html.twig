@@ -1,0 +1,48 @@
+{% extends 'partials/base.html.twig' %}
+{% block content %}
+  {% set query = page.header.content.items is defined ? 'content' : {items:'@self.modules',order:{by:'default',dir:'asc'}} %}
+  {% set modules = page.collection(query, false).modules %}
+  {% set blocks = [] %}
+  {% set has_hero = false %}
+  {% set anchors = [] %}
+  {% for module in modules %}
+    {% if module.template != 'modular/hero' or module.header.hero.art != '-off' or module.content|trim %}
+      {% set key = module.header.anchor|default(module.slug|trim('_')) %}
+      {% set anchor = key matches '/^[a-z][a-z0-9_-]*$/' ? key : 'section-' ~ loop.index %}
+      {% if anchor in anchors %}{% set anchor = 'dup-' ~ loop.index ~ '-' ~ anchor %}{% endif %}
+      {% set anchors = anchors|merge([anchor]) %}
+      {% set blocks = blocks|merge([{part:module, anchor:'orb-' ~ anchor}]) %}
+      {% if module.template == 'modular/hero' and module.header.hero.art != '-off' %}{% set has_hero = true %}{% endif %}
+    {% endif %}
+  {% endfor %}
+  {% if not has_hero %}
+    {% set hero = page.header.hero|default({}) %}
+    {% set has_banner = hero.art != '-off' and (hero.art or hero.title or hero.body or hero.kicker or (page.home and cfg.home_hero)) %}
+    {% if has_banner %}
+      {% include 'partials/hero.html.twig' with {hero: page.header.hero} %}
+    {% elseif page.header.show_title ?? true %}
+      <div class="orb-wrap ob-module ob-header"><h1 class="orb-title">{{ page.title|e }}</h1></div>
+    {% endif %}
+  {% endif %}
+  {% set hero_first = blocks|length and blocks[0].part.template == 'modular/hero' and blocks[0].part.header.hero.art != '-off' %}
+  {% if hero_first %}
+    <div class="ob-anchor" id="{{ blocks[0].anchor|e }}">{{ blocks[0].part.content|raw }}</div>
+  {% endif %}
+  {% if page.content|trim %}
+    <div class="orb-wrap ob-intro"><div class="orb-prose">{{ page.content|raw }}</div></div>
+  {% endif %}
+  {% if page.header.module_nav and blocks|length > 1 %}
+    <nav class="orb-wrap ob-jumps orb-no-print" aria-label="{{ 'ORB.TOC'|t|e }}">
+      {% for section in blocks %}
+        {% if section.part.header.in_nav ?? true %}
+          <a class="orb-label" href="#{{ section.anchor|e }}">{{ section.part.menu|e }}</a>
+        {% endif %}
+      {% endfor %}
+    </nav>
+  {% endif %}
+  {% for section in blocks %}
+    {% if not (loop.first and hero_first) %}
+      <div class="ob-anchor" id="{{ section.anchor|e }}">{{ section.part.content|raw }}</div>
+    {% endif %}
+  {% endfor %}
+{% endblock %}

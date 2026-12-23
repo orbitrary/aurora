@@ -1,0 +1,76 @@
+{% extends 'partials/base.html.twig' %}
+{% block layout_id %}documentation{% endblock %}
+
+{% macro chapters(entries) %}
+{% if entries %}
+<ul>
+  {% for entry in entries %}
+  <li>
+    <a href="{{ entry.page.url|e }}"{% if entry.page.active %} aria-current="page"{% endif %}>{{ entry.page.menu|e }}</a>
+    {{ _self.chapters(entry.children) }}
+  </li>
+  {% endfor %}
+</ul>
+{% endif %}
+{% endmacro %}
+
+{% block content %}
+{% set handbook = orb_docs(page,cfg.docs_versions,cfg.docs_root) %}
+{% set root = handbook.root %}
+<div class="orb-wrap docs-layout">
+  <aside class="docs-rail orb-no-print">
+    {% if handbook.versions %}
+    <details class="version">
+      <summary>{{ 'ORB.VERSION'|t }} {{ opts.version|default(handbook.name)|e }}</summary>
+      <nav aria-label="{{ 'ORB.VERSION'|t }}">
+      {% for version in handbook.versions %}
+        <a href="{{ version.url|e }}"{% if version.active %} aria-current="true"{% endif %}>{{ version.title|e }}{% if version.fallback %} <small>{{ 'ORB.ROOT'|t }}</small>{% endif %}</a>
+      {% endfor %}
+      </nav>
+    </details>
+    {% endif %}
+    <details class="doc-index" open>
+      <summary class="orb-label">{{ 'ORB.PAGES'|t }}</summary>
+      <nav aria-label="{{ 'ORB.PAGES'|t }}">
+        <a class="orb-kicker" href="{{ root.url|e }}"{% if page.route == root.route %} aria-current="page"{% endif %}>{{ root.title|e }}</a>
+        {{ _self.chapters(handbook.chapters) }}
+      </nav>
+    </details>
+  </aside>
+
+  {% if opts.toc ?? cfg.docs_toc %}
+  <aside class="doc-toc orb-no-print">
+    <details class="doc-index" open>
+      <summary class="orb-label">{{ 'ORB.TOC'|t }}</summary>
+      <nav data-orb-toc aria-label="{{ 'ORB.TOC'|t }}"></nav>
+    </details>
+  </aside>
+  {% endif %}
+
+  <div class="docs-main">
+    {% if handbook.archived %}<aside class="version-archive">{{ 'ORB.ARCHIVE'|t }} <a href="{{ handbook.latest.url|e }}">{{ 'ORB.LATEST'|t }} {{ handbook.latest.title|e }} →</a></aside>{% endif %}
+    {% if cfg.breadcrumbs and not yes_crumbs and handbook.ancestors %}
+    <nav class="crumb orb-caption" aria-label="{{ 'ORB.BREADCRUMBS'|t }}">
+      {% for ancestor in handbook.ancestors %}
+        {% if not loop.first %} / {% endif %}<a href="{{ ancestor.url|e }}">{{ ancestor.menu|e }}</a>
+      {% endfor %}
+    </nav>
+    {% endif %}
+    <h1 class="orb-title">{{ page.title|e }}</h1>
+    {% if opts.description %}<p class="orb-lead">{{ opts.description|e }}</p>{% endif %}
+    {% block before_doc %}{% endblock %}
+    {% block doc_content %}<article class="orb-prose" data-orb-profile="{{ opts.profile|default(cfg.profile)|e }}">{{ page.content|raw }}</article>{% endblock %}
+    {% block after_doc %}{% endblock %}
+    {% if opts.edit or cfg.edit_url %}
+    <a class="edit-link orb-label" href="{{ orb_url(opts.edit|default(cfg.edit_url~'/'~page.filePathClean))|e }}">{{ orb_svg('icons','edit')|raw }} {{ 'ORB.EDIT'|t }}</a>
+    {% endif %}
+    {% if handbook.previous or handbook.next %}
+    <nav class="doc-pager orb-no-print" aria-label="{{ 'ORB.NAV'|t }}">
+      {% if handbook.previous %}<a rel="prev" href="{{ handbook.previous.url|e }}">← {{ handbook.previous.menu|e }}</a>{% endif %}
+      {% if handbook.next %}<a rel="next" href="{{ handbook.next.url|e }}">{{ handbook.next.menu|e }} →</a>{% endif %}
+    </nav>
+    {% endif %}
+    {% if cfg.comments == 'manual' and page.header.comments %}{% include 'partials/integrations/comments.html.twig' %}{% endif %}
+  </div>
+</div>
+{% endblock %}
