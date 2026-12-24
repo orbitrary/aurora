@@ -25,6 +25,7 @@ form:
             header.hero.url: {"type":"text","label":"ORB.UI.DESTINATION","placeholder":""}
             header.show_title: {"type":"toggle","label":"ORB.UI.SHOW_TITLE","highlight":1,"default":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
             header.module_nav: {"type":"toggle","label":"ORB.UI.SECTION_LINKS","highlight":1,"default":0,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
+            header.module_nav_position: {"type":"select","label":"ORB.UI.SECTION_LINK_POSITION","default":"inline","options":{"inline":"ORB.UI.ABOVE_SECTIONS","header":"ORB.UI.REPLACE_MAIN_MENU"}}
             header.content.items: {"type":"text","label":"ORB.UI.COLLECTION","placeholder":"","default":"@self.modules"}
             header.content.order.by: {"type":"text","label":"ORB.UI.ORDER_BY","placeholder":"","default":"default"}
             header.content.order.dir: {"type":"select","label":"ORB.UI.DIRECTION","default":"asc","options":{"asc":"ORB.UI.ASCENDING","desc":"ORB.UI.DESCENDING"}}

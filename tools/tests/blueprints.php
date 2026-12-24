@@ -25,7 +25,8 @@ $pageFields = static function (string $template): array {
 /** Resolve the named theme independently of the active page template. */
 $settingsFields = static function (string $theme): array {
     $blueprint = (new Blueprint("themes://$theme/blueprints.yaml"))->load()->init();
-    return $blueprint->fields()['tabs']['fields']['group0']['fields'];
+    $tabs = $blueprint->fields()['tabs']['fields'];
+    return array_merge(...array_column($tabs, 'fields'));
 };
 
 /** Admin resolves keys in the editor locale after all options have been merged. */
@@ -65,6 +66,30 @@ $panorama = $child ? 'quiet-orbit' : 'veil-lagoon';
 $example = $child ? 'project-asterism' : $panorama;
 $illustration = $child ? $example : 'flight-shuttlecraft';
 $settings = $settingsFields($theme);
+$settingNames = [
+    'announcements', 'menu_links', 'secondary_links', 'social_links', 'account_menu',
+    'docs_toc_depth', 'docs_toc_position', 'docs_width', 'docs_auto_versions',
+    'docs_redirect', 'docs_scoped_search', 'docs_htmx',
+];
+foreach ($settingNames as $name) {
+    $checkLabel($settings[$name]['label'] ?? throw new RuntimeException("Missing setting $name"));
+}
+$pageNames = [
+    'doc' => ['orb.auto_versions', 'orb.redirect_unversioned', 'orb.toc'],
+    'api-collection' => ['api.overview'],
+    'modular/api-endpoint' => ['api.path', 'api.method', 'api.parameters', 'anchor'],
+    'course' => ['course.progress'],
+    'lesson' => ['lesson.group', 'lesson.minutes', 'lesson.video', 'lesson.captions'],
+    'blog' => ['sidebar'],
+    'modular' => ['module_nav_position'],
+    'modular/gallery' => ['gallery_lightbox'],
+];
+foreach ($pageNames as $template => $names) {
+    $fields = $pageFields($template);
+    foreach ($names as $name) {
+        $checkLabel($fields["header.$name"]['label'] ?? throw new RuntimeException("Missing $template field $name"));
+    }
+}
 $checkPicker($settings['palette'], $theme, 'sternatlas');
 $checkPicker($settings['home_hero'], '', $example);
 $checkPicker($settings['default_art'], $panorama, $example);

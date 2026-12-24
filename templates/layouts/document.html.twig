@@ -4,6 +4,9 @@
 {% set palette = orb_palette(page, cfg.palette|default('aurora')) %}
 {% set mode = cfg.mode|default('system') %}
 {% set lang = page.header.sheet.lang|default(grav.language.getActive ?: grav.language.getDefault ?: config.system.languages.default_lang ?: 'en') %}
+{% set is_results = simplesearch_is_search_page|default(false) or page.template == 'simplesearch_results' %}
+{% set search_languages = is_results and cfg.show_languages ? orb_search_languages() : [] %}
+{% set fast_docs = cfg.docs_htmx and page.template in ['docs','chapter','doc','api-endpoint','api-collection'] %}
 {% set finder = 'off' %}
 {% for engine,file in {'yeti':'partials/yetisearch-pro/modal.html.twig','simplesearch':'partials/simplesearch_searchbox.html.twig','tntsearch':'partials/tntsearch.html.twig'} %}
 {% set slug = engine == 'yeti' ? 'yetisearch-pro' : engine %}
@@ -23,9 +26,12 @@
 {% include 'partials/icons.html.twig' %}
 <script src="{{ url('theme://js/mode.js')|e }}"></script>
 {% if cfg.widgets.feeds and config.plugins.feed.enabled and page.template == 'blog' %}
+<link rel="alternate" type="application/atom+xml" href="{{ page.url|e }}.atom" title="{{ page.title|e }}">
 <link rel="alternate" type="application/rss+xml" href="{{ page.url|e }}.rss" title="{{ page.title|e }}">
 {% endif %}
-{% if cfg.show_languages and config.plugins.langswitcher.enabled and langswitcher.languages|length > 1 %}
+{% if search_languages|length > 1 %}
+{% for code,href in search_languages %}<link rel="alternate" hreflang="{{ code|e }}" href="{{ uri.base|e }}{{ href|e }}">{% endfor %}
+{% elseif cfg.show_languages and config.plugins.langswitcher.enabled and langswitcher.languages|length > 1 %}
 {% include 'partials/langswitcher.hreflang.html.twig' ignore missing %}
 {% endif %}
 {% block stylesheets %}
@@ -34,6 +40,11 @@
 {% if cfg.custom_css and cfg.custom_css starts with 'user://' %}{% do assets.addCss(cfg.custom_css, -100) %}{% endif %}
 {% endblock %}
 {% block javascripts %}
+{% if fast_docs %}
+{% do assets.addJs('theme://js/docs-navigation.js', {priority:105, defer:true}) %}
+{% endif %}
+{% if page.template in ['course','lesson'] %}{% do assets.addJs('theme://js/course.js', {priority:104, defer:true}) %}{% endif %}
+{% do assets.addJs('theme://js/components.js', {priority:103, defer:true}) %}
 {% do assets.addJs('theme://js/svg-motion.js', {priority:102, defer:true}) %}
 {% do assets.addJs('theme://js/site.js', {priority:101, defer:true}) %}
 {% do assets.addJs('theme://js/vendor/alpine.csp.min.js', {priority:100, defer:true}) %}
@@ -50,8 +61,11 @@
 <body id="top" class="orb-body" data-layout="{% block layout_id %}standard{% endblock %}"
       data-hover="{{ cfg.hover_menu ? 'yes' : 'no' }}" data-copy="{{ cfg.copy_code ? 'yes' : 'no' }}"
       {% if cfg.copy_code %}data-copy-label="{{ 'ORB.COPY'|t|e }}" data-copied-label="{{ 'ORB.COPIED'|t|e }}" data-copy-manually="{{ 'ORB.COPY_MANUALLY'|t|e }}"{% endif %}>
+{% if fast_docs %}<div id="orb-reader" data-library="{{ url('theme://js/vendor/htmx.min.js')|e }}" hx-history="false">{% endif %}
 {% block surface %}{% block content %}{{ page.content|raw }}{% endblock %}{% endblock %}
 {% block footer %}{% include 'partials/footer.html.twig' %}{% endblock %}
+{% if fast_docs %}</div>{% endif %}
+{% block overlay %}{% endblock %}
 {% block bottom %}{% block scripts deferred %}{{ assets.js('bottom')|raw }}{% endblock %}{% endblock %}
 </body>
 </html>

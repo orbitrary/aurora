@@ -1,0 +1,41 @@
+{% for key,rows in {'ORB.PARAMETERS': api.parameters ?? [], 'ORB.RESPONSES': api.response_codes ?? []} %}
+  {% if rows %}
+    <section class="orb-prose api-table">
+      {% if embedded %}<h3 data-no-toc>{{ key|t }}</h3>{% else %}<h2>{{ key|t }}</h2>{% endif %}
+      <dl>
+        {% for row in rows %}
+          <dt>
+            <code>{{ ((row.code ?? '') ~ ' ' ~ (row.name ?? ''))|trim|e }}</code> {{ row.type|default('')|e }}
+            {% if row.required ?? false %}<strong>{{ 'ORB.REQUIRED'|t }}</strong>{% endif %}
+          </dt>
+          <dd>{{ row.description|default('')|e }}</dd>
+        {% endfor %}
+      </dl>
+    </section>
+  {% endif %}
+{% endfor %}
+{% set examples = {'ORB.REQUEST': api.request_example ?? '', 'ORB.RESPONSE': api.response_example ?? ''} %}
+{% if examples|filter(example => example is not empty) %}
+  <div class="orb-tabs" data-orb-tabs role="group" aria-label="{{ 'ORB.EXAMPLES'|t|e }}">
+    {% for key,example in examples %}
+      {% if example is not empty %}
+        <section class="orb-prose" data-orb-panel>
+          {% if embedded %}
+            <h3 data-no-toc class="orb-tab-title">{{ key|t }}</h3>
+          {% else %}
+            <h2 data-no-toc class="orb-tab-title">{{ key|t }}</h2>
+          {% endif %}
+          {% set code = example is iterable ? example|json_encode : example %}
+          {% if orb_has_filter('codesh') %}
+            {% guard filter codesh %}
+              {% set lang = (code|trim starts with '{' or code|trim starts with '[') ? 'json' : 'http' %}
+              {{ code|codesh(lang) }}
+            {% endguard %}
+          {% else %}
+            <pre><code>{{ code|e }}</code></pre>
+          {% endif %}
+        </section>
+      {% endif %}
+    {% endfor %}
+  </div>
+{% endif %}

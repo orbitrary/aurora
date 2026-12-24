@@ -6,15 +6,23 @@
 
 - Introduced Aurora as a standalone Grav 2.x theme with Tailwind CSS 4, local fonts and the CSP build of Alpine.js.
 - Added layouts for standard pages, blogs, modular pages, versioned documentation, API references and full-page content.
-- Added configurable navigation, announcements, headers, footers, typography, logos, wordmarks and favicons.
+- Added route-specific announcements, two navigation lists, a public menu event, an optional Login control and social profiles.
+- Added configurable headers, footers, typography, logos, wordmarks and favicons.
+- Added per-manual version discovery, optional redirects and edition filters for SimpleSearch and YetiSearch Pro.
+- Added configurable contents lists, section tracking, article widths and optional local HTMX navigation.
+- Added courses with grouped lessons, video captions and browser-local progress.
+- Added journal sidebars, tag filters, feed links, section menus and video galleries with optional Lightbox Gallery support.
 - Included 21 palettes. Readers can choose light or dark mode or follow their system preference. Pages can inherit a section palette or override it.
 - Added 150 panoramas, 200 illustrations, 210 icons and 50 empty states. Optional SVG animations respect reduced-motion preferences and print settings.
-- Added English and German interface text, editor forms, example pages and four templates for Shortcode Core.
+- Added English and German interface text, editor forms and example pages.
+- Added eleven Shortcode Core tags with optional Editor Pro controls for artwork, tabs, steps, accordions and file trees.
+- Added inline API endpoints, linked overviews, example tabs and optional CodeSh highlighting.
 - Integrated optional search providers, breadcrumbs, pagination, comments, downloads and helpdesk features.
 - Added artwork generators, automated checks and guides for site owners and contributors.
 
 ### Changed
 
+- Replaced the single `announcement` setting with the ordered `announcements` list.
 - Centralised layouts, plugin integrations and artwork handling in Aurora for use by child themes.
 - Switched artwork selectors to file discovery and Grav translations. Site owners can add trusted artwork and clear the cache without rebuilding the theme.
 - Separated generated editor forms from package metadata. Rebuilding leaves release versions and unchanged files untouched.
@@ -25,6 +33,8 @@
 
 ### Fixed
 
+- Preserved static SVG colours when disabling animations and resolved regional artwork locales.
+- Made the child stylesheet build use Aurora's installed Tailwind dependencies.
 - Restored translated editor labels when a child theme is active.
 - Recognised complete palettes when Tailwind splits colour declarations across multiple rules.
 - Displayed HTTP codes alongside response names and SVG covers in blog previews.

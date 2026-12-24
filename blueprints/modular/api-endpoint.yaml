@@ -1,0 +1,21 @@
+title: ORB.UI.API_ENDPOINT
+extends@:
+  type: default
+  context: blueprints://orb-base
+form:
+  fields:
+    tabs:
+      fields:
+        orb:
+          replace-fields@: true
+          type: tab
+          title: Aurora
+          fields:
+            header.api.method: {"type":"select","label":"HTTP","default":"GET","options":{"GET":"GET","POST":"POST","PUT":"PUT","PATCH":"PATCH","DELETE":"DELETE","HEAD":"HEAD","OPTIONS":"OPTIONS"}}
+            header.api.path: {"type":"text","label":"ORB.UI.PATH","placeholder":""}
+            header.api.description: {"type":"textarea","label":"ORB.UI.DESCRIPTION","rows":4}
+            header.api.parameters: {"type":"list","label":"ORB.UI.PARAMETERS","fields":{".name":{"type":"text","label":"Name","placeholder":""},".type":{"type":"text","label":"ORB.UI.TYPE","placeholder":""},".required":{"type":"toggle","label":"ORB.UI.REQUIRED","highlight":1,"default":0,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}},".description":{"type":"textarea","label":"ORB.UI.DESCRIPTION","rows":4}}}
+            header.api.response_codes: {"type":"list","label":"ORB.UI.RESPONSES","fields":{".code":{"type":"text","label":"Status","placeholder":""},".name":{"type":"text","label":"Name","placeholder":""},".type":{"type":"text","label":"ORB.UI.TYPE","placeholder":""},".description":{"type":"textarea","label":"ORB.UI.DESCRIPTION","rows":4}}}
+            header.api.request_example: {"type":"textarea","label":"ORB.UI.REQUEST_EXAMPLE","rows":4}
+            header.api.response_example: {"type":"textarea","label":"ORB.UI.RESPONSE_EXAMPLE","rows":4}
+            header.anchor: {"type":"text","label":"ORB.UI.ANCHOR","placeholder":""}

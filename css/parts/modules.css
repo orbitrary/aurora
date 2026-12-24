@@ -10,14 +10,25 @@
 .ob-header .orb-lead, .ob-cell p:not(.orb-kicker), .ob-post-copy > p, .ob-cover figcaption { color: var(--orb-text-secondary); }
 .ob-intro { margin-block: 1.25rem 1.8rem; }
 .ob-jumps {
-  display: flex;
-  flex-wrap: wrap;
-  gap: .3rem clamp(1rem, 2.8vw, 2.2rem);
   border-block-end: 1px solid var(--orb-border);
   padding-block: .58rem;
   margin-block-start: .65rem;
 }
-.ob-jumps a { padding-block: .55rem; overflow-wrap: anywhere; }
+.ob-jumps ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .3rem clamp(1rem, 2.8vw, 2.2rem);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.ob-jumps a { display: block; padding-block: .55rem; overflow-wrap: anywhere; }
+.ob-jumps a[aria-current] {
+  color: var(--orb-text-accent);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: .35em;
+}
 :is(.ob-jumps, .ob-neighbors, .ob-post) a:hover, :is(.ob-link, .ob-back):hover {
   color: var(--orb-text-accent);
   text-decoration: underline;

@@ -19,6 +19,8 @@ Use `npm run generate -- --check` to check only the generated files. The check f
 
 For a full export from the Aurora sources, run `npm run generate`. This updates palette sources, SVGs, JSON catalogues, artwork translations, editor fields and editor labels. Compile CSS separately if the palette sources changed. Include `build/css/site.css` with the theme. A fresh Grav installation reads this file to discover the installed palettes. [Site artwork](Artwork.md) stays outside the export.
 
+To reproduce the compiled CSS, run `npm ci` followed by `npm run build` from Aurora. With a sibling Comet checkout, run `npm run build:child` from the same directory. This refreshes the child imports and compiles Comet using the parent's installed dependencies.
+
 ## Check source quality
 
 Install PHP_CodeSniffer and PHPStan outside the checkout and put their executables on your PATH. From Aurora, replace the example path with the installed Grav root.
@@ -56,14 +58,23 @@ php tools/tests/artwork.php /path/to/grav
 php tools/tests/blueprints.php /path/to/grav
 php tools/tests/presentation.php /path/to/grav
 php tools/tests/discovery.php /path/to/grav
+php tools/tests/versions.php /path/to/grav
+php tools/tests/components.php /path/to/grav
+php tools/tests/navigation.php /path/to/grav
+php tools/tests/publishing.php /path/to/grav
+php tools/tests/courses.php /path/to/grav
+php tools/tests/editor.php /path/to/grav
 ~~~
 
 - The artwork check compares discovered IDs, paths and English and German text with the public exports. It also checks missing records, language fallback and motion.
 - The blueprint check resolves theme, page and module fields, including fixed choices, defaults and translated labels.
 - The presentation check exercises the registered palette helper, invalid IDs, page pins, CSS limits, action links and SVG post previews.
 - The discovery check uses temporary roots to test collisions, incomplete pairs, links, warm caches, site isolation and palettes split across compiled CSS blocks.
+- The version check compares project boundaries, chapter links, search filters and redirects. The components check renders API pages and shortcodes with synthetic input.
+- The navigation, publishing and course checks exercise menu events, scoped notices, language links, journal filters, gallery media, captions and invalid durations.
+- The optional editor check calls the Editor Pro controller in both languages with an unsaved account. It skips when Editor Pro or the API plugin is missing.
 
-Append `--child` to the first three commands when testing a child installation. The child blueprint check also covers inactive Aurora settings.
+Append `--child` to the artwork, blueprint, presentation, navigation, publishing, course and editor commands when testing a child installation. The child blueprint check also covers inactive Aurora settings.
 
 Test selection and saving separately in Admin on a disposable site.
 
@@ -97,7 +108,7 @@ In another terminal, switch to the Aurora directory. Replace the example address
 node tools/tests/smoke.cjs http://127.0.0.1:8000
 ~~~
 
-The script requests 11 routes in each language. It expects the example page routes, the `sternatlas` palette pin on the field guide, a visible footer on the static page and a hidden footer on the print page. If a check fails, open the reported route and compare its content and settings with the corresponding example.
+The script requests 15 routes in each language, including a mixed API collection and a course with two lessons. It expects the example page routes, the `sternatlas` palette pin on the field guide, a visible footer on the static page and a hidden footer on the print page. If a check fails, open the reported route and compare its content and settings with the corresponding example.
 
 ## Review the change in a browser
 
@@ -108,6 +119,9 @@ The script requests 11 routes in each language. It expects the example page rout
 | Colour | Switch between system, light and dark. Open a pinned page, a child and a page that returns to the site default. |
 | Graphics | Read a two-line heading over each changed panorama. Check the full animation cycle, motion off, reduced motion and print. Try a missing page image. |
 | Documentation | Open a matching chapter in both editions. Try one that is absent from the target edition. Check the sidebar, contents list and adjacent page links. |
+| Reading | Test with HTMX off and on. Use Back, follow a link to a page with different assets and verify the title, focus and heading links. Check keyboard navigation in tabs. |
+| Search | Try the same word in two editions and on a general page. Follow the [indexing instructions](Versions.md#search-one-edition) when using YetiSearch Pro. |
+| Courses | Mark a lesson, reload, resume and reset progress. Test with storage blocked, progress disabled and a captioned video. |
 | Static pages | Inspect the direct body content, styles, scripts and footer setting. Follow the manual redirect. Open print preview. |
 | Plugins | Try the required feature with the plugin enabled and with it absent. Check signed-in and anonymous access where relevant. Use a test account and a safe destination for messages. |
 

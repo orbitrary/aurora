@@ -1,36 +1,9 @@
 {% extends 'doc.html.twig' %}
-{% set api = page.header.api|default({}) %}
 
 {% block before_doc %}
-  {% if api.description ?? '' %}<p class="orb-lead">{{ api.description|e }}</p>{% endif %}
-  <div class="endpoint">
-    <strong>{{ api.method|default('GET')|e }}</strong> <code>{{ api.path|default('')|e }}</code>
-  </div>
+  {% include 'partials/api/summary.html.twig' with {api: page.header.api ?? {}} %}
 {% endblock %}
 
 {% block after_doc %}
-  {% for key,rows in {'ORB.PARAMETERS': api.parameters ?? [], 'ORB.RESPONSES': api.response_codes ?? []} %}
-    {% if rows %}
-      <section class="orb-prose api-table">
-        <h2>{{ key|t }}</h2>
-        <dl>
-          {% for row in rows %}
-            <dt>
-              <code>{{ ((row.code ?? '') ~ ' ' ~ (row.name ?? ''))|trim|e }}</code> {{ row.type|default('')|e }}
-              {% if row.required ?? false %}<strong>{{ 'ORB.REQUIRED'|t }}</strong>{% endif %}
-            </dt>
-            <dd>{{ row.description|default('')|e }}</dd>
-          {% endfor %}
-        </dl>
-      </section>
-    {% endif %}
-  {% endfor %}
-  {% for key,example in {'ORB.REQUEST': api.request_example ?? '', 'ORB.RESPONSE': api.response_example ?? ''} %}
-    {% if example is not empty %}
-      <section class="orb-prose">
-        <h2>{{ key|t }}</h2>
-        <pre><code>{{ (example is iterable ? example|json_encode : example)|e }}</code></pre>
-      </section>
-    {% endif %}
-  {% endfor %}
+  {% include 'partials/api/details.html.twig' with {api: page.header.api ?? {}, embedded: false} %}
 {% endblock %}

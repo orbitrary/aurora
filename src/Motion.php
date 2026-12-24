@@ -4,25 +4,22 @@ declare(strict_types=1);
 
 namespace Grav\Theme\Aurora;
 
-/** This filter is only for our indexed, trusted drawings. */
+/** Remove CSS timelines from trusted inline artwork without losing static paint rules. */
 final class Motion
 {
+    // Match a complete keyframes rule including its nested percentage blocks.
+    private const FRAMES = '~@(?:-webkit-)?keyframes\s+[^{]+(?<block>\{(?:[^{}]++|(?&block))*\})~i';
+    private const TIMING = '~(?<=[{;])\s*(?:-webkit-)?animation(?:-[\w-]+)?\s*:[^;}]*;?~i';
+
     public static function render(string $svg, bool $enabled): string
     {
-        // Preserve the artist's original time, delay, easing and seamless repetition.
-        if ($enabled || !str_contains($svg, '@keyframes')) {
+        if ($enabled || !preg_match('/@(?:-webkit-)?keyframes|animation/i', $svg)) {
             return $svg;
         }
-        // Catalogue panoramas put colour declarations before their media query.
-        // Character poses also ship an entirely static alternative.
-        return preg_replace_callback('~<style>(.*?)</style>~s', static function (array $match): string {
-            $css = $match[1];
-            if (!str_contains($css, '@keyframes')) {
-                return $match[0];
-            }
-            $offset = strpos($css, '@media screen and (prefers-reduced-motion:no-preference)');
-            return $offset !== false && str_contains($css, '[data-orb-hero=') ?
-                '<style>' . substr($css, 0, $offset) . '</style>' : '';
-        }, $svg) ?? '';
+        // Scope the filter to style blocks. Never touch path data or accessible labels.
+        return preg_replace_callback('~(<style\b[^>]*>)(.*?)</style>~is', static function (array $match): string {
+            $css = preg_replace([self::FRAMES, self::TIMING], '', $match[2]);
+            return $css === null ? $match[0] : $match[1] . $css . '</style>';
+        }, $svg) ?? $svg;
     }
 }

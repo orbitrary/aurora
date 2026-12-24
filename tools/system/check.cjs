@@ -56,6 +56,10 @@ for(const file of fs.readdirSync('assets/fonts',{recursive:true}).filter(x=>x.en
   assert(fs.existsSync(path.resolve(path.dirname(p),asset)),p+' '+asset)
  }
 }
+for(const file of ['components','course','docs-navigation','site','mode','svg-motion']){
+ execFileSync(process.execPath,['--check','js/'+file+'.js'])
+}
+assert(fs.existsSync('js/vendor/htmx.min.js'))
 const js=read('js/site.js')
 assert(js.includes("Alpine.data('navigation'")&&fs.existsSync('js/vendor/alpine.csp.min.js'))
 assert(!read('templates/partials/header.html.twig').includes('data-select-palette'))

@@ -1,0 +1,7 @@
+<ul data-orb-sections>
+  {% for section in sections %}
+    <li>
+      <a href="#{{ section.anchor|e }}"{% if primary %} x-on:click="closeMenu"{% else %} class="orb-label"{% endif %}>{{ section.part.menu|e }}</a>
+    </li>
+  {% endfor %}
+</ul>

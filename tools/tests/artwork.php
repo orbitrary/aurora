@@ -145,10 +145,14 @@ $checkFallback = static function (Grav $grav, array $english): void {
 $parent = $exportedArtwork($grav, 'aurora');
 $local = $child ? $exportedArtwork($grav, 'comet') : [];
 $active = $grav['theme'];
-$grav['language']->setLanguages(['en', 'de', 'fr-CA']);
+$grav['language']->setLanguages(['en', 'de', 'de_DE', 'de-AT', 'fr-CA']);
 foreach (['en', 'de'] as $locale) {
     $grav['language']->setActive($locale);
     $checkLibraries($active, $parent, $local, $locale);
+}
+foreach (['de_DE', 'de-AT'] as $locale) {
+    $grav['language']->setActive($locale);
+    $checkEntry($active, 'hero', $parent['hero']['veil-lagoon'], 'de');
 }
 $checkMissing($active, realpath($grav['locator']->findResource('themes://aurora')));
 foreach ([false, true] as $enabled) {

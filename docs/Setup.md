@@ -37,6 +37,8 @@ breadcrumbs: true
 
 Choose a menu depth from 1 to 5. On wide screens, a mouse can open a submenu on hover. The adjacent arrow also opens it by keyboard or touch. The language menu uses LangSwitcher when available, otherwise the page’s translated routes. Make translations available in Grav before testing the menu. The [plugin guide](PLUGINS.md) explains search providers and breadcrumbs.
 
+See [Navigation](Navigation.md) for additional menu links, the account control, social profiles, route-specific notices and plugin extensions.
+
 ## Share a footer across layouts
 
 With the default settings the footer shows ©, the current year and the Grav site title. Set `since` to an earlier year to display a range. Links appear beside the footer content.
@@ -70,6 +72,8 @@ For a landing page, create `modular.md` and place the modules in child folders b
 
 Set `cols` to 2, 3 or 4 to choose the number of columns on wide screens. The `columns` module defaults to two, while `features` and `gallery` default to three.
 
+See [Publishing](Publishing.md) for tag filters, sidebars, section menus and video galleries. Use [Courses](Courses.md) for lessons with a shared reading order.
+
 ## Version a manual
 
 Use `docs.md` for each edition root. Add `chapter.md` or `doc.md` pages beneath it. A separate manual can define its own version list. The [field guide](../examples/pages/02.docs/) includes two editions and an API reference.
@@ -90,8 +94,10 @@ On the second root, repeat the list in the same order and set `orb.docs_root` to
 
 - **Choose a chapter.** Use the same relative routes across editions. Switching from `/docs/sketch` opens `/docs/v1/sketch` when available. A missing chapter sends readers to the target edition’s root. External HTTP or HTTPS entries open their given URL.
 - **Separate projects.** The closest `orb.versions` list wins. Use `orb.docs_root` to mark a nested manual. Theme settings `docs_versions` and `docs_root` supply site-wide defaults.
-- **Control the contents list.** Aurora builds it from `h2` and `h3` headings in the article. Set `orb.toc: false` on one page or `docs_toc: false` for the site.
+- **Control the contents list.** Aurora uses H2 and H3 headings by default. [Configure the reader](Navigation.md#set-up-the-documentation-reader) to adjust heading depth, placement, article width and optional HTMX navigation.
 - **Add an edit link.** Set `orb.edit` to a page-specific URL or `edit_url` in theme settings for a base URL followed by the page’s file path. The page content comes from Grav.
+
+See [Manuals and editions](Versions.md) to discover numbered version folders, redirect missing unversioned paths and search one project or edition.
 
 ## Publish an API reference
 
@@ -112,7 +118,9 @@ api:
     {"queued": true}
 ~~~
 
-Each response can include an optional `name` and `type` alongside its HTTP `code`. Use literal text for examples. Aurora escapes the examples for display. Keep additional notes in the Markdown body.
+Each response can include an optional `name` and `type` alongside its HTTP `code`. Use literal text for examples. Add notes in the Markdown body. If the body repeats the API description exactly, Aurora displays it once.
+
+For an endpoint overview with anchored sections and switchable examples, [publish an API on one page](Components.md#publish-an-api-on-one-page). The collection and endpoint templates work without an importer, Shortcode Core or CodeSh.
 
 ## Use the full page
 

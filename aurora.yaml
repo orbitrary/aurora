@@ -27,7 +27,11 @@ home_hero: ''
 svg_motion: false
 empty_style: illustration
 comments: auto
-announcement: ''
+announcements: []
+menu_links: []
+secondary_links: []
+account_menu: false
+social_links: []
 footer:
   enabled: true
   since: null
@@ -44,6 +48,13 @@ widgets:
   feeds: true
 docs_root: ''
 docs_toc: true
+docs_toc_depth: 3
+docs_toc_position: right
+docs_width: standard
+docs_auto_versions: false
+docs_redirect: false
+docs_scoped_search: true
+docs_htmx: false
 docs_versions: []
 edit_url: ''
 copy_code: true

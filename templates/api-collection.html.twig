@@ -1,1 +1,36 @@
 {% extends 'chapter.html.twig' %}
+
+{% block after_doc %}
+  {# Routable pages stay linked. Only modules are part of the collection page. #}
+  {% if page.children.visible.count %}{{ parent() }}{% endif %}
+  {% set endpoints = [] %}
+  {% set anchors = [] %}
+  {% for module in page.collection({items: '@self.modules', order: {by: 'default', dir: 'asc'}}, false).modules %}
+    {% if module.template == 'modular/api-endpoint' and module.published %}
+      {% set slug = module.header.anchor|default(module.slug|trim('_')) %}
+      {% set id = slug matches '/^[a-zA-Z][a-zA-Z0-9_-]*$/' ? 'api-' ~ slug : '' %}
+      {% if not id or id in anchors %}{% set id = 'api-' ~ loop.index %}{% endif %}
+      {% set anchors = anchors|merge([id]) %}
+      {% set endpoints = endpoints|merge([{module: module, id: id, method: module.header.api.method|default('GET')}]) %}
+    {% endif %}
+  {% endfor %}
+  {% if endpoints and (page.header.api.overview ?? true) %}
+    <nav class="orb-endpoint-list" aria-label="{{ 'ORB.API_OVERVIEW'|t|e }}">
+      {% for endpoint in endpoints %}
+        <a href="#{{ endpoint.id|e }}">
+          <span class="orb-method">{{ endpoint.method|e }}</span>
+          <span>{{ endpoint.module.title|e }}</span>
+          <code>{{ endpoint.module.header.api.path|default('')|e }}</code>
+        </a>
+      {% endfor %}
+    </nav>
+  {% endif %}
+  {% for endpoint in endpoints %}
+    <section class="orb-endpoint orb-prose" aria-labelledby="{{ endpoint.id|e }}">
+      <h2 id="{{ endpoint.id|e }}" data-method="{{ endpoint.method|e }}">
+        <span class="orb-method">{{ endpoint.method|e }}</span> {{ endpoint.module.title|e }}
+      </h2>
+      {{ endpoint.module.content|raw }}
+    </section>
+  {% endfor %}
+{% endblock %}

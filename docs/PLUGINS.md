@@ -10,12 +10,14 @@ Set `search` in `user/config/themes/aurora.yaml` or choose **Navigation → Sear
 | --- | --- |
 | `auto` | Tries YetiSearch Pro, SimpleSearch and TNTSearch in that order. Uses the first enabled provider with its template available. |
 | `yeti` | Opens the YetiSearch Pro modal from the header. |
-| `simplesearch` | Includes the SimpleSearch search box. |
+| `simplesearch` | Submits a GET form to the SimpleSearch results route. |
 | `tntsearch` | Displays the TNTSearch field. Build the index in the plugin. |
 | `local` | Filters the labels of links in the navigation. Page bodies are outside this search. |
 | `'off'` | Hides the search control. |
 
 If a selected provider is unavailable, the header falls back to navigation search. Choose distinct result routes if you enable multiple search plugins. The setting controls the visible search field. Check the index and results in the plugin itself.
+
+For [edition-specific searches](Versions.md#search-one-edition), keep `docs_scoped_search` enabled. Rebuild the YetiSearch Pro pages index with the theme active after changing edition routes or membership. SimpleSearch filters its collection during the request.
 
 ## Common page features
 
@@ -24,24 +26,14 @@ If a selected provider is unavailable, the header falls back to navigation searc
 - **Language menu.** Enable `show_languages` and supply translated pages. LangSwitcher can provide the language list and alternate links.
 - **Comments.** Choose `comments: free` for the Comments plugin and enable the desired routes in that plugin. Set `comments: false` in page front matter to suppress Aurora’s comments section for the page.
 - **Contents lists.** Set `docs_toc: false` when a plugin already supplies the full navigation for headings.
+- **Login.** Enable `account_menu` for the [account control](Navigation.md). Check the guest link and the signed-in menu separately.
+- **Lightbox Gallery.** Enable its default selector and assets to group [gallery photos and videos](Publishing.md#gallery). Ordinary media links remain available without the plugin.
 
-## Shortcode Builder
+## Shortcode Core
 
-If you use Shortcode Core, add these entries to its `shortcodes` list in `user/config/plugins/shortcode-core.yaml`. Leave any other entries in place.
+Enable **Shortcode Core 6** to insert [documentation components and artwork](Components.md) in Markdown. Aurora supplies eleven tags for tabs, steps, accordion panels, file trees and artwork. Site definitions with matching names take precedence. Keep Twig processing off in page content.
 
-~~~yaml
-shortcodes:
-  - name: orb-art
-    template: shortcodes/orb-art.html.twig
-  - name: orb-hero
-    template: shortcodes/orb-hero.html.twig
-  - name: orb-icon
-    template: shortcodes/orb-icon.html.twig
-  - name: orb-state
-    template: shortcodes/orb-state.html.twig
-~~~
-
-Try `[orb-art id="flight-shuttlecraft" /]`, `[orb-hero id="veil-lagoon" /]`, `[orb-icon id="home" /]` or `[orb-state id="empty" url="/blog" /]` on a page where shortcodes are enabled. These templates accept catalogue IDs. You can leave Twig processing off for page content.
+**Editor Pro** adds these entries to its shortcode picker when Shortcode Core is active. The four artwork fields use the same translated choices as the page editor. **CodeSh** optionally highlights the JSON and HTTP examples on API pages. The API templates also work without any of these plugins.
 
 ## Optional Pro plugins
 
@@ -82,10 +74,10 @@ The [catalogue](../catalog/plugins.json) lists 107 packages from the getgrav and
 
 | Integration | Packages |
 | --- | ---: |
-| [Explicit Aurora integration](#explicit-aurora-integration) | 15 |
-| [Plugin views and fields](#plugin-views-and-fields) | 11 |
+| [Explicit Aurora integration](#explicit-aurora-integration) | 17 |
+| [Plugin views and fields](#plugin-views-and-fields) | 10 |
 | [Special requirements](#special-requirements) | 5 |
-| [Content, media and asset hooks](#content-media-and-asset-hooks) | 23 |
+| [Content, media and asset hooks](#content-media-and-asset-hooks) | 22 |
 | [Optional Twig helpers and counters](#optional-twig-helpers-and-counters) | 10 |
 | [Services, responses and processing](#services-responses-and-processing) | 18 |
 | [Email transports](#email-transports) | 13 |
@@ -99,16 +91,18 @@ These packages have a named template, filter, component or configuration entry i
 |---|---|---|
 | [`archives`](https://github.com/getgrav/grav-plugin-archives) | [`partials/integrations/widgets`](../templates/partials/integrations/widgets.html.twig) | Enable `widgets.archives` on a blog with archive data. Check year and month links. |
 | [`breadcrumbs`](https://github.com/getgrav/grav-plugin-breadcrumbs) | [`layouts/standard`](../templates/layouts/standard.html.twig) | Set `breadcrumbs: true`. A trail appears below the header on non-home pages with breadcrumb data. |
+| [`codesh`](https://github.com/trilbymedia/grav-plugin-codesh) | [`partials/api/details`](../templates/partials/api/details.html.twig) | Highlight JSON and HTTP examples in API references. Keep plain code blocks when the filter is unavailable. |
 | [`comments`](https://github.com/getgrav/grav-plugin-comments) | [`partials/integrations/widgets`](../templates/partials/integrations/widgets.html.twig) | Set `comments: free` and enable the target routes in Comments. A page may opt out with `comments: false`. Verify submission and moderation. |
 | [`error`](https://github.com/getgrav/grav-plugin-error) | [`error`](../templates/error.html.twig) | The theme renders the HTML error status and illustration. Verify the response status and non-HTML requests separately. |
-| [`feed`](https://github.com/getgrav/grav-plugin-feed) | [`layouts/document`](../templates/layouts/document.html.twig) | Enable `widgets.feeds` for the RSS discovery link on blog pages. Check the actual feed route and collection. |
+| [`feed`](https://github.com/getgrav/grav-plugin-feed) | [`layouts/document`](../templates/layouts/document.html.twig) | Enable `widgets.feeds` for RSS and Atom links on blog pages. Check both feed routes and the collection. |
 | [`form`](https://github.com/getgrav/grav-plugin-form) | [`modular/contact`](../templates/modular/contact.html.twig) | The contact module includes the configured form. The plugin also supplies its own form page. Check validation, process actions and redirects. |
-| [`langswitcher`](https://github.com/getgrav/grav-plugin-langswitcher) | [`partials/header`](../templates/partials/header.html.twig) | Enable `show_languages` and configure multiple languages. Verify translated routes and the hreflang links in the document head. |
+| [`langswitcher`](https://github.com/getgrav/grav-plugin-langswitcher) | [`partials/languages`](../templates/partials/languages.html.twig) | Enable show_languages and configure multiple languages. Verify translated routes and the hreflang links in the document head. |
+| [`login`](https://github.com/getgrav/grav-plugin-login) | [`partials/account`](../templates/partials/account.html.twig) | Enable `account_menu` for the sign-in link and login status. Login supplies account views and actions. |
 | [`pagination`](https://github.com/getgrav/grav-plugin-pagination) | [`blog`](../templates/blog.html.twig) | Enable pagination in the blog collection. Test the first, intermediate and last pages as well as an empty collection. |
 | [`readingtime`](https://github.com/getgrav/grav-plugin-readingtime) | [`item`](../templates/item.html.twig) | Enable `widgets.readingtime` for the guarded readingtime filter on articles. Confirm translated units. |
 | [`relatedpages`](https://github.com/getgrav/grav-plugin-relatedpages) | [`partials/integrations/widgets`](../templates/partials/integrations/widgets.html.twig) | Enable `widgets.related`. Configure the plugin to supply `related_pages` on the intended page types. |
-| [`shortcode-core`](https://github.com/getgrav/grav-plugin-shortcode-core) | [`shortcodes/orb-hero`](../templates/shortcodes/orb-hero.html.twig) | Register the four supplied templates with Shortcode Builder. The templates do not register themselves. |
-| [`simplesearch`](https://github.com/getgrav/grav-plugin-simplesearch) | [`partials/header`](../templates/partials/header.html.twig) | Set `search: simplesearch`. Test query submission, no results and the result page. Avoid a route collision with TNTSearch. |
+| [`shortcode-core`](https://github.com/getgrav/grav-plugin-shortcode-core) | [`src/Editor.php`](../src/Editor.php) | Enable Shortcode Core 6 with its stack parser. Aurora registers eleven templates and preserves site definitions. |
+| [`simplesearch`](https://github.com/getgrav/grav-plugin-simplesearch) | [`partials/search/simple`](../templates/partials/search/simple.html.twig) | Set `search: simplesearch`. Test scoped and site-wide queries, language changes and the results page. Choose a separate route from TNTSearch. |
 | [`tailwind4`](https://github.com/trilbymedia/grav-plugin-tailwind4) | [`aurora.yaml`](../aurora.yaml) | Review `input`, `output`, `sources` and `safelist_files` under `tailwind4`. Rebuild and verify dynamic classes, including plugin templates. |
 | [`taxonomylist`](https://github.com/getgrav/grav-plugin-taxonomylist) | [`partials/integrations/widgets`](../templates/partials/integrations/widgets.html.twig) | Enable `widgets.taxonomy` on blog pages. Add tag values and verify filtered links. |
 | [`tntsearch`](https://github.com/trilbymedia/grav-plugin-tntsearch) | [`partials/header`](../templates/partials/header.html.twig) | Set `search: tntsearch`. Build the plugin index and test dropdown, result page and empty queries. Check result route ownership. |
@@ -122,7 +116,6 @@ The plugin supplies the markup. Aurora provides a layout, a form field slot or a
 | [`flex-objects`](https://github.com/trilbymedia/grav-plugin-flex-objects) | `templates/flex-objects.html.twig` | Plugin pages extend the base layout. Verify the selected directory, front-end views and edit permissions separately. |
 | [`form-captcha-hcaptcha`](https://github.com/trilbymedia/grav-plugin-form-captcha-hcaptcha) | `templates/forms/fields/hcaptcha/hcaptcha.html.twig` | Add the plugin field to a Grav form. Check site keys and challenge behaviour with consent settings. |
 | [`lightslider`](https://github.com/getgrav/grav-plugin-lightslider) | `templates/modular/lightslider.html.twig` | Use its own modular type. Check assets, navigation and focus in the modular page. |
-| [`login`](https://github.com/getgrav/grav-plugin-login) | `templates/login.html.twig` | Keep the login, registration, recovery and profile views from Login. Test success, rejection, flash messages and return URLs. |
 | [`login-oauth`](https://github.com/getgrav/grav-plugin-login-oauth) | `login/templates/partials/login-oauth.html.twig` | Enable providers in the plugin. Review login form placement, provider redirects and account matching on staging. |
 | [`login-oauth2`](https://github.com/trilbymedia/grav-plugin-login-oauth2) | `templates/login-oauth2/login-oauth2.html.twig` | Login providers supply their own markup. Verify enabled buttons and callbacks individually. |
 | [`login-oauth2-apple`](https://github.com/trilbymedia/grav-plugin-login-oauth2-apple) | `templates/login-oauth2/providers/apple.html.twig` | Apple extends Login OAuth2. Check configured callback, provider credentials and sign-in state. |
@@ -154,7 +147,6 @@ These packages alter content, add assets or process responses. Dependencies such
 | [`assets`](https://github.com/getgrav/grav-plugin-assets) | Add assets through page metadata. Verify final CSS and script placement, including the bottom group. |
 | [`cdn`](https://github.com/getgrav/grav-plugin-cdn) | Inspect rewritten paths for theme assets, subdirectory deployments and the two mode variants. |
 | [`cloudflare-images`](https://github.com/trilbymedia/grav-plugin-cloudflare-images) | Check generated media URLs and fallback images. Files linked directly from the theme may bypass image transforms. |
-| [`codesh`](https://github.com/trilbymedia/grav-plugin-codesh) | Select a single code highlighter. Test fenced blocks, language detection, highlighted lines and copy controls. |
 | [`consent`](https://github.com/getgrav/grav-plugin-consent) | The plugin owns banner injection and preferences. Test before and after consent, cache behaviour and third-party embeds. |
 | [`custom-css`](https://github.com/getgrav/grav-plugin-custom-css) | Inspect rule order relative to `build/css/site.css` and theme variable overrides. |
 | [`featherlight`](https://github.com/getgrav/grav-plugin-featherlight) | Enable the plugin for target media. Verify lightbox activation, Escape and focus after closing. |

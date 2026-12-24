@@ -43,10 +43,14 @@ module.exports = function pages(fields) {
     'orb.state_action': action.action,
     'orb.url': action.url
   }
+  const choice = label => select(label, {'': inherit, 1: 'Yes|Ja', 0: 'No|Nein'}, '')
   const documentation = {
     ...common,
     'orb.versions': links('Project versions|Projektversionen'),
     'orb.docs_root': text('Section route|Kapitelwurzel'),
+    'orb.auto_versions': choice('Discover version folders|Versionsordner erkennen'),
+    'orb.redirect_unversioned': choice('Redirect unversioned paths|Pfade ohne Version weiterleiten'),
+    'orb.toc': choice('Table of contents|Inhaltsverzeichnis'),
     'orb.edit': text('Edit link|Bearbeitungslink'),
     'orb.version': text('Version')
   }
@@ -72,6 +76,19 @@ module.exports = function pages(fields) {
   const caption = text('Caption|Bildunterschrift')
   const detail = {name: text('Name'), type: text('Type|Typ')}
   const methods = ['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'HEAD', 'OPTIONS']
+  const endpoint = {
+    'api.method': select('HTTP', Object.fromEntries(methods.map(method => [method, method])), 'GET'),
+    'api.path': text('Path|Pfad'),
+    'api.description': area(summary),
+    'api.parameters': list('Parameters|Parameter', {
+      ...detail, required: toggle('Required|Erforderlich', false), description: area(summary)
+    }),
+    'api.response_codes': list('Responses|Antworten', {
+      code: text('Status'), ...detail, description: area(summary)
+    }),
+    'api.request_example': area('Request example|Beispielanfrage'),
+    'api.response_example': area('Response example|Beispielantwort')
+  }
   const order = select('Direction|Richtung', {asc: 'Ascending|Aufsteigend', desc: 'Descending|Absteigend'}, 'desc')
 
   return {
@@ -83,21 +100,16 @@ module.exports = function pages(fields) {
     docs: ['Documentation|Dokumentation', handbook],
     doc: ['Article|Artikel', handbook],
     chapter: ['Chapter|Kapitel', handbook],
-    'api-collection': ['API', handbook],
-    'api-endpoint': ['Endpoint|Endpunkt', {
-      ...documentation,
-      'api.method': select('HTTP', Object.fromEntries(methods.map(method => [method, method])), 'GET'),
-      'api.path': text('Path|Pfad'),
-      'api.description': area(summary),
-      'api.parameters': list('Parameters|Parameter', {
-        ...detail, required: toggle('Required|Erforderlich', false), description: area(summary)
-      }),
-      'api.response_codes': list('Responses|Antworten', {
-        code: text('Status'), ...detail, description: area(summary)
-      }),
-      'api.request_example': area('Request example|Beispielanfrage'),
-      'api.response_example': area('Response example|Beispielantwort')
-    }],
+    'api-collection': ['API', {...handbook, 'api.overview': toggle('Show endpoint overview|Endpunktübersicht anzeigen')}],
+    'api-endpoint': ['Endpoint|Endpunkt', {...documentation, ...endpoint}],
+    'modular/api-endpoint': ['API endpoint|API-Endpunkt', {...endpoint, anchor: anchor.anchor}],
+    course: ['Course|Kurs', {...common, 'orb.description': area(summary),
+      'course.progress': toggle('Save learning progress in this browser|Lernfortschritt in diesem Browser speichern')}],
+    lesson: ['Lesson|Lektion', {...common, 'orb.description': area(summary),
+      'lesson.group': text('Lesson group|Lektionsgruppe'),
+      'lesson.minutes': number('Duration in minutes|Dauer in Minuten', 1, 1440),
+      'lesson.video': text('Video from page media|Video aus Seitenmedien'),
+      'lesson.captions': text('WebVTT captions|WebVTT-Untertitel')}],
     static: ['Static page|Statische Seite', sheet, raw],
     'static-print': ['Print|Druck', {...sheet, 'sheet.show_title': show}],
     'static-redirect': ['Redirect|Weiterleitung', {
@@ -109,6 +121,7 @@ module.exports = function pages(fields) {
     blog: ['Blog', {
       ...common, ...hero, kicker,
       layout: select('View|Ansicht', {grid: 'Grid|Raster', rows: 'List|Liste'}, 'rows'),
+      sidebar: toggle('Show blog sidebar|Blog-Seitenleiste anzeigen', false),
       neighbors: toggle('Link articles|Beiträge verlinken'),
       empty_label: text('Empty list|Leere Liste'),
       'content.items': {...text('Collection|Sammlung'), default: '@self.children'},
@@ -127,6 +140,9 @@ module.exports = function pages(fields) {
     modular: ['Modular page|Modulare Seite', {
       ...common, ...hero, show_title: show,
       module_nav: toggle('Section links|Abschnittsnavigation', false),
+      module_nav_position: select('Section link position|Position der Abschnittslinks', {
+        inline: 'Above sections|Über den Abschnitten', header: 'Replace main menu|Hauptmenü ersetzen'
+      }, 'inline'),
       'content.items': {...text('Collection|Sammlung'), default: '@self.modules'},
       'content.order.by': {...text('Order by|Sortierung'), default: 'default'},
       'content.order.dir': {...order, default: 'asc'},
@@ -137,7 +153,8 @@ module.exports = function pages(fields) {
       ...standard, cols, features: list('Features|Merkmale', {icon, title: text(title), body: area(summary), ...action})
     }],
     'modular/gallery': ['Gallery|Galerie', {
-      ...standard, cols, gallery: list('Images|Bilder', {...media, caption})
+      ...standard, cols, gallery_lightbox: toggle('Enable lightbox|Lightbox aktivieren'),
+      gallery: list('Images|Bilder', {...media, caption, video: text('Video file or URL|Videodatei oder URL')})
     }],
     'modular/text': ['Text', {
       ...standard, ...media, side: select('Image position|Bildposition', {left: 'Left|Links', right: 'Right|Rechts'}, 'right'),

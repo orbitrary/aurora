@@ -1,0 +1,8 @@
+{% if cfg.account_menu and config.plugins.login.enabled and grav.login is defined %}
+  {% if grav.user.authenticated %}
+    {% include 'partials/login-status.html.twig' ignore missing %}
+  {% else %}
+    {% set login = orb_url(grav.login.getRoute('login')) %}
+    {% if login %}<a href="{{ login|e }}" class="orb-login">{{ 'ORB.SIGN_IN'|t }}</a>{% endif %}
+  {% endif %}
+{% endif %}

@@ -41,90 +41,129 @@ document.addEventListener('alpine:init',()=>{
 (() => {
  const $=(s,el=document)=>el.querySelector(s)
  const all=(s,el=document)=>[...el.querySelectorAll(s)]
- const toggle=$('.nav-toggle'), nav=$('#site-nav')
- const openMenus=()=>all('.site-header details[open]')
+ const openMenus=()=>all('.site-header details[open],.orb-secondary details[open]')
  document.addEventListener('click',e=>{
   for(const menu of openMenus())if(!menu.contains(e.target))menu.open=false
  })
  document.addEventListener('keydown',e=>{
   if(e.key!=='Escape')return
+  const toggle=$('.nav-toggle'), nav=$('#site-nav')
   const menus=openMenus()
-  // Closing every level leaves only the outer summary or the mobile toggle visible.
   const outer=menus.find(menu=>menu.contains(document.activeElement))
   const mobileOpen=nav?.classList.contains('shown')&&toggle?.getClientRects().length
   if(mobileOpen&&(!outer||nav.contains(outer)))toggle.focus()
   else if(outer)$('summary',outer)?.focus()
   for(const menu of menus)menu.open=false
  })
- const finder=$('#site-search')
- if(finder && finder.dataset.engine==='local' && nav){
-  const search=$('input[type=search]',finder), list=$('ul',finder)
-  const links=all('a[href]',nav)
-  const render=()=>{
-   const q=search.value.toLocaleLowerCase().trim()
-   list.replaceChildren()
-   for(const link of links){
-    if(!link.textContent.toLocaleLowerCase().includes(q))continue
-    const li=document.createElement('li'), a=document.createElement('a')
-    a.href=link.href;a.textContent=link.textContent;li.append(a);list.append(li)
-   }
-   $('p',finder).hidden=Boolean(list.childElementCount)
-  }
-  search.addEventListener('input',render)
-  search.addEventListener('keydown',e=>{if(e.key==='Enter')$('a',list)?.click()})
-  finder.addEventListener('click',e=>{if(e.target===finder)finder.close()})
- }
- if(matchMedia('(max-width:48rem)').matches)all('.docs-rail .doc-index').forEach(el=>el.open=false)
- if(matchMedia('(max-width:65rem)').matches)all('.doc-toc .doc-index').forEach(el=>el.open=false)
- const toc=$('[data-orb-toc]')
- if(toc){
-  const headers=all('.docs-main .orb-prose :is(h2,h3)').filter(h=>h.textContent.trim())
-  if(!headers.length)(toc.closest('.doc-toc')||toc).hidden=true
-  else{
-   const anchors=headers.map(h=>{
-    const label=h.textContent.trim()
-    if(!h.id){
-     const key=label.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')||'abschnitt'
-     let id=key,n=2
-     while(document.getElementById(id))id=key+'-'+n++
-     h.id=id
+
+ function bindFinder(){
+  const nav=$('#site-nav')
+  const finder=$('#site-search')
+  if(finder && finder.dataset.engine==='local' && nav){
+   const search=$('input[type=search]',finder), list=$('ul',finder)
+   const links=all('a[href]',nav)
+   const render=()=>{
+    const q=search.value.toLocaleLowerCase().trim()
+    list.replaceChildren()
+    for(const link of links){
+     if(!link.textContent.toLocaleLowerCase().includes(q))continue
+     const li=document.createElement('li'), a=document.createElement('a')
+     a.href=link.href;a.textContent=link.textContent;li.append(a);list.append(li)
     }
-    const a=document.createElement('a')
-    a.href='#'+encodeURIComponent(h.id);a.textContent=label;a.className=h.tagName.toLowerCase()
-    toc.append(a)
-    return a
-   })
-   let previous=-1,requested=false
-   const update=()=>{
-    let current=0
-    headers.forEach((h,i)=>{if(h.getBoundingClientRect().top<=128)current=i})
-    if(window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-2)current=headers.length-1
-    if(previous!==current){
-     anchors[previous]?.removeAttribute('aria-current')
-     anchors[current].setAttribute('aria-current','location')
-     previous=current
+    $('p',finder).hidden=Boolean(list.childElementCount)
+   }
+   search.addEventListener('input',render)
+   search.addEventListener('keydown',e=>{if(e.key==='Enter')$('a',list)?.click()})
+   finder.addEventListener('click',e=>{if(e.target===finder)finder.close()})
+  }
+ }
+
+ function track(links, headings, signal){
+  if(!links.length)return
+  let previous=-1,requested=false
+  const update=()=>{
+   let current=0
+   headings.forEach((h,i)=>{if(h.getBoundingClientRect().top<=128)current=i})
+   if(window.scrollY>0 && window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-2)current=headings.length-1
+   if(previous!==current){
+    links[previous]?.removeAttribute('aria-current')
+    links[current].setAttribute('aria-current','location')
+    previous=current
+   }
+   requested=false
+  }
+  update()
+  const schedule=()=>{if(!requested){requested=true;requestAnimationFrame(update)}}
+  window.addEventListener('scroll',schedule,{passive:true,signal})
+  window.addEventListener('resize',schedule,{signal})
+ }
+
+ function contents(toc,signal){
+  const depth=Number(toc.dataset.orbToc)
+  const headings=all('.docs-main .orb-prose :is(h2,h3,h4,h5,h6)')
+   .filter(h=>h.textContent.trim() && !h.closest('[data-no-toc]') && Number(h.tagName[1])<=depth)
+  toc.replaceChildren()
+  const root=document.createElement('ol')
+  const parents=[{level:1,items:root}]
+  const links=headings.map(h=>{
+   const label=h.textContent.trim()
+   if(!h.id){
+    const key=label.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')||'section'
+    let id=key,n=2
+    while(document.getElementById(id))id=key+'-'+n++
+    h.id=id
+   }
+   const level=Number(h.tagName[1])
+   while(parents.at(-1).level>=level)parents.pop()
+   const parent=parents.at(-1)
+   if(!parent.items){
+    parent.items=document.createElement('ol')
+    parent.item.append(parent.items)
+   }
+   const item=document.createElement('li'), a=document.createElement('a')
+   a.href='#'+encodeURIComponent(h.id)
+   a.textContent=label
+   item.append(a)
+   parent.items.append(item)
+   parents.push({level,item})
+   return a
+  })
+  if(links.length)toc.append(root)
+  track(links,headings,signal)
+ }
+ function copyControls(){
+  if(document.body.dataset.copy==='yes'&&navigator.clipboard){
+   const {copyLabel,copiedLabel,copyManually}=document.body.dataset
+   for(const block of all('.orb-prose pre>code')){
+    if(block.closest('.codesh-block')||block.parentElement.querySelector('.copy-text'))continue
+    const button=document.createElement('button')
+    button.type='button';button.className='copy-text orb-no-print'
+    button.setAttribute('aria-live','polite')
+    button.textContent=copyLabel
+    button.onclick=async()=>{
+     try{await navigator.clipboard.writeText(block.textContent);button.textContent=copiedLabel}
+     catch{button.textContent=copyManually}
+     setTimeout(()=>button.textContent=copyLabel,2200)
     }
-    requested=false
+    block.parentElement.append(button)
    }
-   update()
-   window.addEventListener('scroll',()=>{if(!requested){requested=true;requestAnimationFrame(update)}},{passive:true})
   }
  }
- if(document.body.dataset.copy==='yes'&&navigator.clipboard){
-  const {copyLabel,copiedLabel,copyManually}=document.body.dataset
-  for(const block of all('.orb-prose pre>code')){
-   const button=document.createElement('button')
-   button.type='button';button.className='copy-text orb-no-print'
-   button.setAttribute('aria-live','polite')
-   button.textContent=copyLabel
-   button.onclick=async()=>{
-    try{await navigator.clipboard.writeText(block.textContent);button.textContent=copiedLabel}
-    catch{button.textContent=copyManually}
-    setTimeout(()=>button.textContent=copyLabel,2200)
-   }
-   block.parentElement.append(button)
-  }
+ let page
+ function initialise(){
+  page?.abort()
+  page=new AbortController()
+  bindFinder()
+  copyControls()
+  if(matchMedia('(max-width:48rem)').matches)all('.docs-rail .doc-index').forEach(el=>el.open=false)
+  if(matchMedia('(max-width:65rem)').matches)all('.doc-toc .doc-index').forEach(el=>el.open=false)
+  const toc=$('[data-orb-toc]')
+  if(toc)contents(toc,page.signal)
+  const links=all('[data-orb-sections] a[href^="#orb-"]').filter(a=>document.getElementById(a.hash.slice(1)))
+  track(links,links.map(a=>document.getElementById(a.hash.slice(1))),page.signal)
  }
+ initialise()
+ document.addEventListener('orb:ready',initialise)
 })()
 
 document.addEventListener('alpine:init',()=>{

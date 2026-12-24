@@ -1,19 +1,37 @@
-{% if cfg.announcement %}<aside class="notice-strip orb-label">{{ cfg.announcement|e }}</aside>{% endif %}
+{% include 'partials/announcements.html.twig' %}
+{% set menus = orb_navigation(page, cfg.menu_links ?? [], cfg.secondary_links ?? []) %}
+{% set extra %}
+  {% for item in menus.secondary %}
+    {% set url = orb_url(item.url) %}
+    {% if url and item.title %}<a href="{{ url|e }}">{{ item.title|e }}</a>{% endif %}
+  {% endfor %}
+  {% include 'partials/account.html.twig' %}
+{% endset %}
+{% if extra|trim %}<nav class="orb-wrap orb-secondary" aria-label="{{ 'ORB.SECONDARY'|t }}">{{ extra|raw }}</nav>{% endif %}
 <header class="site-header orb-no-print{{ cfg.header_sticky ? ' pinned' : '' }}">
 <div class="orb-wrap bar" x-data="navigation" x-on:keydown.escape.window="closeMenu" x-on:click.outside="closeMenu">
 {% include 'partials/brand.html.twig' %}
-<nav id="site-nav" x-bind:class="navClass"  aria-label="{{ 'ORB.NAV'|t }}">{% include 'partials/navigation.html.twig' %}</nav>
+<nav id="site-nav" x-bind:class="navClass" aria-label="{{ 'ORB.NAV'|t }}">
+  {% if orb_sections|default([]) %}
+    {% include 'partials/modules/sections.html.twig' with {sections: orb_sections, primary: true} only %}
+  {% else %}
+    {% include 'partials/navigation.html.twig' %}
+  {% endif %}
+</nav>
 <div class="tools">
 {% if (finder == 'tntsearch' and page.template == 'search') or (finder == 'simplesearch' and (simplesearch_is_search_page|default(false) or page.template == 'simplesearch_results')) %}
 <a href="#content" class="search-key" aria-label="{{ 'ORB.SEARCH'|t }}">{{ orb_svg('icons','search')|raw }}</a>
-{% elseif finder == 'yeti' %}<button data-ys-open aria-label="{{ 'ORB.SEARCH'|t }}">{{ orb_svg('icons','search')|raw }}</button>
+{% elseif finder == 'yeti' %}
+{% set scope = orb_search_scope() %}
+{% set label = scope ? 'ORB.SEARCH_SCOPE'|t(scope.title) : 'ORB.SEARCH'|t %}
+<button type="button" data-ys-open title="{{ label|e }}" aria-label="{{ label|e }}">{{ orb_svg('icons','search')|raw }}</button>
 {% elseif finder != 'off' %}
 <div x-data="finder">
 <button type="button" class="search-key" x-on:click="launch" aria-label="{{ 'ORB.SEARCH'|t }}">{{ orb_svg('icons','search')|raw }}</button>
 <dialog id="site-search" aria-labelledby="finder-title" x-ref="panel" data-engine="{{ finder|e }}">
 <form method="dialog"><strong id="finder-title">{{ (finder == 'local' ? 'ORB.FIND' : 'ORB.SEARCH')|t }}</strong><button aria-label="{{ 'ORB.CLOSE'|t }}">{{ orb_svg('icons','close')|raw }}</button></form>
 {% if finder == 'simplesearch' %}
-{% include 'partials/simplesearch_searchbox.html.twig' %}
+{% include 'partials/search/simple.html.twig' %}
 {% elseif finder == 'tntsearch' %}
 {% include 'partials/tntsearch.html.twig' with {dropdown:true, in_page:false, submit_to_search_page:true} %}
 {% else %}
@@ -22,19 +40,7 @@
 {% endif %}
 </dialog></div>
 {% endif %}
-{% if cfg.show_languages %}
-{% set use_langswitcher = config.plugins.langswitcher.enabled and langswitcher.languages|length > 1 and orb_partial('partials/langswitcher.html.twig') %}
-{% set translations = not use_langswitcher and grav.language.getLanguages|length > 1 ? page.translatedLanguages(true) : [] %}
-{% if use_langswitcher or translations|length > 1 %}
-<details class="drop"><summary aria-label="{{ 'ORB.LANG'|t }}">{{ orb_svg('icons','language')|raw }}</summary><div>
-{% if use_langswitcher %}
-{% include 'partials/langswitcher.html.twig' with {display_format:'short'} %}
-{% else %}
-{% for code,route in translations %}<a hreflang="{{ code|e }}" href="{{ base_url_simple|e }}{{ grav.language.getLanguageURLPrefix(code)|e }}{{ route|e }}">{{ code|upper|e }}</a>{% endfor %}
-{% endif %}
-</div></details>
-{% endif %}
-{% endif %}
+{% if cfg.show_languages %}{% include 'partials/languages.html.twig' %}{% endif %}
 {% if cfg.allow_mode %}
 <details class="drop"><summary aria-label="{{ 'ORB.LOOK'|t }}"><span class="orb-day">{{ orb_svg('icons','sun')|raw }}</span><span class="orb-night">{{ orb_svg('icons','moon')|raw }}</span></summary>
 <div>

@@ -10,6 +10,8 @@ use Grav\Common\Page\Interfaces\PageInterface;
 use Grav\Common\Theme;
 use Grav\Theme\Aurora\Artwork;
 use Grav\Theme\Aurora\ArtworkIndex;
+use RocketTheme\Toolbox\Event\Event;
+use Twig\Environment;
 use Twig\TwigFunction;
 
 class Aurora extends Theme
@@ -78,6 +80,7 @@ class Aurora extends Theme
     {
         return [
             'onThemeInitialized' => ['onThemeInitialized', 100],
+            'onEditorProShortcodeRegister' => ['onEditorProShortcodeRegister', 0],
             'onTwigExtensions' => ['onTwigExtensions', 0],
         ];
     }
@@ -85,13 +88,28 @@ class Aurora extends Theme
     /** Keep site overrides, excluding the default theme tab whose dynamic fields survive replacement. */
     public function onThemeInitialized(): void
     {
+        Aurora\Editor::register($this->grav);
+        Aurora\DocEvents::register($this->grav);
         $locator = $this->grav['locator'];
         $locator->addPath('blueprints', 'orb-base/', $locator->findResources('blueprints://pages', false));
+    }
+
+    public function onEditorProShortcodeRegister(Event $event): void
+    {
+        Aurora\Editor::shortcodes($this->grav, $event);
     }
 
     public function onTwigExtensions(): void
     {
         $twig = $this->grav['twig']->twig();
+        $navigation = new Aurora\Navigation($this->grav);
+        $twig->addFunction(new TwigFunction('orb_navigation', [$navigation, 'links']));
+        $twig->addFunction(new TwigFunction('orb_search_languages', [$navigation, 'searchLanguages']));
+        $twig->addFunction(new TwigFunction('orb_search_scope', [new Aurora\DocSearch($this->grav), 'current']));
+        $twig->addFunction(new TwigFunction('orb_file_tree', [Aurora\Editor::class, 'fileTree']));
+        $twig->addFunction(new TwigFunction('orb_thumbnail', [Aurora\Publishing::class, 'thumbnail']));
+        $twig->addFunction(new TwigFunction('orb_video', [Aurora\Publishing::class, 'video']));
+        $twig->addFunction(new TwigFunction('orb_blog_tags', [Aurora\Publishing::class, 'tags']));
         $twig->addFunction(new TwigFunction('orb_page_image', [Aurora\Presentation::class, 'pageImage']));
         $twig->addFunction(new TwigFunction('orb_marks', fn(mixed $input): array =>
             Aurora\Brand::resolve($this->grav['locator'], static::OWNER, $input)));
@@ -104,9 +122,19 @@ class Aurora extends Theme
         $twig->addFunction(new TwigFunction('orb_svg', [$this, 'svg']));
         $twig->addFunction(new TwigFunction('orb_entry', [$this, 'entry']));
         $twig->addFunction(new TwigFunction('orb_url', [$this, 'link']));
+        self::registerPluginChecks($twig);
+    }
+
+    /** Grav supplies fallback callables for unknown names. Only registered helpers indicate a working integration. */
+    private static function registerPluginChecks(Environment $twig): void
+    {
         $twig->addFunction(new TwigFunction(
             'orb_has',
-            static fn(string $name): bool => $twig->getFunction($name) !== null
+            static fn(string $name): bool => isset($twig->getFunctions()[$name])
+        ));
+        $twig->addFunction(new TwigFunction(
+            'orb_has_filter',
+            static fn(string $name): bool => isset($twig->getFilters()[$name])
         ));
         $twig->addFunction(new TwigFunction(
             'orb_partial',

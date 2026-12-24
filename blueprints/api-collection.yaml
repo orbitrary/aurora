@@ -17,6 +17,10 @@ form:
             header.orb.profile: {"type":"select","label":"ORB.UI.TYPOGRAPHY","default":"","options":{"":"ORB.UI.INHERIT","standard":"Standard","compact":"ORB.UI.COMPACT","reading":"ORB.UI.READING"}}
             header.orb.versions: {"type":"list","label":"ORB.UI.PROJECT_VERSIONS","fields":{".title":{"type":"text","label":"ORB.UI.TITLE","placeholder":""},".url":{"type":"text","label":"URL","placeholder":""}}}
             header.orb.docs_root: {"type":"text","label":"ORB.UI.SECTION_ROUTE","placeholder":""}
+            header.orb.auto_versions: {"type":"select","label":"ORB.UI.DISCOVER_VERSION_FOLDERS","default":"","options":{"0":"ORB.UI.NO","1":"ORB.UI.YES","":"ORB.UI.INHERIT"}}
+            header.orb.redirect_unversioned: {"type":"select","label":"ORB.UI.REDIRECT_UNVERSIONED_PATHS","default":"","options":{"0":"ORB.UI.NO","1":"ORB.UI.YES","":"ORB.UI.INHERIT"}}
+            header.orb.toc: {"type":"select","label":"ORB.UI.TABLE_OF_CONTENTS","default":"","options":{"0":"ORB.UI.NO","1":"ORB.UI.YES","":"ORB.UI.INHERIT"}}
             header.orb.edit: {"type":"text","label":"ORB.UI.EDIT_LINK","placeholder":""}
             header.orb.version: {"type":"text","label":"Version","placeholder":""}
             header.orb.description: {"type":"textarea","label":"ORB.UI.DESCRIPTION","rows":4}
+            header.api.overview: {"type":"toggle","label":"ORB.UI.SHOW_ENDPOINT_OVERVIEW","highlight":1,"default":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}

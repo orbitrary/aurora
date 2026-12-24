@@ -1,4 +1,4 @@
-{% macro branch(items,depth,limit) %}
+{% macro branch(items,depth,limit,extra=[]) %}
 <ul>
 {% for item in items %}
 {% set children = depth < limit ? item.children.visible : null %}
@@ -13,6 +13,10 @@
 {% endif %}
 </li>
 {% endfor %}
+  {% for item in extra %}
+    {% set link = orb_url(item.url) %}
+    {% if link and item.title %}<li><a href="{{ link|e }}">{{ item.title|e }}</a></li>{% endif %}
+  {% endfor %}
 </ul>
 {% endmacro %}
-{{ _self.branch(pages.children.visible,1,cfg.nav_depth|default(3)) }}
+{{ _self.branch(pages.children.visible,1,cfg.nav_depth|default(3),menus.primary) }}

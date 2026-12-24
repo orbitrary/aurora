@@ -56,7 +56,7 @@ foreach (['missing', 'partial', 'active'] as $mode) {
     ]);
     $env->addTokenParser(new TwigTokenParserRender());
     $hooks = [];
-    $env->addFunction(new TwigFunction('orb_has', static fn(string $name): bool => (bool)$env->getFunction($name)));
+    $env->addFunction(new TwigFunction('orb_has', static fn(string $name): bool => isset($env->getFunctions()[$name])));
     $files = new MockDownloads();
     $ctx = $enabled;
     if ($mode !== 'missing') {

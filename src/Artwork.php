@@ -61,7 +61,7 @@ final class Artwork
         foreach ($folders as $folder) {
             foreach (glob("$folder/*.yaml") ?: [] as $file) {
                 $code = basename($file, '.yaml');
-                if (preg_match('/^[a-zA-Z]+(?:-[a-zA-Z0-9]+)*$/D', $code)) {
+                if (preg_match('/^[a-zA-Z]+(?:[-_][a-zA-Z0-9]+)*$/D', $code)) {
                     $locales[$code] = true;
                 }
             }

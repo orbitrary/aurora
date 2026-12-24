@@ -163,10 +163,11 @@
     "category": "Explicit Aurora integration",
     "category_de": "Direkter Anschluss in Aurora",
     "theme_files": [
-      "templates/layouts/document.html.twig"
+      "templates/layouts/document.html.twig",
+      "templates/partials/integrations/widgets.html.twig"
     ],
     "plugin_template": "templates/feed.rss.twig",
-    "note": "Enable widgets.feeds for the RSS discovery link on blog pages. Check the actual feed route and collection.",
+    "note": "Enable widgets.feeds for RSS and Atom links on blog pages. Check both feed routes and the collection.",
     "review": "static-source",
     "event_keys": [
       "onBlueprintCreated",
@@ -246,7 +247,7 @@
     "category": "Explicit Aurora integration",
     "category_de": "Direkter Anschluss in Aurora",
     "theme_files": [
-      "templates/partials/header.html.twig",
+      "templates/partials/languages.html.twig",
       "templates/layouts/document.html.twig"
     ],
     "plugin_template": "templates/partials/langswitcher.html.twig",
@@ -377,13 +378,21 @@
     "category": "Explicit Aurora integration",
     "category_de": "Direkter Anschluss in Aurora",
     "theme_files": [
+      "src/Editor.php",
+      "templates/shortcodes/orb-accordion.html.twig",
+      "templates/shortcodes/orb-art.html.twig",
+      "templates/shortcodes/orb-files.html.twig",
       "templates/shortcodes/orb-hero.html.twig",
-      "templates/shortcodes/orb-state.html.twig",
       "templates/shortcodes/orb-icon.html.twig",
-      "templates/shortcodes/orb-art.html.twig"
+      "templates/shortcodes/orb-panel.html.twig",
+      "templates/shortcodes/orb-state.html.twig",
+      "templates/shortcodes/orb-step.html.twig",
+      "templates/shortcodes/orb-steps.html.twig",
+      "templates/shortcodes/orb-tab.html.twig",
+      "templates/shortcodes/orb-tabs.html.twig"
     ],
     "plugin_template": null,
-    "note": "Register the four supplied templates with Shortcode Builder. The templates do not register themselves.",
+    "note": "Enable Shortcode Core 6 with its stack parser. Aurora registers eleven templates and preserves site definitions.",
     "review": "static-source",
     "event_keys": [
       "onEditorProShortcodeRegister",
@@ -419,11 +428,14 @@
     "category": "Explicit Aurora integration",
     "category_de": "Direkter Anschluss in Aurora",
     "theme_files": [
-      "templates/partials/header.html.twig",
-      "templates/layouts/document.html.twig"
+      "templates/partials/search/simple.html.twig",
+      "templates/simplesearch_results.html.twig",
+      "src/DocSearch.php",
+      "src/DocEvents.php",
+      "src/Navigation.php"
     ],
     "plugin_template": "templates/partials/simplesearch_searchbox.html.twig",
-    "note": "Set search to simplesearch. Test query submission, no results and the result page. Avoid a route collision with TNTSearch.",
+    "note": "Set search to simplesearch. Test scoped and site-wide queries, language changes and the results page. Choose a separate route from TNTSearch.",
     "review": "static-source",
     "event_keys": [
       "onGetPageTemplates",
@@ -707,14 +719,15 @@
         "version": ">=6.0.0"
       }
     ],
-    "integration": "templates",
-    "category": "Plugin views and fields",
-    "category_de": "Ansichten und Felder der Plugins",
+    "integration": "theme",
+    "category": "Explicit Aurora integration",
+    "category_de": "Direkter Anschluss in Aurora",
     "theme_files": [
+      "templates/partials/account.html.twig",
       "templates/partials/base.html.twig"
     ],
     "plugin_template": "templates/login.html.twig",
-    "note": "Keep the login, registration, recovery and profile views from Login. Test success, rejection, flash messages and return URLs.",
+    "note": "Enable account_menu for the sign-in link and login status. Login supplies account views and actions.",
     "review": "static-source",
     "event_keys": [
       "onAdminSave",
@@ -1312,12 +1325,15 @@
         "version": ">=5.0.0"
       }
     ],
-    "integration": "content",
-    "category": "Content, media and asset hooks",
-    "category_de": "Inhalt, Medien und Assets",
-    "theme_files": [],
+    "integration": "theme",
+    "category": "Explicit Aurora integration",
+    "category_de": "Direkter Anschluss in Aurora",
+    "theme_files": [
+      "templates/partials/api/details.html.twig",
+      "js/site.js"
+    ],
     "plugin_template": null,
-    "note": "Select a single code highlighter. Test fenced blocks, language detection, highlighted lines and copy controls.",
+    "note": "Highlight JSON and HTTP examples in API references. Keep plain code blocks when the filter is unavailable.",
     "review": "static-source",
     "event_keys": [
       "onAdminTwigTemplatePaths",

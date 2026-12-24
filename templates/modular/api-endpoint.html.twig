@@ -1,0 +1,6 @@
+{% set api = header.api ?? {} %}
+{% include 'partials/api/summary.html.twig' %}
+{% if content|trim %}
+  <div class="orb-prose">{{ content|raw }}</div>
+{% endif %}
+{% include 'partials/api/details.html.twig' with {embedded: true} %}

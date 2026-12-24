@@ -58,5 +58,9 @@
   "@tailwindcss/cli": {
     "version": "4.3.5",
     "released": "2026-11-06T15:16:12.142Z"
+  },
+  "htmx.org": {
+    "version": "2.0.11",
+    "released": "2026-09-22T20:20:43.983Z"
   }
 }

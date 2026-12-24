@@ -1,0 +1,12 @@
+{% macro links(tags, blog, config) %}
+  {% set enabled = blog.template == 'blog' and 'tag' in (config.site.taxonomies ?? [])
+      and (blog.header.content.url_taxonomy_filters ?? config.system.pages.url_taxonomy_filters) %}
+  {% for tag in tags %}
+    {% if not loop.first %} · {% endif %}
+    {% if enabled %}
+      <a rel="tag" href="{{ (blog.url|trim('/', 'right') ~ '/tag' ~ (config.system.param_sep ?? ':') ~ (tag|url_encode))|e }}">{{ tag|e }}</a>
+    {% else %}
+      {{ tag|e }}
+    {% endif %}
+  {% endfor %}
+{% endmacro %}

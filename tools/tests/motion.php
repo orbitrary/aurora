@@ -19,6 +19,15 @@ $check = static function (bool $ok, string $reason): void {
     }
 };
 
+$mixed = '<svg><style type="text/css">.line{stroke:red;animation:spin 2s;fill:blue}'
+    . '@keyframes spin{from{opacity:0}to{opacity:1}}.label{color:green}</style></svg>';
+$still = Motion::render($mixed, false);
+foreach (['stroke:red', 'fill:blue', 'color:green'] as $paint) {
+    $check(str_contains($still, $paint), 'Disabled motion removed static paint');
+}
+$check(!preg_match('/animation|@keyframes/', $still), 'Mixed style still animates');
+$check(Motion::render($mixed, true) === $mixed, 'Enabled motion changed the drawing');
+
 /** Match the generated shorthand, ignoring the explicit reduced-motion/print reset. */
 $animations = static function (string $text): array {
     preg_match_all('~\banimation\s*:\s*([^;}]+)~i', $text, $matches);

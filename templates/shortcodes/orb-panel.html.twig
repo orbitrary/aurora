@@ -1,0 +1,4 @@
+<details{% if params.open|default('') in ['true', '1', 'yes'] %} open{% endif %}>
+  <summary>{{ params.title|default('ORB.DISCLOSURE'|t)|e }}</summary>
+  <div class="orb-prose">{{ content|raw }}</div>
+</details>

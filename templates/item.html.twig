@@ -9,10 +9,12 @@
         <a class="ob-back orb-label orb-no-print" href="{{ blog.url|e }}">{{ orb_svg('icons','arrow-left')|raw }} {{ blog.title|e }}</a>
       {% endif %}
       <header class="ob-header">
-        {% include 'partials/modules/byline.html.twig' with {post:page} only %}
+        {% include 'partials/modules/byline.html.twig' with {post:page, blog:blog, config:config} only %}
         {% if not has_banner %}<h1 class="orb-title">{{ page.title|e }}</h1>{% endif %}
         {% if page.header.subtitle %}<p class="orb-lead">{{ page.header.subtitle|e }}</p>{% endif %}
-        {% guard filter readingtime %}{% if cfg.widgets.readingtime and config.plugins.readingtime.enabled %}<p class="orb-caption">{{ page.content|readingtime|e }}</p>{% endif %}{% endguard %}
+        {% if cfg.widgets.readingtime and config.plugins.readingtime.enabled and orb_has_filter('readingtime') %}
+          {% guard filter readingtime %}<p class="orb-caption">{{ page.content|readingtime|e }}</p>{% endguard %}
+        {% endif %}
       </header>
       {% if cover %}
         <figure class="ob-cover">

@@ -10,7 +10,7 @@
     "check": "node tools/system/check.cjs && node tools/hero/check.cjs",
     "generate": "node tools/system/generate.cjs",
     "vendor": "node tools/dependencies/sync.cjs",
-    "build:child": "node tools/system/child.cjs && tailwindcss -i ../comet/css/site.css -o ../comet/build/css/site.css --minify"
+    "build:child": "node tools/system/build-child.cjs"
   },
   "devDependencies": {
     "@tailwindcss/cli": "4.3.5",
@@ -27,7 +27,8 @@
     "@fontsource-variable/noto-emoji": "5.3.3",
     "@fontsource/noto-color-emoji": "5.3.4",
     "@fontsource/ibm-plex-mono": "5.3.2",
-    "@fontsource/silkscreen": "5.3.1"
+    "@fontsource/silkscreen": "5.3.1",
+    "htmx.org": "2.0.11"
   },
   "author": "Orbitrary",
   "license": "MIT"

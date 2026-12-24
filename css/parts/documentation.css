@@ -11,7 +11,6 @@
 .docs-layout a:hover {color:var(--orb-text-accent);text-decoration:underline;text-underline-offset:.18em}
 .doc-toc nav {border-left:1px solid var(--orb-border);padding-left:1rem}
 .doc-toc a {font-size:.86rem}
-.doc-toc .h3 {padding-left:.65em}
 .crumb,.version {color:var(--orb-text-secondary);margin-bottom:1.2rem}
 .version {border:1px solid var(--orb-border);padding:.55rem;border-radius:var(--orb-radius);font-weight:700}
 .endpoint {display:flex;align-items:center;gap:1em;padding:1rem;margin-top:1rem;overflow:auto;background:var(--orb-background-accent);border-radius:var(--orb-radius)}
@@ -51,4 +50,19 @@
  .docs-rail li>ul {padding-left:.6rem}
  .doc-index nav a {padding-block:.55rem}
  .version {margin-bottom:.55rem}
+}
+.doc-toc nav ol {list-style:none;padding:0}
+.doc-toc nav ol ol {padding-inline-start:.7rem}
+.docs-layout[data-width="compact"] .docs-main {width:100%;max-width:62ch;justify-self:center}
+.docs-layout[data-width="wide"] {max-width:100rem}
+#orb-reader[aria-busy] {cursor:progress}
+@media (min-width:65.001rem) {
+ .docs-layout[data-contents="left"]:has([data-orb-toc] a) {
+   grid-template-areas:"toc article rail";
+   grid-template-columns:minmax(10rem,1fr) minmax(0,3.55fr) minmax(11rem,1fr)
+ }
+ .docs-layout[data-contents="above"]:has([data-orb-toc] a) {
+   grid-template-areas:"rail toc" "rail article";grid-template-columns:minmax(11rem,1fr) minmax(0,4.55fr);row-gap:1rem
+ }
+ .docs-layout[data-contents="above"] .doc-toc {position:static;max-height:28vh}
 }

@@ -24,5 +24,17 @@
 {% endset %}
 {% if links|trim %}<nav>{{ links }}</nav>{% endif %}
 </div>
+{% set profiles %}
+  {% for profile in cfg.social_links|default([]) %}
+    {% set href = orb_url(profile.url ?? '') %}
+    {% if profile.title and href and href matches '~^https?://~i' %}
+      <a href="{{ href|e }}" rel="me">
+        {% if profile.icon %}<span aria-hidden="true">{{ orb_svg('icons',profile.icon)|raw }}</span>{% endif %}
+        {{ profile.title|e }}
+      </a>
+    {% endif %}
+  {% endfor %}
+{% endset %}
+{% if profiles|trim %}<nav class="orb-social orb-wrap" aria-label="{{ 'ORB.SOCIAL'|t }}">{{ profiles|raw }}</nav>{% endif %}
 </footer>
 {% endif %}

@@ -7,6 +7,7 @@ const write=(f,s)=>fs.writeFileSync(f,s)
 const deps=JSON.parse(read('catalog/dependencies.json'))
 for(const id in deps)if(JSON.parse(read('node_modules/'+id+'/package.json')).version!==deps[id].version)throw Error(id)
 copy('node_modules/@alpinejs/csp/dist/cdn.min.js','js/vendor/alpine.csp.min.js')
+copy('node_modules/htmx.org/dist/htmx.min.js','js/vendor/htmx.min.js')
 const dest='assets/fonts/'
 const packages={'NunitoSans':['nunito-sans'],'SpaceGrotesk':['space-grotesk'],'Sora':['sora'],'Noto':['noto-sans','noto-serif','noto-emoji','noto-color-emoji'],'IBMPlexMono':['ibm-plex-mono'],'BricolageGrotesque':['bricolage-grotesque'],'CormorantGaramond':['cormorant-garamond'],'Silkscreen':['silkscreen']}
 let imports=''

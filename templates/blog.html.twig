@@ -17,21 +17,28 @@
     {% if page.content|trim %}
       <div class="orb-prose ob-intro" data-orb-profile="{{ opts.profile|default(cfg.profile)|e }}">{{ page.content|raw }}</div>
     {% endif %}
-    <div class="ob-feed" data-layout="{{ page.header.layout == 'grid' ? 'grid' : 'rows' }}">
-      {% for post in entries %}
-        {% include 'partials/modules/post.html.twig' %}
-      {% else %}
-        <div class="orb-empty">
-          <div aria-hidden="true">{{ orb_svg('states','empty')|raw }}</div>
-          <p class="orb-lead">{{ page.header.empty_label|default('ORB.BLOG_EMPTY'|t)|e }}</p>
-        </div>
-      {% endfor %}
-    </div>
-    {% if pager and entries.params.pagination %}
-      <div class="ob-pager orb-no-print">
-        {% include 'partials/pagination.html.twig' with {base_url:page.url, pagination:entries.params.pagination} %}
-      </div>
+    {% if uri.param('tag') %}
+      <a class="ob-link" href="{{ page.url|e }}">{{ 'ORB.ALL_POSTS'|t|e }}</a>
     {% endif %}
-  {% include 'partials/integrations/widgets.html.twig' %}
-</div>
+    <div class="ob-journal{{ page.header.sidebar ? ' has-sidebar' : '' }}">
+      <div>
+        <div class="ob-feed" data-layout="{{ page.header.layout == 'grid' ? 'grid' : 'rows' }}">
+          {% for post in entries %}
+            {% include 'partials/modules/post.html.twig' %}
+          {% else %}
+            <div class="orb-empty">
+              <div aria-hidden="true">{{ orb_svg('states','empty')|raw }}</div>
+              <p class="orb-lead">{{ page.header.empty_label|default('ORB.BLOG_EMPTY'|t)|e }}</p>
+            </div>
+          {% endfor %}
+        </div>
+        {% if pager and entries.params.pagination %}
+          <div class="ob-pager orb-no-print">
+            {% include 'partials/pagination.html.twig' with {base_url:page.url, pagination:entries.params.pagination} %}
+          </div>
+        {% endif %}
+      </div>
+      {% include 'partials/integrations/widgets.html.twig' %}
+    </div>
+  </div>
 {% endblock %}

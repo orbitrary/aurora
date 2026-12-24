@@ -32,7 +32,7 @@ function colors(text, mode, roles) {
 }
 
 module.exports = function settings(fields, theme, roles) {
-  const {translate, text, area, number, toggle, select, picker, links, blank, profiles, styles} = fields
+  const {translate, text, area, number, toggle, select, picker, list, links, blank, profiles, styles} = fields
   const fonts = ['sans', 'heading', 'heading-hero', 'serif', 'mono']
   return {
     'Identity|Identität': {
@@ -71,7 +71,17 @@ module.exports = function settings(fields, theme, roles) {
       brand_wordmark: toggle('Use built-in wordmark as fallback|Mitgelieferte Wortmarke als Ersatz')
     },
     Navigation: {
-      announcement: text('Announcement|Hinweiszeile'),
+      announcements: list('Announcements|Hinweiszeilen', {
+        enabled: toggle('Enabled|Aktiv'),
+        text: text('Message|Nachricht'),
+        tone: select('Tone|Farbe', {info: 'Notice|Hinweis', warning: 'Warning|Warnung', plain: 'Neutral'}, 'info'),
+        route: text('Page route|Seitenroute', '/docs'),
+        descendants: toggle('Include descendants|Unterseiten einschließen', false),
+        action: text('Link label|Linktext'), url: text('Destination|Ziel')
+      }),
+      menu_links: links('Extra menu links|Zusätzliche Menülinks'),
+      secondary_links: links('Secondary navigation|Zusatznavigation'),
+      account_menu: toggle('Show account menu|Kontomenü anzeigen', false),
       header_sticky: toggle('Sticky header|Kopfzeile fixieren'),
       nav_depth: select('Depth|Menüebenen', {1: 1, 2: 2, 3: 3, 4: 4, 5: 5}, 3),
       hover_menu: toggle('Expand on hover|Bei Mauszeigerkontakt aufklappen'),
@@ -89,11 +99,25 @@ module.exports = function settings(fields, theme, roles) {
       'footer.format': select('Format', {markdown: 'Markdown', html: 'HTML'}, 'markdown'),
       'footer.route': text('Page route|Seitenroute', '/footer'),
       'footer.partial': text('Twig partial|Twig-Teilvorlage', 'partials/credits.html.twig'),
-      footer_links: links('Links')
+      footer_links: links('Links'),
+      social_links: list('Social profiles|Soziale Profile', {
+        title: text('Title|Titel'), url: text('URL'), icon: picker('Icon|Symbol', 'icon', '', blank)
+      })
     },
     'Documentation|Dokumentation': {
       docs_root: text('Root route|Stammroute'),
       docs_toc: toggle('Table of contents|Inhaltsverzeichnis'),
+      docs_toc_depth: select('Deepest heading|Tiefste Überschrift', {2: 'H2', 3: 'H3', 4: 'H4', 5: 'H5', 6: 'H6'}, 3),
+      docs_toc_position: select('Contents position|Position des Inhaltsverzeichnisses', {
+        right: 'Right|Rechts', left: 'Left|Links', above: 'Above article|Über dem Artikel'
+      }, 'right'),
+      docs_width: select('Article width|Artikelbreite', {
+        compact: 'Compact|Kompakt', standard: 'Standard', wide: 'Wide|Breit'
+      }, 'standard'),
+      docs_auto_versions: toggle('Discover version folders|Versionsordner erkennen', false),
+      docs_redirect: toggle('Redirect unversioned paths|Pfade ohne Version weiterleiten', false),
+      docs_scoped_search: toggle('Search the current manual and version|Aktuelles Handbuch und Version durchsuchen'),
+      docs_htmx: toggle('Use HTMX for documentation navigation|HTMX für die Dokumentationsnavigation verwenden', false),
       docs_versions: links('Versions|Versionen'),
       edit_url: text('Edit base URL|Basis-URL für Bearbeitungslinks'),
       copy_code: toggle('Copy code|Code kopieren')

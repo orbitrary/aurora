@@ -10,7 +10,7 @@
  }
  update()
  media.addEventListener('change',update)
- document.addEventListener('DOMContentLoaded',()=>{
+ const bind=()=>{
   const select=document.querySelector('[data-select-mode]')
   if(!select)return
   select.value=root.dataset.mode
@@ -19,5 +19,7 @@
    try{localStorage.setItem('aurora.mode',select.value)}catch{ /* Apply the choice for this page only. */ }
    update()
   })
- })
+ }
+ document.addEventListener('DOMContentLoaded',bind)
+ document.addEventListener('orb:ready',bind)
 })()

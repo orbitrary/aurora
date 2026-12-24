@@ -37,7 +37,10 @@ form:
           type: tab
           title: Navigation
           fields:
-            announcement: {"type":"text","label":"ORB.UI.ANNOUNCEMENT","placeholder":""}
+            announcements: {"type":"list","label":"ORB.UI.ANNOUNCEMENTS","fields":{".enabled":{"type":"toggle","label":"ORB.UI.ENABLED","highlight":1,"default":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}},".text":{"type":"text","label":"ORB.UI.MESSAGE","placeholder":""},".tone":{"type":"select","label":"ORB.UI.TONE","default":"info","options":{"info":"ORB.UI.NOTICE","warning":"ORB.UI.WARNING","plain":"Neutral"}},".route":{"type":"text","label":"ORB.UI.PAGE_ROUTE","placeholder":"/docs"},".descendants":{"type":"toggle","label":"ORB.UI.INCLUDE_DESCENDANTS","highlight":1,"default":0,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}},".action":{"type":"text","label":"ORB.UI.LINK_LABEL","placeholder":""},".url":{"type":"text","label":"ORB.UI.DESTINATION","placeholder":""}}}
+            menu_links: {"type":"list","label":"ORB.UI.EXTRA_MENU_LINKS","fields":{".title":{"type":"text","label":"ORB.UI.TITLE","placeholder":""},".url":{"type":"text","label":"URL","placeholder":""}}}
+            secondary_links: {"type":"list","label":"ORB.UI.SECONDARY_NAVIGATION","fields":{".title":{"type":"text","label":"ORB.UI.TITLE","placeholder":""},".url":{"type":"text","label":"URL","placeholder":""}}}
+            account_menu: {"type":"toggle","label":"ORB.UI.SHOW_ACCOUNT_MENU","highlight":1,"default":0,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
             header_sticky: {"type":"toggle","label":"ORB.UI.STICKY_HEADER","highlight":1,"default":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
             nav_depth: {"type":"select","label":"ORB.UI.DEPTH","default":3,"options":{"1":"1","2":"2","3":"3","4":"4","5":"5"}}
             hover_menu: {"type":"toggle","label":"ORB.UI.EXPAND_ON_HOVER","highlight":1,"default":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
@@ -55,12 +58,20 @@ form:
             footer.route: {"type":"text","label":"ORB.UI.PAGE_ROUTE","placeholder":"/footer"}
             footer.partial: {"type":"text","label":"ORB.UI.TWIG_PARTIAL","placeholder":"partials/credits.html.twig"}
             footer_links: {"type":"list","label":"Links","fields":{".title":{"type":"text","label":"ORB.UI.TITLE","placeholder":""},".url":{"type":"text","label":"URL","placeholder":""}}}
+            social_links: {"type":"list","label":"ORB.UI.SOCIAL_PROFILES","fields":{".title":{"type":"text","label":"ORB.UI.TITLE","placeholder":""},".url":{"type":"text","label":"URL","placeholder":""},".icon":{"type":"select","label":"ORB.UI.ICON","default":"","options":{"":"–"},"@data-options":"Grav\\Theme\\Aurora::iconOptions"}}}
         group4:
           type: tab
           title: ORB.UI.DOCUMENTATION
           fields:
             docs_root: {"type":"text","label":"ORB.UI.ROOT_ROUTE","placeholder":""}
             docs_toc: {"type":"toggle","label":"ORB.UI.TABLE_OF_CONTENTS","highlight":1,"default":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
+            docs_toc_depth: {"type":"select","label":"ORB.UI.DEEPEST_HEADING","default":3,"options":{"2":"H2","3":"H3","4":"H4","5":"H5","6":"H6"}}
+            docs_toc_position: {"type":"select","label":"ORB.UI.CONTENTS_POSITION","default":"right","options":{"right":"ORB.UI.RIGHT","left":"ORB.UI.LEFT","above":"ORB.UI.ABOVE_ARTICLE"}}
+            docs_width: {"type":"select","label":"ORB.UI.ARTICLE_WIDTH","default":"standard","options":{"compact":"ORB.UI.COMPACT","standard":"Standard","wide":"ORB.UI.WIDE"}}
+            docs_auto_versions: {"type":"toggle","label":"ORB.UI.DISCOVER_VERSION_FOLDERS","highlight":1,"default":0,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
+            docs_redirect: {"type":"toggle","label":"ORB.UI.REDIRECT_UNVERSIONED_PATHS","highlight":1,"default":0,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
+            docs_scoped_search: {"type":"toggle","label":"ORB.UI.SEARCH_THE_CURRENT_MANUAL_AND_VERSION","highlight":1,"default":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
+            docs_htmx: {"type":"toggle","label":"ORB.UI.USE_HTMX_FOR_DOCUMENTATION_NAVIGATION","highlight":1,"default":0,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
             docs_versions: {"type":"list","label":"ORB.UI.VERSIONS","fields":{".title":{"type":"text","label":"ORB.UI.TITLE","placeholder":""},".url":{"type":"text","label":"URL","placeholder":""}}}
             edit_url: {"type":"text","label":"ORB.UI.EDIT_BASE_URL","placeholder":""}
             copy_code: {"type":"toggle","label":"ORB.UI.COPY_CODE","highlight":1,"default":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}

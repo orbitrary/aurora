@@ -13,6 +13,8 @@ Open **Identity → Enable SVG animations** in Aurora’s settings, or set `svg_
 
 A plain image, background image, embedded document or independent JavaScript player has its own animation behaviour. Provide a still alternative or integrate the setting into the player. A script that forces presentation styles can override normal CSS handling.
 
+For catalogue SVGs, keep CSS keyframes and animation declarations in ordinary `<style>` blocks. Static paint rules can share a block with the animation. Use scoped classes for selectors and independent timing offsets. The inline renderer prefixes IDs and rewrites local paint and link references. CSS ID selectors and SMIL timing references to other elements keep their original names.
+
 ## Pair an external SVG with a still
 
 ~~~html

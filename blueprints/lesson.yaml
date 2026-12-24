@@ -1,0 +1,22 @@
+title: ORB.UI.LESSON
+extends@:
+  type: default
+  context: blueprints://orb-base
+form:
+  fields:
+    tabs:
+      fields:
+        orb:
+          replace-fields@: true
+          type: tab
+          title: Aurora
+          fields:
+            header.orb.palette: {"type":"select","label":"Palette","default":"","options":{"":"ORB.UI.INHERIT","default":"ORB.UI.SITE_DEFAULT"},"@data-options":"Grav\\Theme\\Aurora::paletteOptions"}
+            header.orb.inherit_palette: {"type":"toggle","label":"ORB.UI.APPLY_PIN_TO_DESCENDANTS","highlight":1,"default":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
+            header.orb.footer: {"type":"toggle","label":"ORB.UI.SHOW_FOOTER","highlight":1,"default":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
+            header.orb.profile: {"type":"select","label":"ORB.UI.TYPOGRAPHY","default":"","options":{"":"ORB.UI.INHERIT","standard":"Standard","compact":"ORB.UI.COMPACT","reading":"ORB.UI.READING"}}
+            header.orb.description: {"type":"textarea","label":"ORB.UI.DESCRIPTION","rows":4}
+            header.lesson.group: {"type":"text","label":"ORB.UI.LESSON_GROUP","placeholder":""}
+            header.lesson.minutes: {"type":"number","label":"ORB.UI.DURATION_IN_MINUTES","validate":{"type":"int","min":1,"max":1440,"required":false}}
+            header.lesson.video: {"type":"text","label":"ORB.UI.VIDEO_FROM_PAGE_MEDIA","placeholder":""}
+            header.lesson.captions: {"type":"text","label":"ORB.UI.WEBVTT_CAPTIONS","placeholder":""}

@@ -1,20 +1,27 @@
 {% extends 'partials/base.html.twig' %}
-{% block content %}
-  {% set query = page.header.content.items is defined ? 'content' : {items:'@self.modules',order:{by:'default',dir:'asc'}} %}
-  {% set modules = page.collection(query, false).modules %}
-  {% set blocks = [] %}
-  {% set has_hero = false %}
-  {% set anchors = [] %}
-  {% for module in modules %}
-    {% if module.template != 'modular/hero' or module.header.hero.art != '-off' or module.content|trim %}
-      {% set key = module.header.anchor|default(module.slug|trim('_')) %}
-      {% set anchor = key matches '/^[a-z][a-z0-9_-]*$/' ? key : 'section-' ~ loop.index %}
-      {% if anchor in anchors %}{% set anchor = 'dup-' ~ loop.index ~ '-' ~ anchor %}{% endif %}
-      {% set anchors = anchors|merge([anchor]) %}
-      {% set blocks = blocks|merge([{part:module, anchor:'orb-' ~ anchor}]) %}
-      {% if module.template == 'modular/hero' and module.header.hero.art != '-off' %}{% set has_hero = true %}{% endif %}
+{% set query = page.header.content.items is defined ? 'content' : {items:'@self.modules',order:{by:'default',dir:'asc'}} %}
+{% set modules = page.collection(query, false).modules %}
+{% set blocks = [] %}
+{% set has_hero = false %}
+{% set anchors = [] %}
+{% set sections = [] %}
+{% for module in modules %}
+  {% if module.template != 'modular/hero' or module.header.hero.art != '-off' or module.content|trim %}
+    {% set key = module.header.anchor|default(module.slug|trim('_')) %}
+    {% set anchor = key matches '/^[a-z][a-z0-9_-]*$/' ? key : 'section-' ~ loop.index %}
+    {% if anchor in anchors %}{% set anchor = loop.index ~ '-' ~ anchor %}{% endif %}
+    {% set anchors = anchors|merge([anchor]) %}
+    {% set section = {part:module, anchor:'orb-' ~ anchor} %}
+    {% set blocks = blocks|merge([section]) %}
+    {% if page.header.module_nav and (module.header.in_nav ?? true) %}
+      {% set sections = sections|merge([section]) %}
     {% endif %}
-  {% endfor %}
+    {% if module.template == 'modular/hero' and module.header.hero.art != '-off' %}{% set has_hero = true %}{% endif %}
+  {% endif %}
+{% endfor %}
+{% set orb_sections = page.header.module_nav_position == 'header' ? sections : [] %}
+
+{% block content %}
   {% if not has_hero %}
     {% if has_banner %}
       {% include 'partials/hero.html.twig' %}
@@ -31,13 +38,9 @@
       <div class="orb-prose" data-orb-profile="{{ opts.profile|default(cfg.profile)|e }}">{{ page.content|raw }}</div>
     </div>
   {% endif %}
-  {% if page.header.module_nav and blocks|length > 1 %}
+  {% if sections and not orb_sections %}
     <nav class="orb-wrap ob-jumps orb-no-print" aria-label="{{ 'ORB.TOC'|t|e }}">
-      {% for section in blocks %}
-        {% if section.part.header.in_nav ?? true %}
-          <a class="orb-label" href="#{{ section.anchor|e }}">{{ section.part.menu|e }}</a>
-        {% endif %}
-      {% endfor %}
+      {% include 'partials/modules/sections.html.twig' with {sections:sections, primary:false} only %}
     </nav>
   {% endif %}
   {% for section in blocks %}

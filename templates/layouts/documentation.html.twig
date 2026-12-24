@@ -15,9 +15,10 @@
 {% endmacro %}
 
 {% block content %}
-{% set handbook = orb_docs(page,cfg.docs_versions,cfg.docs_root) %}
+{% set handbook = orb_docs(page,cfg.docs_versions,cfg.docs_root,cfg.docs_auto_versions ?? false) %}
 {% set root = handbook.root %}
-<div class="orb-wrap docs-layout">
+{% set position = cfg.docs_toc_position in ['left','above'] ? cfg.docs_toc_position : 'right' %}
+<div class="orb-wrap docs-layout" data-contents="{{ position|e }}" data-width="{{ cfg.docs_width|e }}">
   <aside class="docs-rail orb-no-print">
     {% if handbook.versions %}
     <details class="version">
@@ -38,11 +39,11 @@
     </details>
   </aside>
 
-  {% if opts.toc ?? cfg.docs_toc %}
+  {% if (opts.toc is defined and opts.toc is not same as('') and opts.toc is not null) ? opts.toc : cfg.docs_toc %}
   <aside class="doc-toc orb-no-print">
     <details class="doc-index" open>
       <summary class="orb-label">{{ 'ORB.TOC'|t }}</summary>
-      <nav data-orb-toc aria-label="{{ 'ORB.TOC'|t }}"></nav>
+      <nav data-orb-toc="{{ cfg.docs_toc_depth|default(3)|e }}" aria-label="{{ 'ORB.TOC'|t }}"></nav>
     </details>
   </aside>
   {% endif %}

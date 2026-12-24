@@ -1,0 +1,13 @@
+{% for notice in cfg.announcements|default([]) %}
+  {% set route = (notice.route ?? '')|trim('/') %}
+  {% set current = page.route|trim('/') %}
+  {% set matches = not notice.route or route == current or (route == '' and page.home)
+      or (notice.descendants and (route == '' or current starts with (route ~ '/'))) %}
+  {% if (notice.enabled ?? true) and matches and notice.text %}
+    {% set href = orb_url(notice.url ?? '') %}
+    <aside class="notice-strip orb-label" data-tone="{{ notice.tone in ['plain', 'warning'] ? notice.tone|e : 'info' }}">
+      {{ notice.text|e }}
+      {% if href and notice.action %}<a href="{{ href|e }}">{{ notice.action|e }}</a>{% endif %}
+    </aside>
+  {% endif %}
+{% endfor %}

@@ -28,6 +28,9 @@
 @import "./parts/forms.css" layer(components);
 @import "./parts/navigation.css" layer(components);
 @import "./parts/documentation.css" layer(components);
+@import "./parts/components.css" layer(components);
+@import "./parts/course.css" layer(components);
+@import "./parts/publishing.css" layer(components);
 @import "./parts/versions.css" layer(components);
 @import "./parts/modules.css" layer(components);
 @import "./parts/plugins.css";

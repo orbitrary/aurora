@@ -1,9 +1,46 @@
 {% set w = cfg.widgets %}
-{% if page.template == 'blog' and ((w.archives and archives_data) or (w.taxonomy and taxonomylist)) %}
-<aside class="orb-widgets">
-{% if w.archives and archives_data and config.plugins.archives.enabled %}<section><h2 class="orb-subhead">{{ 'ORB.ARCHIVES'|t }}</h2>{% include 'partials/archives.html.twig' ignore missing %}</section>{% endif %}
-{% if w.taxonomy and taxonomylist and config.plugins.taxonomylist.enabled %}<section><h2 class="orb-subhead">{{ 'ORB.TAGS'|t }}</h2>{% include 'partials/taxonomylist.html.twig' ignore missing with {taxonomy:'tag'} %}</section>{% endif %}
-</aside>
+{% set widgets %}
+  {% if page.template == 'blog' %}
+    {% if w.archives and archives_data and config.plugins.archives.enabled %}
+      <section>
+        <h2 class="orb-subhead">{{ 'ORB.ARCHIVES'|t }}</h2>
+        {% include 'partials/archives.html.twig' ignore missing %}
+      </section>
+    {% endif %}
+    {% if w.taxonomy and taxonomylist and config.plugins.taxonomylist.enabled %}
+      <section>
+        <h2 class="orb-subhead">{{ 'ORB.TAGS'|t }}</h2>
+        {% include 'partials/taxonomylist.html.twig' ignore missing with {taxonomy:'tag'} %}
+      </section>
+    {% elseif page.header.sidebar and 'tag' in (config.site.taxonomies ?? [])
+        and (page.header.content.url_taxonomy_filters ?? config.system.pages.url_taxonomy_filters) %}
+      {% set topics = orb_blog_tags(page) %}
+      {% if topics %}
+        {% import 'partials/modules/tags.html.twig' as tags %}
+        <section>
+          <h2 class="orb-subhead">{{ 'ORB.TAGS'|t }}</h2>
+          <div class="ob-topics">{{ tags.links(topics, page, config) }}</div>
+        </section>
+      {% endif %}
+    {% endif %}
+    {% if w.feeds and config.plugins.feed.enabled %}
+      <section class="orb-no-print">
+        <h2 class="orb-subhead">{{ 'ORB.FEEDS'|t }}</h2>
+        <div class="ob-feeds">
+          <a type="application/rss+xml" href="{{ page.url|e }}.rss">RSS</a>
+          <a type="application/atom+xml" href="{{ page.url|e }}.atom">Atom</a>
+        </div>
+      </section>
+    {% endif %}
+  {% endif %}
+  {% if w.related and related_pages and config.plugins.relatedpages.enabled %}
+    <section>
+      <h2 class="orb-subhead">{{ 'ORB.RELATED'|t }}</h2>
+      {% include 'partials/relatedpages.html.twig' ignore missing %}
+    </section>
+  {% endif %}
+{% endset %}
+{% if widgets|trim %}<aside class="orb-widgets">{{ widgets|raw }}</aside>{% endif %}
+{% if cfg.comments == 'free' and enable_comments_plugin and config.plugins.comments.enabled and page.header.comments is not same as(false) %}
+  {% include 'partials/comments.html.twig' %}
 {% endif %}
-{% if w.related and related_pages and config.plugins.relatedpages.enabled %}<aside class="orb-widgets"><section><h2 class="orb-subhead">{{ 'ORB.RELATED'|t }}</h2>{% include 'partials/relatedpages.html.twig' ignore missing %}</section></aside>{% endif %}
-{% if cfg.comments == 'free' and enable_comments_plugin and config.plugins.comments.enabled and page.header.comments is not same as(false) %}{% include 'partials/comments.html.twig' ignore missing %}{% endif %}

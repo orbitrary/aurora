@@ -72,7 +72,7 @@ final class ArtworkText
     /** @return list<string> Requested language, primary language and English, in lookup order. */
     private function fallback(string $locale): array
     {
-        $languages = array_values(array_unique([$locale, explode('-', $locale, 2)[0], 'en']));
+        $languages = array_values(array_unique([$locale, substr($locale, 0, strcspn($locale, '-_')), 'en']));
         foreach ($languages as $language) {
             $this->load($language);
         }

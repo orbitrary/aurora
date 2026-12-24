@@ -52,11 +52,17 @@ The panorama stays still by default. To allow subtle loops across the site, enab
 | Journal and articles | `blog.md`, `item.md` | [Journal](examples/pages/03.blog/) |
 | Empty or status page | `empty.md` | [Saved items](examples/pages/05.empty/empty.en.md) |
 | Versioned manual or API reference | `docs.md`, `chapter.md`, `doc.md`, `api-collection.md`, `api-endpoint.md` | [Field guide](examples/pages/02.docs/) |
+| Course and lessons | `course.md`, `lesson.md` | [Course](examples/pages/09.course/) |
 | Full-page HTML, print or redirect | `static.md`, `static-print.md`, `static-redirect.md` | [Full page](examples/pages/06.static/), [print](examples/pages/07.print/), [redirect](examples/pages/08.redirect/) |
 
 ## Guides
 
 - [Set up the site](docs/Setup.md) · Logo uploads, navigation, shared footer, page layouts and versioned documentation.
+- [Navigation](docs/Navigation.md) · Announcements, menu extensions, accounts and optional HTMX navigation.
+- [Manuals and editions](docs/Versions.md) · Discover versions, redirect missing unversioned paths and search a single edition.
+- [Documentation components](docs/Components.md) · Tabs, steps, accordions, file trees and API references.
+- [Publishing](docs/Publishing.md) · Journal filters, widgets, section navigation and media galleries.
+- [Courses](docs/Courses.md) · Organise lessons, include video captions and track reading progress locally.
 - [Colours and typography](docs/Design.md) · Pin palettes to sections, adjust spacing, apply custom CSS and compile Tailwind.
 - [Add site artwork](docs/Artwork.md) · Install a project identity with three trusted SVGs and a cache clear.
 - [Panoramas](docs/Hero.md) · Choose from 150 day and night pairs or use page media.
