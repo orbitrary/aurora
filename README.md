@@ -1,11 +1,11 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/header-dark.svg">
+  <img src="docs/images/header-light.svg" alt="Aurora. Publishing and documentation for Grav." width="1200">
+</picture>
+
 # Aurora
 
 Aurora is a standalone Grav 2.x theme for publishing articles, documentation and full-page layouts. It includes a purple and blue illustration library, 21 colour palettes, local fonts, a compiled Tailwind stylesheet and a local Alpine.js CSP build. You can run Aurora without a parent theme, a Node.js server or a CDN.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero/veil/lagoon-dark.svg">
-  <img src="assets/hero/veil/lagoon-light.svg" alt="A violet nebula frames a star reflected in a shallow lagoon.">
-</picture>
 
 ## Install the theme
 
