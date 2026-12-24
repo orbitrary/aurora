@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A lily of four stars rises above a thin line marking the horizon."><title>The lily</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="charts-lily-compass-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="charts-lily-compass-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="charts-lily-compass-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+[data-orb-hero="charts-lily-compass-dark"] [data-stroke="accent"]{stroke:var(--orb-accent,#78B9FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-charts-lily-compass-dark-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="charts-lily-compass-dark"] [data-layer="glints"]{animation:aurora-charts-lily-compass-dark-glints 16s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="charts-lily-compass-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(375 96) scale(0.42)"><path fill="#BCA6FF" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="429" cy="65" rx="1.4" ry="1.4"/><ellipse fill="#78B9FF" data-fill="accent" cx="544" cy="47" rx="1" ry="1"/><path fill="#202045" d="M0 194Q146 187 284 176L379 151 428 124 517 108 600 70V220H0Z"/><path fill="#1B3562" d="M0 214L250 207 342 185 412 191 484 164 555 162 600 143V220H0Z"/><path fill="#29275D" d="M0 220H314L361 200 430 206 478 191 540 198 600 181V220Z"/><path fill="#8563D9" d="M352 149Q410 86 485 51Q555 61 600 96V124Q553 77 487 79Q418 107 367 152Z"/><path fill="#BCA6FF" data-fill="primary" d="M480 184L420 122 465 107 486 49 505 105 552 120 506 148Z"/><path fill="#78B9FF" data-fill="accent" d="M420 122L465 107 480 184 441 160Z"/><path fill="#31518E" d="M486 49L505 105 552 120 504 128 480 184 486 122Z"/><path fill="none" stroke="#78B9FF" data-stroke="accent" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M374 151H588M486 44L479 214M421 121L551 120M441 160L506 148"/><path fill="none" stroke="#FDFBFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M486 49L465 107 420 122 480 184 552 120 505 105 486 49ZM465 107L505 105M486 49V122L480 184"/><path fill="none" stroke="#74E0E2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M427 207L454 205M506 196L545 192M489 214H523"/><g data-layer="glints"><g transform="translate(486 49) scale(0.99)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(420 122) scale(0.76)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(465 107) scale(0.59)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(552 120) scale(0.75)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(480 184) scale(0.82)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(545 151) scale(0.42)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(402 151) scale(0.3)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><path fill="#31518E" d="M467 212L481 203 493 207 480 216Z"/></g></g>
+</g>
+</svg>

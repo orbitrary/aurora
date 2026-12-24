@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Glowing fissures branch across the night side of a planet."><title>Lava hemisphere</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="worlds-lava-hemisphere-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="worlds-lava-hemisphere-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="worlds-lava-hemisphere-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+[data-orb-hero="worlds-lava-hemisphere-light"] [data-stroke="accent"]{stroke:var(--orb-accent,#1965D4)}
+[data-orb-hero="worlds-lava-hemisphere-light"] [data-stroke="primary"]{stroke:var(--orb-primary,#7146DA)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-worlds-lava-hemisphere-light-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="worlds-lava-hemisphere-light"] [data-layer="glints"]{animation:aurora-worlds-lava-hemisphere-light-glints 15s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="worlds-lava-hemisphere-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(366 98) scale(0.42)"><path fill="#7146DA" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#7146DA" data-fill="primary" cx="419" cy="56" rx="1.4" ry="1.4"/><ellipse fill="#1965D4" data-fill="accent" cx="481" cy="25" rx="1" ry="1"/><path fill="#E7E4FF" d="M283 220Q377 154 600 61V220Z"/><ellipse fill="#ACD7FF" cx="510" cy="118" rx="91" ry="91"/><ellipse fill="#302A63" cx="510" cy="118" rx="81" ry="81"/><path fill="#AC95F8" d="M431 137Q464 132 476 104Q489 78 519 77Q552 75 574 101Q559 50 511 42Q460 42 437 83Z"/><path fill="#7146DA" data-fill="primary" d="M450 157L471 132 492 132 516 110 547 117 577 94 582 108 548 130 522 123 499 149 477 145 458 171Z"/><path fill="none" stroke="#1965D4" data-stroke="accent" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M461 178L498 169 516 145 539 151 555 139 571 147M500 169L514 188 536 191M518 110L524 88 548 72"/><path fill="none" stroke="#26B8CA" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M462 173L476 152 493 152 519 130 549 137 576 119M484 157L473 173M518 131L524 113"/><path fill="none" stroke="#7146DA" data-stroke="primary" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M448 137Q464 132 478 115"/><g data-layer="glints"><g transform="translate(493 133) scale(0.52)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(549 121) scale(0.64)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(518 117) scale(0.76)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(517 146) scale(0.48)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(538 151) scale(0.48)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g></g></g>
+</g>
+</svg>

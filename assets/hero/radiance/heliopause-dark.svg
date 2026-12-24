@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A stellar wind meets a curved boundary marked by bands of light."><title>The heliopause</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="radiance-heliopause-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="radiance-heliopause-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="radiance-heliopause-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-radiance-heliopause-dark-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="radiance-heliopause-dark"] [data-layer="glints"]{animation:aurora-radiance-heliopause-dark-glints 10s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="radiance-heliopause-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(360 80) scale(0.42)"><path fill="#BCA6FF" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="396" cy="54" rx="1.4" ry="1.4"/><ellipse fill="#78B9FF" data-fill="accent" cx="524" cy="32" rx="1" ry="1"/><path fill="#202045" d="M292 220Q335 65 466 53L600 49V220Z"/><path fill="#1B3562" d="M311 220C358 49 462 57 600 65V220Z"/><path fill="#78B9FF" data-fill="accent" d="M335 220C385 57 467 65 600 84V220Z"/><path fill="#29275D" d="M356 220C393 77 487 70 600 94V220Z"/><path fill="#BCA6FF" data-fill="primary" d="M380 220Q442 55 600 120V220Z"/><path fill="#151936" data-fill="background-secondary" d="M405 220C430 110 533 98 600 129V220Z"/><path fill="#74E0E2" d="M495 173L389 177 503 186Z"/><path fill="#8563D9" d="M516 169L427 125 518 153Z"/><ellipse fill="#BCA6FF" data-fill="primary" cx="527" cy="176" rx="49" ry="49"/><ellipse fill="#78B9FF" data-fill="accent" cx="527" cy="176" rx="36" ry="36"/><g transform="translate(527 176) scale(3.1)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><path fill="none" stroke="#74E0E2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M350 175Q406 43 586 79"/><g data-layer="glints"><g transform="translate(385 151) scale(0.6)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(425 84) scale(0.6)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(487 64) scale(0.6)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g></g></g>
+</g>
+</svg>

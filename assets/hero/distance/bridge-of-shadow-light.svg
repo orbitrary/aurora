@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A rocky span casts a long shadow across a bright valley."><title>Bridge of shadow</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="distance-bridge-of-shadow-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="distance-bridge-of-shadow-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="distance-bridge-of-shadow-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-distance-bridge-of-shadow-light-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="distance-bridge-of-shadow-light"] [data-layer="glints"]{animation:aurora-distance-bridge-of-shadow-light-glints 12s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="distance-bridge-of-shadow-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(337 101) scale(0.42)"><path fill="#7146DA" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#7146DA" data-fill="primary" cx="452" cy="41" rx="1.4" ry="1.4"/><ellipse fill="#1965D4" data-fill="accent" cx="401" cy="67" rx="1" ry="1"/><path fill="#E7E4FF" d="M0 189Q175 191 289 162L367 143 439 109 486 125 531 91 600 86V220H0Z"/><path fill="#ACD7FF" d="M0 205L220 208 347 173 421 175 469 153 531 149 600 124V220H0Z"/><path fill="#1965D4" data-fill="accent" d="M237 220Q385 169 508 170Q564 158 600 133V220Z"/><path fill="#AC95F8" d="M300 220Q431 183 512 181Q563 174 600 158V173Q550 188 503 190Q433 190 347 220Z"/><path fill="#302A63" d="M0 220H244L339 195 364 197 388 166 404 137 446 124 474 111 496 81 544 64 600 57V107L570 100 526 127 482 141 452 160 411 169 392 199 356 214 343 220Z"/><path fill="#7146DA" data-fill="primary" d="M390 173L409 142 458 130 489 110 509 86 548 72 600 67V81L552 85 522 104 492 128 452 144 418 153 400 178Z"/><g transform="translate(0 4)"><path fill="#171634" d="M408 174Q466 179 531 192L600 207V217L527 207Q451 192 405 199Z"/></g><path fill="none" stroke="#26B8CA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M411 179L477 183 544 199M452 178L523 187M513 211H543"/><path fill="none" stroke="#7EB8FA" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M354 213L375 209 395 194M455 173Q490 163 523 173M480 204Q516 204 551 214M559 179L600 166"/><g transform="translate(495 112) scale(0.4)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g data-layer="glints"><g transform="translate(490 168) scale(0.6)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(557 169) scale(0.5)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(532 212) scale(0.46)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><path fill="none" stroke="#26B8CA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M448 173Q491 163 527 173Q544 175 563 167"/></g></g>
+</g>
+</svg>

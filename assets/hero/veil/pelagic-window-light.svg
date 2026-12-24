@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A gap between flowing bands of dust reveals a small group of stars."><title>Pelagic window</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="veil-pelagic-window-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="veil-pelagic-window-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="veil-pelagic-window-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-veil-pelagic-window-light-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="veil-pelagic-window-light"] [data-layer="glints"]{animation:aurora-veil-pelagic-window-light-glints 16s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="veil-pelagic-window-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(383 78) scale(0.42)"><path fill="#7146DA" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#7146DA" data-fill="primary" cx="459" cy="57" rx="1.4" ry="1.4"/><ellipse fill="#1965D4" data-fill="accent" cx="514" cy="41" rx="1" ry="1"/><path fill="#E7E4FF" d="M166 220C316 214 357 114 405 82Q460 39 600 32V220Z"/><path fill="#ACD7FF" d="M263 220C345 204 353 158 406 111C469 52 530 111 600 60V220Z"/><path fill="#AC95F8" d="M282 220C356 206 365 149 417 129C468 110 476 40 600 39C506 57 511 134 452 160C414 177 397 206 388 220Z"/><path fill="#302A63" d="M326 220C382 193 378 151 459 125C505 110 527 120 600 90V156C519 166 480 148 433 185L406 220Z"/><path fill="#1965D4" data-fill="accent" d="M393 220C429 180 468 176 518 173Q569 169 600 136V168C542 214 481 192 454 220Z"/><path fill="none" stroke="#7EB8FA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M413 198C440 172 462 163 505 159Q561 156 590 133"/><ellipse fill="#5D66A5" cx="377" cy="93" rx="1.1" ry="1.1"/><ellipse fill="#5D66A5" cx="437" cy="75" rx="1.2" ry="1.2"/><ellipse fill="#5D66A5" cx="521" cy="79" rx="1" ry="1"/><ellipse fill="#5D66A5" cx="569" cy="53" rx="1.5" ry="1.5"/><ellipse fill="#5D66A5" cx="586" cy="107" rx="1" ry="1"/><path fill="#1965D4" data-fill="accent" d="M320 217Q422 122 473 129Q424 140 320 217Z"/><g transform="translate(462 144) scale(0.6)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><path fill="none" stroke="#26B8CA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M417 197Q458 164 512 168T592 141"/><g data-layer="glints"><g transform="translate(489 134) scale(1.12)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(550 131) scale(0.48)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(430 167) scale(0.4)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#26B8CA" cx="517" cy="143" rx="1" ry="1"/></g></g>
+</g>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A slender courier ship climbs above the horizon with a bright trail behind it."><title>Courier burn</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="flight-courier-burn-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="flight-courier-burn-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="flight-courier-burn-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+[data-orb-hero="flight-courier-burn-light"] [data-stroke="accent"]{stroke:var(--orb-accent,#1965D4)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-flight-courier-burn-light-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="flight-courier-burn-light"] [data-layer="glints"]{animation:aurora-flight-courier-burn-light-glints 16s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="flight-courier-burn-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(375 98) scale(0.42)"><path fill="#7146DA" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#7146DA" data-fill="primary" cx="453" cy="90" rx="1.4" ry="1.4"/><ellipse fill="#1965D4" data-fill="accent" cx="556" cy="51" rx="1" ry="1"/><path fill="#E7E4FF" d="M242 220Q383 188 497 114L600 93V220Z"/><path fill="#ACD7FF" d="M252 220C379 179 473 157 600 139V162Q485 186 408 220Z"/><path fill="#302A63" d="M309 220Q450 210 600 162V220Z"/><g transform="translate(-121.25 -51.56) scale(1.23)"><path fill="#AC95F8" d="M337 202L459 143 538 124 490 157Z"/><path fill="#1965D4" data-fill="accent" d="M376 190L467 147 522 133 466 164Z"/><path fill="#302A63" d="M485 143L528 111 565 106 548 126 511 144 484 153Z"/><path fill="none" stroke="#5D66A5" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" d="M488 142L528 111 566 106"/><path fill="#7EB8FA" d="M522 118L545 110 535 124 517 131Z"/><path fill="none" stroke="#1965D4" data-stroke="accent" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M489 141L528 111 565 106 548 122"/><path fill="none" stroke="#26B8CA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M472 143L538 104 565 106"/></g><g data-layer="glints"><g transform="translate(-121.25 -51.56) scale(1.23)"><path fill="#FFFFFF" d="M427 172L483 145 495 145 456 167Z"/><g transform="translate(471 157) scale(0.52)"><path fill="#5545AF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(433 168) scale(0.3)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(564 107) scale(0.28)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g></g></g></g>
+</g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Guide lights lead a small ship into the dark opening of a hangar."><title>Hangar lock</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="flight-hangar-lock-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="flight-hangar-lock-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="flight-hangar-lock-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-flight-hangar-lock-dark-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="flight-hangar-lock-dark"] [data-layer="glints"]{animation:aurora-flight-hangar-lock-dark-glints 13s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="flight-hangar-lock-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(383 100) scale(0.42)"><path fill="#BCA6FF" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="464" cy="67" rx="1.4" ry="1.4"/><ellipse fill="#78B9FF" data-fill="accent" cx="552" cy="51" rx="1" ry="1"/><path fill="#202045" d="M287 220Q380 184 478 76L600 55V220Z"/><path fill="#1B3562" d="M339 220L421 105 547 67 600 83V220Z"/><path fill="#29275D" d="M390 220L467 99 568 92 600 142V220Z"/><path fill="#BCA6FF" data-fill="primary" d="M443 173L481 109 554 103 580 145 548 180Z"/><path fill="#0F122D" d="M457 167L491 118 548 114 566 145 544 168Z"/><path fill="#78B9FF" data-fill="accent" d="M345 220L482 161 540 163 600 220Z"/><path fill="none" stroke="#FDFBFF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" d="M363 220L482 161M417 220L495 163M590 220L541 162"/><path fill="none" stroke="#74E0E2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M469 148L488 116 545 112M437 215L488 166"/><path fill="none" stroke="#FDFBFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" d="M470 202L489 170"/><g data-layer="glints"><g transform="translate(485 164) scale(0.5)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(518 161) scale(0.5)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(548 162) scale(0.5)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><path fill="#FDFBFF" d="M497 156L528 133 526 151 514 155 509 163Z"/></g></g>
+</g>
+</svg>

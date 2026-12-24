@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Broken rings of light spread around a bright star."><title>Blue light echo</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="radiance-blue-echo-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="radiance-blue-echo-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="radiance-blue-echo-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+[data-orb-hero="radiance-blue-echo-light"] [data-stroke="accent"]{stroke:var(--orb-accent,#1965D4)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-radiance-blue-echo-light-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="radiance-blue-echo-light"] [data-layer="glints"]{animation:aurora-radiance-blue-echo-light-glints 12s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="radiance-blue-echo-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(364 94) scale(0.42)"><path fill="#7146DA" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#7146DA" data-fill="primary" cx="410" cy="40" rx="1.4" ry="1.4"/><ellipse fill="#1965D4" data-fill="accent" cx="541" cy="40" rx="1" ry="1"/><path fill="#E7E4FF" d="M278 220Q413 186 432 117Q478 61 600 42V220Z"/><path fill="#ACD7FF" d="M393 149C354 101 432 40 501 50C572 47 615 111 569 159C514 216 420 187 393 149ZM407 135C426 177 514 187 554 146C590 104 548 67 496 65C449 64 386 104 407 135Z"/><path fill="#AC95F8" d="M438 147C397 130 423 82 474 75C534 56 574 118 537 152C511 178 463 167 438 147ZM446 134C452 153 505 160 524 141C551 115 513 81 476 88Q432 96 446 134Z"/><path fill="none" stroke="#1965D4" data-stroke="accent" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M393 149C417 184 510 203 554 170M458 99C491 81 531 105 524 129M407 95Q425 69 456 63"/><ellipse fill="#7146DA" data-fill="primary" cx="482" cy="119" rx="23" ry="23"/><ellipse fill="#7EB8FA" cx="482" cy="119" rx="17" ry="17"/><path fill="none" stroke="#26B8CA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M388 143C354 38 563 14 580 109M443 145Q459 162 498 157"/><path fill="none" stroke="#1965D4" data-stroke="accent" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M417 147Q388 107 435 79"/><g data-layer="glints"><g transform="translate(482 119) scale(1.75)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(450 143) scale(0.48)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(530 130) scale(0.48)"><path fill="#5545AF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#FFFFFF" cx="566" cy="108" rx="2.1" ry="2.1"/><ellipse fill="#FFFFFF" cx="407" cy="127" rx="1.3" ry="1.3"/></g></g>
+</g>
+</svg>

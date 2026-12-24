@@ -1,5 +1,5 @@
 'use strict'
-const {V,B,K,W,p,q,u,l,w,v,d,o,b,g,m,t}=require('./primitives.cjs')
+const {V,B,K,W,p,q,u,l,w,v,d,o,b,g,m,t,center}=require('./primitives.cjs')
 module.exports=['Wildlife','Tierwelt',[
   ['whale','Blue whale','Blauwal',10,
     p('M61 54Q84 58 81 37Q64 31 66 15Q80 13 84 26Q91 13 99 16Q99 32 89 37C104 93 3 98 3 59C3 23 55 17 61 54')+d(20,50,5,W)+w('M6 62Q20 70 40 56')+l('M37 20Q31 3 21 9M38 20Q44 3 52 6',B,5)],
@@ -20,5 +20,48 @@ module.exports=['Wildlife','Tierwelt',[
   ['jellyfish','Jellyfish','Qualle',6,
     m(4,i=>t(i*17,0,l('M25 51C9 66 38 73 22 89',B,6)))+p('M6 55C6-6 94-6 94 55Q83 67 72 55Q61 67 50 55Q39 67 28 55Q17 67 6 55')+w('M23 37Q28 24 42 22',4)+d(64,45,4,W),18],
   ['squirrel','Squirrel','Eichhörnchen',13,
-    q('M36 88C-14 56 1 4 25 6Q55 8 44 34C22 23 26 56 50 53Z')+p('M29 90C31 62 47 60 49 30L45 8L62 21Q84 17 95 43L74 50Q64 57 77 82L90 90Z')+d(73,33,4,W)+w('M39 79Q42 63 56 67Q67 70 59 83')]
+    q('M36 88C-14 56 1 4 25 6Q55 8 44 34C22 23 26 56 50 53Z')+p('M29 90C31 62 47 60 49 30L45 8L62 21Q84 17 95 43L74 50Q64 57 77 82L90 90Z')+d(73,33,4,W)+w('M39 79Q42 63 56 67Q67 70 59 83')],
+  ['axolotl','Axolotl in a specimen channel','Axolotl im Beobachtungskanal',0,
+    l('M57 44L45 22M50 32L39 29M66 39L65 14M65 22L74 17M81 43L96 23M89 33L98 34M30 54L31 36L25 32M36 58L24 72L29 78M57 58L62 75L68 78',B)+
+      p('M1 42Q17 60 41 45Q55 29 78 39C110 53 89 78 58 66Q14 79 1 42Z')+q('M2 42Q21 60 42 46Q27 68 2 50Z')+d(65,49,3,W)+
+      d(83,51,3,W)+w('M69 58Q74 62 79 58',2.5),-16,1.06],
+  ['bee-orbit','Bee in a greenhouse orbit','Biene im orbitalen Gewächshaus',3,
+    center(79.25,58,1.5702,v('M92 84L91 69',2)+
+      p('M91 69Q81 79 77 72Q73 65 85 63Q78 52 86 50Q95 49 95 61Q104 53 109 59Q112 67 98 68Q107 76 101 79Q94 81 91 69Z')+
+      d(93,66,3.5,W)+q('M60 50Q51 32 62 31Q73 30 70 48Q79 37 86 43Q88 50 74 55Z')+o(64,54,14,8)+
+      w('M61 48L66 60M67 47L73 56',1.6)+d(51,55,2.2))],
+  ['coral-fan','Coral fan at dawn','Korallenfächer im Morgengrauen',19,
+    p('M2 91Q26 74 40 77L48 39L55 72Q74 68 98 91Z')+
+      v('M18 22Q20 57 51 77Q91 55 88 23M51 69Q35 40 39 15M52 56L64 11M52 61L72 37L74 26',6)+
+      l('M26 48L8 40L6 27M20 33L29 20V12M41 34L51 19V9M62 23L55 15M72 38L84 34L94 18M82 49L95 45M35 63L20 60L9 52M36 53L32 39',B)+
+      w('M22 86L38 82M63 81L74 82',3)],
+  ['crane','Crane at the salt pool','Kranich am Salzbecken',9,
+    v('M39 54L36 89H46M54 55L62 73L84 65L89 68')+
+      p('M3 32C24 29 49 53 61 29Q49 6 69 5Q79 6 79 17L70 20C85 58 32 79 3 32Z')+
+      q('M11 38Q19 37 32 43Q47 49 57 40Q47 66 11 38ZM76 12L100 18L75 20Z')+d(70,13,2.4,W)+w('M21 43L34 48',2.4),0,1.04],
+  ['gecko','Gecko on a thermal wall','Gecko an einer warmen Wand',13,
+    v('M50 59C31 71 8 55 10 72S45 89 40 77',8)+o(53,50,24,14)+o(74,38,19,15)+d(83,34,3,W)+
+      t(41,48,g(-63,l('M0 0L-6-12L4-22',B,5)+l('M4-21L3-28M4-21L11-25M4-21L11-18',B,3),0,0))+
+      t(63,41,g(-14,l('M0 0L-6-12L4-22',B,5)+l('M4-21L3-28M4-21L11-25M4-21L11-18',B,3),0,0))+
+      t(45,55,g(137,l('M0 0L-6-12L4-22',B,5)+l('M4-21L3-28M4-21L11-25M4-21L11-18',B,3),0,0))+
+      t(69,48,g(100,l('M0 0L-6-12L4-22',B,5)+l('M4-21L3-28M4-21L11-25M4-21L11-18',B,3),0,0))+m(3,i=>d(43+8*i,50,2,W)),-18],
+  ['horseshoe-crab','Horseshoe crab in a tide tray','Pfeilschwanzkrebs im Gezeitenbecken',16,
+    q('M20 42L24 67L45 75L50 102L55 75L76 67L80 42Z')+p('M8 62C-4-18 104-18 92 62Q50 34 8 62Z')+
+      w('M22 36Q35 12 57 17M37 55L50 61L63 55M40 65L50 69L60 65',3)+d(25,41,3,W)+d(75,41,3,W)+
+      v('M24 53L17 58M76 53L83 58M26 61L19 67M74 61L81 67',3),22],
+  ['manta','Manta under ice','Mantarochen unter dem Eis',14,
+    p('M0 17Q32 37 42 26L44 14L50 22L57 14L59 26Q74 36 100 17Q95 48 59 59Q48 80 38 59Q8 47 0 17Z')+
+      q('M2 21Q11 36 41 35L40 58Q12 50 2 21ZM98 21Q90 36 59 35V58Q88 48 98 21Z')+v('M50 56Q48 81 72 92')+d(42,30,3,W)+
+      d(58,30,3,W),-16],
+  ['mountain-goat','Ridge goat under a pale planet','Bergziege unter einem blassen Planeten',2,
+    p('M4 83L19 74L45 76L69 66L96 90H13Z')+l('M28 52L24 75M38 52L43 75M53 51L55 72M61 49L69 66',B,5)+
+      q('M12 30L23 38L56 35L68 17L79 17L91 28L83 36L74 32L62 54L29 58L22 48Z')+v('M68 20Q49 5 64 4M77 18Q62 5 77 5')+
+      d(79,24,2.6,W)+w('M29 43L45 42',3)],
+  ['seahorse','Seahorse among drifting fronds','Seepferdchen zwischen treibenden Algen',15,
+    center(86,58.5,1.5156,p('M77 72Q57 65 62 50Q67 40 78 38L89 29L100 35L102 43L111 47L107 53L96 50Q80 54 81 63Q89 64 96 72Q100 85 85 88Q73 89 70 80Q69 73 77 72Z')+
+      q('M76 70Q63 62 67 52Q72 43 82 43Q73 53 76 59Q77 66 81 72Z')+d(95,41,2.1,W)+w('M77 77Q76 83 85 83Q94 80 88 75',1.92))],
+  ['silkmoth','Silkmoth near a window','Seidenspinner am Fenster',8,
+    center(81,56.5,1.2987,p('M77 48Q54 25 44 39Q37 51 59 64Q47 73 59 79Q75 80 81 62Q89 80 103 78Q116 72 103 63Q126 48 117 37Q106 27 84 48Z')+
+      q('M77 51Q61 36 50 42Q55 55 72 61ZM87 51Q101 33 112 41Q112 53 92 61ZM72 65Q58 67 62 74Q68 74 75 66ZM91 65Q101 65 105 72Q100 75 91 65Z')+
+      v('M81 49Q77 38 71 36M81 49Q85 39 91 36',2.2)+o(82,57,4,11,K)+d(65,52,2,W)+d(99,51,2,W)),16]
 ]]

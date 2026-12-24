@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Beams from two tilted frames converge on a single point below."><title>Stereo baseline</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="field-stereo-baseline-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="field-stereo-baseline-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="field-stereo-baseline-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+[data-orb-hero="field-stereo-baseline-light"] [data-stroke="primary"]{stroke:var(--orb-primary,#7146DA)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-field-stereo-baseline-light-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="field-stereo-baseline-light"] [data-layer="glints"]{animation:aurora-field-stereo-baseline-light-glints 15s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="field-stereo-baseline-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(493 92) scale(0.42)"><path fill="#7146DA" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#7146DA" data-fill="primary" cx="415" cy="65" rx="1.4" ry="1.4"/><ellipse fill="#1965D4" data-fill="accent" cx="562" cy="79" rx="1" ry="1"/><path fill="#E7E4FF" d="M295 220Q409 161 600 88V220Z"/><path fill="#ACD7FF" d="M317 220L427 183 469 200 543 178 600 146V220Z"/><path fill="#302A63" d="M210 220L365 198 447 194 488 183 517 188 600 152V220Z"/><path fill="#1965D4" data-fill="accent" d="M419 220L488 183 523 190 563 183 533 206Z"/><path fill="#7146DA" data-fill="primary" d="M397 133L442 116 470 143 429 161Z"/><path fill="#1965D4" data-fill="accent" d="M518 148L551 114 587 134 554 171Z"/><path fill="#302A63" d="M412 134L441 123 458 140 430 153Z"/><path fill="#302A63" d="M529 146L551 124 574 136 551 159Z"/><g opacity="0.7"><path fill="#AC95F8" d="M436 136L462 196 493 186Z"/></g><g opacity="0.85"><path fill="#7EB8FA" d="M550 143L480 172 492 197Z"/></g><ellipse fill="#26B8CA" cx="489" cy="185" rx="7.6" ry="7.6"/><g transform="translate(489 185)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><path fill="none" stroke="#7146DA" data-stroke="primary" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M435 136L485 181 551 143"/><g data-layer="glints"><g transform="translate(436 137) scale(0.66)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(552 140) scale(0.69)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(488 185) scale(0.75)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><path fill="none" stroke="#26B8CA" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M435 139L488 186 552 139"/></g></g>
+</g>
+</svg>

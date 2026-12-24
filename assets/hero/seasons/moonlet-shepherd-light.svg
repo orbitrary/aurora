@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A small moon sits in a clear gap between bands of planetary rings."><title>Shepherd moonlet</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="seasons-moonlet-shepherd-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="seasons-moonlet-shepherd-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="seasons-moonlet-shepherd-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+[data-orb-hero="seasons-moonlet-shepherd-light"] [data-stroke="primary"]{stroke:var(--orb-primary,#7146DA)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-seasons-moonlet-shepherd-light-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="seasons-moonlet-shepherd-light"] [data-layer="glints"]{animation:aurora-seasons-moonlet-shepherd-light-glints 13s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="seasons-moonlet-shepherd-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(376 103) scale(0.42)"><path fill="#7146DA" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#7146DA" data-fill="primary" cx="450" cy="59" rx="1.4" ry="1.4"/><ellipse fill="#1965D4" data-fill="accent" cx="562" cy="44" rx="1" ry="1"/><path fill="#E7E4FF" d="M262 220Q424 187 600 28V220Z"/><path fill="#ACD7FF" d="M329 211Q449 103 600 65V83Q452 133 352 217Z"/><path fill="#7146DA" data-fill="primary" d="M354 220Q453 144 600 93V115Q518 144 452 182L397 220Z"/><path fill="#1965D4" data-fill="accent" d="M410 220Q493 159 600 135V150Q525 166 457 220Z"/><ellipse fill="#F2F1FF" data-fill="background-secondary" cx="496" cy="145" rx="54" ry="39"/><ellipse fill="#302A63" cx="496" cy="145" rx="38" ry="28"/><path fill="#7EB8FA" d="M465 151Q473 123 499 120Q522 121 530 136Q496 129 465 151Z"/><path fill="none" stroke="#7146DA" data-stroke="primary" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M407 166Q482 64 600 69"/><path fill="none" stroke="#26B8CA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M398 201Q432 168 444 166M539 129L598 109"/><g data-layer="glints"><g transform="translate(493 122) scale(0.75)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(454 148) scale(0.4)"><path fill="#5545AF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(529 131) scale(0.4)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#FFFFFF" cx="562" cy="132" rx="2" ry="2"/><ellipse fill="#FFFFFF" cx="407" cy="197" rx="1.4" ry="1.4"/></g></g>
+</g>
+</svg>

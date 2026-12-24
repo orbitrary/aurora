@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Three pairs of curved echoes spread out from a light beside a steep wall."><title>Delayed echo</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="waves-delayed-echo-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="waves-delayed-echo-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="waves-delayed-echo-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-waves-delayed-echo-light-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="waves-delayed-echo-light"] [data-layer="glints"]{animation:aurora-waves-delayed-echo-light-glints 15s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="waves-delayed-echo-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(323 115) scale(0.42)"><path fill="#7146DA" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#7146DA" data-fill="primary" cx="406" cy="62" rx="1.4" ry="1.4"/><ellipse fill="#1965D4" data-fill="accent" cx="513" cy="38" rx="1" ry="1"/><path fill="#E7E4FF" d="M280 220Q404 163 600 64V220Z"/><path fill="#ACD7FF" d="M307 220L452 160 600 110V220Z"/><path fill="#302A63" d="M600 25Q540 65 546 143Q538 180 504 220H600Z"/><path fill="#7146DA" data-fill="primary" d="M600 25Q564 116 600 161Q561 116 577 51Z"/><path fill="#1965D4" data-fill="accent" d="M314 220Q459 184 540 196Q483 204 432 220Z"/><g transform="translate(527 148) scale(1.24)"><path fill="#7146DA" data-fill="primary" d="M-12 -104Q-177 -39 -88 59Q-159 -39 -12 -104Z"/><path fill="#1965D4" data-fill="accent" d="M-88 59Q-148 20 -131 -18Q-127 26 -88 59Z"/></g><g transform="translate(527 148) rotate(-8) scale(0.92)"><path fill="#7146DA" data-fill="primary" d="M-12 -104Q-177 -39 -88 59Q-159 -39 -12 -104Z"/><path fill="#1965D4" data-fill="accent" d="M-88 59Q-148 20 -131 -18Q-127 26 -88 59Z"/></g><g transform="translate(527 148) rotate(-16) scale(0.6)"><path fill="#7146DA" data-fill="primary" d="M-12 -104Q-177 -39 -88 59Q-159 -39 -12 -104Z"/><path fill="#1965D4" data-fill="accent" d="M-88 59Q-148 20 -131 -18Q-127 26 -88 59Z"/></g><ellipse fill="#1965D4" data-fill="accent" cx="516" cy="149" rx="25" ry="25"/><ellipse fill="#7146DA" data-fill="primary" cx="517" cy="149" rx="17" ry="17"/><path fill="none" stroke="#26B8CA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 6" d="M444 168L517 149 554 108"/><g data-layer="glints"><g transform="translate(517 149) scale(1.3)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(548 107) scale(0.6)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(419 96) scale(0.6)"><path fill="#5545AF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g></g></g>
+</g>
+</svg>

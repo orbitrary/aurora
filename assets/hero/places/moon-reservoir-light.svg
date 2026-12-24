@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A crescent moon casts a broken reflection on the still water of a reservoir."><title>Moon reservoir</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="places-moon-reservoir-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="places-moon-reservoir-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="places-moon-reservoir-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-places-moon-reservoir-light-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="places-moon-reservoir-light"] [data-layer="glints"]{animation:aurora-places-moon-reservoir-light-glints 12s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="places-moon-reservoir-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(373 83) scale(0.42)"><path fill="#7146DA" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#7146DA" data-fill="primary" cx="438" cy="53" rx="1.4" ry="1.4"/><ellipse fill="#1965D4" data-fill="accent" cx="564" cy="62" rx="1" ry="1"/><path fill="#E7E4FF" d="M316 220Q377 154 465 134Q511 109 600 86V220Z"/><path fill="#ACD7FF" d="M300 220L365 180 419 190 500 151 542 164 600 137V220Z"/><g transform="translate(-189.1 -57.5) scale(1.35)"><ellipse fill="#1965D4" data-fill="accent" cx="509" cy="110" rx="36" ry="36"/><ellipse fill="#E7E4FF" cx="498" cy="102" rx="31" ry="31"/></g><path fill="#AC95F8" d="M215 220L435 155 528 169 600 124V220Z"/><path fill="#1965D4" data-fill="accent" d="M297 220L401 174 522 164 600 145V220Z"/><path fill="#ACD7FF" d="M439 196L478 180 456 178 507 162 538 166 486 179 520 184Z"/><path fill="#302A63" d="M237 220L425 192 511 200 600 179V220Z"/><path fill="#7146DA" data-fill="primary" d="M268 220L425 192 511 200 600 179V188L510 212 423 201Z"/><path fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M396 182H449M459 172L523 169M523 187L582 171"/><g data-layer="glints"><g transform="translate(-189.1 -57.5) scale(1.35)"><g transform="translate(522 140) scale(0.56)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g></g><g transform="translate(493 179) scale(0.6)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g></g></g>
+</g>
+</svg>

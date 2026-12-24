@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A reddish moon hangs in a broad band of shadow above a distant ridge."><title>Umbral moon</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="seasons-red-moon-night-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="seasons-red-moon-night-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="seasons-red-moon-night-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+[data-orb-hero="seasons-red-moon-night-light"] [data-stroke="primary"]{stroke:var(--orb-primary,#7146DA)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-seasons-red-moon-night-light-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="seasons-red-moon-night-light"] [data-layer="glints"]{animation:aurora-seasons-red-moon-night-light-glints 15s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="seasons-red-moon-night-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(357 121) scale(0.42)"><path fill="#7146DA" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#7146DA" data-fill="primary" cx="403" cy="83" rx="1.4" ry="1.4"/><ellipse fill="#1965D4" data-fill="accent" cx="484" cy="49" rx="1" ry="1"/><path fill="#E7E4FF" d="M295 220Q404 194 600 41V220Z"/><path fill="#ACD7FF" d="M434 108L600 23V129L482 179Z"/><path fill="#AC95F8" d="M431 114Q552 62 600 35V120L480 177Z"/><path fill="#302A63" d="M444 116Q541 87 600 46V111Q514 134 466 173Z"/><g transform="translate(-153.76 -52.84) scale(1.32)"><ellipse fill="#DE819F" cx="468" cy="137" rx="42" ry="42"/><path fill="#744067" d="M426 135Q452 111 506 117Q523 161 485 177Q432 186 426 135Z"/><path fill="none" stroke="#AC95F8" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" d="M432 135Q463 115 502 123M442 162Q464 173 491 164"/></g><path fill="#171634" d="M0 220L201 216 308 202 394 207 455 189 534 201 600 177V220Z"/><path fill="none" stroke="#7146DA" data-stroke="primary" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M324 219L403 206 440 210"/><path fill="none" stroke="#FFFFFF" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" d="M417 121Q443 97 513 119"/><g data-layer="glints"><g transform="translate(-153.76 -52.84) scale(1.32)"><g transform="translate(450 110) scale(0.48)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(528 92) scale(0.3)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#FFFFFF" cx="580" cy="148" rx="1.4" ry="1.4"/><ellipse fill="#FFFFFF" cx="410" cy="149" rx="1.3" ry="1.3"/></g></g></g>
+</g>
+</svg>

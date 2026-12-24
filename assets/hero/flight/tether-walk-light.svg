@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A loose tether connects a floating astronaut to a brightly lit hatch."><title>Tether walk</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="flight-tether-walk-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="flight-tether-walk-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="flight-tether-walk-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+[data-orb-hero="flight-tether-walk-light"] [data-stroke="accent"]{stroke:var(--orb-accent,#1965D4)}
+[data-orb-hero="flight-tether-walk-light"] [data-stroke="primary"]{stroke:var(--orb-primary,#7146DA)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-flight-tether-walk-light-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="flight-tether-walk-light"] [data-layer="glints"]{animation:aurora-flight-tether-walk-light-glints 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="flight-tether-walk-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(349 63) scale(0.42)"><path fill="#7146DA" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#7146DA" data-fill="primary" cx="448" cy="39" rx="1.4" ry="1.4"/><ellipse fill="#1965D4" data-fill="accent" cx="525" cy="59" rx="1" ry="1"/><path fill="#E7E4FF" d="M299 220Q376 178 422 110Q522 90 600 68V220Z"/><path fill="#ACD7FF" d="M334 220Q502 179 600 137V220Z"/><path fill="#302A63" d="M487 146L519 94 600 78V154L518 179Z"/><path fill="#7146DA" data-fill="primary" d="M508 142L530 110 577 103 550 151 521 159Z"/><path fill="#1965D4" data-fill="accent" d="M526 141L538 122 559 119 548 141Z"/><path fill="none" stroke="#1965D4" data-stroke="accent" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M540 132C532 197 459 194 438 127"/><path fill="none" stroke="#FFFFFF" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round" d="M540 132C532 197 459 194 438 127"/><path fill="#7146DA" data-fill="primary" d="M407 108L424 105 458 120 452 145 427 138 418 168 402 162 406 146 383 159 373 147 405 124Z"/><path fill="#7146DA" data-fill="primary" d="M429 135L425 167 408 168 408 148 381 166 368 149 404 123Z"/><path fill="#1965D4" data-fill="accent" d="M412 108L389 120 374 107 365 115 386 138 408 130 423 143 442 118 464 113 461 98 437 104Z"/><path fill="#FFFFFF" d="M406 108L434 111 429 130 409 127Z"/><path fill="#171634" d="M404 155L425 157 423 176 395 173Z"/><path fill="#171634" d="M375 143L389 160 374 172 356 155Z"/><path fill="#26B8CA" d="M394 146L402 155 408 141Z"/><ellipse fill="#302A63" cx="417" cy="89" rx="25" ry="25"/><ellipse fill="#AC95F8" cx="417" cy="87" rx="23" ry="23"/><ellipse fill="#171634" cx="409" cy="85" rx="17" ry="17"/><ellipse fill="#1965D4" data-fill="accent" cx="404" cy="84" rx="11" ry="11"/><ellipse fill="#26B8CA" cx="464" cy="105" rx="8" ry="8"/><ellipse fill="#26B8CA" cx="369" cy="110" rx="8" ry="8"/><path fill="none" stroke="#26B8CA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M507 142L529 109 578 103"/><path fill="none" stroke="#7146DA" data-stroke="primary" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M411 116L425 118"/><g data-layer="glints"><g transform="translate(538 132) scale(0.6)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(406 79) scale(0.7)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g></g></g>
+</g>
+</svg>

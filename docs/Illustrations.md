@@ -60,6 +60,8 @@ Inline drawings inherit the page palette. External SVG images use the colours st
 
 Edit the appropriate numbered series file under [tools/illustrations](../tools/illustrations/). Follow [01-flight.cjs](../tools/illustrations/01-flight.cjs) and the [drawing primitives](../tools/illustrations/primitives.cjs). Each entry supplies a slug, English and German titles, a nebula index from 0 to 19, geometry, and optional rotation and scale. The filename after the number determines the directory and ID prefix. Keep that prefix and all published IDs stable.
 
+Use `center(x, y, scale, shape)` to place an asymmetric subject's visual centre at (50, 50). Use `soft(opacity, shape)` for translucent details.
+
 ## Draw a matching icon
 
 Use a 24 × 24 grid, a 1.8-unit stroke, rounded ends and consistent margins. Check recognition at small sizes. Add an entry to [icons.txt](../tools/icons/icons.txt) in the appropriate category. Separate ID, English title, German title and geometry with vertical bars. Separate individual shapes with semicolons. Use SVG paths beginning with `M` or these shortcuts.

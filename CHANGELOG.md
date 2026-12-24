@@ -2,7 +2,19 @@
 
 ## [Unreleased]
 
-### Added
+### v0.1.1
+
+#### Added
+
+- Added 150 panoramas with day and night drawings and 200 illustrations, with English and German editor labels.
+
+#### Fixed
+
+- Kept the rock face in `places-bridge` and the contrail in `flight-slipstream` clear of longer introductory text.
+
+### v0.1.0
+
+#### Added
 
 - Introduced Aurora as a standalone Grav 2.x theme with Tailwind CSS 4, local fonts and the CSP build of Alpine.js.
 - Added layouts for standard pages, blogs, modular pages, versioned documentation, API references and full-page content.
@@ -23,7 +35,7 @@
 - Integrated optional search providers, breadcrumbs, pagination, comments, downloads and helpdesk features.
 - Added artwork generators, automated checks and guides for site owners and contributors.
 
-### Changed
+#### Changed
 
 - Replaced the single `announcement` setting with the ordered `announcements` list.
 - Kept the local WOFF2 webfonts and removed unused TTF files.
@@ -35,7 +47,7 @@
 - Required Grav 2.2.43 or later in the 2.x series for deferred editor translations.
 - Refined responsive layouts, navigation and panorama composition.
 
-### Fixed
+#### Fixed
 
 - Preserved static SVG colours when disabling animations and resolved regional artwork locales.
 - Kept the mobile page tree accessible without JavaScript and placed the menu toggle before the links in keyboard order.
@@ -51,3 +63,11 @@
 - Preserved local SVG links, paint references and accessible labels when the same drawing appears more than once.
 - Updated Git ignore rules to include the compiled stylesheet required for layout and palette discovery.
 - Made `--check` read-only throughout the build.
+
+### v0.0.0
+
+#### Added
+
+- Initial preview
+
+## Releases

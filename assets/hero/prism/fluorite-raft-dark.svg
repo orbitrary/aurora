@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Three faceted crystals cluster above a narrow reflection."><title>Fluorite raft</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="prism-fluorite-raft-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="prism-fluorite-raft-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="prism-fluorite-raft-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-prism-fluorite-raft-dark-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="prism-fluorite-raft-dark"] [data-layer="glints"]{animation:aurora-prism-fluorite-raft-dark-glints 14s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="prism-fluorite-raft-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(385 95) scale(0.42)"><path fill="#BCA6FF" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="484" cy="62" rx="1.4" ry="1.4"/><ellipse fill="#78B9FF" data-fill="accent" cx="556" cy="69" rx="1" ry="1"/><path fill="#202045" d="M259 220Q412 173 600 109V220Z"/><path fill="#1B3562" d="M253 220Q385 177 480 177Q542 172 600 147V220Z"/><path fill="#BCA6FF" data-fill="primary" d="M337 220Q445 181 600 186V203Q500 201 408 220Z"/><path fill="#29275D" d="M325 220L456 176 600 165V220Z"/><path fill="#8563D9" d="M422 194L463 181 484 188 509 186 600 176V189L507 203 477 194 458 201Z"/><path fill="#74E0E2" d="M557 186L582 178 591 183 571 191Z"/><path fill="#29275D" d="M426 156L434 124 466 103 491 123 485 158 460 177Z"/><path fill="#31518E" d="M434 124L466 103 491 123 456 143Z"/><path fill="#31518E" d="M456 143L491 123 485 158 460 177Z"/><path fill="#78B9FF" data-fill="accent" d="M486 171L493 142 525 118 551 138 549 166 517 184Z"/><path fill="#8563D9" d="M493 142L525 118 551 138 517 155Z"/><path fill="#BCA6FF" data-fill="primary" d="M539 161L558 129 581 128 597 151 579 174Z"/><path fill="none" stroke="#FDFBFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M445 194L465 191M491 198L531 189M551 182H568"/><g data-layer="glints"><g transform="translate(457 143) scale(0.6)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(522 139) scale(0.6)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(573 142) scale(0.6)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g></g></g>
+</g>
+</svg>

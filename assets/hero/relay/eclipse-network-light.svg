@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A dotted signal path links three stations around a planet in shadow."><title>Eclipse network</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="relay-eclipse-network-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="relay-eclipse-network-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="relay-eclipse-network-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+[data-orb-hero="relay-eclipse-network-light"] [data-stroke="accent"]{stroke:var(--orb-accent,#1965D4)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-relay-eclipse-network-light-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="relay-eclipse-network-light"] [data-layer="glints"]{animation:aurora-relay-eclipse-network-light-glints 13s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="relay-eclipse-network-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(386 111) scale(0.42)"><path fill="#7146DA" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#7146DA" data-fill="primary" cx="462" cy="64" rx="1.4" ry="1.4"/><ellipse fill="#1965D4" data-fill="accent" cx="537" cy="49" rx="1" ry="1"/><path fill="#E7E4FF" d="M268 220Q392 210 446 124Q509 72 600 60V220Z"/><path fill="#ACD7FF" d="M338 220Q422 113 600 109V220Z"/><ellipse fill="#7146DA" data-fill="primary" cx="504" cy="153" rx="61" ry="51"/><ellipse fill="#302A63" cx="504" cy="153" rx="58" ry="47"/><path fill="#524197" d="M455 147Q480 105 534 117Q523 129 498 135Z"/><path fill="none" stroke="#1965D4" data-stroke="accent" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 4" d="M386 176Q432 103 489 85Q542 66 579 116"/><path fill="#7146DA" data-fill="primary" d="M372 180L386 170 401 179 386 187ZM477 89L488 78 504 82 494 94ZM564 120L578 107 589 117 579 123Z"/><path fill="none" stroke="#26B8CA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M446 155Q478 136 551 135M458 178Q505 191 562 151"/><g data-layer="glints"><g transform="translate(386 174) scale(0.62)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(489 83) scale(0.59)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(578 111) scale(0.62)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(529 91) scale(0.3)"><path fill="#5545AF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#FFFFFF" cx="418" cy="134" rx="2" ry="2"/></g></g>
+</g>
+</svg>

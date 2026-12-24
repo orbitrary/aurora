@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Buildings line the upper rim of curved terraces above a pool."><title>Ring terraces</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="places-ring-terraces-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="places-ring-terraces-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="places-ring-terraces-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-places-ring-terraces-dark-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="places-ring-terraces-dark"] [data-layer="glints"]{animation:aurora-places-ring-terraces-dark-glints 14s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="places-ring-terraces-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(382 66) scale(0.42)"><path fill="#BCA6FF" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="447" cy="76" rx="1.4" ry="1.4"/><ellipse fill="#78B9FF" data-fill="accent" cx="583" cy="56" rx="1" ry="1"/><path fill="#202045" d="M280 220Q361 136 497 122L600 123V220Z"/><path fill="#55458F" d="M404 167V104L448 91V158L457 154V72L502 60V144L545 138V102L580 95V159Z"/><path fill="#78B9FF" data-fill="accent" d="M448 91L470 110 469 153 448 158Z"/><path fill="#BCA6FF" data-fill="primary" d="M502 60L531 84V147L502 152Z"/><path fill="none" stroke="#74E0E2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M469 83L493 77M469 95L493 89M469 107L493 101M413 115L438 107M555 111L576 107"/><path fill="#1B3562" d="M346 201Q348 157 419 129Q496 94 600 111V183Q548 211 486 214Q408 220 346 201Z"/><path fill="#29275D" d="M355 205Q354 161 446 135Q523 108 600 129V144Q518 128 451 154Q379 176 384 215Z"/><path fill="#8563D9" d="M400 218Q394 181 469 159Q542 140 600 148V163Q536 158 489 178Q432 198 435 220Z"/><path fill="#78B9FF" data-fill="accent" d="M460 220Q493 181 600 178V220Z"/><path fill="none" stroke="#A4B5EF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M373 203Q393 160 495 143Q537 136 584 141M429 208Q448 183 507 168"/><path fill="#0F122D" d="M353 213Q414 126 600 156V169Q436 135 373 220Z"/><g data-layer="glints"><g transform="translate(391 182) scale(0.48)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(452 155) scale(0.51)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(499 146) scale(0.4)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(551 143) scale(0.45)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(529 181) scale(0.52)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(464 203) scale(0.36)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g></g></g>
+</g>
+</svg>

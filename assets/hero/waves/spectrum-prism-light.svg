@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A single wave splits into a fan of narrow bands at a small prism."><title>Spectrum bands</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="waves-spectrum-prism-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="waves-spectrum-prism-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="waves-spectrum-prism-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+[data-orb-hero="waves-spectrum-prism-light"] [data-stroke="accent"]{stroke:var(--orb-accent,#1965D4)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-waves-spectrum-prism-light-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="waves-spectrum-prism-light"] [data-layer="glints"]{animation:aurora-waves-spectrum-prism-light-glints 16s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="waves-spectrum-prism-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(395 81) scale(0.42)"><path fill="#7146DA" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#7146DA" data-fill="primary" cx="467" cy="64" rx="1.4" ry="1.4"/><ellipse fill="#1965D4" data-fill="accent" cx="551" cy="55" rx="1" ry="1"/><path fill="#E7E4FF" d="M282 220Q417 166 600 82V220Z"/><path fill="#ACD7FF" d="M313 220L402 177 460 185 526 152 600 151V220Z"/><path fill="#302A63" d="M215 220L600 88V220Z"/><path fill="#302A63" d="M420 190L473 144 517 149 496 191 457 209Z"/><path fill="#1965D4" data-fill="accent" d="M473 144L517 149 485 169 444 169Z"/><path fill="#AC95F8" d="M479 155L600 73V89L490 161Z"/><path fill="#7146DA" data-fill="primary" d="M490 161L600 100V118L492 167Z"/><path fill="#1965D4" data-fill="accent" d="M493 167L600 128V145L493 174Z"/><path fill="#7EB8FA" d="M497 172L600 157V172L497 179Z"/><path fill="#26B8CA" d="M299 165C353 98 364 246 410 151Q426 131 478 158C395 115 436 217 362 199Q323 140 299 165Z"/><path fill="none" stroke="#1965D4" data-stroke="accent" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" d="M305 160C341 109 367 235 410 165Q425 138 481 158"/><path fill="none" stroke="#FFFFFF" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round" d="M305 160C341 109 367 235 410 165Q425 138 481 158"/><g data-layer="glints"><g transform="translate(479 159) scale(0.9)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(345 158) scale(0.6)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(566 112) scale(0.6)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g></g></g>
+</g>
+</svg>

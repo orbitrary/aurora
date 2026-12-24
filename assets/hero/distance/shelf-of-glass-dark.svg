@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Light glances off a glassy ledge above a still inlet."><title>Shelf of glass</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="distance-shelf-of-glass-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="distance-shelf-of-glass-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="distance-shelf-of-glass-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-distance-shelf-of-glass-dark-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="distance-shelf-of-glass-dark"] [data-layer="glints"]{animation:aurora-distance-shelf-of-glass-dark-glints 16s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="distance-shelf-of-glass-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(398 50) scale(0.42)"><path fill="#BCA6FF" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="454" cy="71" rx="1.4" ry="1.4"/><ellipse fill="#78B9FF" data-fill="accent" cx="365" cy="76" rx="1" ry="1"/><path fill="#202045" d="M0 167L167 179 305 174Q398 139 443 109L474 99 600 86V182Z"/><path fill="#1B3562" d="M0 202H165Q280 188 362 175L464 150 533 153 600 131V220H0Z"/><path fill="#29275D" d="M0 220L405 176 600 154V220Z"/><path fill="#78B9FF" data-fill="accent" d="M275 220L438 182H600V220Z"/><path fill="#1B3562" d="M397 220L478 199 600 192V204L521 207 496 220Z"/><path fill="#0F122D" d="M329 179L512 74 600 63V146L438 181Z"/><path fill="#8563D9" d="M329 129L396 97 600 43V91L437 139 386 163 329 154Z"/><path fill="#31518E" d="M329 129L396 97 600 43V67L441 128Z"/><path fill="#BCA6FF" data-fill="primary" d="M329 129L441 128 600 67V99L447 152 329 154Z"/><path fill="#1B3562" d="M329 129L528 77 441 128Z"/><path fill="none" stroke="#FDFBFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M329 129L441 128 600 67M442 133V150M411 114L380 144"/><g opacity="0.6"><path fill="#74E0E2" d="M526 80L544 82 436 141 395 143Z"/></g><g data-layer="glints"><path fill="none" stroke="#FDFBFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M435 195L489 190H551M397 213L475 204H510"/><g transform="translate(442 129) scale(0.9)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g></g></g>
+</g>
+</svg>

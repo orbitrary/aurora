@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Sharp, petal-shaped filaments curve outwards from a bright star."><title>Ice bloom</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="veil-ice-bloom-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="veil-ice-bloom-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="veil-ice-bloom-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-veil-ice-bloom-dark-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="veil-ice-bloom-dark"] [data-layer="glints"]{animation:aurora-veil-ice-bloom-dark-glints 15s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="veil-ice-bloom-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(377 137) scale(0.42)"><path fill="#BCA6FF" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="436" cy="51" rx="1.4" ry="1.4"/><ellipse fill="#78B9FF" data-fill="accent" cx="520" cy="45" rx="1" ry="1"/><path fill="#202045" d="M352 220Q392 129 470 89Q522 39 600 30V220Z"/><path fill="#8563D9" d="M404 220Q429 158 470 127Q477 104 457 74Q505 80 510 107Q541 75 600 60V220Z"/><path fill="#1B3562" d="M437 220Q458 163 497 129Q510 129 467 92Q507 100 522 123Q562 105 600 73L591 145Q573 175 532 158Q503 171 499 220Z"/><path fill="#78B9FF" data-fill="accent" d="M468 220Q475 160 522 137Q540 128 559 103Q553 132 536 146Q511 175 512 220Z"/><path fill="#BCA6FF" data-fill="primary" d="M510 220Q518 176 551 160Q570 144 600 135V177Q575 180 558 199L547 220Z"/><path fill="none" stroke="#FDFBFF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" d="M488 194Q502 154 525 141M528 138Q559 126 574 106M523 136Q512 116 479 106"/><path fill="#78B9FF" data-fill="accent" d="M458 82Q463 115 436 134Q458 110 430 77Z"/><path fill="#74E0E2" d="M495 220Q502 170 539 150Q514 177 509 220Z"/><path fill="none" stroke="#FDFBFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M481 85Q516 96 529 133M524 125L568 97"/><g data-layer="glints"><g transform="translate(527 137)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(492 119) scale(0.3)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(559 140) scale(0.48)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#FDFBFF" cx="513" cy="163" rx="1.3" ry="1.3"/></g></g>
+</g>
+</svg>

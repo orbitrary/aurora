@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Curved layers of gas wrap around a small patch of stars."><title>Tidal shell</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="veil-tidal-shell-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="veil-tidal-shell-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="veil-tidal-shell-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-veil-tidal-shell-light-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="veil-tidal-shell-light"] [data-layer="glints"]{animation:aurora-veil-tidal-shell-light-glints 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="veil-tidal-shell-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(347 114) scale(0.42)"><path fill="#7146DA" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#7146DA" data-fill="primary" cx="437" cy="89" rx="1.4" ry="1.4"/><ellipse fill="#1965D4" data-fill="accent" cx="525" cy="43" rx="1" ry="1"/><path fill="#E7E4FF" d="M274 220Q394 170 436 103Q486 47 600 37V220Z"/><path fill="#ACD7FF" d="M298 215C404 167 406 106 483 91Q539 74 600 105V140Q544 110 479 124Q438 139 420 170Q388 201 298 215Z"/><path fill="#AC95F8" d="M386 167Q410 113 483 98Q540 83 589 115Q545 99 488 118Q427 132 386 167Z"/><path fill="#7146DA" data-fill="primary" d="M458 148Q469 124 506 116Q550 105 574 133Q545 152 513 144Q482 140 458 148Z"/><path fill="none" stroke="#7EB8FA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M421 181Q432 133 488 115Q548 96 593 118M457 169Q511 145 563 156Q581 160 600 152"/><path fill="#1965D4" data-fill="accent" d="M415 196Q525 134 600 165Q498 154 415 196Z"/><path fill="#AC95F8" d="M330 220Q411 171 423 149Q402 208 330 220Z"/><path fill="none" stroke="#26B8CA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M410 149Q500 83 568 120"/><g data-layer="glints"><g transform="translate(514 126) scale(0.69)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(559 142) scale(0.38)"><path fill="#5545AF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(477 136) scale(0.31)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#FFFFFF" cx="539" cy="124" rx="1" ry="1"/></g></g>
+</g>
+</svg>

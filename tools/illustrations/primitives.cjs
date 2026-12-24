@@ -16,6 +16,9 @@ const r=(x,y,n,c=V,h=5)=>'<circle cx="'+x+'" cy="'+y+'" r="'+n+'" '+line(c,h)+'/
 const b=(x,y,a,z,h=4,c=V)=>'<rect x="'+x+'" y="'+y+'" width="'+a+'" height="'+z+'" rx="'+h+'" '+paint(c)+'/>'
 const g=(a,item,x=50,y=50)=>a?'<g transform="rotate('+a+' '+x+' '+y+')">'+item+'</g>':item
 const t=(x,y,item,k=1)=>'<g transform="translate('+x+' '+y+') scale('+k+')">'+item+'</g>'
+// Place a drawing's local focal point at the centre of the 100 × 100 stage.
+const center=(x,y,k,item)=>'<g transform="translate(50 50) scale('+k+') translate('+(-x)+' '+(-y)+')">'+item+'</g>'
+const soft=(n,h)=>'<g opacity="'+n+'">'+h+'</g>'
 const s=(x,y,n,c=B)=>t(x,y,p('M0-10C1-3 3-1 9 0C3 1 1 3 0 10C-1 3-3 1-9 0C-3-1-1-3 0-10Z',c),n/10)
 const m=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join('')
-module.exports={V,B,K,W,P,p,q,u,l,w,v,d,o,r,b,g,s,m,t}
+module.exports={V,B,K,W,P,p,q,u,l,w,v,d,o,r,b,g,s,m,t,center,soft}

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A pointed crest leaves several smaller waves in its wake."><title>Wake train</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="waves-wake-train-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="waves-wake-train-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="waves-wake-train-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-waves-wake-train-dark-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="waves-wake-train-dark"] [data-layer="glints"]{animation:aurora-waves-wake-train-dark-glints 13s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="waves-wake-train-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(390 98) scale(0.42)"><path fill="#BCA6FF" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="448" cy="53" rx="1.4" ry="1.4"/><ellipse fill="#78B9FF" data-fill="accent" cx="508" cy="76" rx="1" ry="1"/><path fill="#202045" d="M269 220Q388 173 600 80V220Z"/><path fill="#1B3562" d="M293 220Q414 168 600 111V151Q498 174 419 220Z"/><g transform="translate(0 -36)"><path fill="#BCA6FF" data-fill="primary" d="M329 220Q409 161 498 159Q538 156 600 113V134Q546 176 497 170Q427 175 385 220Z"/><path fill="#8563D9" d="M396 220Q446 189 509 185Q555 185 600 149V164Q565 198 515 196Q468 196 437 220Z"/><path fill="#78B9FF" data-fill="accent" d="M461 220Q506 208 548 203Q576 199 600 176V189Q577 217 529 220Z"/></g><path fill="#29275D" d="M247 220C445 156 504 209 600 136V220Z"/><path fill="#BCA6FF" data-fill="primary" d="M327 220C427 180 527 218 600 158C553 220 438 187 413 220Z"/><path fill="#8563D9" d="M498 111Q556 108 577 38Q594 110 517 136Z"/><path fill="#78B9FF" data-fill="accent" d="M517 117Q535 122 577 38Q554 124 517 143Z"/><path fill="none" stroke="#FDFBFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M514 116Q565 82 575 57"/><g data-layer="glints"><g transform="translate(0 -36)"><path fill="none" stroke="#FDFBFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M379 207Q430 168 484 169M483 197Q548 191 580 166"/><g transform="translate(483 168) scale(0.6)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(578 164) scale(0.45)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(558 208) scale(0.41)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g></g></g></g>
+</g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A probe hangs beneath a balloon as thin lines trace the air currents."><title>Buoyant entry</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="flight-buoyant-entry-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="flight-buoyant-entry-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="flight-buoyant-entry-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+[data-orb-hero="flight-buoyant-entry-light"] [data-stroke="accent"]{stroke:var(--orb-accent,#1965D4)}
+[data-orb-hero="flight-buoyant-entry-light"] [data-stroke="primary"]{stroke:var(--orb-primary,#7146DA)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-flight-buoyant-entry-light-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="flight-buoyant-entry-light"] [data-layer="glints"]{animation:aurora-flight-buoyant-entry-light-glints 15s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="flight-buoyant-entry-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(388 120) scale(0.42)"><path fill="#7146DA" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#7146DA" data-fill="primary" cx="501" cy="31" rx="1.4" ry="1.4"/><ellipse fill="#1965D4" data-fill="accent" cx="551" cy="69" rx="1" ry="1"/><path fill="#E7E4FF" d="M280 220Q374 176 420 166Q544 157 600 112V220Z"/><path fill="#ACD7FF" d="M291 220Q373 196 425 195C491 197 530 170 600 146V175Q544 202 494 202Q426 199 365 220Z"/><path fill="#AC95F8" d="M445 96C445 43 518 40 531 84Q537 113 493 141Q447 119 445 96Z"/><path fill="#7146DA" data-fill="primary" d="M464 81Q477 51 501 56Q513 78 504 103L493 141Q468 109 464 81Z"/><path fill="none" stroke="#1965D4" data-stroke="accent" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M465 111L483 154M506 128L497 154M498 167Q541 175 574 155M496 171Q553 184 592 163"/><path fill="#302A63" d="M478 151L502 151 505 168 481 172Z"/><path fill="#1965D4" data-fill="accent" d="M478 151H502L505 168 493 170 490 157 478 158Z"/><path fill="#302A63" d="M290 220Q480 217 600 183V220Z"/><path fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M479 151H502L505 168"/><path fill="none" stroke="#7146DA" data-stroke="primary" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M347 198Q415 166 457 182"/><g data-layer="glints"><g transform="translate(474 79) scale(0.75)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(523 105) scale(0.3)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(490 158) scale(0.42)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g></g></g>
+</g>
+</svg>

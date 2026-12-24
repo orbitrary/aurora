@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A bright seam splits a tall column of dust beneath a line of stars."><title>The split pillar</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="veil-split-pillar-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="veil-split-pillar-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="veil-split-pillar-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-veil-split-pillar-light-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="veil-split-pillar-light"] [data-layer="glints"]{animation:aurora-veil-split-pillar-light-glints 16s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="veil-split-pillar-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(398 130) scale(0.42)"><path fill="#7146DA" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#7146DA" data-fill="primary" cx="436" cy="101" rx="1.4" ry="1.4"/><ellipse fill="#1965D4" data-fill="accent" cx="474" cy="39" rx="1" ry="1"/><path fill="#E7E4FF" d="M337 220Q382 187 414 140Q479 137 490 74Q519 14 600 37V220Z"/><path fill="#ACD7FF" d="M368 220Q391 187 398 161Q412 143 447 149Q471 129 479 99Q495 98 509 56Q526 29 553 37Q538 73 529 98Q540 110 524 118Q518 168 491 183Q482 202 474 220Z"/><path fill="#1965D4" data-fill="accent" d="M378 220C402 151 468 201 494 109Q517 50 552 39C520 72 535 113 502 146Q511 182 454 220Z"/><path fill="#AC95F8" d="M454 220Q469 187 484 171Q511 150 502 126Q522 125 518 103Q528 75 541 56Q528 80 546 83Q569 97 600 54V220Z"/><path fill="#524197" d="M482 220Q491 185 512 172Q539 150 529 130Q549 120 549 104Q573 111 600 91V220Z"/><path fill="none" stroke="#7EB8FA" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" d="M390 205Q407 169 433 167Q474 168 485 133M527 104Q524 73 548 49"/><path fill="none" stroke="#26B8CA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M429 198Q531 137 482 105M520 93L529 72"/><g data-layer="glints"><g transform="translate(500 84) scale(0.69)"><path fill="#5545AF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(487 106) scale(0.35)"><path fill="#5545AF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(512 63) scale(0.44)"><path fill="#5545AF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#FFFFFF" cx="474" cy="120" rx="1.3" ry="1.3"/><ellipse fill="#FFFFFF" cx="540" cy="115" rx="1.8" ry="1.8"/></g></g>
+</g>
+</svg>

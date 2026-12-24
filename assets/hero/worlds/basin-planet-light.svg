@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A bright, oval sea fills a basin on the lower half of a planet."><title>Basin planet</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="worlds-basin-planet-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="worlds-basin-planet-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="worlds-basin-planet-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-worlds-basin-planet-light-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="worlds-basin-planet-light"] [data-layer="glints"]{animation:aurora-worlds-basin-planet-light-glints 13s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="worlds-basin-planet-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(384 83) scale(0.42)"><path fill="#7146DA" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#7146DA" data-fill="primary" cx="442" cy="41" rx="1.4" ry="1.4"/><ellipse fill="#1965D4" data-fill="accent" cx="569" cy="54" rx="1" ry="1"/><path fill="#E7E4FF" d="M273 220Q415 175 600 58V220Z"/><ellipse fill="#ACD7FF" cx="493" cy="124" rx="90" ry="90"/><ellipse fill="#1965D4" data-fill="accent" cx="493" cy="124" rx="81" ry="81"/><path fill="#302A63" d="M418 96Q473 5 571 103Q562 142 530 124Q500 139 465 121Q443 113 418 96Z"/><path fill="#AC95F8" d="M431 154Q451 102 495 132Q512 145 551 120L567 143Q530 202 483 194Q444 184 431 154Z"/><ellipse fill="#7146DA" data-fill="primary" cx="495" cy="161" rx="49" ry="26"/><ellipse fill="#26B8CA" cx="495" cy="162" rx="39" ry="19"/><path fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M454 142Q480 133 493 147Q525 164 556 139"/><g data-layer="glints"><g transform="translate(474 155) scale(0.6)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(541 146) scale(0.6)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(470 82) scale(0.6)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g></g></g>
+</g>
+</svg>

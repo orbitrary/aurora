@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A wave rises and falls between two tilted pillars."><title>Transverse gate</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="waves-transverse-gate-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="waves-transverse-gate-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="waves-transverse-gate-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-waves-transverse-gate-dark-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="waves-transverse-gate-dark"] [data-layer="glints"]{animation:aurora-waves-transverse-gate-dark-glints 12s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="waves-transverse-gate-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(384 113) scale(0.42)"><path fill="#BCA6FF" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="446" cy="59" rx="1.4" ry="1.4"/><ellipse fill="#78B9FF" data-fill="accent" cx="524" cy="45" rx="1" ry="1"/><path fill="#202045" d="M280 220Q394 166 600 73V220Z"/><path fill="#1B3562" d="M323 220L402 178 487 182 600 139V220Z"/><path fill="#0F122D" d="M225 220L398 173 468 203 542 146 600 170V220Z"/><path fill="#78B9FF" data-fill="accent" d="M361 220L407 188 433 196Z"/><path fill="#29275D" d="M388 195L428 113 442 118 411 202Z"/><path fill="#55458F" d="M513 165L552 85 568 96 537 174Z"/><path fill="#BCA6FF" data-fill="primary" d="M345 199Q380 179 409 183Q433 188 458 162Q472 143 488 143Q507 142 530 155Q566 163 600 126V144Q566 180 527 168Q502 151 487 158Q466 188 446 197Q428 205 406 194Q378 185 345 207Z"/><path fill="none" stroke="#74E0E2" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M388 195L428 113 442 118M513 165L552 85 568 96"/><g data-layer="glints"><path fill="none" stroke="#31518E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M374 194Q405 186 428 192Q452 190 472 167Q489 149 507 159Q537 181 575 150"/><g transform="translate(486 159) scale(0.69)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(432 192) scale(0.4)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(539 167) scale(0.54)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g></g></g>
+</g>
+</svg>

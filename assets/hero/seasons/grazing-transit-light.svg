@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A small moon grazes the rim of a bright star on a tilted path."><title>Grazing transit</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="seasons-grazing-transit-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="seasons-grazing-transit-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="seasons-grazing-transit-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+[data-orb-hero="seasons-grazing-transit-light"] [data-stroke="accent"]{stroke:var(--orb-accent,#1965D4)}
+[data-orb-hero="seasons-grazing-transit-light"] [data-stroke="primary"]{stroke:var(--orb-primary,#7146DA)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-seasons-grazing-transit-light-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="seasons-grazing-transit-light"] [data-layer="glints"]{animation:aurora-seasons-grazing-transit-light-glints 14s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="seasons-grazing-transit-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(375 62) scale(0.42)"><path fill="#7146DA" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#7146DA" data-fill="primary" cx="495" cy="39" rx="1.4" ry="1.4"/><ellipse fill="#1965D4" data-fill="accent" cx="564" cy="44" rx="1" ry="1"/><path fill="#E7E4FF" d="M293 220C402 207 402 105 471 64Q549 36 600 51V220Z"/><ellipse fill="#AC95F8" cx="497" cy="129" rx="88" ry="71"/><ellipse fill="#7146DA" data-fill="primary" cx="497" cy="129" rx="78" ry="64"/><ellipse fill="#C7A0F1" cx="497" cy="129" rx="68" ry="55"/><ellipse fill="#FFFFFF" cx="497" cy="129" rx="57" ry="45"/><g transform="translate(-32.36 -12.84) scale(1.04)"><ellipse fill="#302A63" cx="459" cy="96" rx="24" ry="24"/><path fill="none" stroke="#FFFFFF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" d="M450 91Q459 81 472 86M508 158Q529 153 541 141"/></g><path fill="none" stroke="#1965D4" data-stroke="accent" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 4" d="M365 142Q452 101 568 76L600 65"/><path fill="none" stroke="#26B8CA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M434 68Q453 57 466 77"/><path fill="none" stroke="#7146DA" data-stroke="primary" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 5" d="M343 151L395 130"/><g data-layer="glints"><g transform="translate(477 103) scale(0.4)"><path fill="#5545AF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(428 113) scale(0.3)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#26B8CA" cx="551" cy="80" rx="2.1" ry="2.1"/><ellipse fill="#26B8CA" cx="580" cy="71" rx="1.7" ry="1.7"/></g></g>
+</g>
+</svg>

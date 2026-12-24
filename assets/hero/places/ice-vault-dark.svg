@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A row of illuminated entrances follows the slope of a fractured ice shelf."><title>Cryo vault</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="places-ice-vault-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="places-ice-vault-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="places-ice-vault-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-places-ice-vault-dark-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="places-ice-vault-dark"] [data-layer="glints"]{animation:aurora-places-ice-vault-dark-glints 13s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="places-ice-vault-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(370 103) scale(0.42)"><path fill="#BCA6FF" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="490" cy="49" rx="1.4" ry="1.4"/><ellipse fill="#78B9FF" data-fill="accent" cx="527" cy="67" rx="1" ry="1"/><path fill="#202045" d="M0 180L228 173 326 172 403 132 493 111 547 78 600 66V220H0Z"/><path fill="#1B3562" d="M0 201L199 196 292 189 408 157 470 132 531 133 577 103 600 109V220H0Z"/><path fill="#31518E" d="M237 220L334 202 394 162 457 137 491 141 562 104 600 118V220Z"/><path fill="#78B9FF" data-fill="accent" d="M309 220L394 181 464 152 522 150 562 121 600 122V220Z"/><path fill="#29275D" d="M0 220H270L386 193 451 174 512 174 600 146V220Z"/><path fill="#8563D9" d="M336 220L408 199 437 198 482 176 522 183 571 158 600 156V176L575 175 522 199 492 193 446 215 420 214 404 220Z"/><path fill="#0F122D" d="M532 147L562 100 600 91V138L574 147Z"/><path fill="#BCA6FF" data-fill="primary" d="M544 142L569 108 600 102V127L576 136Z"/><path fill="#29275D" d="M556 135L571 114 600 108V123L577 133Z"/><path fill="#0F122D" d="M373 203L411 164 451 161 463 177 451 200 413 201 398 210Z"/><path fill="#BCA6FF" data-fill="primary" d="M386 199L416 169 449 167 457 180 449 194 415 196Z"/><path fill="#29275D" d="M400 194L420 171 443 171 449 180 440 191Z"/><path fill="#0F122D" d="M440 175L479 105 534 91 565 139 532 173 480 191Z"/><path fill="#78B9FF" data-fill="accent" d="M446 173L486 114 531 105 551 138 534 167 479 183Z"/><path fill="#29275D" d="M463 170L491 122 527 115 541 136 528 163 486 178Z"/><path fill="#31518E" d="M481 178L502 133 528 130 513 168Z"/><path fill="none" stroke="#74E0E2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M322 215L403 199 442 199 504 165M483 131L491 122 527 115"/><g data-layer="glints"><g transform="translate(428 180) scale(0.6)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(517 131) scale(0.9)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(578 118) scale(0.6)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g></g></g>
+</g>
+</svg>

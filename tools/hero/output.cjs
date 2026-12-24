@@ -11,6 +11,8 @@ const motion={
  wash:['transform:translateX(4px)',13],
  sail:['transform:translateX(-8px)',24],
  pulse:['opacity:.79',11],
+ glints:['opacity:.76',12],
+ glimmer:['opacity:.54',11],
  soft:['opacity:.93',12],
  wink:['opacity:.48',8],
  turn:['transform:rotate(3deg)',17,'50% 50%'],
@@ -31,7 +33,7 @@ function collection(prefix,colors) {
  const previous=only ? JSON.parse(fs.readFileSync(path.join(root,'catalog/hero.json'),'utf8')) : []
  const slot=only ? previous.findIndex(o=>o.id===only) : -1
  if(only&&slot<0)throw Error('Unknown panorama: '+only)
- function add(dir,slug,category,category_de,title,title_de,alt,alt_de,layer,action,draw){
+ function add(dir,slug,category,category_de,title,title_de,alt,alt_de,layer,action,draw,seconds){
   if(!/^[a-z0-9-]+$/.test(dir+slug))throw Error('Slug: '+slug)
   const id=dir+'-'+slug
   if(only&&id!==only)return
@@ -51,8 +53,9 @@ function collection(prefix,colors) {
     return m+' data-'+k+'="'+token+'"'
    })
    if(!body||/undefined|NaN|Infinity|<script|<image|<svg/.test(body)||!body.includes('data-layer="'+layer+'"'))throw Error(key+' motion '+layer)
-   const [effect,time,origin]=motion[action]||[]
-   if(!effect)throw Error(action)
+   const [effect,defaultTime,origin]=motion[action]||[]
+   const time=seconds??defaultTime
+   if(!effect||!Number.isFinite(time)||time<=0)throw Error(key+' motion '+action)
    const tag=prefix+'-'+key+'-'+action
    const rule=(origin?'transform-box:fill-box;transform-origin:'+origin+';':'')+'animation:'+tag+' '+time+'s ease-in-out infinite'
    const style='<style>\n@supports (color: var(--orb-test)) {\n'+[...styles].join('\n')+'\n}\n'+

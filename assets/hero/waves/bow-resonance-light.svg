@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A wave curls over an angular rock and dips steeply behind it."><title>Bow resonance</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="waves-bow-resonance-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="waves-bow-resonance-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="waves-bow-resonance-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-waves-bow-resonance-light-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="waves-bow-resonance-light"] [data-layer="glints"]{animation:aurora-waves-bow-resonance-light-glints 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="waves-bow-resonance-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(359 103) scale(0.42)"><path fill="#7146DA" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#7146DA" data-fill="primary" cx="432" cy="62" rx="1.4" ry="1.4"/><ellipse fill="#1965D4" data-fill="accent" cx="511" cy="78" rx="1" ry="1"/><path fill="#E7E4FF" d="M273 220Q395 167 600 86V220Z"/><path fill="#ACD7FF" d="M298 220Q431 173 600 126V220Z"/><path fill="#1965D4" data-fill="accent" d="M363 220C352 162 421 100 486 120C543 137 499 188 536 194Q560 200 600 169V185Q548 222 521 205C475 185 523 141 485 132C429 110 382 174 394 220Z"/><path fill="#AC95F8" d="M420 203L454 145 487 136 503 171 478 200Z"/><path fill="#302A63" d="M454 145L487 136 503 171 469 167Z"/><path fill="#7146DA" data-fill="primary" d="M420 203L454 145 465 171Z"/><path fill="#171634" d="M285 220L435 207 511 220Z"/><path fill="none" stroke="#26B8CA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M350 201Q366 116 425 115M481 117Q537 143 533 178"/><g data-layer="glints"><path fill="none" stroke="#FFFFFF" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M378 207Q367 162 420 132M515 172Q501 194 529 201Q550 209 576 193"/><g transform="translate(422 132) scale(0.65)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(530 199) scale(0.52)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g></g></g>
+</g>
+</svg>

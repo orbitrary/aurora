@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Contour lines on a tilted survey plate show the hollow beneath it."><title>Bathymetry plate</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="field-bathymetry-plate-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="field-bathymetry-plate-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="field-bathymetry-plate-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+[data-orb-hero="field-bathymetry-plate-dark"] [data-stroke="accent"]{stroke:var(--orb-accent,#78B9FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-field-bathymetry-plate-dark-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="field-bathymetry-plate-dark"] [data-layer="glints"]{animation:aurora-field-bathymetry-plate-dark-glints 13s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="field-bathymetry-plate-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(363 57) scale(0.42)"><path fill="#BCA6FF" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="514" cy="40" rx="1.4" ry="1.4"/><ellipse fill="#78B9FF" data-fill="accent" cx="579" cy="67" rx="1" ry="1"/><path fill="#202045" d="M282 220Q395 167 600 80V220Z"/><path fill="#1B3562" d="M307 220L386 191 437 194 523 159 561 167 600 150V220Z"/><path fill="#78B9FF" data-fill="accent" d="M255 220L382 181 503 186 600 147V220Z"/><path fill="#29275D" d="M364 220L436 187 552 188 600 171V220Z"/><path fill="#31518E" d="M381 206Q456 169 548 191Q470 223 381 206Z"/><path fill="#55458F" d="M407 202Q471 181 513 194Q462 216 407 202Z"/><g opacity="0.5"><path fill="#74E0E2" d="M400 124L381 206 467 215 548 191 533 85Z"/></g><g transform="translate(-25 -45)"><path fill="#29275D" d="M419 166L478 91 563 114 533 184 467 199Z"/><path fill="#8563D9" d="M431 161L482 104 548 122 524 173 471 183Z"/><path fill="none" stroke="#78B9FF" data-stroke="accent" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" d="M445 160Q460 116 509 119C551 126 538 164 506 170Q470 182 445 160ZM464 156Q478 130 511 135Q526 143 510 155Q482 169 464 156Z"/></g><path fill="none" stroke="#FDFBFF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5" d="M456 153V201M521 131L548 191M395 121L381 206"/><g data-layer="glints"><g transform="translate(-25 -45)"><g transform="translate(501 147) scale(0.75)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(485 164) scale(0.39)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(530 125) scale(0.31)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><path fill="none" stroke="#74E0E2" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 4" d="M501 147L557 167 590 162"/></g><g transform="translate(456 201) scale(0.6)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g></g></g>
+</g>
+</svg>

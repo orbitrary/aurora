@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A wedge-shaped craft flies between two tumbling rocks."><title>Mining run</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="flight-mining-run-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="flight-mining-run-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="flight-mining-run-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+[data-orb-hero="flight-mining-run-light"] [data-stroke="accent"]{stroke:var(--orb-accent,#1965D4)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-flight-mining-run-light-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="flight-mining-run-light"] [data-layer="glints"]{animation:aurora-flight-mining-run-light-glints 16s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="flight-mining-run-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(374 110) scale(0.42)"><path fill="#7146DA" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#7146DA" data-fill="primary" cx="478" cy="68" rx="1.4" ry="1.4"/><ellipse fill="#1965D4" data-fill="accent" cx="416" cy="90" rx="1" ry="1"/><path fill="#E7E4FF" d="M281 220Q441 162 600 55V220Z"/><path fill="#ACD7FF" d="M311 220Q455 161 600 87V126Q494 184 389 220Z"/><path fill="#302A63" d="M508 87L531 52 564 62 573 89 548 110 521 106Z"/><path fill="#524197" d="M508 87L531 52 542 81 521 106Z"/><path fill="#AC95F8" d="M542 81L564 62 573 89 548 110Z"/><path fill="#302A63" d="M426 193L445 172 474 184 480 210 457 220 438 216Z"/><path fill="#7EB8FA" d="M426 193L445 172 462 196 438 216Z"/><path fill="#7146DA" data-fill="primary" d="M373 220Q362 150 469 142Q378 160 373 220Z"/><path fill="#26B8CA" d="M410 220Q380 171 466 149Q398 174 410 220Z"/><path fill="#1965D4" data-fill="accent" d="M450 143L525 116 507 145 480 143 464 157Z"/><path fill="#FFFFFF" d="M485 133L512 122 502 134Z"/><path fill="none" stroke="#1965D4" data-stroke="accent" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M531 52L564 62 573 89M446 173L473 184 480 210"/><g data-layer="glints"><g transform="translate(474 147) scale(0.58)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(551 81) scale(0.31)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#FFFFFF" cx="571" cy="144" rx="2" ry="2"/></g></g>
+</g>
+</svg>

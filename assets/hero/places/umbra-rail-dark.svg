@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A low train with a bright headlight crosses a ravine on an elevated track."><title>Umbra rail</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="places-umbra-rail-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="places-umbra-rail-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="places-umbra-rail-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-places-umbra-rail-dark-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="places-umbra-rail-dark"] [data-layer="glints"]{animation:aurora-places-umbra-rail-dark-glints 13s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="places-umbra-rail-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(389 94) scale(0.42)"><path fill="#BCA6FF" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="474" cy="68" rx="1.4" ry="1.4"/><ellipse fill="#78B9FF" data-fill="accent" cx="580" cy="45" rx="1" ry="1"/><path fill="#202045" d="M283 220Q383 157 600 108V220Z"/><path fill="#1B3562" d="M318 220L393 186 469 178 504 190 565 156 600 165V220Z"/><path fill="#29275D" d="M0 220H308L377 195 421 199 471 217 529 192 600 183V220Z"/><path fill="#29275D" d="M191 220L298 176 316 144 366 134 372 207Z"/><path fill="#78B9FF" data-fill="accent" d="M243 220L313 185 338 142 366 134 335 202Z"/><path fill="#8563D9" d="M556 176L577 116 600 84V220L543 203Z"/><path fill="#BCA6FF" data-fill="primary" d="M361 155Q464 145 600 126V136Q467 159 361 165Z"/><path fill="#0F122D" d="M388 161L397 160 401 196 389 193ZM449 154L460 152 465 210 453 211ZM519 145L529 142 530 196 518 203Z"/><g transform="translate(-224 -59.6) scale(1.44)"><path fill="#78B9FF" data-fill="accent" d="M442 151L455 138 499 131 518 141Z"/></g><path fill="none" stroke="#FDFBFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 5" d="M442 138L491 131"/><ellipse fill="#74E0E2" cx="519" cy="141" rx="5.32" ry="5.32"/><g data-layer="glints"><g transform="translate(519 141) scale(0.75)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(497 138) scale(0.38)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(482 142) scale(0.31)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><path fill="#31518E" d="M513 141L600 117V135Z"/></g></g>
+</g>
+</svg>

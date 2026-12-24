@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="An instrument suspended in two tilted frames projects a triangle of light onto the ground."><title>Gimbal maps</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="field-gimbal-maps-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="field-gimbal-maps-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="field-gimbal-maps-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+[data-orb-hero="field-gimbal-maps-light"] [data-stroke="primary"]{stroke:var(--orb-primary,#7146DA)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-field-gimbal-maps-light-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="field-gimbal-maps-light"] [data-layer="glints"]{animation:aurora-field-gimbal-maps-light-glints 16s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="field-gimbal-maps-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(376 82) scale(0.42)"><path fill="#7146DA" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#7146DA" data-fill="primary" cx="412" cy="39" rx="1.4" ry="1.4"/><ellipse fill="#1965D4" data-fill="accent" cx="570" cy="57" rx="1" ry="1"/><path fill="#E7E4FF" d="M289 220Q384 160 600 73V220Z"/><path fill="#ACD7FF" d="M320 220L600 131V220Z"/><path fill="#302A63" d="M242 220L430 188H600V220Z"/><path fill="#1965D4" data-fill="accent" d="M365 220L407 193H537L578 220Z"/><g transform="translate(0 -20)"><path fill="none" stroke="#7146DA" data-stroke="primary" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M394 148L466 75 550 103 569 153 494 195ZM417 100L506 68 564 140 511 191 438 180Z"/><path fill="#302A63" d="M458 124L499 103 527 128 506 160 469 158Z"/><path fill="#1965D4" data-fill="accent" d="M470 125L498 114 515 129 502 146 474 147Z"/></g><g opacity="0.8"><path fill="#AC95F8" d="M486 114L408 202 531 202Z"/></g><path fill="none" stroke="#26B8CA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M414 201L467 189 524 201Z"/><g data-layer="glints"><g transform="translate(0 -19)"><g transform="translate(497 129) scale(0.91)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(450 197) scale(0.42)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(518 203) scale(0.48)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><path fill="none" stroke="#7EB8FA" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" d="M421 214L502 205 528 219"/></g></g></g>
+</g>
+</svg>

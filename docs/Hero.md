@@ -63,6 +63,9 @@ Find the ID in the catalogue. The scene sources in [tools/hero](../tools/hero/) 
 | `wild.cjs` | Plants, animals and minerals |
 | `diagrams.cjs` | Sky charts, instruments and waves |
 | `horizons.cjs` | Worlds, weather and distances |
+| [scenes/](../tools/hero/scenes/) | Additional drawings for each of the fifteen categories, grouped by category ID |
+
+For example, find `relay-reflector-floe` in [scenes/relay.cjs](../tools/hero/scenes/relay.cjs). These files use a 600 × 220 grid. The [scene helpers](../tools/hero/glint-ink.cjs) scale the drawing to the full frame and group the moving details. Pass the loop duration in seconds to `scene`.
 
 Edit the source geometry and its English and German descriptions. Bind a motion preset from [output.cjs](../tools/hero/output.cjs) to a named group with no fixed transform. Keep the layer and timing consistent across modes. Follow the [loop checks](Motion.md#check-a-loop).
 

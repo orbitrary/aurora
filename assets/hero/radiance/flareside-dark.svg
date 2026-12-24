@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Two loops of plasma rise from the curved edge of a star."><title>Flareside</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="radiance-flareside-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="radiance-flareside-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="radiance-flareside-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-radiance-flareside-dark-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="radiance-flareside-dark"] [data-layer="glints"]{animation:aurora-radiance-flareside-dark-glints 15s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="radiance-flareside-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(368 95) scale(0.42)"><path fill="#BCA6FF" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="504" cy="39" rx="1.4" ry="1.4"/><ellipse fill="#78B9FF" data-fill="accent" cx="585" cy="46" rx="1" ry="1"/><path fill="#202045" d="M326 220C395 150 491 83 600 81V220Z"/><path fill="#29275D" d="M428 220Q473 143 600 135V220Z"/><path fill="#BCA6FF" data-fill="primary" d="M438 220C478 174 543 155 600 156V220Z"/><path fill="#CA8DF7" d="M456 220C502 189 548 171 600 173V220Z"/><g transform="translate(-21 8)"><path fill="#8563D9" d="M471 181C428 112 460 69 503 72C548 80 511 144 530 158Q497 140 511 109Q517 84 494 88Q458 93 479 170Z"/></g><path fill="#78B9FF" data-fill="accent" d="M524 157C470 30 608 6 573 146L561 146C598 35 493 72 535 153Z"/><path fill="none" stroke="#74E0E2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M522 139C494 52 567 32 569 82M573 145L566 150"/><path fill="none" stroke="#FDFBFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M449 184L476 165M530 155L570 145"/><g data-layer="glints"><g transform="translate(451 95) scale(0.6)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(535 69) scale(0.6)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(571 146) scale(0.6)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g></g></g>
+</g>
+</svg>

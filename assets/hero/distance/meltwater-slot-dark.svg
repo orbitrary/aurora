@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A bright stream winds between steep rock faces and widens in the foreground."><title>Meltwater slot</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="distance-meltwater-slot-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="distance-meltwater-slot-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="distance-meltwater-slot-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+[data-orb-hero="distance-meltwater-slot-dark"] [data-stroke="primary"]{stroke:var(--orb-primary,#BCA6FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-distance-meltwater-slot-dark-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="distance-meltwater-slot-dark"] [data-layer="glints"]{animation:aurora-distance-meltwater-slot-dark-glints 16s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="distance-meltwater-slot-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(428 70) scale(0.42)"><path fill="#BCA6FF" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="485" cy="86" rx="1.4" ry="1.4"/><ellipse fill="#78B9FF" data-fill="accent" cx="361" cy="73" rx="1" ry="1"/><path fill="#202045" d="M0 175Q197 186 277 177L350 120 400 106 439 118 500 67 600 58V220H0Z"/><path fill="#1B3562" d="M0 200L239 200 292 177 382 129 415 136 448 145 510 92 600 73V220H0Z"/><path fill="#29275D" d="M0 220H190L275 209 301 185 358 155 388 122 420 133 439 164 464 157 483 178 471 201 473 220ZM523 220L520 192 549 171 542 128 574 103 600 91V220Z"/><path fill="#8563D9" d="M295 220L309 191 370 160 388 133 413 140 425 164 455 172 463 189 426 180 408 165 386 158 362 178 326 207 317 220Z"/><path fill="#BCA6FF" data-fill="primary" d="M533 220L532 200 566 173 557 135 600 106V130L573 151 585 177 554 206 548 220Z"/><path fill="#78B9FF" data-fill="accent" d="M387 220Q455 201 479 185Q490 171 490 157Q498 140 524 128Q563 110 600 109V125Q556 128 532 144Q508 159 512 172Q517 188 502 202Q510 212 550 220Z"/><path fill="#74E0E2" d="M421 220Q477 204 496 184Q500 178 496 163Q498 149 526 136Q561 123 587 122Q543 133 525 149Q510 162 513 173Q518 185 497 204L479 220Z"/><path fill="none" stroke="#A4B5EF" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M317 193L386 148 408 155M348 186L374 172 379 165 395 158M556 125L574 112 589 109M565 171L600 146"/><path fill="none" stroke="#BCA6FF" data-stroke="primary" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M395 151L433 172 446 170M545 170L572 160 574 141"/><path fill="none" stroke="#FDFBFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M454 212L472 209M424 218H449"/><g data-layer="glints"><path fill="none" stroke="#FDFBFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M459 218Q496 209 506 192Q514 177 504 173Q505 154 542 138"/><g transform="translate(509 178) scale(0.68)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(497 199) scale(0.51)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(540 138) scale(0.56)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g></g></g>
+</g>
+</svg>

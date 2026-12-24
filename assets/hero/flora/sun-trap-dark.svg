@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Angular petals on a curved stem turn towards a bright star."><title>Sun trap</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="flora-sun-trap-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="flora-sun-trap-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="flora-sun-trap-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+[data-orb-hero="flora-sun-trap-dark"] [data-stroke="primary"]{stroke:var(--orb-primary,#BCA6FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-flora-sun-trap-dark-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="flora-sun-trap-dark"] [data-layer="glints"]{animation:aurora-flora-sun-trap-dark-glints 10s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="flora-sun-trap-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(394 64) scale(0.42)"><path fill="#BCA6FF" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="491" cy="60" rx="1.4" ry="1.4"/><ellipse fill="#78B9FF" data-fill="accent" cx="542" cy="24" rx="1" ry="1"/><path fill="#202045" d="M0 202Q164 196 308 182L377 156 443 159 511 115 600 107V220H0Z"/><path fill="#1B3562" d="M257 220L336 190 395 182 444 189 503 161 552 154 600 157V220Z"/><path fill="#8563D9" d="M331 220L388 194 429 202 489 175 542 172 600 164V220Z"/><path fill="#29275D" d="M0 220H300L370 205 435 213 481 195 521 201 571 179 600 181V220Z"/><ellipse fill="#1B3562" cx="559" cy="66" rx="33" ry="33"/><path fill="#0F122D" d="M457 220Q448 181 468 151Q486 133 482 111L494 114Q500 139 484 153Q471 173 474 193L492 220Z"/><path fill="#BCA6FF" data-fill="primary" d="M483 145Q478 114 450 91L439 53 478 73 489 116 509 74 549 54 544 102 527 129Z"/><path fill="#8563D9" d="M482 139L448 104 479 108 489 116 512 92 544 102 527 130Z"/><path fill="#78B9FF" data-fill="accent" d="M482 145Q449 142 429 124L399 112 438 108 468 118 488 132 517 124 559 110 540 137 499 153Z"/><path fill="#FDFBFF" d="M479 134L454 114 482 121 490 130 515 120 528 122 501 137Z"/><path fill="none" stroke="#55458F" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M442 63L459 91 479 113M541 67L512 99 501 123M418 116L446 125 470 130"/><ellipse fill="#BCA6FF" data-fill="primary" cx="563" cy="66" rx="9.12" ry="9.12"/><path fill="none" stroke="#BCA6FF" data-stroke="primary" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M456 215Q456 186 474 161"/><g data-layer="glints"><g transform="translate(486 134) scale(0.85)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(547 70) scale(0.45)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(449 107) scale(0.38)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(563 66) scale(1.16)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><path fill="none" stroke="#31518E" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" d="M486 135L557 73M501 137L542 160 599 166"/></g></g>
+</g>
+</svg>

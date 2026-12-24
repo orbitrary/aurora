@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A lander fires its engine above a jagged ridge, its legs extended."><title>Lander hop</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="flight-lander-hop-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="flight-lander-hop-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="flight-lander-hop-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+[data-orb-hero="flight-lander-hop-light"] [data-stroke="accent"]{stroke:var(--orb-accent,#1965D4)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-flight-lander-hop-light-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="flight-lander-hop-light"] [data-layer="glints"]{animation:aurora-flight-lander-hop-light-glints 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="flight-lander-hop-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(379 87) scale(0.42)"><path fill="#7146DA" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#7146DA" data-fill="primary" cx="441" cy="62" rx="1.4" ry="1.4"/><ellipse fill="#1965D4" data-fill="accent" cx="514" cy="50" rx="1" ry="1"/><path fill="#E7E4FF" d="M277 220Q366 159 452 142Q543 98 600 107V220Z"/><path fill="#ACD7FF" d="M300 220L381 185 430 185 458 162 505 178 549 150 600 158V220Z"/><g transform="translate(-266.2 -88.4) scale(1.55)"><path fill="#302A63" d="M454 125L481 109 515 125 510 141 461 145Z"/><path fill="#7146DA" data-fill="primary" d="M461 125L487 115 501 127 475 131Z"/><path fill="none" stroke="#1965D4" data-stroke="accent" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M468 142L456 159 443 158M503 140L514 155 528 154"/><path fill="none" stroke="#1965D4" data-stroke="accent" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M455 124L481 109 515 125"/></g><g data-layer="glints"><path fill="#26B8CA" d="M472 133L495 131 519 207 472 188Z"/><path fill="#FFFFFF" d="M479 136L487 134 493 189 480 176Z"/><path fill="#171634" d="M0 220H283L376 205 427 211 468 190 515 210 575 178 600 186V220Z"/><g transform="translate(468 190) scale(0.6)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(506 205) scale(0.6)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g></g></g>
+</g>
+</svg>

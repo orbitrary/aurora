@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Three arrowhead-shaped spacecraft climb above a ridge on separate paths."><title>Arrowhead formation</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="flight-arrowhead-formation-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="flight-arrowhead-formation-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="flight-arrowhead-formation-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+[data-orb-hero="flight-arrowhead-formation-light"] [data-stroke="primary"]{stroke:var(--orb-primary,#7146DA)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-flight-arrowhead-formation-light-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="flight-arrowhead-formation-light"] [data-layer="glints"]{animation:aurora-flight-arrowhead-formation-light-glints 13s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="flight-arrowhead-formation-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(372 90) scale(0.42)"><path fill="#7146DA" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#7146DA" data-fill="primary" cx="480" cy="63" rx="1.4" ry="1.4"/><ellipse fill="#1965D4" data-fill="accent" cx="544" cy="40" rx="1" ry="1"/><path fill="#E7E4FF" d="M275 220Q394 180 600 32V220Z"/><path fill="#ACD7FF" d="M323 220Q406 159 494 142Q553 130 600 114V220Z"/><path fill="#302A63" d="M0 220H249L354 190 432 212 515 185 600 165V220Z"/><path fill="none" stroke="#7146DA" data-stroke="primary" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 4" d="M382 181Q437 111 545 76M378 198Q423 141 480 126M430 211Q483 149 564 124"/><path fill="#1965D4" data-fill="accent" d="M520 83L562 60 549 84 538 81 529 93Z"/><path fill="#AC95F8" d="M296 202Q392 119 480 117Q395 137 296 202Z"/><g transform="translate(-391.6 -108.2) scale(1.8)"><path fill="#7146DA" data-fill="primary" d="M457 135L499 109 489 130 475 132 471 144Z"/></g><path fill="#1965D4" data-fill="accent" d="M544 132L583 108 574 129 560 128 554 140Z"/><path fill="#302A63" d="M432 133L507 91 458 134Z"/><path fill="#171634" d="M521 83L562 60 534 84Z"/><path fill="#7146DA" data-fill="primary" d="M544 132L583 108 560 134Z"/><g data-layer="glints"><g transform="translate(476 121) scale(0.6)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(548 79) scale(0.4)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(570 123) scale(0.4)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g></g></g>
+</g>
+</svg>

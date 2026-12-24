@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A tilted crystal splits a single beam into two diverging rays."><title>Double refraction</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="prism-double-refraction-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="prism-double-refraction-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="prism-double-refraction-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-prism-double-refraction-light-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="prism-double-refraction-light"] [data-layer="glints"]{animation:aurora-prism-double-refraction-light-glints 16s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="prism-double-refraction-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(399 77) scale(0.42)"><path fill="#7146DA" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#7146DA" data-fill="primary" cx="455" cy="39" rx="1.4" ry="1.4"/><ellipse fill="#1965D4" data-fill="accent" cx="535" cy="65" rx="1" ry="1"/><path fill="#E7E4FF" d="M303 220Q401 162 483 118Q550 78 600 82V220Z"/><path fill="#ACD7FF" d="M297 220L392 180 436 188 536 157 600 162V220Z"/><path fill="#302A63" d="M0 220H310L426 205 476 215 600 182V220Z"/><path fill="#7146DA" data-fill="primary" d="M452 149L478 78 535 114 535 163 484 182Z"/><path fill="#AC95F8" d="M452 149L478 78 499 123 484 182Z"/><path fill="#524197" d="M499 123L535 114 535 163 484 182Z"/><path fill="#1965D4" data-fill="accent" d="M499 131L600 151V163L500 143Z"/><path fill="#C7A0F1" d="M498 138L600 202V211L496 145Z"/><path fill="#7146DA" data-fill="primary" d="M359 126L494 130 501 145 374 141Z"/><ellipse fill="#7146DA" data-fill="primary" cx="367" cy="133" rx="7.6" ry="7.6"/><g transform="translate(367 133)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><path fill="none" stroke="#26B8CA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M455 148L478 78 500 123"/><g data-layer="glints"><path fill="#FFFFFF" d="M367 131L497 134 508 143 376 138Z"/><g transform="translate(497 138) scale(0.91)"><path fill="#5545AF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(541 152) scale(0.3)"><path fill="#5545AF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(574 187) scale(0.3)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g></g></g>
+</g>
+</svg>

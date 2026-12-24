@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Small craters dot the illuminated edge of a waxing moon."><title>Waxing limb</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="seasons-waxing-limb-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="seasons-waxing-limb-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="seasons-waxing-limb-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+[data-orb-hero="seasons-waxing-limb-dark"] [data-stroke="accent"]{stroke:var(--orb-accent,#78B9FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-seasons-waxing-limb-dark-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="seasons-waxing-limb-dark"] [data-layer="glints"]{animation:aurora-seasons-waxing-limb-dark-glints 16s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="seasons-waxing-limb-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(373 88) scale(0.42)"><path fill="#BCA6FF" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="431" cy="46" rx="1.4" ry="1.4"/><ellipse fill="#78B9FF" data-fill="accent" cx="540" cy="36" rx="1" ry="1"/><path fill="#202045" d="M320 220C408 163 442 65 600 55V220Z"/><ellipse fill="#1B3562" cx="493" cy="121" rx="93" ry="76"/><ellipse fill="#8563D9" cx="493" cy="121" rx="82" ry="68"/><ellipse fill="#29275D" cx="470" cy="119" rx="61" ry="63"/><path fill="#BCA6FF" data-fill="primary" d="M493 55Q561 57 574 121Q564 146 541 158L533 132 547 117 526 103 535 83Z"/><path fill="#78B9FF" data-fill="accent" d="M516 173L538 158 561 156Q567 154 573 146Q552 187 508 188Z"/><path fill="#0F122D" d="M0 220H344L390 203 456 209 500 197 565 202 600 188V220Z"/><ellipse fill="none" stroke="#74E0E2" stroke-width="1.4" cx="535" cy="88" rx="5" ry="3"/><ellipse fill="none" stroke="#78B9FF" data-stroke="accent" stroke-width="1.6" cx="552" cy="126" rx="9" ry="6"/><ellipse fill="none" stroke="#74E0E2" stroke-width="1.4" cx="526" cy="150" rx="4" ry="2"/><path fill="none" stroke="#FDFBFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M499 56Q531 58 555 81"/><g data-layer="glints"><g transform="translate(569 109) scale(0.6)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(543 165) scale(0.38)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(526 68) scale(0.34)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#FDFBFF" cx="382" cy="158" rx="1.2" ry="1.2"/><ellipse fill="none" stroke="#31518E" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" cx="545" cy="97" rx="8" ry="4"/></g></g>
+</g>
+</svg>

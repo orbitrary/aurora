@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Three salt crystals form a staircase on a slope."><title>Halite steps</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="prism-halite-steps-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="prism-halite-steps-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="prism-halite-steps-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-prism-halite-steps-light-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="prism-halite-steps-light"] [data-layer="glints"]{animation:aurora-prism-halite-steps-light-glints 13s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="prism-halite-steps-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(375 106) scale(0.42)"><path fill="#7146DA" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#7146DA" data-fill="primary" cx="492" cy="81" rx="1.4" ry="1.4"/><ellipse fill="#1965D4" data-fill="accent" cx="551" cy="55" rx="1" ry="1"/><path fill="#E7E4FF" d="M235 220Q411 181 600 111V220Z"/><path fill="#ACD7FF" d="M249 220Q391 175 600 150V220Z"/><path fill="#1965D4" data-fill="accent" d="M309 220L423 197 600 178V196L447 210 403 220Z"/><path fill="#AC95F8" d="M249 220L383 159 600 77V189Z"/><path fill="#302A63" d="M374 193L400 173 450 177 450 200 401 212Z"/><path fill="#AC95F8" d="M374 193L400 173 450 177 420 196Z"/><path fill="#302A63" d="M447 174L477 147 522 150 522 181 476 197Z"/><path fill="#7146DA" data-fill="primary" d="M447 174L477 147 522 150 498 177Z"/><path fill="#7EB8FA" d="M516 160L550 116 595 123 600 159 558 184Z"/><path fill="#7EB8FA" d="M516 160L550 116 595 123 571 158Z"/><path fill="#302A63" d="M516 160L565 157 595 116 599 164 555 183Z"/><path fill="#1965D4" data-fill="accent" d="M516 160L565 157 555 183Z"/><path fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M516 160L565 157 595 116"/><g data-layer="glints"><g transform="translate(415 187) scale(0.56)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(482 165) scale(0.69)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(558 137) scale(0.75)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#FFFFFF" cx="544" cy="177" rx="1.8" ry="1.8"/><path fill="none" stroke="#26B8CA" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M456 204L502 194M526 193L564 187"/></g></g>
+</g>
+</svg>

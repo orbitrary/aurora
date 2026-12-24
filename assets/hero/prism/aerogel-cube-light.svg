@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A ray of light widens as it passes through a translucent cube."><title>Aerogel cube</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="prism-aerogel-cube-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="prism-aerogel-cube-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="prism-aerogel-cube-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+[data-orb-hero="prism-aerogel-cube-light"] [data-stroke="accent"]{stroke:var(--orb-accent,#1965D4)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-prism-aerogel-cube-light-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="prism-aerogel-cube-light"] [data-layer="glints"]{animation:aurora-prism-aerogel-cube-light-glints 15s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="prism-aerogel-cube-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(375 68) scale(0.42)"><path fill="#7146DA" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#7146DA" data-fill="primary" cx="447" cy="76" rx="1.4" ry="1.4"/><ellipse fill="#1965D4" data-fill="accent" cx="547" cy="41" rx="1" ry="1"/><path fill="#E7E4FF" d="M278 220Q405 190 472 104Q539 61 600 70V220Z"/><path fill="#ACD7FF" d="M316 220Q479 180 600 145V220Z"/><g opacity="0.63"><path fill="#7146DA" data-fill="primary" d="M403 117L500 75 564 112 470 151Z"/></g><g opacity="0.67"><path fill="#1965D4" data-fill="accent" d="M403 117L470 151 470 208 403 171Z"/></g><g opacity="0.64"><path fill="#AC95F8" d="M470 151L564 112 564 164 470 208Z"/></g><path fill="none" stroke="#5D66A5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M403 117L470 151 564 112 500 75ZM403 117V171L470 208 564 164V112M470 151V208"/><path fill="none" stroke="#524197" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 4" d="M425 143L510 108 542 123 458 159ZM456 169L544 131M476 175L549 144"/><path fill="none" stroke="#26B8CA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M403 117L470 151V207M470 151L564 112"/><path fill="none" stroke="#1965D4" data-stroke="accent" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M325 164L411 159"/><g data-layer="glints"><path fill="#FFFFFF" d="M379 161L469 151 586 115 567 130 473 160Z"/><g transform="translate(470 155) scale(0.75)"><path fill="#5545AF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(534 137) scale(0.48)"><path fill="#5545AF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(430 156) scale(0.31)"><path fill="#5545AF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g></g></g>
+</g>
+</svg>
