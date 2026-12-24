@@ -2263,7 +2263,7 @@ ORB_ART:
         TITLE: "Station market kiosk"
         CATEGORY: "Commerce"
       "MARKET_LEDGER_LOOP":
-        TITLE: "Reusable container ledger"
+        TITLE: "Reusable packaging"
         CATEGORY: "Commerce"
       "MARKET_PARCEL_CHUTE":
         TITLE: "Parcel chute transfer"

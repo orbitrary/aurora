@@ -35,7 +35,7 @@ module.exports=['Commerce','Handel',[
       p('M40 49L53 35L100 28L119 42L121 50L66 64Z')+
       q('M44 48L59 36L64 53L52 55ZM70 33L81 32L88 47L74 51ZM94 29L103 30L116 42L103 45Z')+
       w('M48 57L60 60M48 64L60 67',1.98)),0,1.09],
-  ['ledger-loop','Reusable container ledger','Verzeichnis der Mehrwegbehälter',13,
+  ['ledger-loop','Reusable packaging','Mehrwegverpackung',13,
     center(82.5,60.5,1.2469,p('M42 48L65 38L91 47V67L67 80L42 67Z')+q('M42 48L66 59L91 47V67L67 80L42 67Z')+
       w('M49 55L66 63L83 55M66 64V73',1.6)+
       v('M94 44Q114 46 117 61M111 56L118 63L122 55M112 72Q104 80 92 77M97 74L90 77L95 82',2.2)),-15],

@@ -2825,8 +2825,8 @@
   },
   {
     "id": "market-ledger-loop",
-    "title": "Reusable container ledger",
-    "title_de": "Verzeichnis der Mehrwegbehälter",
+    "title": "Reusable packaging",
+    "title_de": "Mehrwegverpackung",
     "category": "Commerce",
     "category_de": "Handel",
     "path": "assets/illustrations/market/ledger-loop.svg"

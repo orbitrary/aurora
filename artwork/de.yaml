@@ -2263,7 +2263,7 @@ ORB_ART:
         TITLE: "Marktstand auf der Station"
         CATEGORY: "Handel"
       "MARKET_LEDGER_LOOP":
-        TITLE: "Verzeichnis der Mehrwegbehälter"
+        TITLE: "Mehrwegverpackung"
         CATEGORY: "Handel"
       "MARKET_PARCEL_CHUTE":
         TITLE: "Paketübergabe per Rutsche"
