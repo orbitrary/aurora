@@ -1,5 +1,5 @@
 'use strict'
-const {V,B,K,W,P,p,q,u,l,w,v,d,o,r,b,g,s,m,t}=require('./primitives.cjs')
+const {V,B,K,W,p,q,l,w,d,o,r,g,s,m}=require('./primitives.cjs')
 module.exports=['Deep sky','Tiefer Weltraum',[
   ['quasar','Quasar','Quasar',10,
     q('M46 47L37 1L58 43L63 97L42 57Z')+o(50,50,48,15)+d(50,50,23,V)+d(50,50,15,W)+w('M9 49Q45 67 90 49',3)+s(50,50,10,B),29],

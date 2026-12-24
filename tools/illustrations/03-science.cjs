@@ -1,5 +1,5 @@
 'use strict'
-const {V,B,K,W,P,p,q,u,l,w,v,d,o,r,b,g,s,m,t}=require('./primitives.cjs')
+const {V,B,K,W,p,u,l,w,v,d,o,b,g,s,m,t}=require('./primitives.cjs')
 module.exports=['Laboratory','Labor',[
   ['helix','Double helix','Doppelhelix',0,
     l('M28 10H72M34 17H66M34 34H66M28 44H72M28 56H72M34 66H66M34 83H66M28 90H72',K,3)+v('M26 2C26 35 74 15 74 50S26 65 26 98',8)+l('M74 2C74 35 26 15 26 50S74 65 74 98',B,8),26],

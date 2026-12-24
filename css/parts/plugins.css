@@ -1,5 +1,4 @@
-/* Plugins behalten ihre eigenen Interaktionen, Formulare und Zustandsklassen.
-   Das Portal verwendet seine veröffentlichte Schnittstelle für CSS-Variablen. */
+/* Use the helpdesk's public CSS variables. Plugins control forms and state. */
 .orb-body .helpdesk {
   --helpdesk-accent: var(--orb-accent);
   --helpdesk-accent-contrast: var(--orb-on-accent);
@@ -17,7 +16,7 @@
   font-family: var(--orb-font-sans);
 }
 
-/* Die eingebetteten Ansichten liegen außerhalb der Prosa. */
+/* Embedded views sit outside the prose container. */
 .orb-integration {
   min-inline-size: 0;
   max-inline-size: 100%;
@@ -34,8 +33,8 @@
 .orb-comments :where(textarea, pre) { max-inline-size: 100%; }
 .orb-comments :where(pre) { overflow-x: auto; }
 
-/* Breite Dateitabellen bleiben lokal scrollbar. Grid- und Listenansichten
-   erhalten ihre Struktur vom Plugin, einschließlich Versions- und ACL-Logik. */
+/* Keep wide tables scrollable within the view. The plugin handles layouts,
+   version selection and access control. */
 .orb-downloads {
   overflow-x: auto;
   padding: clamp(.75rem, 1.8vw, 1.5rem);

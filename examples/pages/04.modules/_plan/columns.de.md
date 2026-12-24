@@ -2,7 +2,6 @@
 title: Zwanzig Minuten Ruhe
 menu: Ablauf
 anchor: plan
-cols: 2
 columns:
   - kicker: Die ersten zehn Minuten
     title: Den Rand zeichnen

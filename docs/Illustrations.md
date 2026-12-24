@@ -1,6 +1,6 @@
 # Illustrations and icons
 
-Use an illustration to explain a subject and an icon to label an action. Aurora includes [200 illustrations](../catalog/illustrations.json) across 20 series and [210 icons](../catalog/icons.json) across 15 categories. Each record supplies an `id`, a relative file path and titles and categories in English and German.
+Use an illustration to explain a subject and an icon to label an action. The bundled [illustrations](../catalog/illustrations.json) and [icons](../catalog/icons.json) have stable IDs, relative file paths and titles and categories in English and German. Follow [Site artwork](Artwork.md) to add your own trusted SVGs without a build.
 
 ## Place a drawing
 
@@ -24,7 +24,7 @@ An article or text module uses the top-level `illustration` key instead. A text 
 | Dashboard | `interface-dashboard` | [Interface](../assets/illustrations/interface/dashboard.svg) |
 | Headphones | `sound-phones` | [Music](../assets/illustrations/sound/phones.svg) |
 
-For a template, use `orb_entry` to look up translated metadata and `orb_svg` to embed catalogue artwork. Use these helpers only for trusted files. In Markdown, [Shortcode Builder](PLUGINS.md#shortcode-builder) provides another way to place artwork.
+For a template, use `orb_entry` to look up translated metadata and `orb_svg` to embed trusted artwork. In Markdown, [Shortcode Builder](PLUGINS.md#shortcode-builder) provides another way to place artwork.
 
 ~~~twig
 {{ orb_svg('illustrations', 'flight-shuttlecraft')|raw }}
@@ -85,6 +85,6 @@ node tools/icons/build.cjs
 node tools/icons/build.cjs --check
 ~~~
 
-Refresh editor lists with `npm run blueprints` when the available options or labels change. Review the generated files alongside the source.
+Run `node tools/system/artwork.cjs` to export the English and German text for Grav. Review the generated files alongside the source. Clear the Grav cache after installation to refresh the editor choices.
 
 [Panoramas](Hero.md) · [Empty states](States.md) · [Back to Aurora](../README.md)

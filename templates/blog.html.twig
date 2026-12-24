@@ -1,13 +1,11 @@
 {% extends 'partials/base.html.twig' %}
 {% block content %}
   {% set query = page.header.content.items is defined ? 'content' : {items: '@self.children', order: {by: 'date', dir: 'desc'}} %}
-  {# Bei fehlendem Pager alle Einträge zeigen, sofern Seitennavigation gewünscht war. #}
+  {# Show all posts if pagination was requested but the pager is unavailable. #}
   {% set pager = config.plugins.pagination.enabled and orb_partial('partials/pagination.html.twig') %}
   {% set entries = page.collection(query, pager or not page.header.content.pagination) %}
-  {% set hero = page.header.hero|default({}) %}
-  {% set has_banner = hero.art != '-off' and (hero.art or hero.title or hero.body or hero.kicker or (page.home and cfg.home_hero)) %}
   {% if has_banner %}
-    {% include 'partials/hero.html.twig' with {hero: page.header.hero} %}
+    {% include 'partials/hero.html.twig' %}
   {% endif %}
   <div class="orb-wrap ob-log">
     {% if not has_banner %}
@@ -16,10 +14,12 @@
         <h1 class="orb-title">{{ page.title|e }}</h1>
       </header>
     {% endif %}
-    {% if page.content|trim %}<div class="orb-prose ob-intro">{{ page.content|raw }}</div>{% endif %}
+    {% if page.content|trim %}
+      <div class="orb-prose ob-intro" data-orb-profile="{{ opts.profile|default(cfg.profile)|e }}">{{ page.content|raw }}</div>
+    {% endif %}
     <div class="ob-feed" data-layout="{{ page.header.layout == 'grid' ? 'grid' : 'rows' }}">
       {% for post in entries %}
-        {% include 'partials/modules/post.html.twig' with {post:post} %}
+        {% include 'partials/modules/post.html.twig' %}
       {% else %}
         <div class="orb-empty">
           <div aria-hidden="true">{{ orb_svg('states','empty')|raw }}</div>

@@ -5,19 +5,17 @@
 {% endmacro %}
 {% set has_mark = marks.logo or marks.logo_dark %}
 {% set has_word = marks.wordmark or marks.wordmark_dark %}
-{% set legacy = cfg.logo and cfg.logo starts with '/' and not (cfg.logo starts with '//') ? orb_url(cfg.logo,false) : '' %}
 {% set style = cfg.brand_layout|default('auto') %}
 {% set text = cfg.brand_text|default('')|trim %}
 {% set label = text is not empty ? text : (cfg.brand ?: site.title) %}
 {% set font = cfg.brand_font in ['heading','space','nunito','sora','bricolage','serif','noto','mono','pixels'] ? cfg.brand_font : 'space' %}
 {% if style == 'auto' %}
-  {% set style = has_word ? (has_mark or legacy ? 'both' : 'wordmark') : 'label' %}
+  {% set style = has_word ? (has_mark ? 'both' : 'wordmark') : 'label' %}
 {% endif %}
 {% set height = min(64,max(16,(cfg.brand_height|default(34))|round)) %}
 <a class="brand" data-logo-font="{{ font|e }}" style="--brand-height:{{ height }}px" href="{{ home_url|e }}" aria-label="{{ label|e }}">
   {% if style in ['logo','both','label'] %}
     {% if has_mark %}{{ _self.picture(marks.logo,marks.logo_dark,'mark') }}
-    {% elseif legacy %}<img class="brand-mark" src="{{ legacy|e }}" alt="">
     {% else %}{{ orb_svg('brand','mark')|raw }}{% endif %}
   {% endif %}
   {% if style in ['wordmark','both'] and has_word %}{{ _self.picture(marks.wordmark,marks.wordmark_dark,'word') }}

@@ -1,5 +1,5 @@
 'use strict'
-const {V,B,K,W,P,p,q,u,l,w,v,d,o,r,b,g,s,m,t}=require('./primitives.cjs')
+const {V,B,K,W,p,q,u,l,w,v,d,r,b,m}=require('./primitives.cjs')
 module.exports=['Transport','Verkehr',[
   ['metro','Metro','U-Bahn',0,
     b(13,5,74,72,17)+b(20,21,60,31,6,W)+v('M50 22V50',5)+d(28,63,5,W)+d(72,63,5,W)+l('M30 79L19 95M70 79L81 95M28 87H72',B,6)+w('M42 13H58')],

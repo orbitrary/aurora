@@ -3,7 +3,7 @@
 const ink=require('./glow-ink.cjs')
 module.exports=art=>{
  const {deep,slate,violet,indigo,sky,mist,foam,sea,teal,orchid,rose,dark,wash,stage,glow,star,lights,ground,sail,glint,fir,glowline,
-   p,b,w,n,g,e,f,t,l,sp,o,layer,rep,scene,wheel,orbit,moon,planet}=ink(art)
+   p,b,w,n,e,f,t,l,o,layer,rep,scene,wheel,planet}=ink(art)
  const charts=[],field=[],waves=[]
  // Individual knots shine along one or several paths. Optional colour runs
  // separate the crossings where two strands meet.

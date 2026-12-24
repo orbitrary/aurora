@@ -1,5 +1,5 @@
 'use strict'
-const {V,B,K,W,P,p,q,u,l,w,v,d,o,r,b,g,s,m,t}=require('./primitives.cjs')
+const {V,B,K,W,p,q,l,w,v,d,o,r,b,m,t}=require('./primitives.cjs')
 module.exports=['Data and insights','Daten und Analysen',[
   ['bars','Bar chart','Balkendiagramm',0,
     m(5,i=>b(6+18*i,[60,42,18,34,8][i],14,[24,42,66,50,76][i],2,i===4?B:V))+l('M4 92H96',K,4)],

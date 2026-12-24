@@ -7,7 +7,7 @@
 {% set finder = 'off' %}
 {% for engine,file in {'yeti':'partials/yetisearch-pro/modal.html.twig','simplesearch':'partials/simplesearch_searchbox.html.twig','tntsearch':'partials/tntsearch.html.twig'} %}
 {% set slug = engine == 'yeti' ? 'yetisearch-pro' : engine %}
-{% if finder == 'off' and cfg.search in ['auto',engine,slug] and config.plugins[slug].enabled and orb_partial(file) %}{% set finder = engine %}{% endif %}
+{% if finder == 'off' and cfg.search in ['auto',engine] and config.plugins[slug].enabled and orb_partial(file) %}{% set finder = engine %}{% endif %}
 {% endfor %}
 {% if finder == 'off' and cfg.search and cfg.search != 'off' %}{% set finder = 'local' %}{% endif %}
 {% set yes_crumbs = cfg.breadcrumbs and config.plugins.breadcrumbs.enabled and breadcrumbs is defined and not page.home %}
@@ -47,7 +47,9 @@
 {% block extra_head %}{% endblock %}
 {% endblock %}
 </head>
-<body id="top" class="orb-body" data-layout="{% block layout_id %}standard{% endblock %}" data-copy="{{ cfg.copy_code ? 'yes' : 'no' }}" data-hover="{{ cfg.hover_menu ? 'yes' : 'no' }}">
+<body id="top" class="orb-body" data-layout="{% block layout_id %}standard{% endblock %}"
+      data-hover="{{ cfg.hover_menu ? 'yes' : 'no' }}" data-copy="{{ cfg.copy_code ? 'yes' : 'no' }}"
+      {% if cfg.copy_code %}data-copy-label="{{ 'ORB.COPY'|t|e }}" data-copied-label="{{ 'ORB.COPIED'|t|e }}" data-copy-manually="{{ 'ORB.COPY_MANUALLY'|t|e }}"{% endif %}>
 {% block surface %}{% block content %}{{ page.content|raw }}{% endblock %}{% endblock %}
 {% block footer %}{% include 'partials/footer.html.twig' %}{% endblock %}
 {% block bottom %}{% block scripts deferred %}{{ assets.js('bottom')|raw }}{% endblock %}{% endblock %}

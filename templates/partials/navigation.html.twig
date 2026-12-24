@@ -1,12 +1,14 @@
 {% macro branch(items,depth,limit) %}
 <ul>
 {% for item in items %}
-<li x-data="submenu" x-on:pointerenter="enter" x-on:pointerleave="leave" x-on:focusout="blurMenu">
+{% set children = depth < limit ? item.children.visible : null %}
+{% set has_children = children and children.count %}
+<li{% if has_children %} x-data="submenu" x-on:pointerenter="enter" x-on:pointerleave="leave" x-on:focusout="blurMenu"{% endif %}>
 <a href="{{ item.url|e }}"{% if item.active %} aria-current="page"{% elseif item.activeChild %} class="ancestry"{% endif %}>{{ item.menu|e }}</a>
-{% if depth < limit and item.children.visible.count %}
+{% if has_children %}
 <details class="branch">
 <summary aria-label="{{ item.menu|e }}">{{ orb_svg('icons','chevron-down')|raw }}</summary>
-{{ _self.branch(item.children.visible,depth+1,limit) }}
+{{ _self.branch(children,depth+1,limit) }}
 </details>
 {% endif %}
 </li>

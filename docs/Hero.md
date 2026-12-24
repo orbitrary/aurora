@@ -1,6 +1,6 @@
 # Panoramas
 
-Aurora includes 150 scenes. Each entry in the [panorama catalogue](../catalog/hero.json) has a stable `id`, a light drawing in `path` and a night drawing in `dark`. Titles, categories and alternative text are available in English and German.
+Each entry in the [panorama catalogue](../catalog/hero.json) has a stable `id`, a light drawing in `path` and a night drawing in `dark`. Titles, categories and alternative text are available in English and German. To add your own trusted pair without a Node.js build, follow [Site artwork](Artwork.md).
 
 ## Choose a panorama
 
@@ -21,7 +21,7 @@ hero:
 
 | Editor choice | `hero.art` | Result |
 | --- | --- | --- |
-| Named panorama | A catalogue ID | Uses both mode-specific drawings. |
+| Named panorama | A panorama ID | Uses both mode-specific drawings. |
 | Automatic | Leave empty | Uses `home_hero` on the home page when set, then `default_art` for a visible hero. |
 | Text only | `-text` | Keeps the heading and any description or action. |
 | Page image | `-media` | Loads `hero.image` from page media. A missing file leaves a text hero. |
@@ -52,7 +52,7 @@ Start with one visible relationship. The star and reflection in [Starlight lagoo
 - Compose a light and dark drawing with the same focal point. Check the horizon, reflections and silhouette in both modes. Keep the subject visible on narrow screens.
 - Give **every panorama** one subtle, seamless loop. Choose a meaningful detail, such as light passing across a reflection. Keep the drawing complete at rest. The site-wide setting controls playback.
 
-## Edit a drawing
+## Edit a bundled drawing
 
 Find the ID in the catalogue. The scene sources in [tools/hero](../tools/hero/) are grouped by subject.
 
@@ -70,11 +70,12 @@ Run the following from the Aurora directory for a single existing scene. Substit
 
 ~~~sh
 node tools/hero/build.cjs --only veil-lagoon
+node tools/system/artwork.cjs
 node tools/hero/check.cjs
 php tools/tests/motion.php
 ~~~
 
-The targeted export updates the pair and its catalogue entry. The `--check` option on the builder compares outputs without writing. New IDs require a catalogue build with `node tools/hero/build.cjs` after the source drawing is complete. For new IDs or changed titles, refresh the editor lists with `npm run blueprints` and review the diff.
+The targeted export updates the pair and its catalogue entry. To include a new scene from the source files, omit `--only veil-lagoon`. The artwork command exports the catalogue text as Grav translations. Append `--check` to either builder to compare outputs without writing. After installing the changes, run `php bin/grav clearcache` from the Grav root to refresh the editor choices.
 
 ## Use the artwork outside the theme
 

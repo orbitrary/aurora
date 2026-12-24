@@ -16,10 +16,8 @@
     {% endif %}
   {% endfor %}
   {% if not has_hero %}
-    {% set hero = page.header.hero|default({}) %}
-    {% set has_banner = hero.art != '-off' and (hero.art or hero.title or hero.body or hero.kicker or (page.home and cfg.home_hero)) %}
     {% if has_banner %}
-      {% include 'partials/hero.html.twig' with {hero: page.header.hero} %}
+      {% include 'partials/hero.html.twig' %}
     {% elseif page.header.show_title ?? true %}
       <div class="orb-wrap ob-module ob-header"><h1 class="orb-title">{{ page.title|e }}</h1></div>
     {% endif %}
@@ -29,7 +27,9 @@
     <div class="ob-anchor" id="{{ blocks[0].anchor|e }}">{{ blocks[0].part.content|raw }}</div>
   {% endif %}
   {% if page.content|trim %}
-    <div class="orb-wrap ob-intro"><div class="orb-prose">{{ page.content|raw }}</div></div>
+    <div class="orb-wrap ob-intro">
+      <div class="orb-prose" data-orb-profile="{{ opts.profile|default(cfg.profile)|e }}">{{ page.content|raw }}</div>
+    </div>
   {% endif %}
   {% if page.header.module_nav and blocks|length > 1 %}
     <nav class="orb-wrap ob-jumps orb-no-print" aria-label="{{ 'ORB.TOC'|t|e }}">

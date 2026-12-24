@@ -1,0 +1,158 @@
+'use strict'
+
+// Each definition supplies the page title, the theme tab fields and, for raw
+// HTML layouts only, a replacement for the editor's main content field.
+module.exports = function pages(fields) {
+  const {translate, text, area, number, toggle, select, picker, list, links, blank, profiles, styles} = fields
+  const title = 'Title|Titel'
+  const summary = 'Description|Beschreibung'
+  const href = 'Destination|Ziel'
+  const kicker = text('Eyebrow|Rubrik')
+  const inherit = 'Inherit|Erben'
+  const profile = select('Typography|Lesesatz', {'': inherit, ...profiles}, '')
+  const common = {
+    'orb.palette': picker('Palette', 'palette', '', {'': inherit, default: 'Site default|Website-Standard'}),
+    'orb.inherit_palette': toggle('Apply pin to descendants|Farbwahl an Unterseiten vererben'),
+    'orb.footer': toggle('Show footer|Fußzeile anzeigen'),
+    'orb.profile': profile
+  }
+  const hero = {
+    'hero.art': picker('Panorama', 'hero', '', {
+      '': 'Automatic|Automatisch', '-off': 'Hide hero|Hero ausblenden',
+      '-text': 'Text only|Nur Text', '-media': 'Page image|Seitenbild'
+    }),
+    'hero.image': {
+      type: 'filepicker', label: translate('Image from page media|Bild aus Seitenmedien'), folder: 'self@',
+      preview_images: true, accept: ['.jpg', '.jpeg', '.png', '.webp', '.avif', '.svg']
+    },
+    'hero.alt': text('Image description|Bildbeschreibung'),
+    'hero.kicker': kicker,
+    'hero.title': text('Hero title|Panoramatitel'),
+    'hero.body': area('Introduction|Einleitung'),
+    'hero.action': text('Button label|Schaltflächentext'),
+    'hero.url': text(href)
+  }
+  const illustration = picker('Illustration', 'illustration', '', blank)
+  const icon = picker('Icon|Symbol', 'icon', '', blank)
+  const action = {action: text('Link label|Linktext'), url: text(href)}
+  const state = {
+    'orb.state': picker('Empty state|Leere Ansicht', 'state', '', blank),
+    'orb.style': select('Style|Darstellung', {'': inherit, ...styles}, ''),
+    'orb.state_title': text('Custom title|Eigener Titel'),
+    'orb.state_body': area(summary),
+    'orb.state_action': action.action,
+    'orb.url': action.url
+  }
+  const documentation = {
+    ...common,
+    'orb.versions': links('Project versions|Projektversionen'),
+    'orb.docs_root': text('Section route|Kapitelwurzel'),
+    'orb.edit': text('Edit link|Bearbeitungslink'),
+    'orb.version': text('Version')
+  }
+  const handbook = {...documentation, 'orb.description': area(summary)}
+  const sheet = {
+    ...common,
+    'sheet.lang': text('Document language|Dokumentsprache', 'en'),
+    'sheet.noindex': toggle('Exclude from search engines|Von Suchmaschinen ausschließen', false)
+  }
+  const raw = {
+    type: 'textarea', rows: 18, label: translate('Body HTML|Inhalt als HTML'),
+    help: translate('Enter body content only. Disable Markdown processing for plain HTML.'
+      + '|Nur den Body-Inhalt eintragen. Für reines HTML die Markdown-Verarbeitung deaktivieren.')
+  }
+  const anchor = {
+    anchor: text('Anchor|Sprungmarke'),
+    in_nav: toggle('Include in section links|In Abschnittsnavigation anzeigen')
+  }
+  const show = toggle('Show title|Titel anzeigen')
+  const standard = {...anchor, show_title: show, kicker, 'orb.profile': profile}
+  const cols = select('Columns|Spalten', {2: 2, 3: 3, 4: 4}, 3)
+  const media = {illustration, image: text('Local image|Lokales Bild'), alt: text('Alternative text|Alternativtext')}
+  const caption = text('Caption|Bildunterschrift')
+  const detail = {name: text('Name'), type: text('Type|Typ')}
+  const methods = ['GET', 'POST', 'PUT', 'PATCH', 'DELETE', 'HEAD', 'OPTIONS']
+  const order = select('Direction|Richtung', {asc: 'Ascending|Aufsteigend', desc: 'Descending|Absteigend'}, 'desc')
+
+  return {
+    default: ['Standard', {
+      ...common, ...hero, 'orb.art': illustration, ...state,
+      'orb.widget': select('Integration', {...blank, helpdesk: 'Helpdesk Pro', downloads: 'Downloads Pro'}, '')
+    }],
+    empty: ['Empty state|Leere Ansicht', {...common, ...state}],
+    docs: ['Documentation|Dokumentation', handbook],
+    doc: ['Article|Artikel', handbook],
+    chapter: ['Chapter|Kapitel', handbook],
+    'api-collection': ['API', handbook],
+    'api-endpoint': ['Endpoint|Endpunkt', {
+      ...documentation,
+      'api.method': select('HTTP', Object.fromEntries(methods.map(method => [method, method])), 'GET'),
+      'api.path': text('Path|Pfad'),
+      'api.description': area(summary),
+      'api.parameters': list('Parameters|Parameter', {
+        ...detail, required: toggle('Required|Erforderlich', false), description: area(summary)
+      }),
+      'api.response_codes': list('Responses|Antworten', {
+        code: text('Status'), ...detail, description: area(summary)
+      }),
+      'api.request_example': area('Request example|Beispielanfrage'),
+      'api.response_example': area('Response example|Beispielantwort')
+    }],
+    static: ['Static page|Statische Seite', sheet, raw],
+    'static-print': ['Print|Druck', {...sheet, 'sheet.show_title': show}],
+    'static-redirect': ['Redirect|Weiterleitung', {
+      ...sheet,
+      'sheet.target': text(href, '/docs'),
+      'sheet.label': action.action,
+      'sheet.automatic': toggle('Immediate redirect|Sofort weiterleiten', false)
+    }, raw],
+    blog: ['Blog', {
+      ...common, ...hero, kicker,
+      layout: select('View|Ansicht', {grid: 'Grid|Raster', rows: 'List|Liste'}, 'rows'),
+      neighbors: toggle('Link articles|Beiträge verlinken'),
+      empty_label: text('Empty list|Leere Liste'),
+      'content.items': {...text('Collection|Sammlung'), default: '@self.children'},
+      'content.order.by': select('Order by|Sortierung', {date: 'Date|Datum', title, default: 'Standard'}, 'date'),
+      'content.order.dir': order,
+      'content.limit': {...number('Items per page|Einträge je Seite', 0, 500), default: 6},
+      'content.pagination': toggle('Pagination|Seitennavigation')
+    }],
+    item: ['Post|Beitrag', {
+      ...common, ...hero,
+      author: text('Author|Autor'),
+      subtitle: area('Subtitle|Untertitel'),
+      teaser: area('Excerpt|Vorschau'),
+      illustration, cover: text('Local cover|Lokales Titelbild'), cover_alt: media.alt, cover_caption: caption
+    }],
+    modular: ['Modular page|Modulare Seite', {
+      ...common, ...hero, show_title: show,
+      module_nav: toggle('Section links|Abschnittsnavigation', false),
+      'content.items': {...text('Collection|Sammlung'), default: '@self.modules'},
+      'content.order.by': {...text('Order by|Sortierung'), default: 'default'},
+      'content.order.dir': {...order, default: 'asc'},
+      'content.order.custom': {type: 'array', value_only: true, label: translate('Module order|Modulreihenfolge')}
+    }],
+    'modular/hero': ['Panorama', {...anchor, ...hero}],
+    'modular/features': ['Features|Merkmale', {
+      ...standard, cols, features: list('Features|Merkmale', {icon, title: text(title), body: area(summary), ...action})
+    }],
+    'modular/gallery': ['Gallery|Galerie', {
+      ...standard, cols, gallery: list('Images|Bilder', {...media, caption})
+    }],
+    'modular/text': ['Text', {
+      ...standard, ...media, side: select('Image position|Bildposition', {left: 'Left|Links', right: 'Right|Rechts'}, 'right'),
+      ...action
+    }],
+    'modular/columns': ['Columns|Spalten', {
+      ...standard, cols: {...cols, default: 2},
+      columns: list('Columns|Spalten', {kicker, title: text(title), body: area('Text'), ...action})
+    }],
+    'modular/contact': ['Contact|Kontakt', {
+      ...standard, links: list('Links', {icon, title: text(title), url: text(href)})
+    }],
+    'modular/notice': ['Notice|Hinweis', {
+      ...standard, icon, tone: select('Tone|Farbe', {info: 'Notice|Hinweis', warning: 'Warning|Warnung', plain: 'Neutral'}, 'info'),
+      ...action
+    }]
+  }
+}

@@ -1,5 +1,5 @@
 'use strict'
-const {V,B,K,W,P,p,q,u,l,w,v,d,o,r,b,g,s,m,t}=require('./primitives.cjs')
+const {V,B,W,p,l,w,v,d,b,g,m,t}=require('./primitives.cjs')
 module.exports=['Hardware','Hardware',[
   ['servers','Server stack','Serverstapel',10,
     m(3,i=>t(0,i*30,b(8,7,84,25,5,i===1?B:V)+d(21,19,5,W)+w('M52 19H80',5)))],

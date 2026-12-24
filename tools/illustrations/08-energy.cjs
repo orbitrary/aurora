@@ -1,5 +1,5 @@
 'use strict'
-const {V,B,K,W,P,p,q,u,l,w,v,d,o,r,b,g,s,m,t}=require('./primitives.cjs')
+const {V,B,W,p,q,u,l,w,v,d,b,g,s,m,t}=require('./primitives.cjs')
 module.exports=['Energy','Energie',[
   ['turbine','Wind turbine','Windkraftanlage',10,
     q('M43 94L48 39H52L58 94Z')+m(3,i=>g(i*120,p('M48 40L46 14L55 0L53 41Z'),50,40))+d(50,40,9)+d(50,40,4,W)+b(12,91,76,6)],

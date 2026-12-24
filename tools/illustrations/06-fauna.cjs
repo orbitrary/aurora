@@ -1,5 +1,5 @@
 'use strict'
-const {V,B,K,W,P,p,q,u,l,w,v,d,o,r,b,g,s,m,t}=require('./primitives.cjs')
+const {V,B,K,W,p,q,u,l,w,v,d,o,b,g,m,t}=require('./primitives.cjs')
 module.exports=['Wildlife','Tierwelt',[
   ['whale','Blue whale','Blauwal',10,
     p('M61 54Q84 58 81 37Q64 31 66 15Q80 13 84 26Q91 13 99 16Q99 32 89 37C104 93 3 98 3 59C3 23 55 17 61 54')+d(20,50,5,W)+w('M6 62Q20 70 40 56')+l('M37 20Q31 3 21 9M38 20Q44 3 52 6',B,5)],

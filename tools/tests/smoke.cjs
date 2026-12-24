@@ -10,6 +10,17 @@ async function run(){
   const html=await r.text()
   assert(html.includes(token),url+' '+token)
   assert(html.includes('alpine.csp.min.js')&&html.includes('build/css/site.css'),url)
+  if(url==='/docs/api/observations'){
+   for(const expected of ['200 OK','400 Bad Request','GET /v2/observations?date=2026-09-17',
+    '21:25',lng ? 'Erforderlich' : 'Required',lng ? 'Beispielantwort' : 'Response example']){
+    assert(html.includes(expected),lng+url+' missing '+expected)
+   }
+   if(html.includes('data-copy="yes"')){
+    const label=lng ? 'Kopieren' : 'Copy'
+    assert(html.includes('data-copy-label="'+label+'"'), 'Missing '+label+' button label')
+   }
+  }
+  if(url==='/modules')assert(html.includes('ob-columns" data-cols="2"'), 'Expected two columns by default')
   if(url==='/static')assert(!html.includes('class="site-header')&&html.includes('class="site-footer'))
   if(url==='/print')assert(!html.includes('class="site-footer'))
   console.log(r.status,lng+url)

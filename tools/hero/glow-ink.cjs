@@ -1,8 +1,7 @@
-// Small drawing tools shared by Light and Voyage.
+// Shared drawing tools for Light, Voyage and Diagrams.
 // Each scene owns its sky, edges, shadows, scale and vanishing points.
 module.exports=art=>{
- const {p,b,w,n,g,e,f,l,t,sp,layer,rep}=art
- const dark=g.toUpperCase()==='#151936'
+ const {dark,b,w,g,e,f,l,t,sp}=art
  const [deep,slate,violet,indigo,sky,mist,foam,sea,teal,orchid,rose]=dark?
   ['#090F29','#141B42','#352B71','#4E448E','#21366C','#292954','#A6DAF5','#365E96','#68E3EF','#815CD9','#E9B8F4']:
   ['#192249','#322C6D','#5844AE','#8F7BE6','#A5CFF5','#DEDCFF','#F4FFFF','#558EE1','#20B9D2','#AA90F7','#F1C0EB']
@@ -18,5 +17,5 @@ module.exports=art=>{
  const fir=(x,y,h,c=deep)=>t(x,y,f(c,'M0 -100L-12 -54H-9L-17 -31H-12L-22 -8H-3V0H3V-8H20L12 -31H17L8 -54H13Z'),0,h/100)
  const glowline=(c,path,size=2)=>wash(.13,l(c,path,size*4))+l(c,path,size)
  const scene=(id,title,de,alt,altDE,shapes,action,key)=>[id,title,de,alt,altDE,shapes,action,key]
- return {...art,deep,slate,violet,indigo,sky,mist,foam,sea,teal,orchid,rose,dark,wash,stage,glow,star,lights,ground,sail,glint,fir,glowline,scene}
+ return {...art,deep,slate,violet,indigo,sky,mist,foam,sea,teal,orchid,rose,wash,stage,glow,star,lights,ground,sail,glint,fir,glowline,scene}
 }

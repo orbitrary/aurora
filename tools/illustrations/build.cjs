@@ -1,9 +1,7 @@
-// Aufruf im Theme-Verzeichnis mit node tools/illustrations/build.cjs [--check]
 'use strict'
 const fs = require('node:fs')
-const path = require('node:path')
+const write = require('../output.cjs')
 const {draw} = require('./nebula.cjs')
-const root = path.resolve(__dirname, '../..')
 const groups = fs.readdirSync(__dirname).filter(s=>/^\d\d-[-a-z]+\.cjs$/.test(s)).sort()
 const catalog = []
 const files = new Map()
@@ -12,7 +10,7 @@ const shapes = new Set()
 const labels = new Set()
 const slugPattern = /^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$/
 
-// Erst alles prüfen. Eine fehlerhafte neue Form lässt den letzten Satz unberührt.
+// Validate the entire series before replacing any drawings.
 for (const file of groups) {
   const [category, category_de, items] = require('./'+file)
   const topic = file.slice(3, -4)
@@ -37,19 +35,5 @@ for (const file of groups) {
 files.set('catalog/illustrations.json', JSON.stringify(catalog,null,2)+'\n')
 
 const check = process.argv.includes('--check')
-const differences = []
-for (const [rel,content] of files) {
-  const target = path.join(root,rel)
-  if (check) {
-    if (!fs.existsSync(target) || fs.readFileSync(target,'utf8')!==content) differences.push(rel)
-  } else {
-    fs.mkdirSync(path.dirname(target),{recursive:true})
-    fs.writeFileSync(target,content)
-  }
-}
-if (differences.length) {
-  console.error('Missing or outdated outputs:\n'+differences.join('\n'))
-  process.exitCode = 1
-} else {
-  console.log(catalog.length+' illustrations in '+groups.length+' series '+(check?'verified':'written'))
-}
+for (const [file, content] of files) write(file, content)
+console.log(catalog.length + ' illustrations in ' + groups.length + ' series ' + (check ? 'verified' : 'exported'))

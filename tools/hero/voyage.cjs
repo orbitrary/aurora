@@ -2,8 +2,8 @@
 // Each tuple contains the whole frame. Animate a wake, a signal or a glint separately.
 const ink=require('./glow-ink.cjs')
 module.exports=art=>{
- const {deep,slate,violet,indigo,sky,mist,foam,sea,teal,orchid,rose,dark,wash,stage,glow,star,lights,ground,sail,glint,fir,glowline,
-   p,b,w,n,g,e,f,t,l,sp,o,layer,rep,scene}=ink(art)
+ const {deep,slate,violet,indigo,sky,mist,foam,sea,teal,orchid,rose,dark,stage,glow,star,lights,ground,sail,glint,fir,glowline,
+   p,b,w,g,e,f,t,l,o,layer,rep,scene}=ink(art)
  return [
  ['flight','Flight paths','Flugbahnen',[
  scene('gate','The crossing','Die Passage',

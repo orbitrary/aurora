@@ -1,5 +1,5 @@
 'use strict'
-const {V,B,K,W,P,p,q,u,l,w,v,d,o,r,b,g,s,m,t}=require('./primitives.cjs')
+const {V,B,K,W,p,q,u,l,w,v,d,r,b,g,m,t}=require('./primitives.cjs')
 module.exports=['Workshop','Werkstatt',[
   ['saw','Hand saw','Handsäge',10,
     p('M3 38L72 25L80 63L71 67L67 59L59 67L55 59L47 67L43 59L35 67L31 59L23 67L19 59L11 67L3 59Z')+q('M65 19H95V76H82L65 50Z')+u('M75 30H88V57L75 46Z')+d(14,47,3,W),-27],

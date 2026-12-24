@@ -28,5 +28,5 @@ for (const row of rows) {
     }
   }
 }
-assert(ids.size >= 150)
+assert(ids.size, 'Empty panorama collection')
 console.log(ids.size+' distinct compositions · '+files.size+' SVGs in the catalogue')

@@ -1,13 +1,8 @@
 /* 24 × 24. M/L/Q/C/A use SVG path syntax. @ = circle, # = rounded rect, ~ = ellipse, ! = ink dot. */
 'use strict'
 const fs=require('node:fs'),path=require('node:path')
-const root=path.resolve(__dirname,'../..')
-const check=process.argv.includes('--check')
-function write(k,s){
- const file=path.join(root,k)
- if(check){if(fs.readFileSync(file,'utf8')!==s)throw Error('Unexpected output: '+k)}
- else {fs.mkdirSync(path.dirname(file),{recursive:true});fs.writeFileSync(file,s)}
-}
+const write = require('../output.cjs')
+const check = process.argv.includes('--check')
 const shape=token=>{
  const [x,y,a,b,r=2]=token.slice(1).split(' ').map(Number)
  switch(token[0]){

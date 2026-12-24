@@ -8,16 +8,69 @@ Run these commands in the directory containing `aurora.php`. Use a current Node.
 
 ~~~sh
 npm run check
-node tools/hero/build.cjs --check
-node tools/illustrations/build.cjs --check
-node tools/icons/build.cjs --check
-node tools/system/blueprints.cjs --check
+node tools/tests/exports.cjs
+php tools/tests/inline-svg.php
 php tools/tests/motion.php
 ~~~
 
-These checks read the catalogues and generated files. They cover identifiers, asset paths, SVG structure, local font references, editor lists and motion rules. A browser check is still needed for appearance, timing and interaction.
+The file checks cover identifiers, asset paths, SVG structure, local font references, translations, generated fields and motion rules. The inline SVG test checks repeated IDs, internal references, accessible labels and decorative artwork.
+
+Use `npm run generate -- --check` to check only the generated files. The check fails on missing or stale outputs and leaves them untouched. The export test rebuilds in a temporary directory, verifies that manual drawings survive, checks for redundant writes and exercises a build without release metadata. With a sibling Comet checkout, run `node tools/system/generate.cjs --child --check` and `node tools/tests/exports.cjs --child` to check the child.
+
+For a full export from the Aurora sources, run `npm run generate`. This updates palette sources, SVGs, JSON catalogues, artwork translations, editor fields and editor labels. Compile CSS separately if the palette sources changed. Include `build/css/site.css` with the theme. A fresh Grav installation reads this file to discover the installed palettes. [Site artwork](Artwork.md) stays outside the export.
+
+## Check source quality
+
+Install PHP_CodeSniffer and PHPStan outside the checkout and put their executables on your PATH. From Aurora, replace the example path with the installed Grav root.
+
+~~~sh
+phpcs --standard=PSR12 aurora.php src tools/tests
+phpstan analyse --level=8 --autoload-file=/path/to/grav/vendor/autoload.php aurora.php src
+~~~
+
+For a child integration test, include its entry point and source directory in the same PHPStan command so the analyser can resolve the parent class. Run PHP_CodeSniffer on the child separately.
+
+Use ESLint’s recommended rules with Node.js globals for `tools/**/*.cjs` and browser globals for the scripts directly under `js/`. Exclude the bundled third-party scripts in `js/vendor/`. Keep the flat configuration, packages and caches in the external tooling directory. With that configuration in place, run the following command from Aurora.
+
+~~~sh
+eslint --config /path/to/tooling/eslint.config.mjs 'js/*.js' 'tools/**/*.cjs'
+~~~
+
+## Maintain the forms
+
+- Edit [theme settings](../tools/system/settings.cjs) or [page and module fields](../tools/system/pages.cjs). The [blueprint generator](../tools/system/blueprints.cjs) owns the shared field types, translation keys and YAML layout.
+- Run `npm run blueprints` for Aurora. When updating a sibling Comet checkout as well, run `npm run blueprints -- --child`. Inspect the generated form, page blueprints and shared editor labels.
+- Keep package details, versions and dependency constraints in [blueprints.yaml](../blueprints.yaml). Grav loads [forms/settings.yaml](../forms/settings.yaml) through `extends@`. The explicit theme path works when the editor opens an inactive theme. Each checkout owns its manifest.
+- Edit [frontend translations](../languages.yaml) directly. Only editor labels are generated from the field definitions.
+
+## Check plugin templates
 
 To check the optional plugin templates with Grav’s Twig parser, run `php tools/tests/plugins.php . /path/to/grav`. Supply the Grav root containing `vendor/autoload.php`. This check uses simulated plugin responses. It does not submit forms or contact a service.
+
+## Check artwork and editor fields in Grav
+
+Start with a clean site with Aurora installed and no artwork or translation overrides. Run these commands from Aurora, replacing `/path/to/grav` with the Grav root.
+
+~~~sh
+php tools/tests/artwork.php /path/to/grav
+php tools/tests/blueprints.php /path/to/grav
+php tools/tests/presentation.php /path/to/grav
+php tools/tests/discovery.php /path/to/grav
+~~~
+
+- The artwork check compares discovered IDs, paths and English and German text with the public exports. It also checks missing records, language fallback and motion.
+- The blueprint check resolves theme, page and module fields, including fixed choices, defaults and translated labels.
+- The presentation check exercises the registered palette helper, invalid IDs, page pins, CSS limits, action links and SVG post previews.
+- The discovery check uses temporary roots to test collisions, incomplete pairs, links, warm caches, site isolation and palettes split across compiled CSS blocks.
+
+Append `--child` to the first three commands when testing a child installation. The child blueprint check also covers inactive Aurora settings.
+
+Test selection and saving separately in Admin on a disposable site.
+
+1. Follow [Site artwork](Artwork.md) to install a trusted pair and illustration with a new project ID. Leave the translations out for the first pass. Clear the Grav cache.
+2. Verify that the ID appears once in **Panorama** and once in **Illustration** on a standard page. Select it in both fields, save the page and reopen it. Verify `hero.art` and `orb.art` in the page header and check both brightness modes on the site.
+3. Switch the Admin language while keeping the page language fixed. Check English and German labels, a local translation override and the fallback for a missing translation. Reload to check the warm cache.
+4. Remove the test files and overrides, run `php bin/grav clearcache` from the Grav root and reopen the editor. Confirm the ID has disappeared. Restore the original page and settings.
 
 ## Try the example site
 

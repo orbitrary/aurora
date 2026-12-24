@@ -1,5 +1,5 @@
 'use strict'
-const {V,B,K,W,P,p,q,u,l,w,v,d,o,r,b,g,s,m,t}=require('./primitives.cjs')
+const {V,B,K,W,p,q,l,w,v,d,b,g,s,m,t}=require('./primitives.cjs')
 module.exports=['Interface','Oberfläche',[
   ['browser','Browser window','Browserfenster',0,
     b(2,13,96,74,7)+b(8,31,84,50,3,W)+m(3,i=>d(12+i*9,22,2.4,W))+b(13,37,27,38,2,B)+v('M48 41H83M48 52H79M48 62H67',5)],

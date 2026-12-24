@@ -1,5 +1,5 @@
 'use strict'
-const {V,B,K,W,P,p,q,u,l,w,v,d,o,r,b,g,s,m,t}=require('./primitives.cjs')
+const {V,B,W,p,q,l,w,v,d,o,b,g,m,t}=require('./primitives.cjs')
 module.exports=['Music and audio','Musik und Audio',[
   ['brass','Trumpet','Trompete',10,
     v('M5 44H75M29 44Q14 71 42 71H60Q76 71 65 44',8)+q('M58 44Q77 39 92 14V74Q77 49 58 44Z')+m(3,i=>t(i*11,0,l('M32 28V54M29 28H35',B,5)))+b(1,36,7,18),-17],

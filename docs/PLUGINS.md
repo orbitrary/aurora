@@ -137,7 +137,7 @@ Review these before installation. Some packages have requirements outside the st
 
 | Plugin | Setup and verification |
 |---|---|
-| [`api-doc-import`](https://github.com/trilbymedia/grav-plugin-api-doc-import) | Check the Helios dependency before installation. Aurora can render a nested `api` block on an endpoint page. |
+| [`api-doc-import`](https://github.com/trilbymedia/grav-plugin-api-doc-import) | The importer declares a Helios dependency. Aurora reads the same [endpoint fields](Setup.md#publish-an-api-reference) directly and can render existing pages without the importer. |
 | [`ai-pro-deepseek`](https://github.com/trilbymedia/grav-plugin-ai-pro-deepseek) | This provider requires the AI Pro plugin. Review provider permissions and account configuration. |
 | [`bootstrapper`](https://github.com/getgrav/grav-plugin-bootstrapper) | Loading Bootstrap alongside Tailwind can change resets, forms and layout. Review the cascade or scope conflicting assets. |
 | [`guestbook`](https://github.com/getgrav/grav-plugin-guestbook) | Aurora supplies `guestbook.html.twig` with a local Alpine component for the native page parameter and messages data. Check form and moderation behaviour with the deployed plugin. |

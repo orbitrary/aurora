@@ -1,17 +1,16 @@
 const assert=require('node:assert/strict')
 const fs=require('node:fs'),path=require('node:path')
-process.chdir(path.join(__dirname,'../..'))
+const {execFileSync}=require('node:child_process')
+const {child, root, parent, theme} = require('./target.cjs')()
+process.chdir(parent)
 const read=f=>fs.readFileSync(f,'utf8')
 const painted=new Set()
 {
- const child=process.argv.includes('--child')
- const root=child?'../comet':'.'
- if(child&&!fs.existsSync(root+'/comet.yaml'))throw Error('Expected the Comet theme at ../comet')
- const sets={hero:150,illustrations:200,states:50,...(child?{poses:50,identities:50}:{icons:210})}
- for(const [set,n] of Object.entries(sets)){
+ const sets=theme.collections
+ for(const set of sets){
   const list=JSON.parse(read(root+'/catalog/'+set+'.json'))
   const ids=new Set()
-  assert(list.length>=n,set)
+  assert(Array.isArray(list)&&list.length,'Empty catalogue: '+set)
   const files=new Set()
   for(const item of list){
    assert(!ids.has(item.id)&&item.id&&item.title&&item.title_de,set+' '+item.id)
@@ -19,7 +18,7 @@ const painted=new Set()
    const check=['path']
    if(['hero','identities'].includes(set))check.push('dark')
    if(set==='identities')check.push('illustration')
-   if(child&&set==='states')check.push('comet','static')
+   if(child&&theme.styles.mascot&&set==='states')check.push(theme.id,'static')
    if(set==='poses')check.push('static')
    for(const role of check){
     const rel=item[role]
@@ -34,8 +33,9 @@ const painted=new Set()
     files.add(rel)
    }
   }
-  console.log(root,set,ids.size,'entries',files.size,'references')
+  console.log(theme.id,set,ids.size,'entries',files.size,'references')
  }
+ execFileSync(process.execPath, [path.join(parent, 'tools/system/generate.cjs'), '--check', ...(child ? ['--child'] : [])], {cwd:root, stdio:'inherit'})
  const sheet=read(root+'/build/css/site.css')
  assert(!/(?:@import|url\()\s*["']?(?:https?:)?\/\//i.test(sheet))
  assert(sheet.includes('--orb-background-primary')&&sheet.includes('.hero-media')&&!sheet.includes('.motion-button')&&sheet.includes('.orb-wrap'))

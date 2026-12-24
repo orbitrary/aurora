@@ -1,6 +1,6 @@
 # Empty states and status messages
 
-Aurora includes [50 illustrated states](../catalog/states.json). Choose a state for a page with no content, an action that needs attention or a completed task. Keep the message short and give the reader one useful next step.
+Choose an [illustrated state](../catalog/states.json) for a page with no content, an action that needs attention or a completed task. Keep the message short and give the reader one useful next step. See [Site artwork](Artwork.md) to supply your own drawing or translations without rebuilding the theme.
 
 ## Create a standalone state
 
@@ -56,8 +56,15 @@ Quote `'404'` in YAML to keep the value a string. The [error page template](../t
 
 Use the [empty collection](../assets/illustrations/states/empty.svg) as a reference. Place one recognisable symbol at the centre of a transparent 320 × 200 canvas. Use the translucent nebula to frame the symbol. Check that the meaning survives at small sizes and without colour. Keep the explanation in visible text. The built-in state component treats the drawing as decorative.
 
-Edit [content.json](../tools/states/content.json) for English and German copy, then draw the matching symbol in [marks.cjs](../tools/states/marks.cjs). Preserve the ID and the order of existing items. The builder assigns the surrounding shapes by position. Add new items at the end.
+For the bundled collection, edit [content.json](../tools/states/content.json) for the English and German copy shared with child themes, then draw the matching symbol in [marks.cjs](../tools/states/marks.cjs). Preserve the ID and the order of existing items. The builder assigns the surrounding shapes by position. Add new items at the end.
 
-From the Aurora directory, run `node tools/states/build.cjs` to write the catalogue and SVGs. Run `npm run blueprints` when editor options change. Check the result in both modes, as an external file and in print.
+Run these commands from the Aurora directory to export the SVGs, catalogue and Grav translations. Append `--check` to either command for a read-only comparison.
+
+~~~sh
+node tools/states/build.cjs
+node tools/system/artwork.cjs
+~~~
+
+Clear the Grav cache after installing the changes. Check the result in both modes, as an external file and in print.
 
 [Illustrations and icons](Illustrations.md) · [Back to Aurora](../README.md)

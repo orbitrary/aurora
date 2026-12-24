@@ -16,7 +16,13 @@
 {% if foot.format == 'html' %}{{ copy|raw }}{% else %}{{ copy|markdown|raw }}{% endif %}
 {% else %}&copy;{{ years|e }} {{ site.title|e }}{% endif %}
 </div>
-{% if cfg.footer_links %}<nav>{% for link in cfg.footer_links %}<a href="{{ orb_url(link.url)|e }}">{{ link.title|e }}</a>{% endfor %}</nav>{% endif %}
+{% set links %}
+  {% for link in cfg.footer_links|default([]) %}
+    {% set href = orb_url(link.url|default('')) %}
+    {% if href and link.title %}<a href="{{ href|e }}">{{ link.title|e }}</a>{% endif %}
+  {% endfor %}
+{% endset %}
+{% if links|trim %}<nav>{{ links }}</nav>{% endif %}
 </div>
 </footer>
 {% endif %}

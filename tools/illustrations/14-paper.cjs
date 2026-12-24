@@ -1,5 +1,5 @@
 'use strict'
-const {V,B,K,W,P,p,q,u,l,w,v,d,o,r,b,g,s,m,t}=require('./primitives.cjs')
+const {V,B,K,W,p,q,u,l,w,v,d,b,g,s,m,t}=require('./primitives.cjs')
 module.exports=['Writing and publishing','Schreiben und Publizieren',[
   ['draft','Draft pages','Entwurfsseiten',10,
     g(-11,b(12,9,65,81,4,B))+g(8,b(24,7,65,81,4)+w('M35 21H69M35 36H79M35 47H71M35 58H74M35 71H56'))],

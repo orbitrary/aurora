@@ -1,4 +1,5 @@
 <?php
+
 declare(strict_types=1);
 
 namespace Grav\Theme\Aurora;
@@ -14,14 +15,14 @@ final class Motion
         }
         // Catalogue panoramas put colour declarations before their media query.
         // Character poses also ship an entirely static alternative.
-        return preg_replace_callback('~<style>(.*?)</style>~s', static function ($match) {
+        return preg_replace_callback('~<style>(.*?)</style>~s', static function (array $match): string {
             $css = $match[1];
             if (!str_contains($css, '@keyframes')) {
                 return $match[0];
             }
             $offset = strpos($css, '@media screen and (prefers-reduced-motion:no-preference)');
             return $offset !== false && str_contains($css, '[data-orb-hero=') ?
-                '<style>'.substr($css, 0, $offset).'</style>' : '';
-        }, $svg);
+                '<style>' . substr($css, 0, $offset) . '</style>' : '';
+        }, $svg) ?? '';
     }
 }

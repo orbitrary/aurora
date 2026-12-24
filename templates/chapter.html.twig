@@ -3,12 +3,12 @@
 {% for entry in entries %}
   {% set child = entry.page %}
   {% if child.parent.route == current %}
-    {% set method = child.header.method ?: child.header.api.method %}
-    {% set description = child.header.orb.description ?: child.header.api.description %}
+    {% set endpoint = child.template == 'api-endpoint' %}
+    {% set details = endpoint ? child.header.api|default({}) : child.header.orb|default({}) %}
     <a href="{{ child.url|e }}">
-    {% if method %}<span class="orb-kicker">{{ method|e }}</span>{% endif %}
-    <strong>{{ child.title|e }} ↗</strong>
-    {% if description %}<p>{{ description|e }}</p>{% endif %}
+      {% if endpoint %}<span class="orb-kicker">{{ details.method|default('GET')|e }}</span>{% endif %}
+      <strong>{{ child.title|e }} ↗</strong>
+      {% if details.description ?? '' %}<p>{{ details.description|e }}</p>{% endif %}
     </a>
   {% elseif entry.children %}
     {{ _self.cards(entry.children,current) }}

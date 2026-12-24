@@ -5,7 +5,11 @@
 {% block messages %}{% include 'partials/messages.html.twig' ignore missing %}{% endblock %}
 {% if yes_crumbs %}<nav class="orb-wrap orb-crumbs" aria-label="{{ 'ORB.BREADCRUMBS'|t }}">{% include 'partials/breadcrumbs.html.twig' ignore missing %}</nav>{% endif %}
 <main id="content"  tabindex="-1">
-{% block body %}{% block content %}{% endblock %}{% endblock %}
+{% block body %}
+{% set hero = page.header.hero|default({}) %}
+{% set has_banner = hero.art != '-off' and (hero.art or hero.title or hero.body or hero.kicker or (page.home and cfg.home_hero)) %}
+{% block content %}{% endblock %}
+{% endblock %}
 </main>
 {% if finder == 'yeti' %}{% include 'partials/yetisearch-pro/modal.html.twig' %}{% endif %}
 {% endblock %}

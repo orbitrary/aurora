@@ -1,8 +1,11 @@
 // Botanical and animal scenes, followed by mineral optics. The sky is part of each drawing.
 const inks=require('./nature-ink.cjs')
-module.exports=art=>[gardens(inks(art)),wildlife(inks(art)),facets(inks(art))]
+module.exports=art=>{
+ const palette=inks(art)
+ return [gardens(palette),wildlife(palette),facets(palette)]
+}
 
-function gardens({ink,shade,ridge,blue,ice,light,iris,dark,slope,fleck,stars,pine,leaf,trail,plate,layer,p,b,n,g,w,a,h,i,j,k,d,y,t,f,l,e,o,rep,sp,moon}) {
+function gardens({ink,shade,ridge,blue,ice,light,iris,dark,slope,fleck,stars,leaf,plate,layer,p,b,g,w,a,h,i,j,k,t,f,l,e,rep,sp,moon}) {
  // The fissure in the planet continues as a stem. Leaves reach into its halo.
  const seedling=stars([680,191,2],[813,107,8],[1110,92,3],[1145,189,2])+
    e(a,931,219,179)+e(h,931,219,132)+e(i,931,219,92)+
@@ -131,7 +134,7 @@ function gardens({ink,shade,ridge,blue,ice,light,iris,dark,slope,fleck,stars,pin
  ]]
 }
 
-function wildlife({ink,shade,ridge,blue,ice,light,iris,dark,slope,fleck,stars,pine,leaf,trail,plate,layer,p,b,n,g,w,a,h,i,j,k,d,y,t,f,l,e,o,rep,sp,moon}) {
+function wildlife({ink,shade,ridge,blue,ice,light,iris,dark,slope,fleck,stars,pine,leaf,plate,layer,p,b,w,a,h,i,j,k,t,f,l,e,o,sp,moon}) {
  const halfMoth=f(iris,'M0 -21Q69 -102 149 -93C143 -34 75 -1 46 3C124 23 64 74 59 107Q27 80 0 20Z')+
    f(blue,'M130 -77Q116 -16 11 -3Q24 -35 130 -77Z M22 11Q98 35 50 78Z')+
    moon(72,-43,18,w)+e(ice,53,36,10)+l(light,'M21 -18L50 -38M50 4Q88 34 68 55',2)
@@ -279,7 +282,7 @@ function wildlife({ink,shade,ridge,blue,ice,light,iris,dark,slope,fleck,stars,pi
  ]]
 }
 
-function facets({ink,shade,ridge,blue,ice,light,iris,dark,slope,fleck,stars,pine,leaf,trail,plate,layer,p,b,n,g,w,a,h,i,j,k,d,u,v,y,t,f,l,e,o,rep,sp,moon,rock}) {
+function facets({ink,shade,ridge,blue,ice,light,iris,slope,stars,plate,layer,p,b,g,w,a,h,i,j,k,t,f,l,e,rep,sp,rock}) {
  const spike=(x,z,r,q=1,c=iris,front=blue)=>t(x,z,
   f(c,'M-40 0L-46 -159L0 -225L45 -158L39 -5Z')+
   f(front,'M-7 0L-12 -130L45 -158L39 -5Z')+

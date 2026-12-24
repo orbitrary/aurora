@@ -1,5 +1,5 @@
 'use strict'
-const {V,B,K,W,P,p,q,u,l,w,v,d,o,r,b,g,s,m,t}=require('./primitives.cjs')
+const {V,B,W,p,q,l,w,d,b,g,m,t}=require('./primitives.cjs')
 module.exports=['Architecture','Architektur',[
   ['towers','Twin towers','Zwillingstürme',0,
     b(8,28,37,64,2,B)+p('M49 92V18L87 5V92Z')+m(4,i=>w('M18 '+(38+i*14)+'h16M60 '+(26+i*16)+'h16'))+b(3,90,94,6,2)],

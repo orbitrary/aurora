@@ -1,5 +1,5 @@
 'use strict'
-const {V,B,K,W,P,p,q,u,l,w,v,d,o,r,b,g,s,m,t}=require('./primitives.cjs')
+const {V,B,K,W,p,q,l,w,v,d,o,b,g,m,t}=require('./primitives.cjs')
 module.exports=['Botany','Pflanzenwelt',[
   ['succulent','Succulent','Sukkulente',0,
     q('M50 65Q23 50 4 18Q44 19 50 65Q55 19 96 18Q79 49 50 65')+p('M50 66Q14 71 3 45Q23 40 45 58Q27 29 50 4Q73 29 55 58Q77 40 97 45Q86 71 50 66')+q('M20 68H80L72 94H28Z')+w('M32 78H68')],

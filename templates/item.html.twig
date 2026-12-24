@@ -1,10 +1,8 @@
 {% extends 'partials/base.html.twig' %}
 {% block content %}
   {% set blog = page.parent %}
-  {% set cover = page.header.cover ? orb_page_image(page, page.header.cover) : null %}
-  {% set hero = page.header.hero|default({}) %}
-  {% set has_banner = hero.art != '-off' and (hero.art or hero.title or hero.body or hero.kicker or (page.home and cfg.home_hero)) %}
-  {% if has_banner %}{% include 'partials/hero.html.twig' with {hero: page.header.hero} %}{% endif %}
+  {% set cover = not has_banner and page.header.cover ? orb_page_image(page, page.header.cover) : null %}
+  {% if has_banner %}{% include 'partials/hero.html.twig' %}{% endif %}
   <div class="orb-wrap ob-log">
     <article class="ob-reader">
       {% if blog and blog.routable %}
@@ -16,12 +14,12 @@
         {% if page.header.subtitle %}<p class="orb-lead">{{ page.header.subtitle|e }}</p>{% endif %}
         {% guard filter readingtime %}{% if cfg.widgets.readingtime and config.plugins.readingtime.enabled %}<p class="orb-caption">{{ page.content|readingtime|e }}</p>{% endif %}{% endguard %}
       </header>
-      {% if cover and not has_banner %}
+      {% if cover %}
         <figure class="ob-cover">
           <img src="{{ cover.url|e }}" alt="{{ page.header.cover_alt|default('')|e }}">
           {% if page.header.cover_caption %}<figcaption class="orb-caption">{{ page.header.cover_caption|e }}</figcaption>{% endif %}
         </figure>
-      {% elseif not has_banner and page.header.illustration %}
+      {% elseif not has_banner and page.header.illustration and orb_entry('illustrations',page.header.illustration) %}
         <div class="ob-figure ob-post-art" aria-hidden="true">{{ orb_svg('illustrations',page.header.illustration)|raw }}</div>
       {% endif %}
       <div class="orb-prose" data-orb-profile="{{ page.header.orb.profile|default(config.theme.profile)|e }}">{{ page.content|raw }}</div>

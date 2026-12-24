@@ -1,4 +1,4 @@
-// Angular symbols for 50 states. The origin lies at the symbol's visual centre.
+// The origin lies at each symbol's visual centre.
 const ink='#151939',a='#7146DA',b='#1965D4',p='#FFFFFF',mist='#F2F1FF'
 const paint=(fill,stroke,width)=>' fill="'+fill+'"'+(width?' stroke="'+stroke+'" stroke-width="'+width+'"':'')
 const path=(d,fill=a,width=3.6,c=ink)=>'<path d="'+d+'"'+paint(fill,c,width)+'/>'
@@ -8,7 +8,6 @@ const rect=(x,y,w,h,fill=p,r=7,t=3.6,c=ink)=>'<rect x="'+x+'" y="'+y+'" width="'
 const dot=(cx,cy,r,fill=b,t=0,c=ink)=>'<circle cx="'+cx+'" cy="'+cy+'" r="'+r+'"'+paint(fill,c,t)+'/>'
 const place=(x,y,obj,rot=0,s=1)=>'<g transform="translate('+x+' '+y+') rotate('+rot+') scale('+s+')">'+obj+'</g>'
 const star=(x,y,r=8,f=b)=>place(x,y,field('M0-12L3-3L11 0L3 3L0 12L-3 3L-11 0L-3-3Z',f),0,r/12)
-const point=(x,y)=>dot(x,y,3)
 const l=(d,w=5)=>line(d,p,w)
 const notice=(x,y)=>dot(x,y,18,b,3.8,ink)+l('M'+x+' '+(y-10)+'v11',4)+dot(x,y+9,2.4,p)
 const check=(x,y)=>place(x,y,dot(0,0,20,b,3.8,ink)+l('M-10 0L-2 8L10-8',5))
@@ -69,4 +68,4 @@ const marks={
  language:dot(0,0,45,mist,4)+line('M-44 0H44M0-45Q-39 0 0 45M0-45Q39 0 0 45M-36-26Q0-12 36-26M-36 26Q0 12 36 26',a,4)+place(38,-29,path('M-18-13H19V12H-4L-15 21V12H-18Z',b,3)+l('M-8-1H9',4)),
  'coming-soon':path('M-45 38L-16-45H16L45 38Z')+field('M-22-23H22L28-6H-28ZM-33 10H33L40 26H-40Z',p)+rect(-55,35,110,13,b,5,3)+star(37,-34,12,b)
 }
-module.exports={marks,ink,a,b,p,mist,paint,path,line,field,rect,dot,place,star}
+module.exports={marks,ink,a,b,p,mist,line,field,dot,place,star}

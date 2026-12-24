@@ -6,7 +6,6 @@ profile: standard
 header_sticky: true
 brand: Aurora
 brand_wordmark: true
-logo: ''
 brand_layout: auto
 brand_text: ''
 brand_font: space

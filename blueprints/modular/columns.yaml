@@ -1,7 +1,7 @@
 title: ORB.UI.COLUMNS
 extends@:
   type: default
-  context: blueprints://pages
+  context: blueprints://orb-base
 form:
   fields:
     tabs:
@@ -16,5 +16,5 @@ form:
             header.show_title: {"type":"toggle","label":"ORB.UI.SHOW_TITLE","highlight":1,"default":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
             header.kicker: {"type":"text","label":"ORB.UI.EYEBROW","placeholder":""}
             header.orb.profile: {"type":"select","label":"ORB.UI.TYPOGRAPHY","default":"","options":{"":"ORB.UI.INHERIT","standard":"Standard","compact":"ORB.UI.COMPACT","reading":"ORB.UI.READING"}}
-            header.cols: {"type":"select","label":"ORB.UI.COLUMNS","default":3,"options":{"2":"2","3":"3","4":"4"}}
+            header.cols: {"type":"select","label":"ORB.UI.COLUMNS","default":2,"options":{"2":"2","3":"3","4":"4"}}
             header.columns: {"type":"list","label":"ORB.UI.COLUMNS","fields":{".kicker":{"type":"text","label":"ORB.UI.EYEBROW","placeholder":""},".title":{"type":"text","label":"ORB.UI.TITLE","placeholder":""},".body":{"type":"textarea","label":"Text","rows":4},".action":{"type":"text","label":"ORB.UI.LINK_LABEL","placeholder":""},".url":{"type":"text","label":"ORB.UI.DESTINATION","placeholder":""}}}

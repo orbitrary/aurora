@@ -6,7 +6,7 @@
    try{
     const selected=localStorage.getItem('aurora.mode')
     if(['system','light','dark'].includes(selected))root.dataset.mode=selected
-   }catch{}
+   }catch{ /* Storage may be disabled. Keep the configured mode. */ }
  }
  update()
  media.addEventListener('change',update)
@@ -16,7 +16,7 @@
   select.value=root.dataset.mode
   select.addEventListener('change',()=>{
    root.dataset.mode=select.value
-   try{localStorage.setItem('aurora.mode',select.value)}catch{}
+   try{localStorage.setItem('aurora.mode',select.value)}catch{ /* Apply the choice for this page only. */ }
    update()
   })
  })

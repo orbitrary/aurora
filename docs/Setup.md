@@ -68,6 +68,8 @@ Use `blog.md` for an article collection and `item.md` for its children. Set `lay
 
 For a landing page, create `modular.md` and place the modules in child folders beginning with `_`. Available modules are `hero`, `text`, `features`, `columns`, `gallery`, `notice` and `contact`. See the [module order and page files](../examples/pages/04.modules/). The contact module requires the Form plugin.
 
+Set `cols` to 2, 3 or 4 to choose the number of columns on wide screens. The `columns` module defaults to two, while `features` and `gallery` default to three.
+
 ## Version a manual
 
 Use `docs.md` for each edition root. Add `chapter.md` or `doc.md` pages beneath it. A separate manual can define its own version list. The [field guide](../examples/pages/02.docs/) includes two editions and an API reference.
@@ -90,7 +92,27 @@ On the second root, repeat the list in the same order and set `orb.docs_root` to
 - **Separate projects.** The closest `orb.versions` list wins. Use `orb.docs_root` to mark a nested manual. Theme settings `docs_versions` and `docs_root` supply site-wide defaults.
 - **Control the contents list.** Aurora builds it from `h2` and `h3` headings in the article. Set `orb.toc: false` on one page or `docs_toc: false` for the site.
 - **Add an edit link.** Set `orb.edit` to a page-specific URL or `edit_url` in theme settings for a base URL followed by the page’s file path. The page content comes from Grav.
-- **Publish API pages.** Group `api-endpoint.md` pages beneath `api-collection.md`. See the [endpoint example](../examples/pages/02.docs/03.api/01.observations/api-endpoint.en.md) for methods, paths, parameters and responses.
+
+## Publish an API reference
+
+Group `api-endpoint.md` pages beneath `api-collection.md` or `chapter.md`. In each [endpoint page](../examples/pages/02.docs/03.api/01.observations/api-endpoint.en.md), keep all endpoint fields under `api`. The chapter cards and the endpoint use the same `api.description` and `api.method`. The method defaults to `GET`.
+
+~~~yaml
+api:
+  method: POST
+  path: /observations
+  description: Submit a new observation.
+  parameters:
+    - { name: lights, type: integer, required: true, description: Visible lights }
+  response_codes:
+    - { code: 202, name: Accepted, description: Saved for review }
+  request_example: |-
+    {"lights": 3}
+  response_example: |-
+    {"queued": true}
+~~~
+
+Each response can include an optional `name` and `type` alongside its HTTP `code`. Use literal text for examples. Aurora escapes the examples for display. Keep additional notes in the Markdown body.
 
 ## Use the full page
 

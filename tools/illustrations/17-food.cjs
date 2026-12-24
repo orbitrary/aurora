@@ -1,5 +1,5 @@
 'use strict'
-const {V,B,K,W,P,p,q,u,l,w,v,d,o,r,b,g,s,m,t}=require('./primitives.cjs')
+const {V,B,W,p,q,u,l,w,v,d,o,r,b,g,s,m,t}=require('./primitives.cjs')
 module.exports=['Kitchen','Küche',[
   ['bread','Fresh bread','Frisches Brot',0,
     b(1,22,98,57,27)+m(3,i=>t(i*20,0,w('M21 25L33 48',6)))+l('M14 71Q48 81 86 71',B,6),-21],

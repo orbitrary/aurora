@@ -1,11 +1,9 @@
-// Anpassen in basis.json. Mit node build.cjs die CSS-Dateien neu schreiben.
-// Keine externen Pakete. Eigene Ergänzungen nach diesen Dateien laden.
-const fs = require('node:fs')
-const path = require('node:path')
+// Edit basis.json and palettes.json. Use --check to compare the bundled exports.
+const output = require('../output.cjs')
 const {palette, roles, font, type, layout} = require('./basis.json')
 const all = {...palette, ...roles}
 const banner = '/* Aurora · generated from tools/palette · put overrides in a separate file. */\n'
-const write = (file, content) => fs.writeFileSync(path.join(__dirname, '../../css/parts',file), banner+content+'\n')
+const write = (file, content) => output('css/'+file, banner+content+'\n')
 const props = object => Object.entries(object).map(([k,v])=>'  --'+k+': '+v+';').join('\n')
 const select = (sel,object) => sel+' {\n'+props(object)+'\n}\n'
 function luminance(value){
@@ -29,7 +27,7 @@ for(const mode of ['light','dark','print']){
   test(mode,'on-'+role,role)
  }
 }
-console.log(checked+' Farbpaare geprüft.')
+console.log(checked+' colour pairs checked')
 function colors(mode){
  const c={}
  for(const [key,value] of Object.entries(all)){
@@ -58,26 +56,24 @@ for(const key of Object.keys(all))for(const suffix of (key in palette?['','-ligh
 for(const k in font)aliases['font-'+k]='var(--orb-font-'+k+')'
 const textRoles={primary:'body',secondary:'label',tertiary:'caption',accent:'lead',special:'hero',prose:'prose'}
 for(const [k,id] of Object.entries(textRoles))aliases['text-'+k]='var(--orb-size-'+id+')'
-write('tokens.css',select(':root',{...shared,...scale('web'),...aliases})+
+write('parts/tokens.css',select(':root',{...shared,...scale('web'),...aliases})+
  '@media (prefers-reduced-motion: reduce) { :root { --orb-duration:0ms; } }')
-write('paper.css','@media print {\n'+select(':root[data-orb-theme].dark, :root[data-orb-theme], :root.dark, :root',{...colors('print'),...scale('print'),'orb-flow':'.85em','orb-measure':'75ch','orb-duration':'0ms'})+'}')
+write('parts/paper.css','@media print {\n'+select(':root[data-orb-theme].dark, :root[data-orb-theme], :root.dark, :root',{...colors('print'),...scale('print'),'orb-flow':'.85em','orb-measure':'75ch','orb-duration':'0ms'})+'}')
 const short={'text-primary':'ink','text-secondary':'muted','text-tertiary':'subtle','text-accent':'link','background-primary':'canvas','background-secondary':'surface','background-tertiary':'inset','background-accent':'highlight'}
-for(const prefix of ['']){
- const tw={}
- for(const key of Object.keys(all))for(const suffix of (key in palette?['','-lighter','-darker']:['']))
-   tw['color-'+prefix+(short[key]??key)+suffix]='var(--orb-'+key+suffix+')'
- for(const key of Object.keys(font))tw['font-'+prefix+key]='var(--orb-font-'+key+')'
- for(const key of Object.keys(type)){
-   const k='text-'+prefix+key
-   tw[k]='var(--orb-size-'+key+')'
-   tw[k+'--line-height']='var(--orb-leading-'+key+')'
-   tw[k+'--font-weight']='var(--orb-weight-'+key+')'
-   tw[k+'--letter-spacing']='var(--orb-tracking-'+key+')'
- }
- tw['radius-'+(prefix||'')+'panel']='var(--orb-radius)'
- tw['container-'+prefix+'reading']='var(--orb-measure)'
- write(prefix?'tailwind-grav.css':'tailwind.css','@theme inline {\n'+props(tw)+'\n}')
+const tw={}
+for(const key of Object.keys(all))for(const suffix of (key in palette?['','-lighter','-darker']:['']))
+ tw['color-'+(short[key]??key)+suffix]='var(--orb-'+key+suffix+')'
+for(const key of Object.keys(font))tw['font-'+key]='var(--orb-font-'+key+')'
+for(const key of Object.keys(type)){
+ const k='text-'+key
+ tw[k]='var(--orb-size-'+key+')'
+ tw[k+'--line-height']='var(--orb-leading-'+key+')'
+ tw[k+'--font-weight']='var(--orb-weight-'+key+')'
+ tw[k+'--letter-spacing']='var(--orb-tracking-'+key+')'
 }
+tw['radius-panel']='var(--orb-radius)'
+tw['container-reading']='var(--orb-measure)'
+write('parts/tailwind.css','@theme inline {\n'+props(tw)+'\n}')
 const tags={title:'h1',section:'h2',subhead:'h3',lead:'.lead',quote:'blockquote',caption:'figcaption',code:'pre'}
 let text=''
 for(const [name,role] of Object.entries(type)){
@@ -85,10 +81,10 @@ for(const [name,role] of Object.entries(type)){
  if(name in tags)sel+=',\n.orb-prose :where('+tags[name]+'):not(:where(.not-prose,.not-prose *))'
  text+=sel+' {\n  font-family: var(--orb-font-'+role.font+');\n  font-size: var(--orb-size-'+name+');\n  line-height: var(--orb-leading-'+name+');\n  font-weight: var(--orb-weight-'+name+');\n  letter-spacing: var(--orb-tracking-'+name+');\n}\n'
 }
-write('type.css',text)
+write('parts/type.css',text)
 
 
-// Kontrastprüfung und Ableitung der lesbaren Rollen für die Paletten.
+// Derive readable colours against every background in this palette.
 const mix=(x,y,n)=>'#'+[1,3,5].map(i=>Math.round(parseInt(x.slice(i,i+2),16)*(1-n)+parseInt(y.slice(i,i+2),16)*n).toString(16).padStart(2,'0')).join('')
 const ratio=(x,y)=>{const a=luminance(x),b=luminance(y);return (Math.max(a,b)+.05)/(Math.min(a,b)+.05)}
 const palettes=require('./palettes.json')
@@ -105,7 +101,7 @@ for(const [i,p] of palettes.entries()){
     const ink=mix(hex,c.t,step/100)
     if(backgrounds.every(bg=>ratio(ink,bg)>=min))return ink
    }
-   throw Error('Kontrast '+key+hex)
+   throw Error('Insufficient contrast: '+key+' '+hex)
   }
   {
    Object.assign(base,{primary:c.p,secondary:c.q,tertiary:c.t,accent:c.a,
@@ -122,6 +118,6 @@ for(const [i,p] of palettes.entries()){
   variants[key][mode]=Object.fromEntries(Object.entries(vals).filter(([,v])=>v.startsWith('#')))
   content+=select(':root'+(i?attr:'')+(d?'.dark':''),vals)
  }
- write('../themes/'+key+'.css',content)
+ write('themes/'+key+'.css',content)
 }
-fs.writeFileSync(path.resolve(__dirname,'../../catalog/colors.json'),JSON.stringify(variants,null,2)+'\n')
+output('catalog/colors.json',JSON.stringify(variants,null,2)+'\n')

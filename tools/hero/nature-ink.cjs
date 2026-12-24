@@ -1,7 +1,6 @@
 // Flat ink, paper and optical accents. Each plate owns its entire composition.
 module.exports=art=>{
- const {p,b,n,g,w,a,h,i,j,k,d,y,t,f,l,e,o,rep,sp,layer}=art
- const dark=g==='#151936'
+ const {dark,p,b,g,t,f,e,sp}=art
  const [ink,shade,ridge,blue,ice,light,iris]=dark ?
    ['#090D28','#1B2253','#45498B','#317ACE','#5ED5ED','#DFEAFF','#7C5DD4'] :
    ['#18183E','#373479','#6864BE','#295AC5','#6BE1E9','#FCFAFF','#8051E2']
@@ -13,5 +12,5 @@ module.exports=art=>{
  const leaf=(c,x,z,ang,q=1,vein=light)=>t(x,z,f(c,'M0 0Q-50 -40 0 -107Q55 -32 0 0Z')+f(vein,'M0 0L-3 -18L0 -84L2 -24Z'),ang,q)
  const trail=(c,x,z,ang,q)=>t(x,z,f(c,'M0 0Q-2 0 -2 -2L0 -137L2 -2Q2 0 0 0Z')+sp(0,0,9,c),ang,q)
  const plate=(slug,title,de,enAlt,deAlt,drawing,anim,key)=>[slug,title,de,enAlt,deAlt,paper+drawing,anim,key]
- return {...art,ink,shade,ridge,blue,ice,light,iris,dark,slope,fleck,stars,pine,leaf,trail,plate,layer}
+ return {...art,ink,shade,ridge,blue,ice,light,iris,slope,fleck,stars,pine,leaf,trail,plate}
 }

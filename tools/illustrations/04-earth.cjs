@@ -1,5 +1,5 @@
 'use strict'
-const {V,B,K,W,P,p,q,u,l,w,v,d,o,r,b,g,s,m,t}=require('./primitives.cjs')
+const {V,B,W,p,q,u,l,w,v,d,o,b,m,t}=require('./primitives.cjs')
 module.exports=['Landscapes','Landschaften',[
   ['waterfall','Waterfall','Wasserfall',10,
     p('M3 19H60L83 47L95 79H4Z')+q('M15 19H55Q72 20 72 39V76H31V43Q31 19 15 19')+w('M37 24Q44 30 44 43V58M58 34V71',4)+b(8,80,85,7,3,B)+b(30,91,47,5,2,B)+d(81,21,10,V)],

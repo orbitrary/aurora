@@ -21,13 +21,8 @@ const motion={
  flicker:['transform:scale(1.07,.95)',7,'50% 100%'],
  expand:['transform:scale(1.04)',18,'50% 50%']
 }
-function write(file,text){
- const full=path.join(root,file)
- if(fs.existsSync(full)&&fs.readFileSync(full,'utf8')===text+'\n')return
- if(process.argv.includes('--check'))throw Error('Missing or outdated file: '+file)
- fs.mkdirSync(path.dirname(full),{recursive:true})
- fs.writeFileSync(full,text+'\n')
-}
+const output = require('../output.cjs')
+const write = (file, text) => output(file, text + '\n')
 function collection(prefix,colors) {
  const rows=[]
  const at=process.argv.indexOf('--only')
@@ -77,7 +72,7 @@ function collection(prefix,colors) {
    console.log(only+' · one panorama, both modes')
    return
   }
-  if(rows.length<150)throw Error(rows.length)
+  if(!rows.length)throw Error('Empty panorama collection')
   write('catalog/hero.json',JSON.stringify(rows,null,2))
   console.log(rows.length+' hero scenes · '+2*rows.length+' SVGs')
  }}

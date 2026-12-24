@@ -1,4 +1,4 @@
-/* Profile ändern nur den Lauftext auf dem Bildschirm. */
+/* Typography profiles affect on-screen prose only. */
 @media screen {
   .orb-prose[data-orb-profile="reading"] {
     --orb-size-prose: 1.25rem;

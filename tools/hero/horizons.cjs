@@ -1,7 +1,10 @@
 // Planetary encounters and weather are composed in the same full frame as the land.
 const inks=require('./nature-ink.cjs')
-module.exports=art=>[worlds(inks(art)),weather(inks(art)),distance(inks(art))]
-function worlds({ink,shade,ridge,blue,ice,light,iris,dark,slope,fleck,stars,pine,leaf,trail,plate,layer,p,b,n,g,w,a,h,i,j,k,d,y,t,f,l,e,o,rep,sp,moon,rock}) {
+module.exports=art=>{
+ const palette=inks(art)
+ return [worlds(palette),weather(palette),distance(palette)]
+}
+function worlds({ink,shade,ridge,blue,ice,light,iris,dark,slope,fleck,stars,plate,layer,p,b,g,w,a,h,i,j,k,t,f,l,e,o,sp,moon,rock}) {
  const giant=t(967,249,e(h,0,0,202)+e(k,0,0,182)+e(blue,0,0,171)+
    f(i,'M-151 -81C-66 -58 8 -127 143 -93L156 -71C-6 -90 -50 -25 -160 -61Z')+
    f(iris,'M-167 -37Q-116 -18 50 -54Q123 -67 163 -47L169 -22Q73 -60 -19 -20T-171 -1Z')+
@@ -142,7 +145,7 @@ function worlds({ink,shade,ridge,blue,ice,light,iris,dark,slope,fleck,stars,pine
  ]]
 }
 
-function weather({ink,shade,ridge,blue,ice,light,iris,dark,slope,fleck,stars,pine,leaf,trail,plate,layer,p,b,n,g,w,a,h,i,j,k,d,y,t,f,l,e,o,rep,sp,moon}) {
+function weather({ink,shade,ridge,blue,ice,light,iris,slope,fleck,stars,pine,leaf,trail,plate,layer,p,b,w,a,h,i,j,k,t,f,l,e,rep,sp,moon}) {
  // The brightest drops meet the lake at the same x as their broken reflections.
  const rain=stars([701,99,5],[650,178,4],[856,51,2])+
    slope(a,'M0 367Q690 425 764 153Q812 75 884 82Q947 1 1011 56Q1075 11 1200 24')+
@@ -267,7 +270,7 @@ function weather({ink,shade,ridge,blue,ice,light,iris,dark,slope,fleck,stars,pin
  ]]
 }
 
-function distance({ink,shade,ridge,blue,ice,light,iris,dark,slope,fleck,stars,pine,leaf,trail,plate,layer,p,b,n,g,w,a,h,i,j,k,d,y,t,f,l,e,o,rep,sp,moon}) {
+function distance({ink,shade,ridge,blue,ice,light,iris,slope,fleck,stars,pine,trail,plate,layer,p,b,w,a,h,i,j,k,f,l,e,sp,moon}) {
  // The river catches the light in a sequence of widening bends.
  const valley=stars([745,127,7,b],[674,198,2],[1141,153,3],[1074,92,7,p])+
    e(a,928,242,179)+e(h,928,242,143)+e(i,928,242,106)+e(iris,928,242,85)+

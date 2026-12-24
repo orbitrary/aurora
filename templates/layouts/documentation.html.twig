@@ -57,12 +57,18 @@
     </nav>
     {% endif %}
     <h1 class="orb-title">{{ page.title|e }}</h1>
-    {% if opts.description %}<p class="orb-lead">{{ opts.description|e }}</p>{% endif %}
-    {% block before_doc %}{% endblock %}
+    {% block before_doc %}
+      {% if opts.description %}<p class="orb-lead">{{ opts.description|e }}</p>{% endif %}
+    {% endblock %}
     {% block doc_content %}<article class="orb-prose" data-orb-profile="{{ opts.profile|default(cfg.profile)|e }}">{{ page.content|raw }}</article>{% endblock %}
     {% block after_doc %}{% endblock %}
-    {% if opts.edit or cfg.edit_url %}
-    <a class="edit-link orb-label" href="{{ orb_url(opts.edit|default(cfg.edit_url~'/'~page.filePathClean))|e }}">{{ orb_svg('icons','edit')|raw }} {{ 'ORB.EDIT'|t }}</a>
+    {% set edit = opts.edit|default('') %}
+    {% if not edit and cfg.edit_url %}
+      {% set edit = cfg.edit_url ~ (cfg.edit_url ends with '/' ? '' : '/') ~ page.filePathClean %}
+    {% endif %}
+    {% set edit_url = orb_url(edit) %}
+    {% if edit_url %}
+      <a class="edit-link orb-label" href="{{ edit_url|e }}">{{ orb_svg('icons','edit')|raw }} {{ 'ORB.EDIT'|t }}</a>
     {% endif %}
     {% if handbook.previous or handbook.next %}
     <nav class="doc-pager orb-no-print" aria-label="{{ 'ORB.NAV'|t }}">

@@ -1,4 +1,5 @@
 document.addEventListener('alpine:init',()=>{
+ const {Alpine}=window
  Alpine.data('navigation',()=>({
   open:false,
   get navClass(){return this.open?'shown':''},
@@ -40,18 +41,20 @@ document.addEventListener('alpine:init',()=>{
 (() => {
  const $=(s,el=document)=>el.querySelector(s)
  const all=(s,el=document)=>[...el.querySelectorAll(s)]
- const de=document.documentElement.lang.startsWith('de')
  const toggle=$('.nav-toggle'), nav=$('#site-nav')
- const close=e=>all('.site-header details[open]').forEach(el=>{if(!el.contains(e.target))el.open=false})
- document.addEventListener('click',e=>{close(e)})
+ const openMenus=()=>all('.site-header details[open]')
+ document.addEventListener('click',e=>{
+  for(const menu of openMenus())if(!menu.contains(e.target))menu.open=false
+ })
  document.addEventListener('keydown',e=>{
-  if(e.key==='Escape'){
-   const active=document.activeElement.closest('.site-header details[open]')
-   if(active)$('summary',active)?.focus()
-   else if(nav?.classList.contains('shown'))toggle.focus()
-   close({target:null})
-
-  }
+  if(e.key!=='Escape')return
+  const menus=openMenus()
+  // Closing every level leaves only the outer summary or the mobile toggle visible.
+  const outer=menus.find(menu=>menu.contains(document.activeElement))
+  const mobileOpen=nav?.classList.contains('shown')&&toggle?.getClientRects().length
+  if(mobileOpen&&(!outer||nav.contains(outer)))toggle.focus()
+  else if(outer)$('summary',outer)?.focus()
+  for(const menu of menus)menu.open=false
  })
  const finder=$('#site-search')
  if(finder && finder.dataset.engine==='local' && nav){
@@ -78,7 +81,7 @@ document.addEventListener('alpine:init',()=>{
   const headers=all('.docs-main .orb-prose :is(h2,h3)').filter(h=>h.textContent.trim())
   if(!headers.length)(toc.closest('.doc-toc')||toc).hidden=true
   else{
-   const anchors=headers.map((h,i)=>{
+   const anchors=headers.map(h=>{
     const label=h.textContent.trim()
     if(!h.id){
      const key=label.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')||'abschnitt'
@@ -108,16 +111,16 @@ document.addEventListener('alpine:init',()=>{
   }
  }
  if(document.body.dataset.copy==='yes'&&navigator.clipboard){
+  const {copyLabel,copiedLabel,copyManually}=document.body.dataset
   for(const block of all('.orb-prose pre>code')){
    const button=document.createElement('button')
    button.type='button';button.className='copy-text orb-no-print'
    button.setAttribute('aria-live','polite')
-   const initial=de?'Kopieren':'Copy'
-   button.textContent=initial
+   button.textContent=copyLabel
    button.onclick=async()=>{
-    try{await navigator.clipboard.writeText(block.textContent);button.textContent=de?'Kopiert':'Copied'}
-    catch{button.textContent=de?'Bitte manuell kopieren':'Copy manually'}
-    setTimeout(()=>button.textContent=initial,2200)
+    try{await navigator.clipboard.writeText(block.textContent);button.textContent=copiedLabel}
+    catch{button.textContent=copyManually}
+    setTimeout(()=>button.textContent=copyLabel,2200)
    }
    block.parentElement.append(button)
   }
@@ -125,6 +128,7 @@ document.addEventListener('alpine:init',()=>{
 })()
 
 document.addEventListener('alpine:init',()=>{
+ const {Alpine}=window
  Alpine.data('guestNotes',()=>({
   next:1,busy:false,more:true,failed:false,
   async loadPage(){

@@ -1,5 +1,5 @@
 'use strict'
-const {V,B,K,W,p,q,l,d,s,t,g}=require('./primitives.cjs')
+const {V,B,K,p,q,d,s,t,g}=require('./primitives.cjs')
 // Two overlapping clouds, a detached wisp and guides for the brightest stars.
 const sky=[
  ['M26 133C77 134 73 66 138 61S224 89 279 37C269 93 227 144 162 150S57 125 26 133','M45 145Q93 111 120 109C190 108 215 145 298 83Q228 172 157 158T45 145','M38 115Q72 66 109 62Q78 75 38 115',[73,60],[246,122]],
@@ -13,7 +13,7 @@ const sky=[
  ['M25 57C104 106 136 13 207 64Q255 99 291 87C252 142 193 110 174 135S75 160 25 57','M24 100C110 97 164 152 225 98Q269 76 289 44C287 83 263 158 188 151C96 134 110 151 24 100','M60 153Q119 171 136 166Q88 177 60 153',[88,51],[241,80]],
  ['M25 112C89 145 125-4 199 58Q245 86 292 57C260 129 213 121 158 148S98 129 25 112','M41 76C78 108 127 48 190 96Q236 142 291 95C261 152 216 145 166 132Q83 137 41 76','M191 40Q237 63 272 52Q240 71 191 40',[69,137],[255,109]]
 ]
-function draw([id,title,track,shape,rotation=0,zoom=1]){
+function draw([,title,track,shape,rotation=0,zoom=1]){
  const [a,b,c,x,y]=sky[track%10]
  const soft=(n,h)=>'<g opacity="'+n+'">'+h+'</g>'
  const haze=soft(.13,p(a))+soft(.16,q(b))+soft(.4,p(c))

@@ -9,7 +9,7 @@
 {% elseif finder == 'yeti' %}<button data-ys-open aria-label="{{ 'ORB.SEARCH'|t }}">{{ orb_svg('icons','search')|raw }}</button>
 {% elseif finder != 'off' %}
 <div x-data="finder">
-<button type="button" class="search-key" x-on:click="launch" data-open-search aria-label="{{ 'ORB.SEARCH'|t }}">{{ orb_svg('icons','search')|raw }}</button>
+<button type="button" class="search-key" x-on:click="launch" aria-label="{{ 'ORB.SEARCH'|t }}">{{ orb_svg('icons','search')|raw }}</button>
 <dialog id="site-search" aria-labelledby="finder-title" x-ref="panel" data-engine="{{ finder|e }}">
 <form method="dialog"><strong id="finder-title">{{ (finder == 'local' ? 'ORB.FIND' : 'ORB.SEARCH')|t }}</strong><button aria-label="{{ 'ORB.CLOSE'|t }}">{{ orb_svg('icons','close')|raw }}</button></form>
 {% if finder == 'simplesearch' %}
@@ -22,21 +22,23 @@
 {% endif %}
 </dialog></div>
 {% endif %}
-{% set translations = cfg.show_languages and grav.language.getLanguages|length > 1 ? page.translatedLanguages(true) : [] %}
-{% if cfg.show_languages and config.plugins.langswitcher.enabled and langswitcher.languages|length > 1 and orb_partial('partials/langswitcher.html.twig') %}
+{% if cfg.show_languages %}
+{% set use_langswitcher = config.plugins.langswitcher.enabled and langswitcher.languages|length > 1 and orb_partial('partials/langswitcher.html.twig') %}
+{% set translations = not use_langswitcher and grav.language.getLanguages|length > 1 ? page.translatedLanguages(true) : [] %}
+{% if use_langswitcher or translations|length > 1 %}
 <details class="drop"><summary aria-label="{{ 'ORB.LANG'|t }}">{{ orb_svg('icons','language')|raw }}</summary><div>
+{% if use_langswitcher %}
 {% include 'partials/langswitcher.html.twig' with {display_format:'short'} %}
-</div></details>
-{% elseif translations|length > 1 %}
-<details class="drop"><summary aria-label="{{ 'ORB.LANG'|t }}">{{ orb_svg('icons','language')|raw }}</summary><div>
+{% else %}
 {% for code,route in translations %}<a hreflang="{{ code|e }}" href="{{ base_url_simple|e }}{{ grav.language.getLanguageURLPrefix(code)|e }}{{ route|e }}">{{ code|upper|e }}</a>{% endfor %}
+{% endif %}
 </div></details>
+{% endif %}
 {% endif %}
 {% if cfg.allow_mode %}
 <details class="drop"><summary aria-label="{{ 'ORB.LOOK'|t }}"><span class="orb-day">{{ orb_svg('icons','sun')|raw }}</span><span class="orb-night">{{ orb_svg('icons','moon')|raw }}</span></summary>
 <div>
-{% if cfg.allow_mode %}<label>{{ 'ORB.MODE'|t }}<select data-select-mode>{% for state in ['system','light','dark'] %}<option value="{{ state }}">{{ ('ORB.'~state|upper)|t }}</option>{% endfor %}</select></label>{% endif %}
-
+<label>{{ 'ORB.MODE'|t }}<select data-select-mode>{% for state in ['system','light','dark'] %}<option value="{{ state }}">{{ ('ORB.'~state|upper)|t }}</option>{% endfor %}</select></label>
 </div></details>
 {% endif %}
 <button class="nav-toggle" aria-label="{{ 'ORB.NAV'|t }}" aria-controls="site-nav" x-on:click="toggleMenu" x-bind:aria-expanded="expanded">{{ orb_svg('icons','menu')|raw }}</button>

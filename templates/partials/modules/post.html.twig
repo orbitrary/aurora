@@ -1,5 +1,5 @@
 {% set art = post.header.illustration|default('') %}
-{% set cover = post.header.cover ? post.media.images[post.header.cover]|default(null) : null %}
+{% set cover = post.header.cover ? orb_page_image(post, post.header.cover) : null %}
 {% set teaser = post.header.teaser ?: post.summary(210, true)|striptags|trim %}
 <article class="ob-post">
   {% if cover or (art and orb_entry('illustrations',art)) %}

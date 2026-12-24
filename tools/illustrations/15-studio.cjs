@@ -1,5 +1,5 @@
 'use strict'
-const {V,B,K,W,P,p,q,u,l,w,v,d,o,r,b,g,s,m,t}=require('./primitives.cjs')
+const {V,B,W,p,q,l,w,v,d,b,g,s,m,t}=require('./primitives.cjs')
 module.exports=['Graphic arts','Gestaltung',[
   ['nib','Fountain pen','Füllfederhalter',0,
     p('M50 2L83 52L68 78H32L17 52Z')+w('M50 6V48',4)+d(50,49,9,W)+b(27,81,46,15,3,B),-35],

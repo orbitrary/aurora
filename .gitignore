@@ -95,6 +95,10 @@ node_modules/
 
 ###> Build output ###
 /build/*
+# Ship the compiled theme without local build caches or source maps.
+!/build/css/
+/build/css/*
+!/build/css/site.css
 /dist/
 /out/
 /public/build/
@@ -102,7 +106,7 @@ node_modules/
 /.cache/
 /tmp/
 /temp/
-###> Build output ###
+###< Build output ###
 
 ###> Python environments, bytecode and packaging ###
 .venv/

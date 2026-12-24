@@ -2,7 +2,6 @@
 title: Twenty quiet minutes
 menu: Timing
 anchor: plan
-cols: 2
 columns:
   - kicker: First ten minutes
     title: Draw the edge

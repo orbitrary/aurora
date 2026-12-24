@@ -1,5 +1,5 @@
 'use strict'
-const {V,B,K,W,P,p,q,u,l,w,v,d,o,r,b,g,s,m,t}=require('./primitives.cjs')
+const {V,B,K,W,p,u,l,w,v,d,b,g,s,m}=require('./primitives.cjs')
 module.exports=['Games','Spiele',[
   ['paddle','Table tennis','Tischtennis',0,
     g(-30,d(49,39,34,V)+b(41,63,16,34,6,B)+w('M24 59H74'))+d(83,18,11)],

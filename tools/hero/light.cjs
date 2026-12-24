@@ -2,8 +2,8 @@
 // All coordinates belong to the full 1200 × 440 frame.
 const ink=require('./glow-ink.cjs')
 module.exports=art=>{
- const {deep,slate,violet,indigo,sky,mist,foam,sea,teal,orchid,rose,dark,wash,stage,glow,star,lights,ground,sail,glint,fir,glowline,
-   p,b,w,n,g,e,f,t,l,sp,o,layer,rep,scene}=ink(art)
+ const {deep,slate,violet,indigo,sky,mist,foam,sea,teal,orchid,rose,dark,stage,glow,star,lights,ground,glint,fir,glowline,
+   p,b,w,g,e,f,t,l,o,layer,rep,scene}=ink(art)
  return [
  ['veil','Nebulae','Nebel',[
  scene('lagoon','Starlight lagoon','Sternenlagune',

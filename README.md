@@ -9,6 +9,8 @@ Aurora is a standalone Grav 2.x theme for publishing articles, documentation and
 
 ## Install the theme
 
+Use **Grav 2.2.43 or later in the 2.x series**. Aurora uses Grav’s deferred language loader for editor labels.
+
 1. Place the theme files in `user/themes/aurora/`. Check that `user/themes/aurora/aurora.php` exists directly inside that folder.
 2. Select **Aurora** in Grav Admin or set `theme: aurora` in the existing `pages` section of `user/config/system.yaml`.
 3. Run `php bin/grav clearcache` from the Grav root and open your site.
@@ -56,6 +58,7 @@ The panorama stays still by default. To allow subtle loops across the site, enab
 
 - [Set up the site](docs/Setup.md) · Logo uploads, navigation, shared footer, page layouts and versioned documentation.
 - [Colours and typography](docs/Design.md) · Pin palettes to sections, adjust spacing, apply custom CSS and compile Tailwind.
+- [Add site artwork](docs/Artwork.md) · Install a project identity with three trusted SVGs and a cache clear.
 - [Panoramas](docs/Hero.md) · Choose from 150 day and night pairs or use page media.
 - [Illustrations and icons](docs/Illustrations.md) · Place one of 200 illustrations or 210 icons in your content.
 - [Empty states](docs/States.md) · Choose a message, drawing and next step for 50 situations.

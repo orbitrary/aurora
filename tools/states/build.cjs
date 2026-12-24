@@ -1,8 +1,7 @@
 // Standalone generator, no build-time dependencies beyond Node.js.
-const fs=require('node:fs'),path=require('node:path')
+const write = require('../output.cjs')
 const rows=require('./content.json')
-const {marks,ink,a,b,p,mist,paint,line,field,rect,dot,place,star}=require('./marks.cjs')
-const output=path.resolve(__dirname,'../..')
+const {marks,ink,a,b,p,mist,line,field,dot,place,star}=require('./marks.cjs')
 const colors={[ink]:'text-primary',[a]:'primary',[b]:'accent',[p]:'background-primary',[mist]:'background-secondary'}
 const escape=s=>s.replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;')
 const bind=s=>s.replace(/<(path|circle|rect|ellipse) [^>]+\/>/g,tag=>{
@@ -51,12 +50,6 @@ function draw(meta,i){
  if(!symbol)throw Error('Missing symbol for '+meta.id)
  return bind('<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="'+escape(meta.title)+'">\n'+
  '<g data-layer="veil">'+fieldFor(i)+'</g>\n<g data-layer="mark">'+place(160,100,symbol)+'</g>\n</svg>\n')
-}
-function write(file,text){
- const f=path.join(output,file)
- fs.mkdirSync(path.dirname(f),{recursive:true})
- fs.writeFileSync(f,text)
- return file
 }
 const ids=new Set()
 const list=rows.map((entry,i)=>{

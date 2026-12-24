@@ -1,5 +1,5 @@
 'use strict'
-const {V,B,K,W,P,p,q,u,l,w,v,d,o,r,b,g,s,m,t}=require('./primitives.cjs')
+const {V,B,K,W,p,q,u,l,w,v,d,r,b,g,s,m}=require('./primitives.cjs')
 module.exports=['Spaceflight','Raumfahrt',[
   ['shuttlecraft','Shuttle','Raumfähre',0,
     q('M37 36L4 79L38 71ZM63 36L96 79L62 71Z')+p('M50 2Q70 20 64 79L50 71L36 79Q30 20 50 2')+u('M40 38Q50 27 60 38L58 43Q50 38 42 43Z')+q('M42 81L50 97L58 81L50 78Z'),26],
