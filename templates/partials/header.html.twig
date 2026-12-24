@@ -1,24 +1,33 @@
+{% block header %}
 {% include 'partials/announcements.html.twig' %}
 {% set menus = orb_navigation(page, cfg.menu_links ?? [], cfg.secondary_links ?? []) %}
 {% set extra %}
-  {% for item in menus.secondary %}
-    {% set url = orb_url(item.url) %}
-    {% if url and item.title %}<a href="{{ url|e }}">{{ item.title|e }}</a>{% endif %}
-  {% endfor %}
+  {% block secondary_navigation %}
+    {% for item in menus.secondary %}
+      {% set url = orb_url(item.url) %}
+      {% if url and item.title %}<a href="{{ url|e }}">{{ item.title|e }}</a>{% endif %}
+    {% endfor %}
+  {% endblock %}
   {% include 'partials/account.html.twig' %}
 {% endset %}
 {% if extra|trim %}<nav class="orb-wrap orb-secondary" aria-label="{{ 'ORB.SECONDARY'|t }}">{{ extra|raw }}</nav>{% endif %}
 <header class="site-header orb-no-print{{ cfg.header_sticky ? ' pinned' : '' }}">
 <div class="orb-wrap bar" x-data="navigation" x-on:keydown.escape.window="closeMenu" x-on:click.outside="closeMenu">
 {% include 'partials/brand.html.twig' %}
+{% if visibility.navigation %}
+<button type="button" class="nav-toggle" aria-label="{{ 'ORB.NAV'|t }}" aria-controls="site-nav" x-on:click="toggleMenu" x-bind:aria-expanded="expanded">{{ orb_svg('icons','menu')|raw }}</button>
 <nav id="site-nav" x-bind:class="navClass" aria-label="{{ 'ORB.NAV'|t }}">
-  {% if orb_sections|default([]) %}
-    {% include 'partials/modules/sections.html.twig' with {sections: orb_sections, primary: true} only %}
-  {% else %}
-    {% include 'partials/navigation.html.twig' %}
-  {% endif %}
+  {% block primary_navigation %}
+    {% if orb_sections|default([]) %}
+      {% include 'partials/modules/sections.html.twig' with {sections: orb_sections, primary: true} only %}
+    {% else %}
+      {% include 'partials/navigation.html.twig' %}
+    {% endif %}
+  {% endblock %}
 </nav>
+{% endif %}
 <div class="tools">
+{% block header_actions %}{% endblock %}
 {% if (finder == 'tntsearch' and page.template == 'search') or (finder == 'simplesearch' and (simplesearch_is_search_page|default(false) or page.template == 'simplesearch_results')) %}
 <a href="#content" class="search-key" aria-label="{{ 'ORB.SEARCH'|t }}">{{ orb_svg('icons','search')|raw }}</a>
 {% elseif finder == 'yeti' %}
@@ -47,7 +56,7 @@
 <label>{{ 'ORB.MODE'|t }}<select data-select-mode>{% for state in ['system','light','dark'] %}<option value="{{ state }}">{{ ('ORB.'~state|upper)|t }}</option>{% endfor %}</select></label>
 </div></details>
 {% endif %}
-<button class="nav-toggle" aria-label="{{ 'ORB.NAV'|t }}" aria-controls="site-nav" x-on:click="toggleMenu" x-bind:aria-expanded="expanded">{{ orb_svg('icons','menu')|raw }}</button>
 </div>
 </div>
 </header>
+{% endblock %}

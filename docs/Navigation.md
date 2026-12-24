@@ -52,7 +52,7 @@ docs_width: standard
 docs_htmx: false
 ~~~
 
-Aurora builds the contents list from article headings starting at H2. Choose the deepest heading from 2 to 6. The current section is highlighted as the reader scrolls. Place the list on the `right`, on the `left` or `above` the article. Set the width to `compact`, `standard` or `wide`. On an individual page, set `orb.toc` to true or false to override the site setting. Leave it unset to inherit.
+Aurora builds the contents list from article headings starting at H2. Choose the deepest heading from 2 to 6. The current section is highlighted as the reader scrolls. Place the list on the `right`, on the `left` or `above` the article. Set the width to `compact`, `standard` or `wide`. Set `orb.toc` to true or false on a page and its descendants. Leave it empty to [inherit the nearest choice](Extensions.md#set-visibility-for-a-section).
 
 Set `docs_htmx: true` to let HTMX replace the reading area on compatible documentation links. Aurora reuses an existing HTMX 2 installation or loads the bundled script locally. The page links work without JavaScript. External links, language changes, redirects and changes to the search scope or asset list use normal navigation. Content with forms, embedded scripts or CodeSh blocks can also trigger a full load. Back and forward navigation reload the page from Grav. Aurora stores no local history snapshots of the article.
 

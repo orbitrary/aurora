@@ -39,9 +39,6 @@ html[data-svg-motion="off"] :is(svg,svg *){animation:none!important;transition:n
 .pagination{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.3rem;list-style:none;padding-inline-start:0}
 .pagination li a,.pagination li span{display:inline-flex;min-width:2.4rem;min-height:2.4rem;align-items:center;justify-content:center;border-radius:var(--orb-radius)}
 .pagination .active,.pagination [aria-current]{background:var(--orb-primary);color:var(--orb-on-primary)}
-#grav-login {padding:2rem;background:var(--orb-background-secondary);border-radius:var(--orb-radius)}
-#content #grav-login{max-width:35rem}
-#grav-login :is(input:not([type=checkbox],[type=radio]),select){width:100%}
 .orb-prose .notices,.orb-prose .shortcode-notice{margin-inline:0}
 @media(max-width:25rem){.search-key{min-width:2rem}}
 

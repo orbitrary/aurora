@@ -15,8 +15,10 @@
     document.head.append(options, script)
   })
   const selector = '.docs-rail nav a, .doc-pager a, .chapter-grid a, .version-archive a'
-  const metadata = 'link[rel="canonical"],link[hreflang],meta[name="description"],meta[property^="og:"]'
-  const scope = doc => doc.querySelector('[data-ys-extra-params]')?.getAttribute('data-ys-extra-params')
+  const metadata = 'link[rel="canonical"],link[hreflang],meta[name="description"],meta[property^="og:"],meta[name^="twitter:"],meta[name="robots"],script[data-orb-schema]'
+  const scope = doc => doc.querySelector('[data-ys-open]')
+    ? doc.querySelector('[data-ys-extra-params]')?.getAttribute('data-ys-extra-params') || 'site'
+    : null
   const route = () => location.pathname + location.search
   const assets = doc => [...doc.querySelectorAll('script[src]:not([src*="/htmx."]),link[rel="stylesheet"]')]
     .map(node => node.src || node.href).join('\n')

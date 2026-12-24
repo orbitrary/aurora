@@ -1,5 +1,6 @@
 /** CLI smoke checks against a test installation with examples/pages in both languages. */
 const assert=require('node:assert/strict')
+const checkAssets=require('./assets.cjs')
 const base=process.argv[2]
 if(!base)throw Error('node tools/tests/smoke.cjs http://127.0.0.1:8000')
 const routes={
@@ -25,7 +26,7 @@ async function run(){
   assert(r.ok,'HTTP '+r.status+' '+url)
   const html=await r.text()
   assert(html.includes(token),url+' '+token)
-  assert(html.includes('alpine.csp.min.js')&&html.includes('build/css/site.css'),url)
+  await checkAssets(html,r.url,url.startsWith('/course'))
   if(url==='/docs/api/observations'){
    const text=html.replace(/<[^>]*>/g,'')
    for(const expected of ['200 OK','400 Bad Request','GET /v2/observations?date=2026-09-17',
@@ -44,7 +45,7 @@ async function run(){
    assert(html.includes('/docs/api/observations'),'Missing linked endpoint')
   }
   if(url.startsWith('/course')){
-   assert(html.includes('data-course="/course"') && html.includes('js/course.js'),url)
+   assert(html.includes('data-course="/course"'),url)
    assert(html.includes(lng ? 'Dein Fortschritt' : 'Your progress'),url)
   }
   if(url==='/course/prepare')assert(html.includes('rel="next" href="'+lng+'/course/record"'),url)

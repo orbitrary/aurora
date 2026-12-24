@@ -115,6 +115,7 @@ class Aurora extends Theme
             Aurora\Brand::resolve($this->grav['locator'], static::OWNER, $input)));
         $twig->addFunction(new TwigFunction('orb_brand_dir', static fn(): string => 'theme://' . static::BRAND . '/'));
         $twig->addFunction(new TwigFunction('orb_footer', [Aurora\Presentation::class, 'footer']));
+        $twig->addFunction(new TwigFunction('orb_visibility', [Aurora\Presentation::class, 'visibility']));
         $twig->addFunction(new TwigFunction('orb_css', [Aurora\Presentation::class, 'css']));
         $twig->addFunction(new TwigFunction('orb_palette', static fn(PageInterface $page, string $default): string =>
             Aurora\Presentation::palette($page, self::library()->palettes(), $default)));

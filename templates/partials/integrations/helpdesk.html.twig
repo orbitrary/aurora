@@ -1,5 +1,4 @@
-{# Der Hersteller kümmert sich um Anmeldung, Formulare, Assets und Berechtigungen.
-   Optionale Funktionen einzeln prüfen, da der Funktionsumfang je nach Version variiert. #}
+{# Helpdesk Pro owns its forms, assets and access checks. Available helpers vary by version. #}
 {% if config.plugins['helpdesk-pro'].enabled ?? false %}
   {% set settings = page.header.orb.helpdesk ?? {} %}
   {% set view = settings.view ?? 'form' %}

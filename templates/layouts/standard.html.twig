@@ -1,15 +1,20 @@
 {% extends 'layouts/document.html.twig' %}
+{# Import blocks so a page or child theme can override individual controls. #}
+{% use 'partials/header.html.twig' %}
+{% use 'partials/integrations/widgets.html.twig' %}
 {% block surface %}
 <a class="orb-skip" href="#content">{{ 'ORB.SKIP'|t }}</a>
-{% block header %}{% include 'partials/header.html.twig' %}{% endblock %}
+{% if visibility.header %}{{ block('header') }}{% endif %}
 {% block messages %}{% include 'partials/messages.html.twig' ignore missing %}{% endblock %}
 {% if yes_crumbs %}<nav class="orb-wrap orb-crumbs" aria-label="{{ 'ORB.BREADCRUMBS'|t }}">{% include 'partials/breadcrumbs.html.twig' ignore missing %}</nav>{% endif %}
 <main id="content" tabindex="-1">
+{% block before_content %}{% endblock %}
 {% block body %}
 {% set hero = page.header.hero|default({}) %}
 {% set has_banner = hero.art != '-off' and (hero.art or hero.title or hero.body or hero.kicker or (page.home and cfg.home_hero)) %}
 {% block content %}{% endblock %}
 {% endblock %}
+{% block after_content %}{% endblock %}
 </main>
 {% endblock %}
 {% block overlay %}

@@ -49,7 +49,9 @@ const painted=new Set()
   }
  }
 }
-for(const file of fs.readdirSync('assets/fonts',{recursive:true}).filter(x=>x.endsWith('.css'))){
+const fontFiles=fs.readdirSync('assets/fonts',{recursive:true})
+for(const file of fontFiles)assert(!/\.(?:ttf|otf|woff|eot)$/i.test(file),'Expected WOFF2 webfonts only: '+file)
+for(const file of fontFiles.filter(x=>x.endsWith('.css'))){
  const p=path.join('assets/fonts',file)
  for(const [,url]of read(p).matchAll(/(?:@import\s+|url\()(['"]?[^'")\s;]+)/g)){
   const asset=url.replace(/^["']/,'').split('?')[0]

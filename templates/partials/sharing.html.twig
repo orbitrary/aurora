@@ -1,0 +1,26 @@
+{# Grav already emits site and page metadata. Supply only missing properties. #}
+{% set article = page.template == 'item' %}
+{% set description = page.header.metadata.description ?? page.header.orb.description ?? page.header.api.description ?? page.header.teaser ?? '' %}
+{% set data = {
+  '@context': 'https://schema.org',
+  '@type': article ? 'BlogPosting' : 'WebPage',
+  name: page.title, url: canonical, inLanguage: lang
+} %}
+{% set properties = {
+  'og:title': page.title, 'og:type': article ? 'article' : 'website',
+  'og:url': canonical, 'og:site_name': site.title
+} %}
+{% if article %}{% set data = data|merge({headline:page.title}) %}{% endif %}
+{% if description and description is not iterable %}
+  {% set data = data|merge({description:description}) %}
+  {% set properties = properties|merge({'og:description':description}) %}
+  {% if page.metadata.description is not defined %}<meta name="description" content="{{ description|e }}">{% endif %}
+{% endif %}
+{% for key,value in properties %}
+  {% if value and page.metadata[key] is not defined %}<meta property="{{ key|e }}" content="{{ value|e }}">{% endif %}
+{% endfor %}
+{% if page.metadata['twitter:card'] is not defined %}
+  <meta name="twitter:card" content="{{ page.metadata['og:image'] is defined ? 'summary_large_image' : 'summary' }}">
+{% endif %}
+{# JSON_HEX_TAG keeps literal closing tags out of the data block. #}
+<script type="application/ld+json" data-orb-schema>{{ data|json_encode(1)|raw }}</script>

@@ -1,5 +1,4 @@
 {% set foot = cfg.footer %}
-{% if (opts.footer ?? true) and (foot.enabled ?? true) %}
 {% set year = 'now'|date('Y') %}
 {% set years = (foot.since and foot.since > 0 and foot.since < year) ? foot.since~'–'~year : year %}
 {% set partial = foot.partial|default('') %}
@@ -37,4 +36,3 @@
 {% endset %}
 {% if profiles|trim %}<nav class="orb-social orb-wrap" aria-label="{{ 'ORB.SOCIAL'|t }}">{{ profiles|raw }}</nav>{% endif %}
 </footer>
-{% endif %}

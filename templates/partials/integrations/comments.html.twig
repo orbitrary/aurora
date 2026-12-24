@@ -1,6 +1,6 @@
-{# Nur im manuellen Modus einbinden. Der Schalter page.header.comments bleibt beim Plugin. #}
+{# Only for manual placement. The plugin still controls the page's comments setting. #}
 {% guard function comments_section %}
-  {% if (config.plugins['comments-pro'].enabled ?? false) and orb_has('comments_section')
+  {% if (visibility.comments ?? true) and (config.plugins['comments-pro'].enabled ?? false) and orb_has('comments_section')
      and (page.header.comments ?? true) is not same as(false) %}
     {% set choices = page.header.orb.comments ?? {} %}
     {% set options = {} %}

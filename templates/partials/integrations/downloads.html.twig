@@ -1,4 +1,4 @@
-{# Dateien, Unterordner, URLs und Berechtigungen verbleiben bei Downloads Pro. #}
+{# Downloads Pro owns files, folders, URLs and access decisions. #}
 {% if (config.plugins['downloads-pro'].enabled ?? false) and (grav.downloads ?? null) %}
   {% set files = grav.downloads.getPage(page) %}
   {% if files and files.isEnabled() and files.hasAccess() and not files.isRenderedIn(page.content ?? '') %}

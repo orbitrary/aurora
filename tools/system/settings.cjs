@@ -49,7 +49,8 @@ module.exports = function settings(fields, theme, roles) {
           + '|Theme-Motive wiederholen sich. Unterstützte eingebettete SVGs dürfen sich bewegen. Reduzierte Bewegung hat Vorrang.')
       },
       empty_style: select('Empty states|Leere Ansichten', styles, 'illustration'),
-      show_title: toggle('Show page title|Seitentitel anzeigen', false)
+      show_title: toggle('Show page title|Seitentitel anzeigen', false),
+      sharing_metadata: toggle('Social previews and structured data|Linkvorschau und strukturierte Daten', false)
     },
     'Logos and icons|Logos und App-Symbole': {
       brand_text: {

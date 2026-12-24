@@ -8,6 +8,9 @@
 - Added layouts for standard pages, blogs, modular pages, versioned documentation, API references and full-page content.
 - Added route-specific announcements, two navigation lists, a public menu event, an optional Login control and social profiles.
 - Added configurable headers, footers, typography, logos, wordmarks and favicons.
+- Added inherited page visibility settings and Twig blocks for child themes.
+- Added optional Open Graph and card metadata and JSON-LD for pages and articles.
+- Added a read-only site compatibility check, a separate bilingual demo and reproducible preview packages with build manifests.
 - Added per-manual version discovery, optional redirects and edition filters for SimpleSearch and YetiSearch Pro.
 - Added configurable contents lists, section tracking, article widths and optional local HTMX navigation.
 - Added courses with grouped lessons, video captions and browser-local progress.
@@ -23,6 +26,7 @@
 ### Changed
 
 - Replaced the single `announcement` setting with the ordered `announcements` list.
+- Kept the local WOFF2 webfonts and removed unused TTF files.
 - Centralised layouts, plugin integrations and artwork handling in Aurora for use by child themes.
 - Switched artwork selectors to file discovery and Grav translations. Site owners can add trusted artwork and clear the cache without rebuilding the theme.
 - Separated generated editor forms from package metadata. Rebuilding leaves release versions and unchanged files untouched.
@@ -34,6 +38,9 @@
 ### Fixed
 
 - Preserved static SVG colours when disabling animations and resolved regional artwork locales.
+- Kept the mobile page tree accessible without JavaScript and placed the menu toggle before the links in keyboard order.
+- Used Grav’s deferred script loading for bundled and individual assets.
+- Preserved language links under subdirectories and generated feed URLs with the requested extension.
 - Made the child stylesheet build use Aurora's installed Tailwind dependencies.
 - Restored translated editor labels when a child theme is active.
 - Recognised complete palettes when Tailwind splits colour declarations across multiple rules.

@@ -39,7 +39,7 @@
     </details>
   </aside>
 
-  {% if (opts.toc is defined and opts.toc is not same as('') and opts.toc is not null) ? opts.toc : cfg.docs_toc %}
+  {% if visibility.toc %}
   <aside class="doc-toc orb-no-print">
     <details class="doc-index" open>
       <summary class="orb-label">{{ 'ORB.TOC'|t }}</summary>
@@ -50,7 +50,7 @@
 
   <div class="docs-main">
     {% if handbook.archived %}<aside class="version-archive">{{ 'ORB.ARCHIVE'|t }} <a href="{{ handbook.latest.url|e }}">{{ 'ORB.LATEST'|t }} {{ handbook.latest.title|e }} →</a></aside>{% endif %}
-    {% if cfg.breadcrumbs and not yes_crumbs and handbook.ancestors %}
+    {% if visibility.breadcrumbs and not yes_crumbs and handbook.ancestors %}
     <nav class="crumb orb-caption" aria-label="{{ 'ORB.BREADCRUMBS'|t }}">
       {% for ancestor in handbook.ancestors %}
         {% if not loop.first %} / {% endif %}<a href="{{ ancestor.url|e }}">{{ ancestor.menu|e }}</a>
@@ -63,14 +63,16 @@
     {% endblock %}
     {% block doc_content %}<article class="orb-prose" data-orb-profile="{{ opts.profile|default(cfg.profile)|e }}">{{ page.content|raw }}</article>{% endblock %}
     {% block after_doc %}{% endblock %}
-    {% set edit = opts.edit|default('') %}
-    {% if not edit and cfg.edit_url %}
-      {% set edit = cfg.edit_url ~ (cfg.edit_url ends with '/' ? '' : '/') ~ page.filePathClean %}
-    {% endif %}
-    {% set edit_url = orb_url(edit) %}
-    {% if edit_url %}
-      <a class="edit-link orb-label" href="{{ edit_url|e }}">{{ orb_svg('icons','edit')|raw }} {{ 'ORB.EDIT'|t }}</a>
-    {% endif %}
+    {% block doc_tools %}
+      {% set edit = opts.edit|default('') %}
+      {% if not edit and cfg.edit_url %}
+        {% set edit = cfg.edit_url ~ (cfg.edit_url ends with '/' ? '' : '/') ~ page.filePathClean %}
+      {% endif %}
+      {% set edit_url = orb_url(edit) %}
+      {% if edit_url %}
+        <a class="edit-link orb-label" href="{{ edit_url|e }}">{{ orb_svg('icons','edit')|raw }} {{ 'ORB.EDIT'|t }}</a>
+      {% endif %}
+    {% endblock %}
     {% if handbook.previous or handbook.next %}
     <nav class="doc-pager orb-no-print" aria-label="{{ 'ORB.NAV'|t }}">
       {% if handbook.previous %}<a rel="prev" href="{{ handbook.previous.url|e }}">← {{ handbook.previous.menu|e }}</a>{% endif %}

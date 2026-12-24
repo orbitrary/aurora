@@ -9,13 +9,22 @@ module.exports = function pages(fields) {
   const href = 'Destination|Ziel'
   const kicker = text('Eyebrow|Rubrik')
   const inherit = 'Inherit|Erben'
+  const choice = label => select(label, {'': inherit, 1: 'Yes|Ja', 0: 'No|Nein'}, '')
   const profile = select('Typography|Lesesatz', {'': inherit, ...profiles}, '')
-  const common = {
+  const appearance = {
     'orb.palette': picker('Palette', 'palette', '', {'': inherit, default: 'Site default|Website-Standard'}),
     'orb.inherit_palette': toggle('Apply pin to descendants|Farbwahl an Unterseiten vererben'),
-    'orb.footer': toggle('Show footer|Fußzeile anzeigen'),
+    'orb.footer': choice('Show footer|Fußzeile anzeigen'),
     'orb.profile': profile
   }
+  const common = {
+    ...appearance,
+    'orb.header': choice('Show header|Kopfzeile anzeigen'),
+    'orb.navigation': choice('Show main menu|Hauptmenü anzeigen'),
+    'orb.search': choice('Show search control|Suche anzeigen'),
+    'orb.breadcrumbs': choice('Show breadcrumbs|Seitenpfad anzeigen')
+  }
+  const discussion = {'orb.comments.enabled': choice('Show theme comment area|Kommentarbereich des Themes anzeigen')}
   const hero = {
     'hero.art': picker('Panorama', 'hero', '', {
       '': 'Automatic|Automatisch', '-off': 'Hide hero|Hero ausblenden',
@@ -43,9 +52,8 @@ module.exports = function pages(fields) {
     'orb.state_action': action.action,
     'orb.url': action.url
   }
-  const choice = label => select(label, {'': inherit, 1: 'Yes|Ja', 0: 'No|Nein'}, '')
   const documentation = {
-    ...common,
+    ...common, ...discussion,
     'orb.versions': links('Project versions|Projektversionen'),
     'orb.docs_root': text('Section route|Kapitelwurzel'),
     'orb.auto_versions': choice('Discover version folders|Versionsordner erkennen'),
@@ -56,7 +64,7 @@ module.exports = function pages(fields) {
   }
   const handbook = {...documentation, 'orb.description': area(summary)}
   const sheet = {
-    ...common,
+    ...appearance,
     'sheet.lang': text('Document language|Dokumentsprache', 'en'),
     'sheet.noindex': toggle('Exclude from search engines|Von Suchmaschinen ausschließen', false)
   }
@@ -93,10 +101,10 @@ module.exports = function pages(fields) {
 
   return {
     default: ['Standard', {
-      ...common, ...hero, 'orb.art': illustration, ...state,
+      ...common, ...discussion, ...hero, 'orb.art': illustration, ...state,
       'orb.widget': select('Integration', {...blank, helpdesk: 'Helpdesk Pro', downloads: 'Downloads Pro'}, '')
     }],
-    empty: ['Empty state|Leere Ansicht', {...common, ...state}],
+    empty: ['Empty state|Leere Ansicht', {...common, ...discussion, ...state}],
     docs: ['Documentation|Dokumentation', handbook],
     doc: ['Article|Artikel', handbook],
     chapter: ['Chapter|Kapitel', handbook],
@@ -119,7 +127,7 @@ module.exports = function pages(fields) {
       'sheet.automatic': toggle('Immediate redirect|Sofort weiterleiten', false)
     }, raw],
     blog: ['Blog', {
-      ...common, ...hero, kicker,
+      ...common, ...discussion, ...hero, kicker,
       layout: select('View|Ansicht', {grid: 'Grid|Raster', rows: 'List|Liste'}, 'rows'),
       sidebar: toggle('Show blog sidebar|Blog-Seitenleiste anzeigen', false),
       neighbors: toggle('Link articles|Beiträge verlinken'),
@@ -131,7 +139,7 @@ module.exports = function pages(fields) {
       'content.pagination': toggle('Pagination|Seitennavigation')
     }],
     item: ['Post|Beitrag', {
-      ...common, ...hero,
+      ...common, ...discussion, ...hero,
       author: text('Author|Autor'),
       subtitle: area('Subtitle|Untertitel'),
       teaser: area('Excerpt|Vorschau'),

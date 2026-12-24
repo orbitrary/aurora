@@ -1,0 +1,21 @@
+{# Keep published language URLs independent of the switcher's session-specific links. #}
+{% set routes = search_languages ?: translated %}
+{% if routes|length > 1 %}
+  {% for code,route in routes %}
+    {% if search_languages %}
+      {% set href = route %}
+    {% else %}
+      {% set prefix = grav.language.getLanguageURLPrefix(code) %}
+      {% set home = page.urlExtension ? '/index' : (prefix ? '' : '/') %}
+      {% set path = page.home ? home : route %}
+      {% set href = base_url_simple ~ prefix ~ path ~ page.urlExtension %}
+    {% endif %}
+    {% if as_menu|default(false) %}
+      <a hreflang="{{ code|e }}" href="{{ href|e }}">{{ code|upper|e }}</a>
+    {% else %}
+      {% set absolute = href starts with 'https://' or href starts with 'http://' ? href : uri.base ~ href %}
+      <link rel="alternate" hreflang="{{ code|e }}" href="{{ absolute|e }}">
+      {% if not search_languages and code == grav.language.getDefault %}<link rel="alternate" hreflang="x-default" href="{{ absolute|e }}">{% endif %}
+    {% endif %}
+  {% endfor %}
+{% endif %}

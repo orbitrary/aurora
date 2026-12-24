@@ -5,14 +5,10 @@
 
 ## Supported versions
 
-> [!IMPORTANT]
-> Aurora is in active development. Versions below 1.0.0, including `-dev`,
-> have no maintained release branch. Please report suspected vulnerabilities
-> in the current development build privately.
-
-| Version | Supported |
-| ------- | --------- |
-| < 1.0.0 | :x:       |
+The current developer preview is the reference build for private reports. Include the commit ID from the build manifest.
+Versions below 1.0.0 have no maintained release branch. Any corrections ship
+in a subsequent development build. Older previews receive no backports.
+Keep a working backup and follow the [rollback instructions](docs/Release.md#roll-back).
 
 ## Reporting a vulnerability
 

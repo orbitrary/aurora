@@ -67,7 +67,7 @@ $example = $child ? 'project-asterism' : $panorama;
 $illustration = $child ? $example : 'flight-shuttlecraft';
 $settings = $settingsFields($theme);
 $settingNames = [
-    'announcements', 'menu_links', 'secondary_links', 'social_links', 'account_menu',
+    'sharing_metadata', 'announcements', 'menu_links', 'secondary_links', 'social_links', 'account_menu',
     'docs_toc_depth', 'docs_toc_position', 'docs_width', 'docs_auto_versions',
     'docs_redirect', 'docs_scoped_search', 'docs_htmx',
 ];
@@ -98,6 +98,18 @@ if (isset($settings['default_art']['options'][''])) {
 }
 
 $page = $pageFields('default');
+$switches = ['header', 'navigation', 'search', 'breadcrumbs', 'footer', 'comments.enabled'];
+foreach ($switches as $name) {
+    $field = $page["header.orb.$name"] ?? throw new RuntimeException("Missing visibility switch $name");
+    $options = $field['options'] ?? [];
+    if (($field['default'] ?? null) !== '' || !isset($options[''], $options[0], $options[1])) {
+        throw new RuntimeException("Missing inherited or explicit choices for $name");
+    }
+    $checkLabel($field['label']);
+    foreach ($options as $label) {
+        $checkLabel($label);
+    }
+}
 $checkPicker($page['header.orb.palette'], '', 'default', $theme, 'sternatlas');
 $checkPicker($page['header.hero.art'], '', '-off', '-text', '-media', $example);
 $checkPicker($page['header.orb.art'], '', $illustration);

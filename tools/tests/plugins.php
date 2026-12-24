@@ -107,6 +107,8 @@ foreach (['missing', 'partial', 'active'] as $mode) {
     $ctx['page']['header']['orb']['comments'] = $comments + ['per_page' => 120, 'other' => 'irrelevant'];
     $expect(str_contains($show('comments', $ctx), '<div>comments_section</div>'), 'Comments section');
     $expect($last[0] === $comments, 'Comments parameters');
+    $hidden = ['visibility' => ['comments' => false]];
+    $expect($show('comments', $hidden + $ctx) === '', 'Inherited comments setting');
     $ctx['page']['header']['comments'] = false;
     $expect($show('comments', $ctx) === '', 'Page without comments');
     foreach (['list','grid','list-files','grid-files','list-folders','invalid'] as $layout) {

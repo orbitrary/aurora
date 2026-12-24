@@ -1,4 +1,4 @@
-// Runtime dependencies are vendored from the locked npm tree. TTF originals are left intact.
+// Copy the runtime scripts, WOFF2 webfonts and licence notices from the locked npm tree.
 const fs=require('node:fs'),path=require('node:path')
 process.chdir(path.resolve(__dirname,'../..'))
 const copy=(from,to)=>{fs.mkdirSync(path.dirname(to),{recursive:true});fs.copyFileSync(from,to)}
@@ -36,7 +36,10 @@ for(const [folder,items] of Object.entries(packages)){
 }
 const tabler='node_modules/@tabler/icons-webfont/'
 const sheet=read(tabler+'dist/tabler-icons.min.css').replace(/\/\*# sourceMappingURL=[^*]*\*\//g,'')
-for(const m of sheet.matchAll(/url\("\.\/fonts\/([^"?]+)(?:[^"]*)"\)/g))copy(tabler+'dist/fonts/'+m[1],dest+'tabler-icons/fonts/'+m[1])
+for(const m of sheet.matchAll(/url\("\.\/fonts\/([^"?]+)(?:[^"]*)"\)/g)){
+ if(!m[1].endsWith('.woff2'))throw Error('Unexpected Tabler font format: '+m[1])
+ copy(tabler+'dist/fonts/'+m[1],dest+'tabler-icons/fonts/'+m[1])
+}
 copy(tabler+'LICENSE',dest+'tabler-icons/LICENSE.txt')
 write(dest+'tabler-icons/tabler-icons.css',sheet)
 write(dest+'core.css',imports)

@@ -1,0 +1,28 @@
+name: Preview checks
+
+on: [push, pull_request, workflow_dispatch]
+
+permissions:
+  contents: read
+
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - php: '8.3'
+            grav: '2.2.43'
+          - php: '8.5'
+            grav: '2.2.48'
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          path: aurora
+          persist-credentials: false
+      - uses: ./aurora/.github/actions/preview
+        with:
+          php: ${{ matrix.php }}
+          grav: ${{ matrix.grav }}

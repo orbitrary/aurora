@@ -1,5 +1,5 @@
 {% extends 'layouts/static.html.twig' %}
-{# Nur explizite Ziele aus dem Seitenkopf. Parameter der aktuellen URL bleiben unberücksichtigt. #}
+{# Only the explicit front matter destination is used. Ignore the current query string. #}
 {% set sheet = page.header.sheet|default({}) %}
 {% set source = sheet.target is iterable ? '' : sheet.target|default('')|trim %}
 {% set allowed = source matches '~^(?:/(?!/)|https?://[a-z0-9.-]+(?::[0-9]+)?(?:[/?#]|$))~i' %}

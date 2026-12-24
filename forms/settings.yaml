@@ -18,6 +18,7 @@ form:
             svg_motion: {"type":"toggle","label":"ORB.UI.ENABLE_SVG_ANIMATIONS","highlight":1,"default":0,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"},"help":"ORB.UI.LOOP_THEME_ARTWORK_AND_ALLOW_SUPPORTED_INLINE_SVG_ANIMATIONS_RESPECTS_REDUCED_MOTION"}
             empty_style: {"type":"select","label":"ORB.UI.EMPTY_STATES","default":"illustration","options":{"illustration":"Illustration"}}
             show_title: {"type":"toggle","label":"ORB.UI.SHOW_PAGE_TITLE","highlight":1,"default":0,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
+            sharing_metadata: {"type":"toggle","label":"ORB.UI.SOCIAL_PREVIEWS_AND_STRUCTURED_DATA","highlight":1,"default":0,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
         group1:
           type: tab
           title: ORB.UI.LOGOS_AND_ICONS

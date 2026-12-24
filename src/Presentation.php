@@ -41,6 +41,44 @@ final class Presentation
         return $media->type === 'vector' && str_ends_with(strtolower($name), '.svg') ? $media : null;
     }
 
+    /** @return iterable<PageInterface> Current page first, stopping at the root or a repeating parent. */
+    private static function lineage(PageInterface $page): iterable
+    {
+        $seen = [];
+        for ($cursor = $page; $cursor instanceof PageInterface; $cursor = $cursor->parent()) {
+            $id = spl_object_id($cursor);
+            if (isset($seen[$id])) {
+                break;
+            }
+            $seen[$id] = true;
+            yield $cursor;
+        }
+    }
+
+    /**
+     * Resolve each switch independently. Accept YAML booleans and Admin's numeric choices.
+     * Missing, empty or invalid settings leave the nearest ancestor's choice in effect.
+     * @return array<string, bool>
+     */
+    public static function visibility(PageInterface $page, bool $breadcrumbs, bool $toc): array
+    {
+        $defaults = [
+            'header' => true, 'navigation' => true, 'search' => true, 'footer' => true,
+            'breadcrumbs' => $breadcrumbs, 'toc' => $toc, 'comments' => true,
+        ];
+        $resolved = [];
+        foreach (self::lineage($page) as $cursor) {
+            $opts = (array)($cursor->header()->orb ?? []);
+            $opts['comments'] = ((array)($opts['comments'] ?? []))['enabled'] ?? null;
+            foreach (array_intersect_key($opts, $defaults) as $key => $value) {
+                if (!isset($resolved[$key]) && in_array($value, [true, false, 1, 0, '1', '0'], true)) {
+                    $resolved[$key] = (bool)$value;
+                }
+            }
+        }
+        return $resolved + $defaults;
+    }
+
     /**
      * A default pin cancels inheritance. Only installed palettes are valid.
      * @param list<string> $keys
@@ -49,13 +87,7 @@ final class Presentation
     {
         $global = trim($global);
         $fallback = in_array($global, $keys, true) ? $global : 'aurora';
-        $seen = [];
-        for ($cursor = $page; $cursor instanceof PageInterface; $cursor = $cursor->parent()) {
-            $id = spl_object_id($cursor);
-            if (isset($seen[$id])) {
-                break;
-            }
-            $seen[$id] = true;
+        foreach (self::lineage($page) as $cursor) {
             $opts = (array)($cursor->header()->orb ?? []);
             if ($cursor !== $page && !($opts['inherit_palette'] ?? true)) {
                 continue;

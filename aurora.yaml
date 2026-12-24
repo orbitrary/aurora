@@ -23,6 +23,7 @@ show_languages: true
 search: auto
 breadcrumbs: true
 show_title: false
+sharing_metadata: false
 home_hero: ''
 svg_motion: false
 empty_style: illustration

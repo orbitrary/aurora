@@ -2,7 +2,7 @@ document.addEventListener('alpine:init',()=>{
  const {Alpine}=window
  Alpine.data('navigation',()=>({
   open:false,
-  get navClass(){return this.open?'shown':''},
+  get navClass(){return this.open?'enhanced shown':'enhanced'},
   get expanded(){return this.open?'true':'false'},
   toggleMenu(){this.open=!this.open},
   closeMenu(){this.open=false}

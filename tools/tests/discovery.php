@@ -9,6 +9,9 @@ use Grav\Theme\Aurora\ArtworkIndex;
 
 require __DIR__ . '/bootstrap.php';
 
+// The installed ZIP can live outside the checkout containing these tests.
+$parentRoot = realpath($grav['locator']->findResource('themes://aurora'));
+
 $expect = static function (bool $ok, string $reason): void {
     if (!$ok) {
         throw new RuntimeException($reason);
@@ -20,21 +23,21 @@ $fixture = static function (
     string $root,
     string $target,
     string $source = 'illustrations/flight/shuttlecraft.svg'
-): void {
+) use ($parentRoot): void {
     $file = "$root/assets/$target";
     if (!is_dir(dirname($file))) {
         mkdir(dirname($file), 0700, true);
     }
-    if (!copy(dirname(__DIR__, 2) . "/assets/$source", $file)) {
+    if (!copy($parentRoot . "/assets/$source", $file)) {
         throw new RuntimeException("Cannot create $target");
     }
 };
 
-$checkPriority = static function (Artwork $library, string $site, string $extra) use ($expect): void {
+$checkPriority = static function (Artwork $library, string $site, string $extra) use ($expect, $parentRoot): void {
     $expect($library->lookup('hero', 'project-probe')[0] === $site, 'Site pair lost to child');
     $expect($library->lookup('icons', 'home')[0] === $extra, 'Child did not override parent');
-    $expect($library->lookup('aurora:icons', 'home')[0] === dirname(__DIR__, 2), 'Parent lookup');
-    $expect($library->lookup('hero', 'veil-lagoon')[0] === dirname(__DIR__, 2), 'Mixed pair');
+    $expect($library->lookup('aurora:icons', 'home')[0] === $parentRoot, 'Parent lookup');
+    $expect($library->lookup('hero', 'veil-lagoon')[0] === $parentRoot, 'Mixed pair');
     $expect(
         $library->lookup('hero', 'demo-b-c')[1]['path'] === 'assets/hero/demo/b-c-light.svg',
         'Ambiguous flattened ID did not resolve in path order'
@@ -65,7 +68,15 @@ $checkPalettes = static function (string $root) use ($expect): void {
 };
 
 /** The cache must be scoped by site and theme. A fresh request reuses the neutral index. */
-$checkCache = static function (string $user, string $extra, array $character) use ($expect, $checkPriority): void {
+$checkCache = static function (
+    string $user,
+    string $extra,
+    array $character
+) use (
+    $expect,
+    $checkPriority,
+    $parentRoot
+): void {
     $grav = Grav\Common\Grav::instance();
     $site = "$user/artwork";
     $open = static fn(string $path): Artwork => new Artwork($grav, 'example', $extra, $path, $character);
@@ -81,7 +92,7 @@ $checkCache = static function (string $user, string $extra, array $character) us
     $warm = $open($user);
     $expect($warm->lookup('hero', 'project-probe')[0] === $site, 'Warm cache rescanned the directory');
     $expect($open("$user/other")->lookup('hero', 'project-probe')[0] === $extra, 'Cache crossed sites');
-    $parent = new Artwork($grav, 'aurora', dirname(__DIR__, 2), $user);
+    $parent = new Artwork($grav, 'aurora', $parentRoot, $user);
     $expect(!$parent->lookup('hero', 'project-probe')[1], 'Cache crossed themes');
     $grav['cache']->setEnabled(false);
     $expect($open($user)->lookup('hero', 'project-probe')[0] === $extra, 'Partial override hid complete pair');

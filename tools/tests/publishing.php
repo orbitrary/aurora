@@ -108,7 +108,20 @@ $context['header']['gallery_lightbox'] = false;
 $expect(!str_contains($twig->render($gallery, $context), ' glightbox'), 'opt out per gallery');
 
 $widgets = 'partials/integrations/widgets.html.twig';
-$context = ['page' => $blog, 'cfg' => ['widgets' => ['feeds' => true]]];
+$feedPage = new class {
+    public string $template = 'blog';
+
+    public function url(
+        bool $host = false,
+        bool $canonical = false,
+        bool $base = true,
+        bool $raw = false,
+        string $ext = 'html'
+    ): string {
+        return '/de/blog.' . $ext;
+    }
+};
+$context = ['page' => $feedPage, 'cfg' => ['widgets' => ['feeds' => true]]];
 $expect(!str_contains($twig->render($widgets, $context), '.rss'), 'no broken feed links');
 $context['config']['plugins']['feed']['enabled'] = true;
 $html = $twig->render($widgets, $context);

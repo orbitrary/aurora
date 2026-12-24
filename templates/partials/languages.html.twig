@@ -1,15 +1,12 @@
-{% set plugin = not search_languages and config.plugins.langswitcher.enabled and langswitcher.languages|length > 1 and orb_partial('partials/langswitcher.html.twig') %}
-{% set translated = not plugin and not search_languages and grav.language.getLanguages|length > 1 ? page.translatedLanguages(true) : [] %}
+{% set plugin = language_plugin and orb_partial('partials/langswitcher.html.twig') %}
 {% if plugin or search_languages|length > 1 or translated|length > 1 %}
   <details class="drop">
     <summary aria-label="{{ 'ORB.LANG'|t }}">{{ orb_svg('icons','language')|raw }}</summary>
     <div>
       {% if plugin %}
         {% include 'partials/langswitcher.html.twig' with {display_format:'short'} %}
-      {% elseif search_languages %}
-        {% for code,href in search_languages %}<a hreflang="{{ code|e }}" href="{{ href|e }}">{{ code|upper|e }}</a>{% endfor %}
       {% else %}
-        {% for code,route in translated %}<a hreflang="{{ code|e }}" href="{{ base_url_simple|e }}{{ grav.language.getLanguageURLPrefix(code)|e }}{{ route|e }}">{{ code|upper|e }}</a>{% endfor %}
+        {% include 'partials/alternates.html.twig' with {as_menu:true} %}
       {% endif %}
     </div>
   </details>

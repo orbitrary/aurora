@@ -13,8 +13,12 @@ form:
           fields:
             header.orb.palette: {"type":"select","label":"Palette","default":"","options":{"":"ORB.UI.INHERIT","default":"ORB.UI.SITE_DEFAULT"},"@data-options":"Grav\\Theme\\Aurora::paletteOptions"}
             header.orb.inherit_palette: {"type":"toggle","label":"ORB.UI.APPLY_PIN_TO_DESCENDANTS","highlight":1,"default":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
-            header.orb.footer: {"type":"toggle","label":"ORB.UI.SHOW_FOOTER","highlight":1,"default":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
+            header.orb.footer: {"type":"select","label":"ORB.UI.SHOW_FOOTER","default":"","options":{"0":"ORB.UI.NO","1":"ORB.UI.YES","":"ORB.UI.INHERIT"}}
             header.orb.profile: {"type":"select","label":"ORB.UI.TYPOGRAPHY","default":"","options":{"":"ORB.UI.INHERIT","standard":"Standard","compact":"ORB.UI.COMPACT","reading":"ORB.UI.READING"}}
+            header.orb.header: {"type":"select","label":"ORB.UI.SHOW_HEADER","default":"","options":{"0":"ORB.UI.NO","1":"ORB.UI.YES","":"ORB.UI.INHERIT"}}
+            header.orb.navigation: {"type":"select","label":"ORB.UI.SHOW_MAIN_MENU","default":"","options":{"0":"ORB.UI.NO","1":"ORB.UI.YES","":"ORB.UI.INHERIT"}}
+            header.orb.search: {"type":"select","label":"ORB.UI.SHOW_SEARCH_CONTROL","default":"","options":{"0":"ORB.UI.NO","1":"ORB.UI.YES","":"ORB.UI.INHERIT"}}
+            header.orb.breadcrumbs: {"type":"select","label":"ORB.UI.SHOW_BREADCRUMBS","default":"","options":{"0":"ORB.UI.NO","1":"ORB.UI.YES","":"ORB.UI.INHERIT"}}
             header.hero.art: {"type":"select","label":"Panorama","default":"","options":{"":"ORB.UI.AUTOMATIC","-off":"ORB.UI.HIDE_HERO","-text":"ORB.UI.TEXT_ONLY","-media":"ORB.UI.PAGE_IMAGE"},"@data-options":"Grav\\Theme\\Aurora::heroOptions"}
             header.hero.image: {"type":"filepicker","label":"ORB.UI.IMAGE_FROM_PAGE_MEDIA","folder":"self@","preview_images":true,"accept":[".jpg",".jpeg",".png",".webp",".avif",".svg"]}
             header.hero.alt: {"type":"text","label":"ORB.UI.IMAGE_DESCRIPTION","placeholder":""}

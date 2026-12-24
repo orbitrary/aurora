@@ -74,3 +74,21 @@
   .orb-downloads :where(table) { table-layout: fixed; }
   .orb-downloads :where(th, td) { overflow-wrap: anywhere; }
 }
+
+/* Override the Login plugin's fixed light background in either asset order. */
+#content #grav-login {
+  max-width: 35rem;
+  padding: clamp(1rem, 4vw, 2rem);
+  background: var(--orb-background-secondary);
+  color: var(--orb-text-primary);
+  border: 1px solid var(--orb-border);
+  border-radius: var(--orb-radius);
+}
+#content #grav-login h1 { font: 800 var(--orb-size-title)/1.2 var(--orb-font-heading); }
+#grav-login :is(input:not([type=checkbox],[type=radio]),select) { width: 100%; }
+#grav-login .form-actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+#grav-login .button.secondary {
+  background: var(--orb-background-accent);
+  color: var(--orb-text-accent);
+}
+#grav-login .button.secondary:hover { text-decoration: underline; }

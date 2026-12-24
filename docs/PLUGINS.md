@@ -23,7 +23,7 @@ For [edition-specific searches](Versions.md#search-one-edition), keep `docs_scop
 
 - **Breadcrumbs.** Enable the plugin and set `breadcrumbs: true` in the theme. Check a page below the home page.
 - **Pagination.** Enable the plugin and set `content.pagination: true` with a collection limit on the blog. See the [journal](../examples/pages/03.blog/blog.en.md).
-- **Language menu.** Enable `show_languages` and supply translated pages. LangSwitcher can provide the language list and alternate links.
+- **Language menu.** Enable `show_languages` and supply translated pages. LangSwitcher supplies the menu when available. Aurora builds alternate links from published Grav translations, including sites using absolute URLs or a subdirectory. This avoids [duplicated origins in the plugin partial](https://github.com/getgrav/grav-plugin-langswitcher/issues/77).
 - **Comments.** Choose `comments: free` for the Comments plugin and enable the desired routes in that plugin. Set `comments: false` in page front matter to suppress Aurora’s comments section for the page.
 - **Contents lists.** Set `docs_toc: false` when a plugin already supplies the full navigation for headings.
 - **Login.** Enable `account_menu` for the [account control](Navigation.md). Check the guest link and the signed-in menu separately.

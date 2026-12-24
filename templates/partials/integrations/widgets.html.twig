@@ -1,5 +1,7 @@
+{% block page_widgets %}
 {% set w = cfg.widgets %}
 {% set widgets %}
+{% block sidebar_widgets %}
   {% if page.template == 'blog' %}
     {% if w.archives and archives_data and config.plugins.archives.enabled %}
       <section>
@@ -27,8 +29,8 @@
       <section class="orb-no-print">
         <h2 class="orb-subhead">{{ 'ORB.FEEDS'|t }}</h2>
         <div class="ob-feeds">
-          <a type="application/rss+xml" href="{{ page.url|e }}.rss">RSS</a>
-          <a type="application/atom+xml" href="{{ page.url|e }}.atom">Atom</a>
+          <a type="application/rss+xml" href="{{ page.url(false, false, true, false, 'rss')|e }}">RSS</a>
+          <a type="application/atom+xml" href="{{ page.url(false, false, true, false, 'atom')|e }}">Atom</a>
         </div>
       </section>
     {% endif %}
@@ -39,8 +41,10 @@
       {% include 'partials/relatedpages.html.twig' ignore missing %}
     </section>
   {% endif %}
+{% endblock %}
 {% endset %}
 {% if widgets|trim %}<aside class="orb-widgets">{{ widgets|raw }}</aside>{% endif %}
-{% if cfg.comments == 'free' and enable_comments_plugin and config.plugins.comments.enabled and page.header.comments is not same as(false) %}
+{% if (visibility.comments ?? true) and cfg.comments == 'free' and enable_comments_plugin and config.plugins.comments.enabled and page.header.comments is not same as(false) %}
   {% include 'partials/comments.html.twig' %}
 {% endif %}
+{% endblock %}
