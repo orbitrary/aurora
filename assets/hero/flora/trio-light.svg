@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Three long stems lift bright stars above a violet ridge."><title>Three starflowers</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="flora-trio-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="flora-trio-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="flora-trio-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-flora-trio-light-pulse{50%{opacity:.79}}
+.hero-motion [data-orb-hero="flora-trio-light"] [data-layer="constellation"]{animation:aurora-flora-trio-light-pulse 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="flora-trio-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><ellipse fill="#7146DA" data-fill="primary" cx="660" cy="246" rx="3" ry="3"/><g transform="translate(717 139) scale(0.4)"><path fill="#1965D4" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#7146DA" data-fill="primary" cx="983" cy="65" rx="3" ry="3"/><g transform="translate(1083 114) scale(0.45)"><path fill="#1965D4" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#7146DA" data-fill="primary" cx="1163" cy="181" rx="4" ry="4"/><path fill="#E7E4FF" d="M0 420Q617 418 799 237T1200 77V440H0Z"/><path fill="#ACD7FF" d="M0 418Q554 455 796 303T1200 169V440H0Z"/><path fill="#7EB8FA" d="M0 389Q631 444 858 323T1200 263V440H0Z"/><path fill="#295AC5" d="M903 375L766 175L864 230L938 98L970 238L1098 184L993 370Z"/><path fill="#373479" d="M903 375L849 222L932 272L980 210L993 370Z"/><path fill="none" stroke="#18183E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" d="M928 360Q900 228 789 197M945 360Q956 192 938 123M961 360Q967 241 1081 204"/><g data-layer="constellation"><g transform="translate(789 197) scale(2.55)"><path fill="#7146DA" data-fill="primary" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><g transform="translate(938 123) scale(3.1)"><path fill="#8051E2" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><g transform="translate(1081 204) scale(2.05)"><path fill="#1965D4" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><g transform="translate(789 197) scale(1.1)"><path fill="#FFFFFF" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><g transform="translate(938 123) scale(1.45)"><path fill="#FFFFFF" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><g transform="translate(1081 204) scale(0.9)"><path fill="#FFFFFF" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g></g><path fill="#18183E" d="M0 403C402 441 595 416 844 356Q1004 308 1200 396V440H0Z"/><path fill="#6864BE" d="M662 440L882 351L997 348L940 370L970 374Z"/>
+</g>
+</svg>

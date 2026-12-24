@@ -1,0 +1,13 @@
+{% set plugin = language_plugin and orb_partial('partials/langswitcher.html.twig') %}
+{% if plugin or search_languages|length > 1 or translated|length > 1 %}
+  <details class="drop">
+    <summary aria-label="{{ 'ORB.LANG'|t }}">{{ orb_svg('icons','language')|raw }}</summary>
+    <div>
+      {% if plugin %}
+        {% include 'partials/langswitcher.html.twig' with {display_format:'short'} %}
+      {% else %}
+        {% include 'partials/alternates.html.twig' with {as_menu:true} %}
+      {% endif %}
+    </div>
+  </details>
+{% endif %}

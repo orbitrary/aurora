@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Strips of mist cross a crescent moon and a narrow peak."><title>The last crescent</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="weather-haze-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="weather-haze-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+[data-orb-hero="weather-haze-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-weather-haze-light-wash{50%{transform:translateX(4px)}}
+.hero-motion [data-orb-hero="weather-haze-light"] [data-layer="haze"]{animation:aurora-weather-haze-light-wash 13s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="weather-haze-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="translate(686 140) scale(0.3)"><path fill="#1965D4" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#7146DA" data-fill="primary" cx="1104" cy="175" rx="3" ry="3"/><ellipse fill="#7146DA" data-fill="primary" cx="1004" cy="68" rx="4" ry="4"/><ellipse fill="#E7E4FF" cx="891" cy="161" rx="145" ry="145"/><ellipse fill="#D7D1FF" cx="891" cy="161" rx="108" ry="108"/><g transform="translate(891 161) scale(0.83)"><path fill="#7146DA" data-fill="primary" d="M0 -100A100 100 0 1 0 100 0A86 86 0 0 1 0 -100"/></g><g data-layer="haze"><path fill="#B7AAFB" d="M589 248L833 219L1137 234L842 236Z M989 166L1136 144L1200 146L1114 161Z"/><path fill="#FFFFFF" d="M744 186L833 174L966 177L872 192Z M907 245L1040 257L824 253Z"/></g><path fill="#ACD7FF" d="M0 371L633 329L775 275L1031 289L1200 238V440H0Z"/><path fill="#7EB8FA" d="M0 400L594 364L778 306L1200 273V440H0Z"/><path fill="#6864BE" d="M782 351L987 308L957 346L887 335Z M578 376L829 335L774 375L676 383Z"/><path fill="#373479" d="M1018 322L1113 186L1128 187L1200 280V440H1037Z M723 388L788 319L837 357Z"/><path fill="#FCFAFF" d="M540 420L1200 268V302L976 344Z M1017 303L1200 226L1200 241Z"/><path fill="#18183E" d="M0 400Q340 412 663 374L745 397L827 440H912L1200 328V440H0Z"/>
+</g>
+</svg>

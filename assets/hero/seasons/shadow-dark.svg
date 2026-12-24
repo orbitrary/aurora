@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A blue moon casts a deep triangular shadow across the silver rings of a larger world."><title>Passing shadow</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="seasons-shadow-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="seasons-shadow-dark"] [data-stroke="primary"]{stroke:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="seasons-shadow-dark"] [data-stroke="accent"]{stroke:var(--orb-accent,#78B9FF)}
+[data-orb-hero="seasons-shadow-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="seasons-shadow-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-seasons-shadow-dark-pulse{50%{opacity:.79}}
+.hero-motion [data-orb-hero="seasons-shadow-dark"] [data-layer="rim"]{animation:aurora-seasons-shadow-dark-pulse 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="seasons-shadow-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><path fill="#292954" d="M0 414Q839 380 1200 42V450H-20Z"/><path fill="#21366C" d="M111 445Q870 381 1200 84V450H-20Z"/><path fill="#4E448E" d="M380 445Q929 344 1200 137V450H-20Z"/><path fill="none" stroke="#A6DAF5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M675 386Q1087 217 1200 121"/><path fill="none" stroke="#BCA6FF" data-stroke="primary" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" d="M589 435Q939 371 1200 202"/><path fill="none" stroke="#78B9FF" data-stroke="accent" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" d="M720 435Q963 376 1200 243"/><path fill="#352B71" d="M430 440L798 259L914 310L758 440Z"/><path fill="#141B42" d="M561 440L846 179L965 271L894 440Z"/><ellipse fill="#BCA6FF" data-fill="primary" cx="904" cy="223" rx="97" ry="97"/><ellipse fill="#78B9FF" data-fill="accent" cx="903" cy="220" rx="89" ry="89"/><ellipse fill="#090F29" cx="891" cy="231" rx="84" ry="84"/><path fill="#141B42" d="M817 196A82 82 0 0 1 969 205Q907 287 817 196"/><g data-layer="rim"><g opacity="0.13"><path fill="none" stroke="#A6DAF5" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" d="M867 149A84 84 0 0 1 975 221"/></g><path fill="none" stroke="#A6DAF5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M867 149A84 84 0 0 1 975 221"/><g transform="translate(941 154) scale(0.7)"><path fill="#FDFBFF" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#FDFBFF" cx="941" cy="154" rx="1.9600000000000002" ry="1.9600000000000002"/></g><path fill="#090F29" d="M766 440Q1085 341 1200 201V440Z"/><path fill="#352B71" d="M861 440Q1043 376 1200 268V314Z"/><g transform="translate(700 187) scale(0.3)"><path fill="#BCA6FF" data-fill="primary" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="700" cy="187" rx="0.8400000000000001" ry="0.8400000000000001"/><g transform="translate(1075 92) scale(0.35)"><path fill="#78B9FF" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#78B9FF" data-fill="accent" cx="1075" cy="92" rx="0.9800000000000001" ry="0.9800000000000001"/><ellipse fill="#BCA6FF" data-fill="primary" cx="1004" cy="49" rx="3" ry="3"/><g transform="translate(1124 374) scale(0.3)"><path fill="#A6DAF5" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#A6DAF5" cx="1124" cy="374" rx="0.8400000000000001" ry="0.8400000000000001"/>
+</g>
+</svg>

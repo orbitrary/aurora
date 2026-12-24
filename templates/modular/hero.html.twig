@@ -1,0 +1,4 @@
+{% include 'partials/hero.html.twig' with {hero: page.header.hero|default({}), page: page} %}
+{% if content|trim %}
+  <div class="orb-wrap ob-intro"><div class="orb-prose">{{ content|raw }}</div></div>
+{% endif %}

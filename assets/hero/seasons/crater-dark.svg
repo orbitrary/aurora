@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A ribbon of blue water breaks through the jagged rim of an impact crater."><title>Crater lake</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="seasons-crater-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="seasons-crater-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="seasons-crater-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-seasons-crater-dark-wash{50%{transform:translateX(4px)}}
+.hero-motion [data-orb-hero="seasons-crater-dark"] [data-layer="water"]{animation:aurora-seasons-crater-dark-wash 13s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="seasons-crater-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><path fill="#292954" d="M0 387L524 332L639 251L741 278L875 181L1017 217L1142 148L1200 111V450H-20Z"/><ellipse fill="#BCA6FF" data-fill="primary" cx="989" cy="104" rx="67" ry="67"/><ellipse fill="#151936" data-fill="background-secondary" cx="1009" cy="70" rx="60" ry="60"/><path fill="#4E448E" d="M0 415L609 318L757 228L830 259L947 189L983 202L1121 167L1200 234V450H-20Z"/><path fill="#A6DAF5" d="M880 228L947 189L983 202L1020 193L984 218L962 209L951 226L942 209Z M734 243L757 228L789 244L773 246L756 238Z"/><g transform="translate(879 312) rotate(-12)"><ellipse fill="#352B71" cx="0" cy="0" rx="316" ry="92"/><ellipse fill="#21366C" cx="0" cy="0" rx="287" ry="78"/><ellipse fill="#365E96" cx="0" cy="0" rx="260" ry="68"/><ellipse fill="#78B9FF" data-fill="accent" cx="0" cy="0" rx="229" ry="56"/><path fill="#21366C" d="M-207 21Q-110 -35 91 -14L56 -8L194 11Q16 0 -25 44L-165 40Q-71 6 -207 21"/></g><g data-layer="water"><g transform="translate(837 333) scale(1.35)"><path fill="#FDFBFF" d="M-48 0L-8 -1L52 0L21 2L38 3H-32L-9 1Z"/></g><g transform="translate(954 312) scale(0.72)"><path fill="#FDFBFF" d="M-48 0L-8 -1L52 0L21 2L38 3H-32L-9 1Z"/></g><g transform="translate(1001 288) scale(0.56)"><path fill="#A6DAF5" d="M-48 0L-8 -1L52 0L21 2L38 3H-32L-9 1Z"/></g></g><path fill="#141B42" d="M0 386L579 344L643 338L728 364L806 359L868 380L917 371L1006 345L1077 310L1134 300L1200 229V450H-20Z"/><path fill="#78B9FF" data-fill="accent" d="M791 440L873 379L808 352L899 334L950 384L902 413L1078 440Z"/><path fill="#A6DAF5" d="M824 440L887 383L853 365L939 383L890 392Z"/><path fill="#090F29" d="M0 410L484 371L664 394L709 386L805 406L697 440H1055L982 406L1200 297V450H-20Z"/><g transform="translate(740 142) scale(0.4)"><path fill="#78B9FF" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#78B9FF" data-fill="accent" cx="740" cy="142" rx="1.12" ry="1.12"/><ellipse fill="#BCA6FF" data-fill="primary" cx="869" cy="101" rx="4" ry="4"/><g transform="translate(1119 61) scale(0.3)"><path fill="#BCA6FF" data-fill="primary" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="1119" cy="61" rx="0.8400000000000001" ry="0.8400000000000001"/>
+</g>
+</svg>

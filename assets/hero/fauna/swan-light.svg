@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A white swan glides across the violet reflection of a moon."><title>Violet wake</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="fauna-swan-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="fauna-swan-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="fauna-swan-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-fauna-swan-light-wash{50%{transform:translateX(4px)}}
+.hero-motion [data-orb-hero="fauna-swan-light"] [data-layer="wake"]{animation:aurora-fauna-swan-light-wash 13s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="fauna-swan-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><ellipse fill="#B7AAFB" cx="999" cy="203" rx="119" ry="119"/><ellipse fill="#8051E2" cx="999" cy="203" rx="103" ry="103"/><ellipse fill="#7146DA" data-fill="primary" cx="737" cy="139" rx="3" ry="3"/><g transform="translate(844 81) scale(0.3)"><path fill="#1965D4" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><g transform="translate(1143 162) scale(0.45)"><path fill="#1965D4" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#7146DA" data-fill="primary" cx="664" cy="218" rx="2" ry="2"/><path fill="#D7D1FF" d="M0 429Q685 289 912 316L1200 230V440H0Z"/><path fill="#7EB8FA" d="M0 422L655 329L1200 305V440H0Z"/><path fill="#B7AAFB" d="M976 322H1069L1002 440H682Z"/><ellipse fill="#373479" cx="916" cy="327" rx="157" ry="8"/><path fill="#FCFAFF" d="M754 217Q856 227 952 281C991 229 914 180 1005 147Q1048 141 1049 170Q1040 191 1014 176C976 169 962 212 992 253Q1041 318 944 328Q807 339 754 217Z"/><path fill="#ACD7FF" d="M781 242Q847 285 921 288L838 301Q947 318 998 290Q964 336 874 325Z"/><path fill="#6BE1E9" d="M1038 170L1082 196L1034 181Z"/><ellipse fill="#18183E" cx="1034" cy="164" rx="5" ry="5"/><path fill="none" stroke="#295AC5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M824 256Q885 303 954 289"/><g data-layer="wake"><g transform="translate(914 351) scale(1.7)"><path fill="#FFFFFF" d="M-49 0L45 -1L22 1H5L20 3L-29 4L-15 2Z"/></g><g transform="translate(956 379) scale(1.02)"><path fill="#FCFAFF" d="M-49 0L45 -1L22 1H5L20 3L-29 4L-15 2Z"/></g><g transform="translate(898 401) scale(1.33)"><path fill="#1965D4" data-fill="accent" d="M-49 0L45 -1L22 1H5L20 3L-29 4L-15 2Z"/></g></g><path fill="#373479" d="M0 416Q548 341 813 382L503 440H0Z M1028 440Q1149 385 1200 284V440Z"/><path fill="#18183E" d="M0 440L493 384L661 405L537 440Z M1190 440L1121 311L1182 367L1200 257V440Z"/>
+</g>
+</svg>

@@ -1,0 +1,13 @@
+{% set scope = orb_search_scope() %}
+{% if scope %}
+  {# Both modal variants accept extra parameters for each query. Keep the plugin's own controls. #}
+  {% set variant = config.plugins['yetisearch-pro'].modal.type|default('simple') == 'simple' ? 'simple' : 'full' %}
+  {% embed 'partials/yetisearch-pro/modal-' ~ variant ~ '.html.twig' %}
+    {% block modal_data_attrs %}
+      {{ parent() }}
+      data-ys-extra-params="filter={{ ('metadata.orb_scope:=:' ~ scope.route)|url_encode }}"
+    {% endblock %}
+  {% endembed %}
+{% else %}
+  {% include 'partials/yetisearch-pro/modal.html.twig' %}
+{% endif %}

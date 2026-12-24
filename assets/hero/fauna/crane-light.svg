@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="The folds of a paper crane trace the slopes of an icy pass."><title>The folded pass</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="fauna-crane-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="fauna-crane-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="fauna-crane-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-fauna-crane-light-glide{50%{transform:translate(6px,-3px)}}
+.hero-motion [data-orb-hero="fauna-crane-light"] [data-layer="origami"]{animation:aurora-fauna-crane-light-glide 17s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="fauna-crane-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><ellipse fill="#7146DA" data-fill="primary" cx="724" cy="151" rx="3" ry="3"/><g transform="translate(663 104) scale(0.4)"><path fill="#1965D4" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#7146DA" data-fill="primary" cx="791" cy="81" rx="3" ry="3"/><g transform="translate(1110 222) scale(0.3)"><path fill="#1965D4" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><path fill="#E7E4FF" d="M0 388L508 379L665 326L797 149L967 290L1116 172L1200 237V440H0Z"/><path fill="#ACD7FF" d="M0 377L491 354L670 301L796 368L925 278L1006 303L1200 106V440H0Z"/><path fill="#FFFFFF" d="M1050 258L1200 106L1150 196L1132 180L1124 202L1109 196Z M626 298L667 284L755 342L688 309L682 331Z"/><path fill="#B7AAFB" d="M0 415L567 389L762 307L907 369L1200 259V440H0Z"/><g data-layer="origami"><path fill="#8051E2" d="M733 199L797 141L888 217L915 65L966 178L1132 91L974 249L864 263L792 162Z"/><path fill="#1965D4" data-fill="accent" d="M797 141L888 217L864 263L792 162Z M915 65L966 178L916 200Z M865 263L1004 151L974 249Z"/><path fill="#373479" d="M864 263L1090 317L1004 151Z"/><path fill="#7146DA" data-fill="primary" d="M864 263L1004 151L917 253Z"/><path fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M797 145L865 251L1003 153"/></g><path fill="#373479" d="M0 407L488 368L597 356L730 389L867 408L993 360L1079 389L1200 306V440H0Z"/><path fill="#18183E" d="M693 440L1098 403L1200 342V440Z"/>
+</g>
+</svg>

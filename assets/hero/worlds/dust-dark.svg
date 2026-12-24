@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Fine layers of dust drift across a violet globe and its small moon."><title>The veiled moon</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="worlds-dust-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="worlds-dust-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="worlds-dust-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-worlds-dust-dark-wash{50%{transform:translateX(4px)}}
+.hero-motion [data-orb-hero="worlds-dust-dark"] [data-layer="veil"]{animation:aurora-worlds-dust-dark-wash 13s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="worlds-dust-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><ellipse fill="#202045" cx="953" cy="191" rx="165" ry="165"/><ellipse fill="#54438F" cx="953" cy="191" rx="127" ry="127"/><ellipse fill="#7C5DD4" cx="953" cy="191" rx="113" ry="113"/><path fill="#BCA6FF" data-fill="primary" d="M854 138Q949 232 1064 173L1048 229Q962 277 840 179Z"/><g transform="translate(739 120) scale(0.4)"><path fill="#78B9FF" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="815" cy="182" rx="2" ry="2"/><ellipse fill="#BCA6FF" data-fill="primary" cx="1083" cy="56" rx="3" ry="3"/><g transform="translate(1151 197) scale(0.3)"><path fill="#BCA6FF" data-fill="primary" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><path fill="none" stroke="#317ACE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M780 266C776 346 1127 189 1127 104Q1125 48 1044 93"/><ellipse fill="#5ED5ED" cx="1103" cy="155" rx="28" ry="28"/><g transform="translate(1103 155) scale(0.28)"><path fill="#317ACE" d="M0 -100A100 100 0 1 0 100 0A86 86 0 0 1 0 -100"/></g><path fill="#31295E" d="M0 395C498 426 680 243 849 274Q1037 308 1200 124V440H0Z"/><path fill="#1B3562" d="M0 421C673 463 754 166 993 261Q1111 290 1200 173V440H0Z"/><g data-layer="veil"><path fill="#31518E" d="M728 267Q824 189 978 234Q1093 258 1157 207Q1075 280 946 241Q811 214 728 267Z"/><ellipse fill="#BCA6FF" data-fill="primary" cx="726" cy="262" rx="3" ry="3"/><ellipse fill="#BCA6FF" data-fill="primary" cx="744" cy="280" rx="3" ry="3"/><ellipse fill="#FDFBFF" cx="1124" cy="241" rx="3" ry="3"/><ellipse fill="#FDFBFF" cx="836" cy="208" rx="3" ry="3"/><g transform="translate(878 228) scale(0.35)"><path fill="#FDFBFF" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><g transform="translate(1114 232) scale(0.25)"><path fill="#FDFBFF" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g></g><path fill="#45498B" d="M0 391C603 435 665 292 935 309Q1130 347 1200 197V440H0Z"/><path fill="#1B2253" d="M0 424Q525 422 850 363T1200 308V440H0Z"/><path fill="#090D28" d="M537 440Q736 364 980 380L894 395L1017 395L1200 360V440Z"/>
+</g>
+</svg>

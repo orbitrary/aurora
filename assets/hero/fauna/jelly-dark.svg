@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="An octopus watches a sailing boat from the depths of a blue inlet."><title>The visitor below</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="fauna-jelly-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="fauna-jelly-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="fauna-jelly-dark"] [data-stroke="accent"]{stroke:var(--orb-accent,#78B9FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-fauna-jelly-dark-rise{50%{transform:translateY(-3px)}}
+.hero-motion [data-orb-hero="fauna-jelly-dark"] [data-layer="bubbles"]{animation:aurora-fauna-jelly-dark-rise 24s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="fauna-jelly-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><path fill="#202045" d="M0 403Q630 420 691 181Q763 57 1085 67L1200 51V440H0Z"/><path fill="#1B3562" d="M0 429Q641 431 716 172C844 102 1109 153 1200 64V440H0Z"/><path fill="#31518E" d="M672 440L951 124L998 122L792 440Z M791 440L1011 122L1024 118L858 440Z"/><path fill="#317ACE" d="M0 438Q319 412 533 379L712 289L678 380L610 440Z M1200 88L1126 208L1113 323L1000 384L1090 440H1200Z"/><path fill="#090D28" d="M976 108Q1025 95 1087 109L1070 120L993 122Z"/><path fill="#BCA6FF" data-fill="primary" d="M1018 98L1041 35V98Z M1046 46L1077 98H1046Z"/><path fill="#7C5DD4" d="M802 209C765 131 878 91 916 158Q950 216 904 247L865 270L802 266Z"/><path fill="#317ACE" d="M806 184Q822 150 870 154Q830 170 830 201Z"/><ellipse fill="#DFEAFF" cx="889" cy="221" rx="16" ry="16"/><ellipse fill="#090D28" cx="894" cy="222" rx="10" ry="10"/><ellipse fill="#FDFBFF" cx="896" cy="218" rx="3" ry="3"/><path fill="none" stroke="#7C5DD4" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" d="M817 251Q775 199 743 253T675 266 M823 266Q812 337 752 310Q713 293 725 336 M859 254Q833 374 907 347Q922 334 910 317 M884 258C896 333 1004 302 974 254Q956 235 945 263 M903 245Q962 210 989 236T1046 235"/><path fill="none" stroke="#317ACE" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" d="M810 264Q760 257 782 223 M845 262Q862 306 823 331T831 374 M872 269C892 349 975 304 1001 346"/><path fill="none" stroke="#DFEAFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 9" d="M830 277Q815 339 753 315 M895 279C904 302 962 307 974 276"/><g data-layer="bubbles"><ellipse fill="none" stroke="#78B9FF" data-stroke="accent" stroke-width="3" cx="951" cy="205" rx="6" ry="6"/><ellipse fill="none" stroke="#5ED5ED" stroke-width="2" cx="963" cy="184" rx="9" ry="9"/><ellipse fill="#FDFBFF" cx="972" cy="152" rx="3" ry="3"/><g transform="translate(934 174) scale(0.5)"><path fill="#FDFBFF" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g></g><path fill="#1B2253" d="M0 440L576 377L645 273L719 375L800 402L905 380L1036 351L1112 246L1200 201V440H0Z"/><path fill="#090D28" d="M495 440L650 395L628 342L691 396L752 440Z M925 440L1032 391L1091 389L1200 238V440Z"/>
+</g>
+</svg>

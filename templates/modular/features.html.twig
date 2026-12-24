@@ -1,0 +1,13 @@
+<section class="orb-wrap ob-module">
+  <div class="ob-copy">{% include 'partials/modules/copy.html.twig' %}</div>
+  <div class="ob-grid ob-benefits" data-cols="{{ header.cols in [2,3,4] ? header.cols|e : 3 }}">
+    {% for feature in header.features %}
+      <div class="ob-cell">
+        {% if feature.icon %}{{ orb_svg('icons',feature.icon)|raw }}{% endif %}
+        <h3 class="orb-subhead">{{ feature.title|e }}</h3>
+        {% if feature.body %}<p>{{ feature.body|e }}</p>{% endif %}
+        {% include 'partials/modules/action.html.twig' with {link:feature} only %}
+      </div>
+    {% endfor %}
+  </div>
+</section>

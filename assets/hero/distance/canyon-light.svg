@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A thin crescent shines between steep walls above a silvery stream."><title>The blue cleft</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="distance-canyon-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="distance-canyon-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+[data-orb-hero="distance-canyon-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-distance-canyon-light-wink{50%{opacity:.48}}
+.hero-motion [data-orb-hero="distance-canyon-light"] [data-layer="rift"]{animation:aurora-distance-canyon-light-wink 8s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="distance-canyon-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="translate(704 123) scale(0.35)"><path fill="#1965D4" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#7146DA" data-fill="primary" cx="1002" cy="56" rx="4" ry="4"/><ellipse fill="#7146DA" data-fill="primary" cx="777" cy="59" rx="2" ry="2"/><ellipse fill="#E7E4FF" cx="933" cy="184" rx="158" ry="158"/><ellipse fill="#D7D1FF" cx="933" cy="184" rx="111" ry="111"/><g transform="translate(933 184) scale(0.73)"><path fill="#7146DA" data-fill="primary" d="M0 -100A100 100 0 1 0 100 0A86 86 0 0 1 0 -100"/></g><path fill="#ACD7FF" d="M0 419L558 349L685 223L802 249L864 307L922 267L963 310L1082 221L1200 161V440H0Z"/><path fill="#B7AAFB" d="M0 405L571 322L723 233L797 296L843 279L886 319L961 312L1200 264V440H0Z"/><path fill="#6864BE" d="M441 437L683 247L722 140L800 138L842 182L851 266L901 298L862 440Z M1007 294L1044 214L1082 167L1200 164V440H944Z"/><path fill="#1965D4" data-fill="accent" d="M700 243L812 158L840 187L858 283L829 257L814 222L807 316Z M1058 246L1138 186L1117 310L1078 358L995 331Z"/><path fill="#373479" d="M0 399L571 357L652 246L731 156L762 210L717 237L784 244L758 262L810 270L872 339L822 368L604 440H913L982 378L1013 274L1092 238L1098 119L1153 59L1200 61V440H0Z"/><path fill="#6BE1E9" d="M885 325L916 318L960 332L920 342L887 359L907 365L879 368L853 370L922 335Z"/><path fill="#18183E" d="M0 416L546 356L679 282L678 333L714 320L736 354L798 382L758 440H0Z M1099 203L1168 143L1200 148V440H865L981 388L1062 334Z"/><g data-layer="rift"><g transform="translate(850 233) scale(0.3)"><path fill="#FFFFFF" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><g transform="translate(916 172) scale(0.4)"><path fill="#1965D4" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#7146DA" data-fill="primary" cx="976" cy="262" rx="4" ry="4"/><ellipse fill="#7146DA" data-fill="primary" cx="950" cy="130" rx="3" ry="3"/></g>
+</g>
+</svg>

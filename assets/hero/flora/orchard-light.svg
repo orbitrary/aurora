@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Five crescent moons hang from the branches of a bent tree."><title>Crescent harvest</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="flora-orchard-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="flora-orchard-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+[data-orb-hero="flora-orchard-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-flora-orchard-light-swing{50%{transform:rotate(5deg)}}
+.hero-motion [data-orb-hero="flora-orchard-light"] [data-layer="moon-fruit"]{transform-box:fill-box;transform-origin:50% 0%;animation:aurora-flora-orchard-light-swing 9s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="flora-orchard-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="translate(742 89) scale(0.3)"><path fill="#1965D4" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#7146DA" data-fill="primary" cx="620" cy="230" rx="3" ry="3"/><ellipse fill="#7146DA" data-fill="primary" cx="828" cy="257" rx="2" ry="2"/><ellipse fill="#7146DA" data-fill="primary" cx="1115" cy="45" rx="2" ry="2"/><path fill="#D7D1FF" d="M0 412Q686 415 781 246C845 136 1100 187 1200 72V440H0Z"/><path fill="#ACD7FF" d="M0 403Q617 447 864 285Q963 232 1200 217V440H0Z"/><path fill="#7EB8FA" d="M0 400L448 363L726 386L969 314L1200 295V440H0Z"/><path fill="#373479" d="M854 392C978 334 916 264 886 222Q818 165 680 221Q781 143 894 207Q811 135 808 67Q844 165 935 189Q924 131 979 56Q942 135 955 169Q1016 78 1176 112Q1008 114 956 207Q1002 165 1177 203Q1056 191 967 241Q988 349 1032 391Z"/><path fill="#18183E" d="M893 375Q981 340 915 218Q963 248 956 300Q948 357 980 374Z"/><path fill="none" stroke="#373479" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M728 197V231M850 137V172M1040 134V224M1137 194V238M982 147V168"/><g transform="translate(728 230) scale(0.28)"><path fill="#295AC5" d="M0 -100A100 100 0 1 0 100 0A86 86 0 0 1 0 -100"/></g><g transform="translate(850 171) scale(0.18)"><path fill="#1965D4" data-fill="accent" d="M0 -100A100 100 0 1 0 100 0A86 86 0 0 1 0 -100"/></g><g transform="translate(1137 239) scale(0.24)"><path fill="#7146DA" data-fill="primary" d="M0 -100A100 100 0 1 0 100 0A86 86 0 0 1 0 -100"/></g><g transform="translate(982 168) scale(0.19)"><path fill="#FFFFFF" d="M0 -100A100 100 0 1 0 100 0A86 86 0 0 1 0 -100"/></g><g data-layer="moon-fruit"><g transform="translate(1040 223) scale(0.43)"><path fill="#8051E2" d="M0 -100A100 100 0 1 0 100 0A86 86 0 0 1 0 -100"/></g><g transform="translate(1056 206) scale(0.6)"><path fill="#FFFFFF" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g></g><path fill="#373479" d="M0 418Q414 456 792 377Q988 321 1200 399V440H0Z"/><path fill="#18183E" d="M0 435Q478 417 833 388L971 365L1200 425V440H0Z"/>
+</g>
+</svg>

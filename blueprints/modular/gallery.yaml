@@ -1,0 +1,21 @@
+title: ORB.UI.GALLERY
+extends@:
+  type: default
+  context: blueprints://orb-base
+form:
+  fields:
+    tabs:
+      fields:
+        orb:
+          replace-fields@: true
+          type: tab
+          title: Aurora
+          fields:
+            header.anchor: {"type":"text","label":"ORB.UI.ANCHOR","placeholder":""}
+            header.in_nav: {"type":"toggle","label":"ORB.UI.INCLUDE_IN_SECTION_LINKS","highlight":1,"default":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
+            header.show_title: {"type":"toggle","label":"ORB.UI.SHOW_TITLE","highlight":1,"default":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
+            header.kicker: {"type":"text","label":"ORB.UI.EYEBROW","placeholder":""}
+            header.orb.profile: {"type":"select","label":"ORB.UI.TYPOGRAPHY","default":"","options":{"":"ORB.UI.INHERIT","standard":"Standard","compact":"ORB.UI.COMPACT","reading":"ORB.UI.READING"}}
+            header.cols: {"type":"select","label":"ORB.UI.COLUMNS","default":3,"options":{"2":"2","3":"3","4":"4"}}
+            header.gallery_lightbox: {"type":"toggle","label":"ORB.UI.ENABLE_LIGHTBOX","highlight":1,"default":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
+            header.gallery: {"type":"list","label":"ORB.UI.IMAGES","fields":{".illustration":{"type":"select","label":"Illustration","default":"","options":{"":"–"},"@data-options":"Grav\\Theme\\Aurora::illustrationOptions"},".image":{"type":"text","label":"ORB.UI.LOCAL_IMAGE","placeholder":""},".alt":{"type":"text","label":"ORB.UI.ALTERNATIVE_TEXT","placeholder":""},".caption":{"type":"text","label":"ORB.UI.CAPTION","placeholder":""},".video":{"type":"text","label":"ORB.UI.VIDEO_FILE_OR_URL","placeholder":""}}}

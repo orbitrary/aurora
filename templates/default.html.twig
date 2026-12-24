@@ -1,0 +1,13 @@
+{% extends 'partials/base.html.twig' %}
+{% block content %}
+{% if has_banner %}{% include 'partials/hero.html.twig' %}{% endif %}
+<div class="orb-wrap page-pad">
+{% if not has_banner and (opts.show_title ?? cfg.show_title) %}<h1 class="orb-title article-title">{{ page.title|e }}</h1>{% endif %}
+{% if opts.art and orb_entry(opts.set|default('illustrations'),opts.art) %}<div class="article-art">{{ orb_svg(opts.set|default('illustrations'),opts.art)|raw }}</div>{% endif %}
+{% if page.content %}<article class="orb-prose" data-orb-profile="{{ opts.profile|default(cfg.profile)|e }}">{{ page.content|raw }}</article>{% endif %}
+{% if opts.state %}{% include 'partials/state.html.twig' with {state:opts.state,style:opts.style,target:opts.url,heading:opts.state_title,body:opts.state_body,action:opts.state_action,standalone:page.template == 'empty'} %}{% endif %}
+{% if opts.widget in ['helpdesk','downloads'] %}{% include 'partials/integrations/'~opts.widget~'.html.twig' %}{% endif %}
+{% if cfg.comments == 'manual' and page.header.comments is not same as(false) %}{% include 'partials/integrations/comments.html.twig' %}{% endif %}
+{{ block('page_widgets') }}
+</div>
+{% endblock %}

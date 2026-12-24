@@ -1,0 +1,22 @@
+{% if hero.art != '-off' %}
+{% set page_image = hero.art == '-media' and hero.image ? orb_page_image(page, hero.image) : null %}
+{% set text_only = hero.art == '-text' or (hero.art == '-media' and not page_image) %}
+<section class="panorama orb-wrap{{ text_only ? ' hero-text' : (page_image ? ' hero-media' : (config.theme.svg_motion ? ' hero-motion' : '')) }}">
+{% if page_image %}
+<div class="hero-photo"><img src="{{ page_image.url|e }}" alt="{{ hero.alt|default('')|e }}" fetchpriority="high"></div>
+{% elseif not text_only %}
+{% set art = hero.art|default(page.home ? config.theme.home_hero : '') %}
+{% if not art or not orb_entry('hero',art) %}{% set art = config.theme.default_art %}{% endif %}
+<div class="panorama-art" aria-hidden="true">
+<div class="orb-day">{{ orb_svg('hero',art)|raw }}</div>
+<div class="orb-night">{{ orb_svg('hero',art,'dark')|raw }}</div>
+</div>
+{% endif %}
+<div class="panorama-copy">
+{% if hero.kicker %}<div class="orb-kicker">{{ hero.kicker|e }}</div>{% endif %}
+<h1 class="orb-hero">{{ hero.title|default(page.title)|e }}</h1>
+{% if hero.body %}<p class="orb-lead">{{ hero.body|e }}</p>{% endif %}
+{% include 'partials/modules/action.html.twig' with {link:hero, button:true} only %}
+</div>
+</section>
+{% endif %}

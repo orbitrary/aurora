@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Pine tips and a distant moon emerge from rolling banks of mist."><title>Above the fog</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="weather-fog-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="weather-fog-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="weather-fog-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-weather-fog-dark-wash{50%{transform:translateX(4px)}}
+.hero-motion [data-orb-hero="weather-fog-dark"] [data-layer="mist"]{animation:aurora-weather-fog-dark-wash 13s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="weather-fog-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><ellipse fill="#BCA6FF" data-fill="primary" cx="662" cy="129" rx="3" ry="3"/><g transform="translate(742 84) scale(0.4)"><path fill="#78B9FF" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="1128" cy="71" rx="4" ry="4"/><ellipse fill="#31295E" cx="951" cy="189" rx="141" ry="141"/><ellipse fill="#BCA6FF" data-fill="primary" cx="951" cy="189" rx="103" ry="103"/><path fill="#54438F" d="M0 400L650 318L702 278L853 201L918 255L1128 201L1200 229V440H0Z"/><path fill="#1B3562" d="M537 369Q771 215 913 248Q1096 304 1200 240V343Z"/><path fill="#45498B" d="M671 370L760 206L782 176L846 284L928 361Z M951 351L1090 132L1138 194L1200 235V382Z"/><g data-layer="mist"><path fill="#31295E" d="M620 294C762 211 953 304 1200 238Q1069 289 909 277T620 294Z M571 362Q1049 211 1200 288L1200 347Z"/><path fill="#DFEAFF" d="M568 331C730 266 1079 291 1200 242Q1139 293 1001 294Q749 294 568 331Z M1058 227Q1105 202 1200 211Q1128 207 1058 227Z"/></g><g transform="translate(816 358) scale(0.86)"><path fill="#1B2253" d="M-4 0V-21L-30 -18L-12 -54L-23 -50L-9 -87L-15 -85L0 -133L15 -86L10 -89L23 -53L13 -55L33 -24L5 -25V0Z"/></g><g transform="translate(838 369) scale(1.35)"><path fill="#1B2253" d="M-4 0V-21L-30 -18L-12 -54L-23 -50L-9 -87L-15 -85L0 -133L15 -86L10 -89L23 -53L13 -55L33 -24L5 -25V0Z"/></g><g transform="translate(877 366) scale(0.9)"><path fill="#1B2253" d="M-4 0V-21L-30 -18L-12 -54L-23 -50L-9 -87L-15 -85L0 -133L15 -86L10 -89L23 -53L13 -55L33 -24L5 -25V0Z"/></g><g transform="translate(1051 325) scale(1.12)"><path fill="#1B2253" d="M-4 0V-21L-30 -18L-12 -54L-23 -50L-9 -87L-15 -85L0 -133L15 -86L10 -89L23 -53L13 -55L33 -24L5 -25V0Z"/></g><g transform="translate(1082 318) scale(0.72)"><path fill="#1B2253" d="M-4 0V-21L-30 -18L-12 -54L-23 -50L-9 -87L-15 -85L0 -133L15 -86L10 -89L23 -53L13 -55L33 -24L5 -25V0Z"/></g><path fill="#31518E" d="M0 367Q537 408 796 330T1200 268V440H0Z"/><path fill="#317ACE" d="M0 399Q731 306 951 373T1200 327V440H0Z"/><path fill="#090D28" d="M0 427C590 443 1040 422 1200 275V440H0Z"/>
+</g>
+</svg>

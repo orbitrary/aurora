@@ -1,0 +1,95 @@
+# Colours and typography
+
+Select **Identity → Palette** in Aurora’s settings. The [colour catalogue](../catalog/colors.json) lists 21 palettes, each with a light and a dark set of colours. The site owner selects the palette. Visitors can choose brightness when `allow_mode` is enabled.
+
+## Set a site default
+
+Add the following to `user/config/themes/aurora.yaml` to start with the Aurora palette and follow the visitor’s system settings.
+
+~~~yaml
+palette: aurora
+mode: system
+allow_mode: true
+profile: standard
+~~~
+
+Choose `light` or `dark` for a fixed initial mode. With the brightness switch enabled, the browser remembers the visitor’s selection locally. Disable `allow_mode` to use the configured mode regardless of a saved selection.
+
+## Give a section its own colours
+
+Choose **Star atlas** on the section page or add this front matter. The ID stays the same in every language.
+
+~~~yaml
+---
+title: Observation guide
+orb:
+  palette: sternatlas
+  inherit_palette: true
+  profile: reading
+---
+~~~
+
+Descendants use the nearest inherited palette. Use `inherit_palette: false` to change this page alone. Set `orb.palette: default` on a page to return to the site palette. An empty palette field follows the surrounding section. The typography profile applies to the page’s article text.
+
+## Adjust individual settings
+
+The example below belongs in the theme configuration. It changes the primary colour, sets two fonts and adjusts the content width and corners. These screen overrides apply across palettes. Omit a key to keep the value supplied by the active palette or type scale.
+
+~~~yaml
+overrides:
+  light:
+    primary: '#6943CE'
+    on-primary: '#FFFFFF'
+  dark:
+    primary: '#B89FFF'
+    on-primary: '#17112E'
+  fonts:
+    sans: Nunito Sans
+    heading-hero: Space Grotesk
+  width: 75
+  radius: 12
+  scale: 100
+~~~
+
+Use quoted six-digit hex values. When you change a fill, check its corresponding foreground, such as `on-primary`. Check text, links, focus outlines and controls on each surface in both modes. The width range is 35–112 rem, the corner radius range is 0–48 px and the type scale range is 85–140 percent.
+
+## Work with text
+
+Aurora uses Nunito Sans for body text and headings, Space Grotesk for hero titles, Cormorant Garamond for quotations and IBM Plex Mono for code. Use the `standard`, `reading` or `compact` profile to adjust article spacing and size. For custom templates, apply `orb-prose` to the article and use `not-prose` around components with independent styling.
+
+The [font directory](../assets/fonts/) includes desktop and web fonts. The [paper palette](../css/parts/paper.css) and [print styles](../css/parts/print.css) keep printed pages independent of the screen mode. Preview the output at the intended paper size. The artwork uses RGB colours.
+
+## Use CSS variables or Tailwind utilities
+
+For local CSS, set `custom_css: 'user://assets/site.css'` in the theme configuration and put the stylesheet in `user/assets/site.css`. Aurora loads this file after its own styles. Use the public aliases to follow the active palette.
+
+~~~css
+.observation {
+  background: var(--color-background-secondary);
+  color: var(--color-text-primary);
+  border-inline-start: 0.25rem solid var(--color-primary);
+}
+~~~
+
+| Role | CSS alias | Tailwind utilities |
+| --- | --- | --- |
+| Brand and action | `--color-primary`, `--color-accent` | `bg-primary`, `text-on-primary`, `bg-accent` |
+| Text | `--color-text-primary`, `--color-text-secondary`, `--color-text-tertiary` | `text-ink`, `text-muted`, `text-subtle` |
+| Links | `--color-text-accent` | `text-link` |
+| Surfaces | `--color-background-primary`, `-secondary`, `-tertiary`, `-accent` | `bg-canvas`, `bg-surface`, `bg-inset`, `bg-highlight` |
+| Families | `--font-sans`, `--font-serif`, `--font-mono`, `--font-heading`, `--font-heading-hero` | `font-sans`, `font-serif`, `font-mono`, `font-heading`, `font-heading-hero` |
+| Sizes | `--text-primary`, `--text-secondary`, `--text-tertiary`, `--text-accent`, `--text-special`, `--text-prose` | `text-body`, `text-label`, `text-caption`, `text-lead`, `text-hero`, `text-prose` |
+
+Brand, text and background roles each have `primary`, `secondary`, `tertiary` and `accent` values. The `-lighter` and `-darker` suffixes mix in 25% white or black in sRGB. To change inline drawings and components together, use theme overrides or the underlying `--orb-` properties.
+
+The document root carries `data-orb-theme` for the palette and the `dark` class for brightness. The [Tailwind entry point](../css/site.css) registers palette variants and the dark variant. Examples include `sternatlas:bg-primary` and `dark:bg-surface`.
+
+## Rebuild styles when changing the theme
+
+Aurora includes [compiled CSS](../build/css/site.css). Changing site settings requires no compilation. Rebuild when adding utility classes, changing source CSS or regenerating the design tokens.
+
+With the Tailwind4 plugin installed, run `php bin/plugin tailwind4 compile aurora` in the Grav root. The [theme configuration](../aurora.yaml) defines the sources and [dynamic class list](../available-classes.md).
+
+For a local Node.js build, run `npm ci` followed by `npm run build` in the Aurora directory. Use `npm run watch` while editing. For changes to the design system itself, edit [basis.json](../tools/palette/basis.json) or [palettes.json](../tools/palette/palettes.json), then run `npm run palette` before compiling. Check the generated CSS and catalogue alongside your source changes.
+
+[Back to Aurora](../README.md)

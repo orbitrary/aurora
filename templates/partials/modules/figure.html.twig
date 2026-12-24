@@ -1,0 +1,30 @@
+{# Keep vectors in the image context. Only photos and validated video links can open as documents. #}
+{% set target = video %}
+{% if not video and image and image.type == 'image' %}
+  {% set target = image.url %}
+  {% if lightbox %}
+    {% guard function lightbox_image_url %}
+      {% set target = lightbox_image_url(image, page) ?: target %}
+    {% endguard %}
+  {% endif %}
+{% endif %}
+<figure>
+  <div class="ob-figure">
+    {% if target %}
+      {% set action = (video ? 'ORB.PLAY_VIDEO' : 'ORB.VIEW_IMAGE')|t %}
+      <a href="{{ target|e }}" aria-label="{{ (action ~ ' ' ~ (alt ?: caption))|trim|e }}"
+         class="ob-preview{{ lightbox ? ' glightbox' : '' }}"
+         {% if lightbox %}data-gallery="orb-{{ page.slug|url_encode|e }}" data-type="{{ video ? 'video' : 'image' }}"{% endif %}>
+    {% endif %}
+    {% if image %}
+      <img src="{{ orb_thumbnail(image)|e }}" alt="{{ alt|e }}" loading="lazy" decoding="async">
+    {% elseif art and orb_entry('illustrations',art) %}
+      <div{% if alt %} role="img" aria-label="{{ alt|e }}"{% else %} aria-hidden="true"{% endif %}>
+        {{ orb_svg('illustrations',art)|raw }}
+      </div>
+    {% endif %}
+    {% if video %}<span class="ob-play">{{ action|e }}</span>{% endif %}
+    {% if target %}</a>{% endif %}
+  </div>
+  {% if caption %}<figcaption class="orb-caption">{{ caption|e }}</figcaption>{% endif %}
+</figure>

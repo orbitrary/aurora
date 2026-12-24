@@ -1,0 +1,38 @@
+{% set foot = cfg.footer %}
+{% set year = 'now'|date('Y') %}
+{% set years = (foot.since and foot.since > 0 and foot.since < year) ? foot.since~'–'~year : year %}
+{% set partial = foot.partial|default('') %}
+{% set source = foot.route ? page.find(foot.route) : null %}
+<footer class="site-footer orb-no-print">
+<div class="orb-wrap">
+<div class="footer-copy">
+{% if partial matches '~^partials/(?:[A-Za-z0-9_-]+/)*[A-Za-z0-9_-]+[.]html[.]twig$~' and partial != 'partials/footer.html.twig' and orb_partial(partial) %}
+{% include partial %}
+{% elseif source and source.published and source.route != page.route and not source.header.access and not source.header.login.access %}
+{{ source.content|raw }}
+{% elseif foot.content %}
+{% set copy = orb_footer(foot.content, site.title|default(''),page.title|default(''),lang,year,years) %}
+{% if foot.format == 'html' %}{{ copy|raw }}{% else %}{{ copy|markdown|raw }}{% endif %}
+{% else %}&copy;{{ years|e }} {{ site.title|e }}{% endif %}
+</div>
+{% set links %}
+  {% for link in cfg.footer_links|default([]) %}
+    {% set href = orb_url(link.url|default('')) %}
+    {% if href and link.title %}<a href="{{ href|e }}">{{ link.title|e }}</a>{% endif %}
+  {% endfor %}
+{% endset %}
+{% if links|trim %}<nav>{{ links }}</nav>{% endif %}
+</div>
+{% set profiles %}
+  {% for profile in cfg.social_links|default([]) %}
+    {% set href = orb_url(profile.url ?? '') %}
+    {% if profile.title and href and href matches '~^https?://~i' %}
+      <a href="{{ href|e }}" rel="me">
+        {% if profile.icon %}<span aria-hidden="true">{{ orb_svg('icons',profile.icon)|raw }}</span>{% endif %}
+        {{ profile.title|e }}
+      </a>
+    {% endif %}
+  {% endfor %}
+{% endset %}
+{% if profiles|trim %}<nav class="orb-social orb-wrap" aria-label="{{ 'ORB.SOCIAL'|t }}">{{ profiles|raw }}</nav>{% endif %}
+</footer>

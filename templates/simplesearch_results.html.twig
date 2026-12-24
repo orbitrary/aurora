@@ -1,0 +1,18 @@
+{% extends 'partials/base.html.twig' %}
+{% block content %}
+  <section class="orb-wrap orb-results">
+    <h1 class="orb-title">{{ 'PLUGIN_SIMPLESEARCH.SEARCH_RESULTS'|t|e }}</h1>
+    {% include 'partials/search/simple.html.twig' %}
+    {% if query|default('') %}
+      <p class="orb-caption">{{ 'ORB.SEARCH'|t|e }} · {{ query|e }} ({{ search_results|length }})</p>
+      <ol>
+        {% for result in search_results %}
+          <li>
+            <h2 class="orb-section"><a href="{{ result.url|e }}">{{ result.title|e }}</a></h2>
+            <p>{{ result.header.api.description|default(result.summary(220, true)|striptags|trim)|e }}</p>
+          </li>
+        {% endfor %}
+      </ol>
+    {% endif %}
+  </section>
+{% endblock %}

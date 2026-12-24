@@ -1,0 +1,12 @@
+{% if marks.favicon %}
+<link rel="icon" href="{{ url(marks.favicon)|e }}">
+{% elseif not marks %}
+<link rel="icon" href="{{ url(orb_brand_dir()~'favicon.svg')|e }}" type="image/svg+xml">
+<link rel="icon" sizes="32x32" href="{{ url(orb_brand_dir()~'favicon-32.png')|e }}">
+{% elseif marks.logo or marks.logo_dark %}
+<link rel="icon" href="{{ url(marks.logo ?: marks.logo_dark)|e }}">
+{% endif %}
+{% if marks.apple_touch or not marks %}
+<link rel="apple-touch-icon" href="{{ url(marks.apple_touch ?: orb_brand_dir()~'apple-touch-icon.png')|e }}">
+{% endif %}
+{% if not marks %}<link rel="manifest" href="{{ url(orb_brand_dir()~'site.webmanifest')|e }}">{% endif %}

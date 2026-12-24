@@ -1,0 +1,8 @@
+<div class="ob-byline orb-caption">
+  <time datetime="{{ post.date|date('Y-m-d') }}">{{ post.date|date('ORB.DATE_FORMAT'|t) }}</time>
+  {% if post.header.author and post.header.author is not iterable %}<span>{{ post.header.author|e }}</span>{% endif %}
+  {% if post.taxonomy.tag is iterable and post.taxonomy.tag %}
+    {% import 'partials/modules/tags.html.twig' as tags %}
+    <span>{{ tags.links(post.taxonomy.tag, blog, config) }}</span>
+  {% endif %}
+</div>

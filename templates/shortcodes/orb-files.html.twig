@@ -1,0 +1,17 @@
+{% macro nodes(entries) %}
+  <ul>
+    {% for name,children in entries %}
+      <li>
+        {% if children %}
+          <details open><summary>{{ name|e }}/</summary>{{ _self.nodes(children) }}</details>
+        {% else %}
+          <span>{{ name|e }}</span>
+        {% endif %}
+      </li>
+    {% endfor %}
+  </ul>
+{% endmacro %}
+{% set tree = orb_file_tree(content) %}
+{% if tree %}
+  <div class="orb-files" role="group" aria-label="{{ 'ORB.FILE_TREE'|t|e }}">{{ _self.nodes(tree) }}</div>
+{% endif %}

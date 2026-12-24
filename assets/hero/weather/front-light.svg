@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A curling wave of cloud nearly hides a violet sun."><title>Cloud breaker</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="weather-front-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="weather-front-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+[data-orb-hero="weather-front-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-weather-front-light-pulse{50%{opacity:.79}}
+.hero-motion [data-orb-hero="weather-front-light"] [data-layer="spindrift"]{animation:aurora-weather-front-light-pulse 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="weather-front-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="translate(750 87) scale(0.35)"><path fill="#1965D4" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#7146DA" data-fill="primary" cx="878" cy="99" rx="3" ry="3"/><g transform="translate(1140 76) scale(0.45)"><path fill="#7146DA" data-fill="primary" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#D7D1FF" cx="1029" cy="198" rx="98" ry="98"/><ellipse fill="#7146DA" data-fill="primary" cx="1029" cy="198" rx="74" ry="74"/><path fill="#E7E4FF" d="M0 399C762 473 765 172 924 138C779 260 1116 358 1200 165V440H0Z"/><path fill="#ACD7FF" d="M0 428C740 485 736 99 940 124C1144 127 1026 281 973 256Q1042 185 944 193Q864 275 1200 225V440H0Z"/><path fill="#295AC5" d="M0 418C703 428 673 198 920 153C1082 123 1072 291 960 232C1023 254 1018 195 974 192C751 232 1039 384 1200 267V440H0Z"/><path fill="#FFFFFF" d="M745 240C922 66 1116 229 989 236Q1054 193 960 172Q850 159 745 240Z"/><path fill="#6BE1E9" d="M546 380Q721 341 829 238C703 437 1114 395 1200 325V398H697Z"/><g data-layer="spindrift"><g transform="translate(976 220) scale(0.8)"><path fill="#FFFFFF" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><g transform="translate(1039 264) scale(0.25)"><path fill="#FFFFFF" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><g transform="translate(867 192) scale(0.3)"><path fill="#6BE1E9" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#FFFFFF" cx="909" cy="239" rx="3" ry="3"/></g><path fill="#8051E2" d="M0 440Q614 475 820 314Q961 402 1200 315V440H0Z"/><path fill="#18183E" d="M0 432Q607 401 789 375Q976 346 1200 370V440H0Z"/>
+</g>
+</svg>

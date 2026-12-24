@@ -1,0 +1,86 @@
+/* Aurora · generated from tools/palette · put overrides in a separate file. */
+.orb-hero {
+  font-family: var(--orb-font-heading-hero);
+  font-size: var(--orb-size-hero);
+  line-height: var(--orb-leading-hero);
+  font-weight: var(--orb-weight-hero);
+  letter-spacing: var(--orb-tracking-hero);
+}
+.orb-title,
+.orb-prose :where(h1):not(:where(.not-prose,.not-prose *)) {
+  font-family: var(--orb-font-heading);
+  font-size: var(--orb-size-title);
+  line-height: var(--orb-leading-title);
+  font-weight: var(--orb-weight-title);
+  letter-spacing: var(--orb-tracking-title);
+}
+.orb-section,
+.orb-prose :where(h2):not(:where(.not-prose,.not-prose *)) {
+  font-family: var(--orb-font-heading);
+  font-size: var(--orb-size-section);
+  line-height: var(--orb-leading-section);
+  font-weight: var(--orb-weight-section);
+  letter-spacing: var(--orb-tracking-section);
+}
+.orb-subhead,
+.orb-prose :where(h3):not(:where(.not-prose,.not-prose *)) {
+  font-family: var(--orb-font-heading);
+  font-size: var(--orb-size-subhead);
+  line-height: var(--orb-leading-subhead);
+  font-weight: var(--orb-weight-subhead);
+  letter-spacing: var(--orb-tracking-subhead);
+}
+.orb-lead,
+.orb-prose :where(.lead):not(:where(.not-prose,.not-prose *)) {
+  font-family: var(--orb-font-sans);
+  font-size: var(--orb-size-lead);
+  line-height: var(--orb-leading-lead);
+  font-weight: var(--orb-weight-lead);
+  letter-spacing: var(--orb-tracking-lead);
+}
+.orb-body {
+  font-family: var(--orb-font-sans);
+  font-size: var(--orb-size-body);
+  line-height: var(--orb-leading-body);
+  font-weight: var(--orb-weight-body);
+  letter-spacing: var(--orb-tracking-body);
+}
+.orb-prose {
+  font-family: var(--orb-font-sans);
+  font-size: var(--orb-size-prose);
+  line-height: var(--orb-leading-prose);
+  font-weight: var(--orb-weight-prose);
+  letter-spacing: var(--orb-tracking-prose);
+}
+.orb-quote,
+.orb-prose :where(blockquote):not(:where(.not-prose,.not-prose *)) {
+  font-family: var(--orb-font-serif);
+  font-size: var(--orb-size-quote);
+  line-height: var(--orb-leading-quote);
+  font-weight: var(--orb-weight-quote);
+  letter-spacing: var(--orb-tracking-quote);
+}
+.orb-label {
+  font-family: var(--orb-font-sans);
+  font-size: var(--orb-size-label);
+  line-height: var(--orb-leading-label);
+  font-weight: var(--orb-weight-label);
+  letter-spacing: var(--orb-tracking-label);
+}
+.orb-caption,
+.orb-prose :where(figcaption):not(:where(.not-prose,.not-prose *)) {
+  font-family: var(--orb-font-sans);
+  font-size: var(--orb-size-caption);
+  line-height: var(--orb-leading-caption);
+  font-weight: var(--orb-weight-caption);
+  letter-spacing: var(--orb-tracking-caption);
+}
+.orb-code,
+.orb-prose :where(pre):not(:where(.not-prose,.not-prose *)) {
+  font-family: var(--orb-font-mono);
+  font-size: var(--orb-size-code);
+  line-height: var(--orb-leading-code);
+  font-weight: var(--orb-weight-code);
+  letter-spacing: var(--orb-tracking-code);
+}
+

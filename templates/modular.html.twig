@@ -1,0 +1,51 @@
+{% extends 'partials/base.html.twig' %}
+{% set query = page.header.content.items is defined ? 'content' : {items:'@self.modules',order:{by:'default',dir:'asc'}} %}
+{% set modules = page.collection(query, false).modules %}
+{% set blocks = [] %}
+{% set has_hero = false %}
+{% set anchors = [] %}
+{% set sections = [] %}
+{% for module in modules %}
+  {% if module.template != 'modular/hero' or module.header.hero.art != '-off' or module.content|trim %}
+    {% set key = module.header.anchor|default(module.slug|trim('_')) %}
+    {% set anchor = key matches '/^[a-z][a-z0-9_-]*$/' ? key : 'section-' ~ loop.index %}
+    {% if anchor in anchors %}{% set anchor = loop.index ~ '-' ~ anchor %}{% endif %}
+    {% set anchors = anchors|merge([anchor]) %}
+    {% set section = {part:module, anchor:'orb-' ~ anchor} %}
+    {% set blocks = blocks|merge([section]) %}
+    {% if page.header.module_nav and (module.header.in_nav ?? true) %}
+      {% set sections = sections|merge([section]) %}
+    {% endif %}
+    {% if module.template == 'modular/hero' and module.header.hero.art != '-off' %}{% set has_hero = true %}{% endif %}
+  {% endif %}
+{% endfor %}
+{% set orb_sections = page.header.module_nav_position == 'header' ? sections : [] %}
+
+{% block content %}
+  {% if not has_hero %}
+    {% if has_banner %}
+      {% include 'partials/hero.html.twig' %}
+    {% elseif page.header.show_title ?? true %}
+      <div class="orb-wrap ob-module ob-header"><h1 class="orb-title">{{ page.title|e }}</h1></div>
+    {% endif %}
+  {% endif %}
+  {% set hero_first = blocks|length and blocks[0].part.template == 'modular/hero' and blocks[0].part.header.hero.art != '-off' %}
+  {% if hero_first %}
+    <div class="ob-anchor" id="{{ blocks[0].anchor|e }}">{{ blocks[0].part.content|raw }}</div>
+  {% endif %}
+  {% if page.content|trim %}
+    <div class="orb-wrap ob-intro">
+      <div class="orb-prose" data-orb-profile="{{ opts.profile|default(cfg.profile)|e }}">{{ page.content|raw }}</div>
+    </div>
+  {% endif %}
+  {% if sections and not orb_sections %}
+    <nav class="orb-wrap ob-jumps orb-no-print" aria-label="{{ 'ORB.TOC'|t|e }}">
+      {% include 'partials/modules/sections.html.twig' with {sections:sections, primary:false} only %}
+    </nav>
+  {% endif %}
+  {% for section in blocks %}
+    {% if not (loop.first and hero_first) %}
+      <div class="ob-anchor" id="{{ section.anchor|e }}">{{ section.part.content|raw }}</div>
+    {% endif %}
+  {% endfor %}
+{% endblock %}

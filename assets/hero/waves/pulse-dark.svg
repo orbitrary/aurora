@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A luminous seam follows the broken edge of a glacier and falls into a deep crevasse."><title>Seismic trace</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="waves-pulse-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="waves-pulse-dark"] [data-stroke="accent"]{stroke:var(--orb-accent,#78B9FF)}
+[data-orb-hero="waves-pulse-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="waves-pulse-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-waves-pulse-dark-wink{50%{opacity:.48}}
+.hero-motion [data-orb-hero="waves-pulse-dark"] [data-layer="pulse"]{animation:aurora-waves-pulse-dark-wink 8s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="waves-pulse-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><path fill="#292954" d="M0 396Q701 295 814 150Q1008 28 1200 202V450H-20Z"/><ellipse fill="#21366C" cx="944" cy="217" rx="154" ry="154"/><ellipse fill="#4E448E" cx="944" cy="217" rx="121" ry="121"/><ellipse fill="#352B71" cx="944" cy="217" rx="94" ry="94"/><path fill="#365E96" d="M0 368L503 388L668 275L791 275L874 76L947 343L1012 199L1073 276L1200 275V450H-20Z"/><path fill="#141B42" d="M860 440L874 76L947 343L1012 199L1099 440Z"/><path fill="#A6DAF5" d="M794 270L874 76L828 267L841 211Z M956 324L1012 199L976 339Z"/><path fill="#4E448E" d="M874 76L884 236L926 331Z M1007 217L1012 199L1043 388Z"/><g opacity="0.13"><path fill="none" stroke="#78B9FF" data-stroke="accent" stroke-width="9.6" stroke-linecap="round" stroke-linejoin="round" d="M608 269H784L874 55L950 317L1009 185L1082 271H1196"/></g><path fill="none" stroke="#78B9FF" data-stroke="accent" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M608 269H784L874 55L950 317L1009 185L1082 271H1196"/><g data-layer="pulse"><g transform="translate(874 55) scale(1.3)"><path fill="#BCA6FF" data-fill="primary" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="874" cy="55" rx="3.6400000000000006" ry="3.6400000000000006"/><g transform="translate(874 55) scale(0.5)"><path fill="#FDFBFF" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#FDFBFF" cx="874" cy="55" rx="1.4000000000000001" ry="1.4000000000000001"/><ellipse fill="#BCA6FF" data-fill="primary" cx="899" cy="59" rx="3" ry="3"/><ellipse fill="#78B9FF" data-fill="accent" cx="938" cy="36" rx="3" ry="3"/></g><g transform="translate(762 182) scale(0.25)"><path fill="#BCA6FF" data-fill="primary" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="762" cy="182" rx="0.7000000000000001" ry="0.7000000000000001"/><ellipse fill="#78B9FF" data-fill="accent" cx="700" cy="222" rx="2" ry="2"/><g transform="translate(1116 124) scale(0.25)"><path fill="#78B9FF" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#78B9FF" data-fill="accent" cx="1116" cy="124" rx="0.7000000000000001" ry="0.7000000000000001"/><path fill="#352B71" d="M0 403L563 347L793 293L935 390L1029 316L1200 323V450H-20Z"/><path fill="#68E3EF" d="M865 317L947 352L1084 278L969 374L1042 427L843 440L922 388Z"/><path fill="#090F29" d="M0 425L651 349L728 386L884 340L912 406L739 440H1065L980 383L1121 309L1200 310V450H-20Z"/>
+</g>
+</svg>

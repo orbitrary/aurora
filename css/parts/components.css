@@ -1,0 +1,82 @@
+/* Documentation components share the current page palette and typography. */
+.orb-tabs, .orb-accordion, .orb-files, .orb-endpoint-list {
+  margin-block: 1.5rem;
+  border: 1px solid var(--orb-border);
+  border-radius: var(--orb-radius);
+}
+.orb-tabs > [role="tablist"] {
+  display: flex;
+  gap: .25rem;
+  overflow-x: auto;
+  padding-inline: .5rem;
+  border-block-end: 1px solid var(--orb-border);
+}
+.orb-tabs [role="tab"] {
+  flex: none;
+  padding: .8rem 1rem;
+  font-weight: 700;
+  border-block-end: 3px solid transparent;
+  cursor: pointer;
+}
+.orb-tabs [role="tab"]:focus-visible { outline-offset: -.35rem; }
+.orb-tabs [aria-selected="true"] { color: var(--orb-text-accent); border-color: currentColor; }
+.orb-tabs > [data-orb-panel], .orb-accordion > details > div {
+  padding: 1rem;
+  margin-block: 0;
+  min-inline-size: 0;
+  max-inline-size: none;
+}
+.orb-tabs > [data-orb-panel] > .orb-prose, .orb-tabs .orb-tab-title + pre { margin-block: .75rem 0; }
+.orb-accordion > details + details, .orb-endpoint-list a + a { border-block-start: 1px solid var(--orb-border); }
+.orb-accordion summary, .orb-files summary { cursor: pointer; font-weight: 700; }
+.orb-accordion summary { padding: .85rem 1rem; }
+.orb-accordion summary::marker, .orb-files summary::marker, .orb-steps li::marker { color: var(--orb-text-accent); }
+.orb-accordion > details > div { padding-block-start: 0; }
+.orb-steps > li { padding: .45rem .7rem; }
+.orb-steps > li::marker { font-weight: 800; font-variant-numeric: tabular-nums; }
+.orb-steps > li > .orb-prose { margin-block-start: .5rem; }
+.orb-files {
+  padding: .75rem 1rem;
+  font-family: var(--orb-font-mono);
+  font-size: .9em;
+  background: var(--orb-background-accent);
+  overflow-x: auto;
+}
+.orb-files ul { list-style: none; padding: 0; margin: 0; }
+.orb-files ul ul { padding-inline-start: 1em; margin-inline-start: .35em; border-inline-start: 1px solid var(--orb-border); }
+.orb-files li { white-space: nowrap; padding-block: .1rem; }
+.orb-files li > span { padding-inline-start: 1.25em; }
+.orb-endpoint-list a {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem 1rem;
+  align-items: baseline;
+  padding: .75rem 1rem;
+  overflow-wrap: anywhere;
+}
+.orb-endpoint-list code { margin-inline-start: auto; font-size: .85em; }
+.orb-method {
+  display: inline-block;
+  vertical-align: middle;
+  color: var(--orb-text-accent);
+  background: var(--orb-background-accent);
+  border: 1px solid var(--orb-border);
+  border-radius: .4rem;
+  padding: .15rem .45rem;
+  font: 700 .85rem/1.35 var(--orb-font-mono);
+}
+.orb-endpoint { padding-block: 1rem; border-block-start: 1px solid var(--orb-border); }
+.orb-endpoint > h2 { scroll-margin-block-start: 7rem; }
+.orb-endpoint .endpoint .orb-method { display: none; }
+.api-table dt { margin-block-start: .8rem; }
+.api-table dd { margin-inline-start: 1rem; }
+@media screen {
+  .orb-tabs[data-tabs-ready] > [data-orb-panel] > .orb-tab-title { display: none; }
+  .orb-tabs[data-tabs-ready] > [data-orb-panel] > .orb-tab-title + * { margin-block-start: 0; }
+}
+@media print {
+  .orb-tabs > [role="tablist"] { display: none; }
+  .orb-tabs > [data-orb-panel][hidden] { display: block !important; }
+  .orb-files, .orb-files li { overflow: visible; white-space: normal; }
+  .orb-accordion details::details-content, .orb-files details::details-content { content-visibility: visible; }
+}

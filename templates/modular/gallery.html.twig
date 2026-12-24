@@ -1,0 +1,19 @@
+{% set plugin = config.plugins['lightbox-gallery'] ?? {} %}
+{% set lightbox = (header.gallery_lightbox ?? true) and plugin.enabled and plugin.active
+    and (page.parent.header.lightbox.active ?? true) and orb_has('lightbox_image_url') %}
+{% set manual = header.gallery|default([]) %}
+<section class="orb-wrap ob-module">
+  <div class="ob-copy">{% include 'partials/modules/copy.html.twig' %}</div>
+  <div class="ob-grid ob-gallery" data-cols="{{ header.cols in [2,3,4] ? header.cols|e : 3 }}">
+    {% for entry in manual ?: page.media.images %}
+      {% set image = manual ? orb_page_image(page, entry.image ?? '') : entry %}
+      {% set video = manual and entry.video ? orb_video(page, entry.video) : '' %}
+      {% set art = manual ? entry.illustration|default('') : '' %}
+      {% set alt = (manual ? entry.alt : image.meta.alt)|default('') %}
+      {% set caption = (manual ? entry.caption : image.meta.caption)|default('') %}
+      {% if image or video or (art and orb_entry('illustrations',art)) %}
+        {% include 'partials/modules/figure.html.twig' %}
+      {% endif %}
+    {% endfor %}
+  </div>
+</section>

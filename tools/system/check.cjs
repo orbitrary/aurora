@@ -1,0 +1,68 @@
+const assert=require('node:assert/strict')
+const fs=require('node:fs'),path=require('node:path')
+const {execFileSync}=require('node:child_process')
+const {child, root, parent, theme} = require('./target.cjs')()
+process.chdir(parent)
+const read=f=>fs.readFileSync(f,'utf8')
+const painted=new Set()
+{
+ const sets=theme.collections
+ for(const set of sets){
+  const list=JSON.parse(read(root+'/catalog/'+set+'.json'))
+  const ids=new Set()
+  assert(Array.isArray(list)&&list.length,'Empty catalogue: '+set)
+  const files=new Set()
+  for(const item of list){
+   assert(!ids.has(item.id)&&item.id&&item.title&&item.title_de,set+' '+item.id)
+   ids.add(item.id)
+   const check=['path']
+   if(['hero','identities'].includes(set))check.push('dark')
+   if(set==='identities')check.push('illustration')
+   if(child&&theme.styles.mascot&&set==='states')check.push(theme.id,'static')
+   if(set==='poses')check.push('static')
+   for(const role of check){
+    const rel=item[role]
+    assert(rel.startsWith('assets/')&&!rel.includes('..')&&!files.has(rel),String(rel))
+    const s=read(root+'/'+rel)
+    assert(/^<svg\b/.test(s.trim())&&s.includes('</svg>')&&!/<script|(?:href|src)="(?!#)/i.test(s),rel)
+    if(set==='hero')assert(s.includes('.hero-motion ')&&s.includes('prefers-reduced-motion'),rel)
+    if(set!=='identities'){
+     assert(!painted.has(rel),'Duplicate file '+rel)
+     painted.add(rel)
+    }
+    files.add(rel)
+   }
+  }
+  console.log(theme.id,set,ids.size,'entries',files.size,'references')
+ }
+ execFileSync(process.execPath, [path.join(parent, 'tools/system/generate.cjs'), '--check', ...(child ? ['--child'] : [])], {cwd:root, stdio:'inherit'})
+ const sheet=read(root+'/build/css/site.css')
+ assert(!/(?:@import|url\()\s*["']?(?:https?:)?\/\//i.test(sheet))
+ assert(sheet.includes('--orb-background-primary')&&sheet.includes('.hero-media')&&!sheet.includes('.motion-button')&&sheet.includes('.orb-wrap'))
+ const colors=JSON.parse(read(root+'/catalog/colors.json'))
+ for(const [name,color] of Object.entries(colors)){
+  assert(read(root+'/css/themes/'+name+'.css').includes('@custom-variant '+name))
+  for(const scheme of ['light','dark']){
+   for(const role of ['primary','secondary','tertiary','accent']){
+    for(const prefix of ['','text-','background-'])assert(/^#[0-9a-f]{6}$/i.test(color[scheme]['orb-'+prefix+role]))
+   }
+  }
+ }
+}
+const fontFiles=fs.readdirSync('assets/fonts',{recursive:true})
+for(const file of fontFiles)assert(!/\.(?:ttf|otf|woff|eot)$/i.test(file),'Expected WOFF2 webfonts only: '+file)
+for(const file of fontFiles.filter(x=>x.endsWith('.css'))){
+ const p=path.join('assets/fonts',file)
+ for(const [,url]of read(p).matchAll(/(?:@import\s+|url\()(['"]?[^'")\s;]+)/g)){
+  const asset=url.replace(/^["']/,'').split('?')[0]
+  assert(fs.existsSync(path.resolve(path.dirname(p),asset)),p+' '+asset)
+ }
+}
+for(const file of ['components','course','docs-navigation','site','mode','svg-motion']){
+ execFileSync(process.execPath,['--check','js/'+file+'.js'])
+}
+assert(fs.existsSync('js/vendor/htmx.min.js'))
+const js=read('js/site.js')
+assert(js.includes("Alpine.data('navigation'")&&fs.existsSync('js/vendor/alpine.csp.min.js'))
+assert(!read('templates/partials/header.html.twig').includes('data-select-palette'))
+console.log('OK · local fonts, CSS, JS and '+painted.size+' indexed SVG files')

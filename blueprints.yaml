@@ -1,0 +1,17 @@
+name: Aurora
+slug: aurora
+type: theme
+version: 0.1.0
+description: Responsive publishing, documentation and full-page layouts for Grav 2.
+icon: rocket
+author:
+  name: Orbitrary
+keywords: grav, tailwind4, documentation, blog
+license: MIT
+compatibility:
+  grav: ["2.0"]
+dependencies:
+  - { name: grav, version: ">=2.2.43 <3.0.0" }
+extends@:
+  type: settings
+  context: themes://aurora/forms

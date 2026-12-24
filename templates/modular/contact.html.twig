@@ -1,0 +1,24 @@
+<section class="orb-wrap ob-module ob-contact">
+  <div class="ob-copy">
+    {% include 'partials/modules/copy.html.twig' %}
+    {% if header.links %}
+      <ul class="ob-contacts">
+        {% for channel in header.links %}
+          {% set address = orb_url(channel.url|default('')) %}
+          {% if address and channel.title %}
+            <li>
+              <a class="ob-link" href="{{ address|e }}">
+                {{ orb_svg('icons',channel.icon|default('mail'))|raw }} {{ channel.title|e }}
+              </a>
+            </li>
+          {% endif %}
+        {% endfor %}
+      </ul>
+    {% endif %}
+  </div>
+  {% if header.form and config.plugins.form.enabled and orb_partial('forms/form.html.twig') %}
+    <div class="ob-form">
+      {% include 'forms/form.html.twig' %}
+    </div>
+  {% endif %}
+</section>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="The bright edge of a nebula returns in widening arcs across a windblown plain."><title>Light echoes</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="radiance-parallel-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="radiance-parallel-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="radiance-parallel-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-radiance-parallel-dark-soft{50%{opacity:.93}}
+.hero-motion [data-orb-hero="radiance-parallel-dark"] [data-layer="ripples"]{animation:aurora-radiance-parallel-dark-soft 12s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="radiance-parallel-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><path fill="#292954" d="M0 437Q670 450 725 223T1094 34Q744 66 772 310Q671 426 426 440Z"/><path fill="#21366C" d="M620 395C877 228 684 37 1200 61Q777 93 841 319Q741 369 620 395"/><path fill="#815CD9" d="M764 370C928 232 787 95 1200 101Q907 136 885 312Z"/><path fill="#BCA6FF" data-fill="primary" d="M862 326C968 211 882 131 1200 137Q993 156 947 280Z"/><path fill="#78B9FF" data-fill="accent" d="M951 305Q1016 149 1200 181Q1065 184 1026 271Z"/><g data-layer="ripples"><path fill="none" stroke="#A6DAF5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M690 335Q728 299 748 191M824 248Q839 91 1112 82M924 299Q969 154 1173 153"/></g><path fill="#4E448E" d="M0 401Q640 435 887 325Q1099 212 1200 268V450H-20Z"/><path fill="#141B42" d="M0 413C472 378 657 451 885 362Q1104 265 1200 316V450H-20Z"/><path fill="#21366C" d="M676 440Q841 406 935 345Q824 428 676 440Z M927 380Q1089 301 1197 333Q1070 328 927 380Z"/><path fill="#090F29" d="M0 434Q493 387 757 428Q1070 338 1200 385V450H-20Z"/><g transform="translate(623 265) scale(0.3)"><path fill="#78B9FF" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#78B9FF" data-fill="accent" cx="623" cy="265" rx="0.8400000000000001" ry="0.8400000000000001"/><ellipse fill="#BCA6FF" data-fill="primary" cx="744" cy="74" rx="2" ry="2"/><g transform="translate(869 124) scale(0.25)"><path fill="#FDFBFF" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#FDFBFF" cx="869" cy="124" rx="0.7000000000000001" ry="0.7000000000000001"/><g transform="translate(1044 182) scale(0.3)"><path fill="#FDFBFF" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#FDFBFF" cx="1044" cy="182" rx="0.8400000000000001" ry="0.8400000000000001"/><g transform="translate(1166 241) scale(0.5)"><path fill="#BCA6FF" data-fill="primary" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="1166" cy="241" rx="1.4000000000000001" ry="1.4000000000000001"/>
+</g>
+</svg>

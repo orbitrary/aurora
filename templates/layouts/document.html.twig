@@ -1,0 +1,80 @@
+{% set cfg = config.theme %}
+{% set marks = orb_marks(cfg.brand_files) %}
+{% set opts = page.header.orb|default({}) %}
+{% set visibility = orb_visibility(page, cfg.breadcrumbs ?? true, cfg.docs_toc ?? true) %}
+{% set palette = orb_palette(page, cfg.palette|default('aurora')) %}
+{% set mode = cfg.mode|default('system') %}
+{% set lang = page.header.sheet.lang|default(grav.language.getActive ?: grav.language.getDefault ?: config.system.languages.default_lang ?: 'en') %}
+{% set is_results = simplesearch_is_search_page|default(false) or page.template == 'simplesearch_results' %}
+{% set search_languages = is_results and cfg.show_languages ? orb_search_languages() : [] %}
+{% set language_plugin = cfg.show_languages and not search_languages and config.plugins.langswitcher.enabled and langswitcher.languages|length > 1 %}
+{% set translated = cfg.show_languages and not search_languages and grav.language.getLanguages|length > 1 ? page.translatedLanguages(true) : [] %}
+{% set fast_docs = cfg.docs_htmx and page.template in ['docs','chapter','doc','api-endpoint','api-collection'] %}
+{% set finder = 'off' %}
+{% if visibility.header and visibility.search %}
+{% for engine,file in {'yeti':'partials/yetisearch-pro/modal.html.twig','simplesearch':'partials/simplesearch_searchbox.html.twig','tntsearch':'partials/tntsearch.html.twig'} %}
+{% set slug = engine == 'yeti' ? 'yetisearch-pro' : engine %}
+{% if finder == 'off' and cfg.search in ['auto',engine] and config.plugins[slug].enabled and orb_partial(file) %}{% set finder = engine %}{% endif %}
+{% endfor %}
+{% if finder == 'off' and visibility.navigation and cfg.search and cfg.search != 'off' %}{% set finder = 'local' %}{% endif %}
+{% endif %}
+{% set yes_crumbs = visibility.breadcrumbs and config.plugins.breadcrumbs.enabled and breadcrumbs is defined and not page.home %}
+<!DOCTYPE html>
+<html lang="{{ lang|e }}" data-orb-theme="{{ palette|e }}" data-svg-motion="{{ cfg.svg_motion ? 'on' : 'off' }}" data-mode-switch="{{ cfg.allow_mode ? 'yes' : 'no' }}" data-mode="{{ mode|e }}" class="{{ mode == 'dark' ? 'dark' : '' }}{{ cfg.svg_motion ? ' hero-motion' : '' }}">
+<head>
+{% block head %}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}{{ page.title|e }} · {{ site.title|e }}{% endblock %}</title>
+{% include 'partials/metadata.html.twig' ignore missing %}
+{% if page.routable and page.template != 'error' and not is_results %}
+  {% set canonical = page.url(true, true) %}
+  <link rel="canonical" href="{{ canonical|e }}">
+  {% if cfg.sharing_metadata and page.template in ['default','item','blog','modular','course','lesson','doc','docs','chapter','api-endpoint','api-collection'] and not page.header.sheet.noindex %}
+    {% include 'partials/sharing.html.twig' %}
+  {% endif %}
+{% endif %}
+{% include 'partials/icons.html.twig' %}
+<script src="{{ url('theme://js/mode.js')|e }}"></script>
+{% if cfg.widgets.feeds and config.plugins.feed.enabled and page.template == 'blog' %}
+<link rel="alternate" type="application/atom+xml" href="{{ page.url(false, false, true, false, 'atom')|e }}" title="{{ page.title|e }}">
+<link rel="alternate" type="application/rss+xml" href="{{ page.url(false, false, true, false, 'rss')|e }}" title="{{ page.title|e }}">
+{% endif %}
+{% include 'partials/alternates.html.twig' %}
+{% block stylesheets %}
+{% do assets.addCss(cfg.tabler ? 'theme://assets/fonts/fonts.css' : 'theme://assets/fonts/core.css', 110) %}
+{% do assets.addCss('theme://build/css/site.css', 100) %}
+{% if cfg.custom_css and cfg.custom_css starts with 'user://' %}{% do assets.addCss(cfg.custom_css, -100) %}{% endif %}
+{% endblock %}
+{% block javascripts %}
+{% if fast_docs %}
+{% do assets.addJs('theme://js/docs-navigation.js', {priority:105, loading:'defer'}) %}
+{% endif %}
+{% if page.template in ['course','lesson'] %}{% do assets.addJs('theme://js/course.js', {priority:104, loading:'defer'}) %}{% endif %}
+{% do assets.addJs('theme://js/components.js', {priority:103, loading:'defer'}) %}
+{% do assets.addJs('theme://js/svg-motion.js', {priority:102, loading:'defer'}) %}
+{% do assets.addJs('theme://js/site.js', {priority:101, loading:'defer'}) %}
+{% do assets.addJs('theme://js/vendor/alpine.csp.min.js', {priority:100, loading:'defer'}) %}
+{% endblock %}
+{% block assets deferred %}
+{{ assets.css()|raw }}
+{{ assets.js()|raw }}
+{% if cfg.overrides %}<style>{{ orb_css(cfg.overrides)|raw }}</style>{% endif %}
+{% endblock %}
+{% if (page.header.sheet.noindex or is_results) and page.metadata.robots is not defined %}<meta name="robots" content="noindex">{% endif %}
+{% block extra_head %}{% endblock %}
+{% endblock %}
+</head>
+<body id="top" class="orb-body" data-layout="{% block layout_id %}standard{% endblock %}"
+      data-hover="{{ cfg.hover_menu ? 'yes' : 'no' }}" data-copy="{{ cfg.copy_code ? 'yes' : 'no' }}"
+      {% if cfg.copy_code %}data-copy-label="{{ 'ORB.COPY'|t|e }}" data-copied-label="{{ 'ORB.COPIED'|t|e }}" data-copy-manually="{{ 'ORB.COPY_MANUALLY'|t|e }}"{% endif %}>
+{% if fast_docs %}<div id="orb-reader" data-library="{{ url('theme://js/vendor/htmx.min.js')|e }}" hx-history="false">{% endif %}
+{% block surface %}{% block content %}{{ page.content|raw }}{% endblock %}{% endblock %}
+{% if visibility.footer and (cfg.footer.enabled ?? true) %}
+{% block footer %}{% include 'partials/footer.html.twig' %}{% endblock %}
+{% endif %}
+{% if fast_docs %}</div>{% endif %}
+{% block overlay %}{% endblock %}
+{% block bottom %}{% block scripts deferred %}{{ assets.js('bottom')|raw }}{% endblock %}{% endblock %}
+</body>
+</html>

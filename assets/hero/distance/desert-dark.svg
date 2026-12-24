@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Wind carries a veil of sand across a crescent above the dunes."><title>The moving ridge</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="distance-desert-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="distance-desert-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+[data-orb-hero="distance-desert-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-distance-desert-dark-sail{50%{transform:translateX(-8px)}}
+.hero-motion [data-orb-hero="distance-desert-dark"] [data-layer="sand"]{animation:aurora-distance-desert-dark-sail 24s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="distance-desert-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="translate(679 155) scale(0.4)"><path fill="#78B9FF" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="826" cy="72" rx="3" ry="3"/><ellipse fill="#BCA6FF" data-fill="primary" cx="992" cy="26" rx="3" ry="3"/><g transform="translate(1109 139) scale(0.35)"><path fill="#BCA6FF" data-fill="primary" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#202045" cx="998" cy="177" rx="128" ry="128"/><ellipse fill="#31295E" cx="998" cy="177" rx="108" ry="108"/><g transform="translate(998 177) scale(0.84)"><path fill="#BCA6FF" data-fill="primary" d="M0 -100A100 100 0 1 0 100 0A86 86 0 0 1 0 -100"/></g><g data-layer="sand"><path fill="#54438F" d="M612 297Q868 185 1042 250L825 231Z M921 194L1220 123V146Z"/><path fill="none" stroke="#FDFBFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M738 256Q878 207 1080 233"/></g><path fill="#1B3562" d="M0 418Q529 395 691 304Q862 206 980 294Q1078 326 1200 173V440H0Z"/><path fill="#31518E" d="M0 389Q425 388 650 329Q765 299 901 349Q1042 257 1200 233V440H0Z"/><path fill="#317ACE" d="M784 278Q773 306 988 344L714 389L858 344Z M1014 385Q1133 360 1200 233V440H882Z"/><path fill="#45498B" d="M0 403Q638 479 853 317Q1073 350 1200 291V440H0Z"/><path fill="#1B2253" d="M850 318Q757 387 1003 408L842 440H458Q768 397 850 318Z"/><path fill="#5ED5ED" d="M593 440Q896 365 964 381Q754 408 729 440Z"/><path fill="#090D28" d="M0 377Q473 349 741 440H835Q1061 389 1200 322V440H0Z"/>
+</g>
+</svg>

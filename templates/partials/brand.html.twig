@@ -1,0 +1,24 @@
+{% macro picture(day, night, role) %}
+{% if day and night and day != night %}
+<span class="orb-day"><img class="brand-{{ role }}" src="{{ url(day)|e }}" alt=""></span><span class="orb-night"><img class="brand-{{ role }}" src="{{ url(night)|e }}" alt=""></span>
+{% else %}<img class="brand-{{ role }}" src="{{ url(day ?: night)|e }}" alt="">{% endif %}
+{% endmacro %}
+{% set has_mark = marks.logo or marks.logo_dark %}
+{% set has_word = marks.wordmark or marks.wordmark_dark %}
+{% set style = cfg.brand_layout|default('auto') %}
+{% set text = cfg.brand_text|default('')|trim %}
+{% set label = text is not empty ? text : (cfg.brand ?: site.title) %}
+{% set font = cfg.brand_font in ['heading','space','nunito','sora','bricolage','serif','noto','mono','pixels'] ? cfg.brand_font : 'space' %}
+{% if style == 'auto' %}
+  {% set style = has_word ? (has_mark ? 'both' : 'wordmark') : 'label' %}
+{% endif %}
+{% set height = min(64,max(16,(cfg.brand_height|default(34))|round)) %}
+<a class="brand" data-logo-font="{{ font|e }}" style="--brand-height:{{ height }}px" href="{{ home_url|e }}" aria-label="{{ label|e }}">
+  {% if style in ['logo','both','label'] %}
+    {% if has_mark %}{{ _self.picture(marks.logo,marks.logo_dark,'mark') }}
+    {% else %}{{ orb_svg('brand','mark')|raw }}{% endif %}
+  {% endif %}
+  {% if style in ['wordmark','both'] and has_word %}{{ _self.picture(marks.wordmark,marks.wordmark_dark,'word') }}
+  {% elseif style == 'wordmark' and cfg.brand_wordmark %}{{ orb_svg('brand','wordmark')|raw }}
+  {% elseif style in ['label','text','both','wordmark'] %}<span class="brand-name">{{ label|e }}</span>{% endif %}
+</a>

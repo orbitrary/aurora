@@ -1,0 +1,156 @@
+form:
+  validation: loose
+  fields:
+    tabs:
+      type: tabs
+      fields:
+        group0:
+          type: tab
+          title: ORB.UI.IDENTITY
+          fields:
+            brand: {"type":"text","label":"ORB.UI.SITE_LABEL","placeholder":""}
+            palette: {"type":"select","label":"Palette","default":"aurora","@data-options":"Grav\\Theme\\Aurora::paletteOptions"}
+            mode: {"type":"select","label":"ORB.UI.COLOUR_MODE","default":"system","options":{"system":"System","light":"ORB.UI.LIGHT","dark":"ORB.UI.DARK"}}
+            allow_mode: {"type":"toggle","label":"ORB.UI.ALLOW_BRIGHTNESS_SWITCH","highlight":1,"default":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
+            profile: {"type":"select","label":"ORB.UI.TYPOGRAPHY","default":"standard","options":{"standard":"Standard","compact":"ORB.UI.COMPACT","reading":"ORB.UI.READING"}}
+            home_hero: {"type":"select","label":"ORB.UI.HOME_PANORAMA","default":"","options":{"":"–"},"@data-options":"Grav\\Theme\\Aurora::heroOptions"}
+            default_art: {"type":"select","label":"ORB.UI.DEFAULT_PANORAMA","default":"veil-lagoon","@data-options":"Grav\\Theme\\Aurora::heroOptions"}
+            svg_motion: {"type":"toggle","label":"ORB.UI.ENABLE_SVG_ANIMATIONS","highlight":1,"default":0,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"},"help":"ORB.UI.LOOP_THEME_ARTWORK_AND_ALLOW_SUPPORTED_INLINE_SVG_ANIMATIONS_RESPECTS_REDUCED_MOTION"}
+            empty_style: {"type":"select","label":"ORB.UI.EMPTY_STATES","default":"illustration","options":{"illustration":"Illustration"}}
+            show_title: {"type":"toggle","label":"ORB.UI.SHOW_PAGE_TITLE","highlight":1,"default":0,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
+            sharing_metadata: {"type":"toggle","label":"ORB.UI.SOCIAL_PREVIEWS_AND_STRUCTURED_DATA","highlight":1,"default":0,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
+        group1:
+          type: tab
+          title: ORB.UI.LOGOS_AND_ICONS
+          fields:
+            brand_text: {"type":"text","label":"ORB.UI.LOGO_TEXT","placeholder":"","help":"ORB.UI.APPEARS_TO_THE_RIGHT_OF_THE_LOGO_LEAVE_EMPTY_TO_USE_THE_SITE_LABEL"}
+            brand_font: {"type":"select","label":"ORB.UI.LOGO_FONT","default":"space","options":{"heading":"ORB.UI.THEME_HEADING","space":"Space Grotesk","nunito":"Nunito Sans","sora":"Sora","bricolage":"Bricolage Grotesque","serif":"Cormorant Garamond","noto":"Noto Sans","mono":"IBM Plex Mono","pixels":"Silkscreen"}}
+            brand_layout: {"type":"select","label":"ORB.UI.HEADER_BRANDING","default":"auto","options":{"auto":"ORB.UI.AUTOMATIC","logo":"Logo","wordmark":"ORB.UI.WORDMARK","both":"ORB.UI.LOGO_AND_WORDMARK","label":"ORB.UI.LOGO_AND_TEXT","text":"Text"}}
+            brand_height: {"type":"number","label":"ORB.UI.IMAGE_HEIGHT_IN_PX","validate":{"type":"int","min":16,"max":64,"required":false},"default":34}
+            brand_files.logo: {"type":"file","label":"Logo","destination":"user://images/aurora/brand/logo","multiple":false,"avoid_overwriting":true,"filesize":2,"accept":[".svg",".png",".webp",".jpg",".jpeg"]}
+            brand_files.wordmark: {"type":"file","label":"ORB.UI.WORDMARK","destination":"user://images/aurora/brand/wordmark","multiple":false,"avoid_overwriting":true,"filesize":2,"accept":[".svg",".png",".webp",".jpg",".jpeg"]}
+            brand_files.logo_dark: {"type":"file","label":"ORB.UI.LOGO_IN_DARK_MODE","destination":"user://images/aurora/brand/logo_dark","multiple":false,"avoid_overwriting":true,"filesize":2,"accept":[".svg",".png",".webp",".jpg",".jpeg"]}
+            brand_files.wordmark_dark: {"type":"file","label":"ORB.UI.WORDMARK_IN_DARK_MODE","destination":"user://images/aurora/brand/wordmark_dark","multiple":false,"avoid_overwriting":true,"filesize":2,"accept":[".svg",".png",".webp",".jpg",".jpeg"]}
+            brand_files.favicon: {"type":"file","label":"Favicon","destination":"user://images/aurora/brand/favicon","multiple":false,"avoid_overwriting":true,"filesize":2,"accept":[".svg",".png",".ico"]}
+            brand_files.apple_touch: {"type":"file","label":"Apple Touch Icon","destination":"user://images/aurora/brand/apple_touch","multiple":false,"avoid_overwriting":true,"filesize":2,"accept":[".png"]}
+            brand_wordmark: {"type":"toggle","label":"ORB.UI.USE_BUILT_IN_WORDMARK_AS_FALLBACK","highlight":1,"default":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
+        group2:
+          type: tab
+          title: Navigation
+          fields:
+            announcements: {"type":"list","label":"ORB.UI.ANNOUNCEMENTS","fields":{".enabled":{"type":"toggle","label":"ORB.UI.ENABLED","highlight":1,"default":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}},".text":{"type":"text","label":"ORB.UI.MESSAGE","placeholder":""},".tone":{"type":"select","label":"ORB.UI.TONE","default":"info","options":{"info":"ORB.UI.NOTICE","warning":"ORB.UI.WARNING","plain":"Neutral"}},".route":{"type":"text","label":"ORB.UI.PAGE_ROUTE","placeholder":"/docs"},".descendants":{"type":"toggle","label":"ORB.UI.INCLUDE_DESCENDANTS","highlight":1,"default":0,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}},".action":{"type":"text","label":"ORB.UI.LINK_LABEL","placeholder":""},".url":{"type":"text","label":"ORB.UI.DESTINATION","placeholder":""}}}
+            menu_links: {"type":"list","label":"ORB.UI.EXTRA_MENU_LINKS","fields":{".title":{"type":"text","label":"ORB.UI.TITLE","placeholder":""},".url":{"type":"text","label":"URL","placeholder":""}}}
+            secondary_links: {"type":"list","label":"ORB.UI.SECONDARY_NAVIGATION","fields":{".title":{"type":"text","label":"ORB.UI.TITLE","placeholder":""},".url":{"type":"text","label":"URL","placeholder":""}}}
+            account_menu: {"type":"toggle","label":"ORB.UI.SHOW_ACCOUNT_MENU","highlight":1,"default":0,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
+            header_sticky: {"type":"toggle","label":"ORB.UI.STICKY_HEADER","highlight":1,"default":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
+            nav_depth: {"type":"select","label":"ORB.UI.DEPTH","default":3,"options":{"1":"1","2":"2","3":"3","4":"4","5":"5"}}
+            hover_menu: {"type":"toggle","label":"ORB.UI.EXPAND_ON_HOVER","highlight":1,"default":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
+            show_languages: {"type":"toggle","label":"ORB.UI.LANGUAGE_MENU","highlight":1,"default":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
+            search: {"type":"select","label":"ORB.UI.SEARCH","default":"auto","options":{"auto":"ORB.UI.AUTOMATIC","yeti":"YetiSearch Pro","simplesearch":"SimpleSearch","tntsearch":"TNTSearch","local":"Navigation","off":"ORB.UI.OFF"}}
+            breadcrumbs: {"type":"toggle","label":"ORB.UI.BREADCRUMBS","highlight":1,"default":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
+        group3:
+          type: tab
+          title: ORB.UI.FOOTER
+          fields:
+            footer.enabled: {"type":"toggle","label":"ORB.UI.ENABLE_FOOTER","highlight":1,"default":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
+            footer.since: {"type":"number","label":"ORB.UI.FIRST_YEAR","validate":{"type":"int","min":1,"max":9999,"required":false}}
+            footer.content: {"type":"textarea","label":"ORB.UI.CONTENT_WITH_TWIG_VARIABLES","rows":4}
+            footer.format: {"type":"select","label":"Format","default":"markdown","options":{"markdown":"Markdown","html":"HTML"}}
+            footer.route: {"type":"text","label":"ORB.UI.PAGE_ROUTE","placeholder":"/footer"}
+            footer.partial: {"type":"text","label":"ORB.UI.TWIG_PARTIAL","placeholder":"partials/credits.html.twig"}
+            footer_links: {"type":"list","label":"Links","fields":{".title":{"type":"text","label":"ORB.UI.TITLE","placeholder":""},".url":{"type":"text","label":"URL","placeholder":""}}}
+            social_links: {"type":"list","label":"ORB.UI.SOCIAL_PROFILES","fields":{".title":{"type":"text","label":"ORB.UI.TITLE","placeholder":""},".url":{"type":"text","label":"URL","placeholder":""},".icon":{"type":"select","label":"ORB.UI.ICON","default":"","options":{"":"–"},"@data-options":"Grav\\Theme\\Aurora::iconOptions"}}}
+        group4:
+          type: tab
+          title: ORB.UI.DOCUMENTATION
+          fields:
+            docs_root: {"type":"text","label":"ORB.UI.ROOT_ROUTE","placeholder":""}
+            docs_toc: {"type":"toggle","label":"ORB.UI.TABLE_OF_CONTENTS","highlight":1,"default":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
+            docs_toc_depth: {"type":"select","label":"ORB.UI.DEEPEST_HEADING","default":3,"options":{"2":"H2","3":"H3","4":"H4","5":"H5","6":"H6"}}
+            docs_toc_position: {"type":"select","label":"ORB.UI.CONTENTS_POSITION","default":"right","options":{"right":"ORB.UI.RIGHT","left":"ORB.UI.LEFT","above":"ORB.UI.ABOVE_ARTICLE"}}
+            docs_width: {"type":"select","label":"ORB.UI.ARTICLE_WIDTH","default":"standard","options":{"compact":"ORB.UI.COMPACT","standard":"Standard","wide":"ORB.UI.WIDE"}}
+            docs_auto_versions: {"type":"toggle","label":"ORB.UI.DISCOVER_VERSION_FOLDERS","highlight":1,"default":0,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
+            docs_redirect: {"type":"toggle","label":"ORB.UI.REDIRECT_UNVERSIONED_PATHS","highlight":1,"default":0,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
+            docs_scoped_search: {"type":"toggle","label":"ORB.UI.SEARCH_THE_CURRENT_MANUAL_AND_VERSION","highlight":1,"default":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
+            docs_htmx: {"type":"toggle","label":"ORB.UI.USE_HTMX_FOR_DOCUMENTATION_NAVIGATION","highlight":1,"default":0,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
+            docs_versions: {"type":"list","label":"ORB.UI.VERSIONS","fields":{".title":{"type":"text","label":"ORB.UI.TITLE","placeholder":""},".url":{"type":"text","label":"URL","placeholder":""}}}
+            edit_url: {"type":"text","label":"ORB.UI.EDIT_BASE_URL","placeholder":""}
+            copy_code: {"type":"toggle","label":"ORB.UI.COPY_CODE","highlight":1,"default":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
+        group5:
+          type: tab
+          title: Plugins
+          fields:
+            comments: {"type":"select","label":"ORB.UI.COMMENTS","default":"auto","options":{"auto":"ORB.UI.AUTOMATIC","manual":"Comments Pro","free":"Comments"}}
+            widgets.archives: {"type":"toggle","label":"ORB.UI.ARCHIVES","highlight":1,"default":0,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
+            widgets.taxonomy: {"type":"toggle","label":"ORB.UI.TAGS","highlight":1,"default":0,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
+            widgets.related: {"type":"toggle","label":"ORB.UI.RELATED_PAGES","highlight":1,"default":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
+            widgets.readingtime: {"type":"toggle","label":"ORB.UI.READING_TIME","highlight":1,"default":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
+            widgets.feeds: {"type":"toggle","label":"ORB.UI.RSS_DISCOVERY","highlight":1,"default":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
+            tabler: {"type":"toggle","label":"ORB.UI.LOAD_TABLER_FONT","highlight":1,"default":0,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
+            custom_css: {"type":"text","label":"ORB.UI.ADDITIONAL_CSS","placeholder":"user://assets/custom.css"}
+        group6:
+          type: tab
+          title: ORB.UI.CUSTOMISATION
+          fields:
+            overrides.width: {"type":"number","label":"ORB.UI.CONTENT_WIDTH_IN_REM","validate":{"type":"int","min":35,"max":112,"required":false}}
+            overrides.scale: {"type":"number","label":"ORB.UI.TYPE_SCALE_IN_PERCENT","validate":{"type":"int","min":85,"max":140,"required":false}}
+            overrides.radius: {"type":"number","label":"ORB.UI.CORNER_RADIUS_IN_PX","validate":{"type":"int","min":0,"max":48,"required":false}}
+            overrides.fonts.sans: {"type":"text","label":"ORB.UI.FONT_SANS","placeholder":""}
+            overrides.fonts.heading: {"type":"text","label":"ORB.UI.FONT_HEADING","placeholder":""}
+            overrides.fonts.heading-hero: {"type":"text","label":"ORB.UI.FONT_HEADING_HERO","placeholder":""}
+            overrides.fonts.serif: {"type":"text","label":"ORB.UI.FONT_SERIF","placeholder":""}
+            overrides.fonts.mono: {"type":"text","label":"ORB.UI.FONT_MONO","placeholder":""}
+        group7:
+          type: tab
+          title: ORB.UI.LIGHT
+          fields:
+            overrides.light.primary: {"type":"text","label":"--color-primary","placeholder":"#RRGGBB"}
+            overrides.light.secondary: {"type":"text","label":"--color-secondary","placeholder":"#RRGGBB"}
+            overrides.light.tertiary: {"type":"text","label":"--color-tertiary","placeholder":"#RRGGBB"}
+            overrides.light.accent: {"type":"text","label":"--color-accent","placeholder":"#RRGGBB"}
+            overrides.light.text-primary: {"type":"text","label":"--color-text-primary","placeholder":"#RRGGBB"}
+            overrides.light.text-secondary: {"type":"text","label":"--color-text-secondary","placeholder":"#RRGGBB"}
+            overrides.light.text-tertiary: {"type":"text","label":"--color-text-tertiary","placeholder":"#RRGGBB"}
+            overrides.light.text-accent: {"type":"text","label":"--color-text-accent","placeholder":"#RRGGBB"}
+            overrides.light.background-primary: {"type":"text","label":"--color-background-primary","placeholder":"#RRGGBB"}
+            overrides.light.background-secondary: {"type":"text","label":"--color-background-secondary","placeholder":"#RRGGBB"}
+            overrides.light.background-tertiary: {"type":"text","label":"--color-background-tertiary","placeholder":"#RRGGBB"}
+            overrides.light.background-accent: {"type":"text","label":"--color-background-accent","placeholder":"#RRGGBB"}
+            overrides.light.on-primary: {"type":"text","label":"--color-on-primary","placeholder":"#RRGGBB"}
+            overrides.light.on-secondary: {"type":"text","label":"--color-on-secondary","placeholder":"#RRGGBB"}
+            overrides.light.on-tertiary: {"type":"text","label":"--color-on-tertiary","placeholder":"#RRGGBB"}
+            overrides.light.on-accent: {"type":"text","label":"--color-on-accent","placeholder":"#RRGGBB"}
+            overrides.light.border: {"type":"text","label":"--color-border","placeholder":"#RRGGBB"}
+            overrides.light.control: {"type":"text","label":"--color-control","placeholder":"#RRGGBB"}
+            overrides.light.focus: {"type":"text","label":"--color-focus","placeholder":"#RRGGBB"}
+            overrides.light.info: {"type":"text","label":"--color-info","placeholder":"#RRGGBB"}
+            overrides.light.success: {"type":"text","label":"--color-success","placeholder":"#RRGGBB"}
+            overrides.light.warning: {"type":"text","label":"--color-warning","placeholder":"#RRGGBB"}
+            overrides.light.error: {"type":"text","label":"--color-error","placeholder":"#RRGGBB"}
+        group8:
+          type: tab
+          title: ORB.UI.DARK
+          fields:
+            overrides.dark.primary: {"type":"text","label":"--color-primary","placeholder":"#RRGGBB"}
+            overrides.dark.secondary: {"type":"text","label":"--color-secondary","placeholder":"#RRGGBB"}
+            overrides.dark.tertiary: {"type":"text","label":"--color-tertiary","placeholder":"#RRGGBB"}
+            overrides.dark.accent: {"type":"text","label":"--color-accent","placeholder":"#RRGGBB"}
+            overrides.dark.text-primary: {"type":"text","label":"--color-text-primary","placeholder":"#RRGGBB"}
+            overrides.dark.text-secondary: {"type":"text","label":"--color-text-secondary","placeholder":"#RRGGBB"}
+            overrides.dark.text-tertiary: {"type":"text","label":"--color-text-tertiary","placeholder":"#RRGGBB"}
+            overrides.dark.text-accent: {"type":"text","label":"--color-text-accent","placeholder":"#RRGGBB"}
+            overrides.dark.background-primary: {"type":"text","label":"--color-background-primary","placeholder":"#RRGGBB"}
+            overrides.dark.background-secondary: {"type":"text","label":"--color-background-secondary","placeholder":"#RRGGBB"}
+            overrides.dark.background-tertiary: {"type":"text","label":"--color-background-tertiary","placeholder":"#RRGGBB"}
+            overrides.dark.background-accent: {"type":"text","label":"--color-background-accent","placeholder":"#RRGGBB"}
+            overrides.dark.on-primary: {"type":"text","label":"--color-on-primary","placeholder":"#RRGGBB"}
+            overrides.dark.on-secondary: {"type":"text","label":"--color-on-secondary","placeholder":"#RRGGBB"}
+            overrides.dark.on-tertiary: {"type":"text","label":"--color-on-tertiary","placeholder":"#RRGGBB"}
+            overrides.dark.on-accent: {"type":"text","label":"--color-on-accent","placeholder":"#RRGGBB"}
+            overrides.dark.border: {"type":"text","label":"--color-border","placeholder":"#RRGGBB"}
+            overrides.dark.control: {"type":"text","label":"--color-control","placeholder":"#RRGGBB"}
+            overrides.dark.focus: {"type":"text","label":"--color-focus","placeholder":"#RRGGBB"}
+            overrides.dark.info: {"type":"text","label":"--color-info","placeholder":"#RRGGBB"}
+            overrides.dark.success: {"type":"text","label":"--color-success","placeholder":"#RRGGBB"}
+            overrides.dark.warning: {"type":"text","label":"--color-warning","placeholder":"#RRGGBB"}
+            overrides.dark.error: {"type":"text","label":"--color-error","placeholder":"#RRGGBB"}

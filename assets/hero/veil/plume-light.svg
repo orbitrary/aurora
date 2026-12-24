@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A double star colours the folds of a polar curtain above a frozen inlet."><title>Polar plume</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="veil-plume-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="veil-plume-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="veil-plume-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-veil-plume-light-soft{50%{opacity:.93}}
+.hero-motion [data-orb-hero="veil-plume-light"] [data-layer="veil"]{animation:aurora-veil-plume-light-soft 12s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="veil-plume-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><path fill="#DEDCFF" d="M439 365Q995 276 886 0H1200Q950 228 1152 342Z"/><path fill="#A5CFF5" d="M483 365Q895 264 910 107Q956 189 941 209Q1082 113 1056 0H1173Q1016 217 1186 276Q946 204 919 237Z"/><path fill="#558EE1" d="M666 321Q941 223 858 63Q958 172 928 234C1048 164 1126 78 1110 0H1162Q1103 200 960 246Z"/><path fill="#7146DA" data-fill="primary" d="M764 322C1047 240 782 196 995 0H1081C841 173 1078 234 764 322"/><path fill="#1965D4" data-fill="accent" d="M889 272C996 205 845 99 1001 64C874 150 1028 185 889 272"/><g data-layer="veil"><g opacity="0.13"><path fill="none" stroke="#F4FFFF" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" d="M652 337Q973 249 926 165Q897 94 998 39"/></g><path fill="none" stroke="#F4FFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M652 337Q973 249 926 165Q897 94 998 39"/><path fill="#20B9D2" d="M710 325Q1031 199 1106 98Q1046 207 710 325"/></g><g transform="translate(973 161) scale(1.1)"><path fill="#FFFFFF" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#FFFFFF" cx="973" cy="161" rx="3.08" ry="3.08"/><g transform="translate(997 140) scale(0.55)"><path fill="#FFFFFF" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#FFFFFF" cx="997" cy="140" rx="1.54" ry="1.54"/><ellipse fill="#FFFFFF" cx="889" cy="99" rx="4" ry="4"/><g transform="translate(770 177) scale(0.35)"><path fill="#7146DA" data-fill="primary" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#7146DA" data-fill="primary" cx="770" cy="177" rx="0.9800000000000001" ry="0.9800000000000001"/><ellipse fill="#1965D4" data-fill="accent" cx="724" cy="223" rx="2" ry="2"/><path fill="#8F7BE6" d="M0 400L561 376L706 316L748 335L865 305L956 343L1044 280L1071 292L1111 248L1200 215V450H-20Z"/><path fill="#322C6D" d="M0 379L563 391L740 346L905 353L1006 335L1200 283V450H-20Z"/><path fill="#A5CFF5" d="M705 440L913 351H984L913 370L962 372L866 405L958 440Z"/><path fill="#F4FFFF" d="M888 357L929 352L846 386L884 381L749 439L761 418Z"/><path fill="#192249" d="M0 409L616 396L772 375L607 415L621 440H1043L950 411L1092 388L1049 377L1200 359V450H-20Z"/>
+</g>
+</svg>

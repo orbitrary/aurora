@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Three swallows follow a silver bend in the river."><title>Along the bend</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="fauna-swallow-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="fauna-swallow-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+[data-orb-hero="fauna-swallow-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-fauna-swallow-light-glide{50%{transform:translate(6px,-3px)}}
+.hero-motion [data-orb-hero="fauna-swallow-light"] [data-layer="swift"]{animation:aurora-fauna-swallow-light-glide 17s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="fauna-swallow-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><ellipse fill="#E7E4FF" cx="1002" cy="155" rx="126" ry="126"/><ellipse fill="#D7D1FF" cx="1002" cy="155" rx="105" ry="105"/><path fill="#B7AAFB" d="M0 380C456 378 792 275 902 278Q1073 283 1200 177V440H0Z"/><path fill="#295AC5" d="M0 377Q435 428 683 327Q926 257 1200 259V440H0Z"/><path fill="#6BE1E9" d="M290 440C609 306 773 404 928 300Q904 337 825 349C636 386 687 378 577 440Z"/><path fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M489 428Q528 405 691 378M769 361Q886 343 915 319"/><path fill="#18183E" d="M0 390L315 399L616 333L748 352L538 386L363 440H1200V317L992 399L735 403L605 440V440H0Z"/><g transform="translate(700 212) scale(0.35)"><path fill="#1965D4" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#7146DA" data-fill="primary" cx="807" cy="98" rx="2" ry="2"/><ellipse fill="#7146DA" data-fill="primary" cx="1068" cy="43" rx="3" ry="3"/><g transform="translate(705 138) rotate(-15) scale(0.67)"><path fill="#8051E2" d="M-49 -7Q-12 -13 -3 0Q15 -15 41 -25Q8 -1 -2 8Q-15 -4 -49 -7Z"/></g><g transform="translate(765 165) rotate(-15) scale(0.38)"><path fill="#295AC5" d="M-49 -7Q-12 -13 -3 0Q15 -15 41 -25Q8 -1 -2 8Q-15 -4 -49 -7Z"/></g><g data-layer="swift"><path fill="#18183E" d="M928 189Q867 131 852 53Q915 113 979 155Q997 131 1023 145L1041 145L1029 157Q1029 170 1011 186Q1088 190 1168 248Q1071 208 987 228Q943 219 913 211L781 265L885 192L765 180Z"/><path fill="#1965D4" data-fill="accent" d="M928 189Q905 151 879 103L977 178L1006 175L974 196Z"/><path fill="#FFFFFF" d="M909 204Q981 200 1028 157L985 207Z"/><ellipse fill="#FCFAFF" cx="1012" cy="152" rx="3" ry="3"/></g>
+</g>
+</svg>

@@ -1,0 +1,51 @@
+{# Helpdesk Pro owns its forms, assets and access checks. Available helpers vary by version. #}
+{% if config.plugins['helpdesk-pro'].enabled ?? false %}
+  {% set settings = page.header.orb.helpdesk ?? {} %}
+  {% set view = settings.view ?? 'form' %}
+  {% set panel %}
+    {% if view == 'form' %}
+      {% guard function helpdesk_ticket_form %}
+        {% if orb_has('helpdesk_ticket_form') %}
+          {% set fields = {compact: (settings.compact ?? false) is same as(true)} %}
+          {% if (settings.project ?? '') matches '/^[a-zA-Z0-9_-]{1,80}$/' %}
+            {% set fields = fields|merge({project: settings.project}) %}
+          {% endif %}
+          {{ helpdesk_ticket_form(fields) }}
+        {% endif %}
+      {% endguard %}
+    {% elseif view == 'requests' %}
+      {% guard function helpdesk_my_requests %}
+        {% if orb_has('helpdesk_my_requests') %}
+          {{ helpdesk_my_requests((settings.limit ?? 0) in 1..20 ? settings.limit + 0 : 5) }}
+        {% endif %}
+      {% endguard %}
+    {% elseif view == 'nav' %}
+      {% guard function helpdesk_nav %}
+        {% if orb_has('helpdesk_nav') %}
+          {{ helpdesk_nav() }}
+        {% endif %}
+      {% endguard %}
+    {% elseif view == 'search' %}
+      {% guard function helpdesk_search %}
+        {% if orb_has('helpdesk_search') %}
+          {{ helpdesk_search({suggest: (settings.suggest ?? true) is same as(true)}) }}
+        {% endif %}
+      {% endguard %}
+    {% elseif view == 'feedback' %}
+      {% guard function helpdesk_article_feedback %}
+        {% if orb_has('helpdesk_article_feedback') %}
+          {{ helpdesk_article_feedback(page) }}
+        {% endif %}
+      {% endguard %}
+    {% elseif view == 'contact' %}
+      {% guard function helpdesk_still_stuck %}
+        {% if orb_has('helpdesk_still_stuck') %}
+          {{ helpdesk_still_stuck(page) }}
+        {% endif %}
+      {% endguard %}
+    {% endif %}
+  {% endset %}
+  {% if panel|trim %}
+    <div class="orb-integration orb-helpdesk not-prose">{{ panel }}</div>
+  {% endif %}
+{% endif %}

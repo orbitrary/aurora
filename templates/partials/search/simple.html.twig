@@ -1,0 +1,20 @@
+{% set scope = orb_search_scope() %}
+{% set provider = config.plugins.simplesearch %}
+{% set route = provider.route == '@self' ? page.route : provider.route|default('/search') %}
+{% set destination = orb_url(route) %}
+{% set label = scope ? 'ORB.SEARCH_SCOPE'|t(scope.title) : 'ORB.SEARCH'|t %}
+<form class="orb-search" method="get" role="search" action="{{ destination|e }}">
+  {% if scope %}
+    <input type="hidden" name="orb_scope" value="{{ scope.route|e }}">
+  {% endif %}
+  <input type="search" name="query" value="{{ query|default('')|e }}" required
+         aria-label="{{ label|e }}" placeholder="{{ label|e }}" minlength="{{ provider.min_query_length|default(0)|e }}">
+  <button class="orb-button" type="submit">{{ 'ORB.SEARCH'|t|e }}</button>
+</form>
+{% if scope %}
+  <p class="orb-caption">{{ label|e }}
+    {% if query|default('') %}
+      <a href="{{ destination|e }}?query={{ query|url_encode }}">{{ 'ORB.SEARCH_ALL'|t|e }}</a>
+    {% endif %}
+  </p>
+{% endif %}

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Two opposing shock fronts meet in a bright seam above a sharp ridge."><title>Double bow</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="veil-bow-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="veil-bow-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="veil-bow-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-veil-bow-dark-pulse{50%{opacity:.79}}
+.hero-motion [data-orb-hero="veil-bow-dark"] [data-layer="spark"]{animation:aurora-veil-bow-dark-pulse 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="veil-bow-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><path fill="#292954" d="M128 440C637 441 625 202 893 207C823 132 1061 6 1200 65V333Q1013 300 886 244Q698 385 399 440Z"/><path fill="#21366C" d="M541 440C831 297 682 158 913 224Q1021 25 1200 98Q993 81 944 239Q812 208 773 344Z"/><path fill="#BCA6FF" data-fill="primary" d="M642 333Q691 104 910 222Q754 180 642 333M914 226Q1034 66 1200 183Q1067 131 914 226"/><path fill="#78B9FF" data-fill="accent" d="M621 272Q747 30 917 222Q762 96 621 272M917 222Q1081 13 1200 119Q1067 53 917 222"/><g data-layer="spark"><g transform="translate(917 222) scale(2.05)"><path fill="#FDFBFF" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#FDFBFF" cx="917" cy="222" rx="5.74" ry="5.74"/><ellipse fill="#FDFBFF" cx="917" cy="222" rx="10" ry="10"/><g opacity="0.18"><ellipse fill="#FDFBFF" cx="917" cy="222" rx="15.2" ry="15.2"/></g><path fill="none" stroke="#A6DAF5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M917 175V296"/></g><path fill="#4E448E" d="M0 386Q533 415 736 313L829 344L916 281L981 337L1066 265L1200 311V450H-20Z"/><path fill="#141B42" d="M0 432L440 397L735 346L792 358L916 281L973 354L1200 270V450H-20Z"/><path fill="#A6DAF5" d="M916 281L910 305L866 315L893 301L901 298Z"/><path fill="#090F29" d="M0 413L611 394L824 412L1022 359L1200 355V450H-20Z"/><g transform="translate(810 89) scale(0.3)"><path fill="#BCA6FF" data-fill="primary" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="810" cy="89" rx="0.8400000000000001" ry="0.8400000000000001"/><ellipse fill="#78B9FF" data-fill="accent" cx="1035" cy="111" rx="3" ry="3"/><ellipse fill="#FDFBFF" cx="711" cy="229" rx="4" ry="4"/><g transform="translate(1155 160) scale(0.3)"><path fill="#FDFBFF" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#FDFBFF" cx="1155" cy="160" rx="0.8400000000000001" ry="0.8400000000000001"/>
+</g>
+</svg>

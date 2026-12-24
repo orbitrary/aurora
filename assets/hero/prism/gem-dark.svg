@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A seam of light breaks through the rocks below a violet diamond."><title>Buried fire</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="prism-gem-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="prism-gem-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="prism-gem-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-prism-gem-dark-wink{50%{opacity:.48}}
+.hero-motion [data-orb-hero="prism-gem-dark"] [data-layer="flashes"]{animation:aurora-prism-gem-dark-wink 8s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="prism-gem-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><ellipse fill="#BCA6FF" data-fill="primary" cx="715" cy="201" rx="3" ry="3"/><g transform="translate(1095 154) scale(0.35)"><path fill="#78B9FF" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="1130" cy="75" rx="2" ry="2"/><path fill="#31295E" d="M0 431L543 334L776 256L1200 87V440H0Z"/><path fill="#54438F" d="M0 424L566 345L795 314L1200 136V440H0Z"/><path fill="#45498B" d="M0 420L546 371L750 369L1200 165V440H0Z"/><g transform="translate(958 210) rotate(-15)"><path fill="#BCA6FF" data-fill="primary" d="M-148 -42L-78 -108H78L148 -42L0 117Z"/><path fill="#78B9FF" data-fill="accent" d="M-148 -42H148L0 117Z"/><path fill="#5ED5ED" d="M-148 -42L-78 -108L-57 -42L0 -108L62 -42L78 -108L148 -42Z"/><path fill="#7C5DD4" d="M-57 -42L0 117L62 -42Z"/><path fill="#DFEAFF" d="M-78 -108H0L-58 -42Z M-148 -42H-129L-43 54Z"/><path fill="#1B2253" d="M69 -42L148 -42L0 117Z"/></g><g data-layer="flashes"><g transform="translate(1022 72) scale(1.1)"><path fill="#FDFBFF" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><g transform="translate(824 198) scale(0.6)"><path fill="#FDFBFF" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g></g><path fill="#1B2253" d="M0 421L445 394L648 364L871 305L899 294L1002 256L1115 248L1200 189V440H0Z"/><path fill="#5ED5ED" d="M441 440L711 363L1010 277L898 331L957 315L673 412L810 376L548 440Z"/><path fill="#090D28" d="M715 440L1080 308L1037 342L1200 272V440Z"/>
+</g>
+</svg>

@@ -1,0 +1,66 @@
+{
+  "@alpinejs/csp": {
+    "version": "3.17.6",
+    "released": "2026-12-01T13:37:29.588Z"
+  },
+  "@tabler/icons-webfont": {
+    "version": "3.61.0",
+    "released": "2026-12-21T13:06:51.786Z"
+  },
+  "@fontsource-variable/nunito-sans": {
+    "version": "5.3.1",
+    "released": "2026-12-06T13:27:40.207Z"
+  },
+  "@fontsource-variable/space-grotesk": {
+    "version": "5.3.1",
+    "released": "2026-12-06T13:30:07.790Z"
+  },
+  "@fontsource-variable/sora": {
+    "version": "5.3.1",
+    "released": "2026-12-06T13:26:29.604Z"
+  },
+  "@fontsource-variable/cormorant-garamond": {
+    "version": "5.3.1",
+    "released": "2026-12-06T13:21:58.006Z"
+  },
+  "@fontsource-variable/bricolage-grotesque": {
+    "version": "5.3.2",
+    "released": "2026-12-12T12:22:55.793Z"
+  },
+  "@fontsource-variable/noto-sans": {
+    "version": "5.3.1",
+    "released": "2026-12-06T13:28:54.713Z"
+  },
+  "@fontsource-variable/noto-serif": {
+    "version": "5.3.1",
+    "released": "2026-12-06T13:25:18.415Z"
+  },
+  "@fontsource-variable/noto-emoji": {
+    "version": "5.3.3",
+    "released": "2026-12-06T13:23:47.289Z"
+  },
+  "@fontsource/noto-color-emoji": {
+    "version": "5.3.4",
+    "released": "2026-12-06T13:09:42.516Z"
+  },
+  "@fontsource/ibm-plex-mono": {
+    "version": "5.3.2",
+    "released": "2026-12-06T13:05:32.590Z"
+  },
+  "@fontsource/silkscreen": {
+    "version": "5.3.1",
+    "released": "2026-12-06T13:16:32.945Z"
+  },
+  "tailwindcss": {
+    "version": "4.3.5",
+    "released": "2026-11-06T15:16:02.164Z"
+  },
+  "@tailwindcss/cli": {
+    "version": "4.3.5",
+    "released": "2026-11-06T15:16:12.142Z"
+  },
+  "htmx.org": {
+    "version": "2.0.11",
+    "released": "2026-09-22T20:20:43.983Z"
+  }
+}

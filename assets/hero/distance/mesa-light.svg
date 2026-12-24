@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A river bends around the foot of a steep plateau at moonrise."><title>The high table</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="distance-mesa-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="distance-mesa-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+[data-orb-hero="distance-mesa-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-distance-mesa-light-wash{50%{transform:translateX(4px)}}
+.hero-motion [data-orb-hero="distance-mesa-light"] [data-layer="cirrus"]{animation:aurora-distance-mesa-light-wash 13s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="distance-mesa-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="translate(762 101) scale(0.3)"><path fill="#1965D4" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#7146DA" data-fill="primary" cx="937" cy="157" rx="3" ry="3"/><g transform="translate(1140 68) scale(0.3)"><path fill="#7146DA" data-fill="primary" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#B7AAFB" cx="1069" cy="172" rx="102" ry="102"/><ellipse fill="#8051E2" cx="1069" cy="172" rx="85" ry="85"/><path fill="#D7D1FF" d="M0 409L660 310L869 238L1024 297L1072 240L1200 259V440H0Z"/><path fill="#ACD7FF" d="M0 427L609 332L861 279L1012 319L1200 283V440H0Z"/><path fill="#6864BE" d="M512 412L735 284L774 161L926 155L965 184L993 293L1111 346L813 413Z"/><path fill="#FCFAFF" d="M760 155L926 148L970 183L904 168L809 189Z"/><path fill="#295AC5" d="M920 164L910 287L959 339L1005 307L987 192Z"/><path fill="#18183E" d="M707 313L762 166L877 170L829 195L793 297L882 271L886 172L911 172L924 260L953 314L925 345Z"/><g data-layer="cirrus"><path fill="#B7AAFB" d="M608 277L713 262L876 279L680 276Z M1010 194L1160 186L1200 194L1179 201Z"/><g transform="translate(1100 195) scale(1.03)"><path fill="#FFFFFF" d="M-49 0L45 -1L22 1H5L20 3L-29 4L-15 2Z"/></g></g><path fill="#373479" d="M0 421L480 360L601 370L788 284L969 337L1062 363L1200 296V440H0Z"/><path fill="#6BE1E9" d="M501 440L989 364L934 341L1117 311L985 344L1042 365L636 440Z"/><path fill="#18183E" d="M0 440V386L667 376L832 336L662 410L421 440Z M821 440L1165 338L1200 361V440Z"/>
+</g>
+</svg>

@@ -1,0 +1,23 @@
+title: Panorama
+extends@:
+  type: default
+  context: blueprints://orb-base
+form:
+  fields:
+    tabs:
+      fields:
+        orb:
+          replace-fields@: true
+          type: tab
+          title: Aurora
+          fields:
+            header.anchor: {"type":"text","label":"ORB.UI.ANCHOR","placeholder":""}
+            header.in_nav: {"type":"toggle","label":"ORB.UI.INCLUDE_IN_SECTION_LINKS","highlight":1,"default":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
+            header.hero.art: {"type":"select","label":"Panorama","default":"","options":{"":"ORB.UI.AUTOMATIC","-off":"ORB.UI.HIDE_HERO","-text":"ORB.UI.TEXT_ONLY","-media":"ORB.UI.PAGE_IMAGE"},"@data-options":"Grav\\Theme\\Aurora::heroOptions"}
+            header.hero.image: {"type":"filepicker","label":"ORB.UI.IMAGE_FROM_PAGE_MEDIA","folder":"self@","preview_images":true,"accept":[".jpg",".jpeg",".png",".webp",".avif",".svg"]}
+            header.hero.alt: {"type":"text","label":"ORB.UI.IMAGE_DESCRIPTION","placeholder":""}
+            header.hero.kicker: {"type":"text","label":"ORB.UI.EYEBROW","placeholder":""}
+            header.hero.title: {"type":"text","label":"ORB.UI.HERO_TITLE","placeholder":""}
+            header.hero.body: {"type":"textarea","label":"ORB.UI.INTRODUCTION","rows":4}
+            header.hero.action: {"type":"text","label":"ORB.UI.BUTTON_LABEL","placeholder":""}
+            header.hero.url: {"type":"text","label":"ORB.UI.DESTINATION","placeholder":""}

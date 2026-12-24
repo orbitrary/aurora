@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A fan of polar light bathes an icy channel in turquoise."><title>Northern curtain</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="weather-fan-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="weather-fan-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+[data-orb-hero="weather-fan-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-weather-fan-dark-soft{50%{opacity:.93}}
+.hero-motion [data-orb-hero="weather-fan-dark"] [data-layer="curtain"]{animation:aurora-weather-fan-dark-soft 12s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="weather-fan-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="translate(612 199) scale(0.25)"><path fill="#78B9FF" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="716" cy="75" rx="3" ry="3"/><ellipse fill="#BCA6FF" data-fill="primary" cx="1002" cy="93" rx="4" ry="4"/><g transform="translate(1090 131) scale(0.3)"><path fill="#BCA6FF" data-fill="primary" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="1137" cy="66" rx="3" ry="3"/><path fill="#31295E" d="M0 411Q542 432 711 249Q860 110 1029 221Q1110 224 1200 92V440H0Z"/><path fill="#31518E" d="M0 432Q885 372 914 202Q1138 311 1200 136V440H0Z"/><g data-layer="curtain"><path fill="#7C5DD4" d="M696 317L742 110L758 194L822 58L802 213L838 141L849 330Z"/><path fill="#78B9FF" data-fill="accent" d="M782 337L868 203L997 175L1031 79L1052 193L1176 74L1046 325Z"/><path fill="#5ED5ED" d="M720 341L824 155L801 256L930 128L902 234L1050 115L989 280L1167 141L1069 328Z"/><path fill="#FDFBFF" d="M746 351L833 243L812 315L985 183L933 301L1068 240L1008 321Z"/></g><path fill="#317ACE" d="M0 404L593 344L738 289L853 341L973 293L1048 342L1200 237V440H0Z"/><path fill="#1B2253" d="M0 415Q766 385 902 354Q1050 319 1200 290V440H0Z"/><path fill="#5ED5ED" d="M710 440L881 356L1009 343L943 375L988 372L836 440Z"/><path fill="#090D28" d="M0 429L651 354L830 395L647 440H0Z M998 440L1200 274V440Z"/>
+</g>
+</svg>

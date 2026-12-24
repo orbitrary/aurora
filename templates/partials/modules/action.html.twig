@@ -1,0 +1,6 @@
+{% set href = orb_url(link.url|default('')) %}
+{% if href and link.action %}
+  <a class="{{ button|default(false) ? 'orb-button' : 'ob-link orb-label' }}" href="{{ href|e }}">
+    {{ link.action|e }} {{ orb_svg('icons','arrow-right')|raw }}
+  </a>
+{% endif %}

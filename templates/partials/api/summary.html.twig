@@ -1,0 +1,9 @@
+{# Importers may also write the same description to the Markdown body. #}
+{% set description = (api.description ?? '')|trim %}
+{% if description and description != (page.rawMarkdown ?? '')|trim %}
+  <p class="orb-lead">{{ description|e }}</p>
+{% endif %}
+<div class="endpoint">
+  <strong class="orb-method">{{ api.method|default('GET')|e }}</strong>
+  <code>{{ api.path|default('')|e }}</code>
+</div>

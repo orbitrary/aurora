@@ -1,0 +1,30 @@
+{# Only for manual placement. The plugin still controls the page's comments setting. #}
+{% guard function comments_section %}
+  {% if (visibility.comments ?? true) and (config.plugins['comments-pro'].enabled ?? false) and orb_has('comments_section')
+     and (page.header.comments ?? true) is not same as(false) %}
+    {% set choices = page.header.orb.comments ?? {} %}
+    {% set options = {} %}
+    {% if (choices.view_mode ?? '') in ['tree', 'list', 'flat'] %}
+      {% set options = options|merge({view_mode: choices.view_mode}) %}
+    {% endif %}
+    {% if (choices.form_position ?? '') in ['top', 'bottom'] %}
+      {% set options = options|merge({form_position: choices.form_position}) %}
+    {% endif %}
+    {% if (choices.per_page ?? 0) in 1..100 %}
+      {% set options = options|merge({per_page: choices.per_page + 0}) %}
+    {% endif %}
+    {% if (choices.max_depth ?? 0) in 1..10 %}
+      {% set options = options|merge({max_depth: choices.max_depth + 0}) %}
+    {% endif %}
+    {% if (choices.show_form ?? true) is same as(false) %}
+      {% set options = options|merge({show_form: false}) %}
+    {% endif %}
+    {% if (choices.allow_voting ?? true) is same as(false) %}
+      {% set options = options|merge({allow_voting: false}) %}
+    {% endif %}
+    {% set discussion %}{{ comments_section(options) }}{% endset %}
+    {% if discussion|trim %}
+      <div class="orb-integration orb-comments not-prose">{{ discussion }}</div>
+    {% endif %}
+  {% endif %}
+{% endguard %}

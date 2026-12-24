@@ -1,0 +1,45 @@
+{% extends 'partials/base.html.twig' %}
+{% block content %}
+  {% set blog = page.parent %}
+  {% set cover = not has_banner and page.header.cover ? orb_page_image(page, page.header.cover) : null %}
+  {% if has_banner %}{% include 'partials/hero.html.twig' %}{% endif %}
+  <div class="orb-wrap ob-log">
+    <article class="ob-reader">
+      {% if blog and blog.routable %}
+        <a class="ob-back orb-label orb-no-print" href="{{ blog.url|e }}">{{ orb_svg('icons','arrow-left')|raw }} {{ blog.title|e }}</a>
+      {% endif %}
+      <header class="ob-header">
+        {% include 'partials/modules/byline.html.twig' with {post:page, blog:blog, config:config} only %}
+        {% if not has_banner %}<h1 class="orb-title">{{ page.title|e }}</h1>{% endif %}
+        {% if page.header.subtitle %}<p class="orb-lead">{{ page.header.subtitle|e }}</p>{% endif %}
+        {% if cfg.widgets.readingtime and config.plugins.readingtime.enabled and orb_has_filter('readingtime') %}
+          {% guard filter readingtime %}<p class="orb-caption">{{ page.content|readingtime|e }}</p>{% endguard %}
+        {% endif %}
+      </header>
+      {% if cover %}
+        <figure class="ob-cover">
+          <img src="{{ cover.url|e }}" alt="{{ page.header.cover_alt|default('')|e }}">
+          {% if page.header.cover_caption %}<figcaption class="orb-caption">{{ page.header.cover_caption|e }}</figcaption>{% endif %}
+        </figure>
+      {% elseif not has_banner and page.header.illustration and orb_entry('illustrations',page.header.illustration) %}
+        <div class="ob-figure ob-post-art" aria-hidden="true">{{ orb_svg('illustrations',page.header.illustration)|raw }}</div>
+      {% endif %}
+      <div class="orb-prose" data-orb-profile="{{ page.header.orb.profile|default(config.theme.profile)|e }}">{{ page.content|raw }}</div>
+      {% if config.theme.comments == 'manual' %}
+        {% include 'partials/integrations/comments.html.twig' %}
+      {% endif %}
+    </article>
+    {% if blog and blog.template == 'blog' and (blog.header.neighbors ?? true) %}
+      {% set posts = blog.collection(blog.header.content.items is defined ? 'content' : {items:'@self.children',order:{by:'date',dir:'desc'}}, false) %}
+      {% set earlier = posts.nextSibling(page.path) %}
+      {% set later = posts.prevSibling(page.path) %}
+      {% if earlier.url or later.url %}
+        <nav class="ob-neighbors orb-no-print" aria-label="{{ blog.title|e }}">
+          {% if earlier.url %}<a rel="prev" href="{{ earlier.url|e }}">{{ orb_svg('icons','arrow-left')|raw }} <span>{{ earlier.title|e }}</span></a>{% endif %}
+          {% if later.url %}<a rel="next" href="{{ later.url|e }}"><span>{{ later.title|e }}</span> {{ orb_svg('icons','arrow-right')|raw }}</a>{% endif %}
+        </nav>
+      {% endif %}
+    {% endif %}
+  {{ block('page_widgets') }}
+</div>
+{% endblock %}

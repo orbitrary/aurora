@@ -1,0 +1,76 @@
+enabled: true
+palette: aurora
+mode: system
+allow_mode: true
+profile: standard
+header_sticky: true
+brand: Aurora
+brand_wordmark: true
+brand_layout: auto
+brand_text: ''
+brand_font: space
+brand_height: 34
+brand_files:
+  logo: {}
+  wordmark: {}
+  logo_dark: {}
+  wordmark_dark: {}
+  favicon: {}
+  apple_touch: {}
+nav_depth: 3
+hover_menu: true
+show_languages: true
+search: auto
+breadcrumbs: true
+show_title: false
+sharing_metadata: false
+home_hero: ''
+svg_motion: false
+empty_style: illustration
+comments: auto
+announcements: []
+menu_links: []
+secondary_links: []
+account_menu: false
+social_links: []
+footer:
+  enabled: true
+  since: null
+  content: ''
+  partial: ''
+  route: ''
+  format: markdown
+footer_links: []
+widgets:
+  archives: false
+  taxonomy: false
+  related: true
+  readingtime: true
+  feeds: true
+docs_root: ''
+docs_toc: true
+docs_toc_depth: 3
+docs_toc_position: right
+docs_width: standard
+docs_auto_versions: false
+docs_redirect: false
+docs_scoped_search: true
+docs_htmx: false
+docs_versions: []
+edit_url: ''
+copy_code: true
+tabler: false
+custom_css: ''
+overrides:
+  light: {}
+  dark: {}
+  fonts: {}
+  radius: null
+  width: null
+  scale: null
+tailwind4:
+  input: css/site.css
+  output: build/css/site.css
+  sources: [templates, js, blueprints, 'user://pages', 'user://config', plugin-templates]
+  safelist_files: [available-classes.md]
+default_art: veil-lagoon

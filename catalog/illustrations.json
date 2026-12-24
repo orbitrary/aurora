@@ -1,0 +1,1602 @@
+[
+  {
+    "id": "flight-shuttlecraft",
+    "title": "Shuttle",
+    "title_de": "Raumfähre",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/illustrations/flight/shuttlecraft.svg"
+  },
+  {
+    "id": "flight-probe",
+    "title": "Interstellar probe",
+    "title_de": "Interstellare Sonde",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/illustrations/flight/probe.svg"
+  },
+  {
+    "id": "flight-thruster",
+    "title": "Jet engine",
+    "title_de": "Strahltriebwerk",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/illustrations/flight/thruster.svg"
+  },
+  {
+    "id": "flight-gantry",
+    "title": "Launch tower",
+    "title_de": "Startrampe",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/illustrations/flight/gantry.svg"
+  },
+  {
+    "id": "flight-glove",
+    "title": "Space glove",
+    "title_de": "Raumanzughandschuh",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/illustrations/flight/glove.svg"
+  },
+  {
+    "id": "flight-docking",
+    "title": "Docking module",
+    "title_de": "Andockmodul",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/illustrations/flight/docking.svg"
+  },
+  {
+    "id": "flight-air",
+    "title": "Air supply",
+    "title_de": "Luftvorrat",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/illustrations/flight/air.svg"
+  },
+  {
+    "id": "flight-walk",
+    "title": "Spacewalk",
+    "title_de": "Weltraumspaziergang",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/illustrations/flight/walk.svg"
+  },
+  {
+    "id": "flight-porthole",
+    "title": "Planet through a porthole",
+    "title_de": "Planet im Bullauge",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/illustrations/flight/porthole.svg"
+  },
+  {
+    "id": "flight-tracking",
+    "title": "Tracking dish",
+    "title_de": "Peilantenne",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/illustrations/flight/tracking.svg"
+  },
+  {
+    "id": "sky-quasar",
+    "title": "Quasar",
+    "title_de": "Quasar",
+    "category": "Deep sky",
+    "category_de": "Tiefer Weltraum",
+    "path": "assets/illustrations/sky/quasar.svg"
+  },
+  {
+    "id": "sky-corona",
+    "title": "Solar corona",
+    "title_de": "Sonnenkorona",
+    "category": "Deep sky",
+    "category_de": "Tiefer Weltraum",
+    "path": "assets/illustrations/sky/corona.svg"
+  },
+  {
+    "id": "sky-asteroids",
+    "title": "Asteroid field",
+    "title_de": "Asteroidenfeld",
+    "category": "Deep sky",
+    "category_de": "Tiefer Weltraum",
+    "path": "assets/illustrations/sky/asteroids.svg"
+  },
+  {
+    "id": "sky-jet",
+    "title": "Shooting stars",
+    "title_de": "Sternschnuppen",
+    "category": "Deep sky",
+    "category_de": "Tiefer Weltraum",
+    "path": "assets/illustrations/sky/jet.svg"
+  },
+  {
+    "id": "sky-binary",
+    "title": "Binary system",
+    "title_de": "Doppelstern",
+    "category": "Deep sky",
+    "category_de": "Tiefer Weltraum",
+    "path": "assets/illustrations/sky/binary.svg"
+  },
+  {
+    "id": "sky-supernova",
+    "title": "Supernova",
+    "title_de": "Supernova",
+    "category": "Deep sky",
+    "category_de": "Tiefer Weltraum",
+    "path": "assets/illustrations/sky/supernova.svg"
+  },
+  {
+    "id": "sky-terminator",
+    "title": "Dawn on the horizon",
+    "title_de": "Morgen am Horizont",
+    "category": "Deep sky",
+    "category_de": "Tiefer Weltraum",
+    "path": "assets/illustrations/sky/terminator.svg"
+  },
+  {
+    "id": "sky-celestial",
+    "title": "Celestial sphere",
+    "title_de": "Himmelskugel",
+    "category": "Deep sky",
+    "category_de": "Tiefer Weltraum",
+    "path": "assets/illustrations/sky/celestial.svg"
+  },
+  {
+    "id": "sky-spiral",
+    "title": "Spiral galaxy",
+    "title_de": "Spiralgalaxie",
+    "category": "Deep sky",
+    "category_de": "Tiefer Weltraum",
+    "path": "assets/illustrations/sky/spiral.svg"
+  },
+  {
+    "id": "sky-eclipse",
+    "title": "Lunar eclipse",
+    "title_de": "Mondfinsternis",
+    "category": "Deep sky",
+    "category_de": "Tiefer Weltraum",
+    "path": "assets/illustrations/sky/eclipse.svg"
+  },
+  {
+    "id": "science-helix",
+    "title": "Double helix",
+    "title_de": "Doppelhelix",
+    "category": "Laboratory",
+    "category_de": "Labor",
+    "path": "assets/illustrations/science/helix.svg"
+  },
+  {
+    "id": "science-magnet",
+    "title": "Horseshoe magnet",
+    "title_de": "Hufeisenmagnet",
+    "category": "Laboratory",
+    "category_de": "Labor",
+    "path": "assets/illustrations/science/magnet.svg"
+  },
+  {
+    "id": "science-pipette",
+    "title": "Pipette",
+    "title_de": "Pipette",
+    "category": "Laboratory",
+    "category_de": "Labor",
+    "path": "assets/illustrations/science/pipette.svg"
+  },
+  {
+    "id": "science-microscope",
+    "title": "Microscope",
+    "title_de": "Mikroskop",
+    "category": "Laboratory",
+    "category_de": "Labor",
+    "path": "assets/illustrations/science/microscope.svg"
+  },
+  {
+    "id": "science-molecule",
+    "title": "Molecule",
+    "title_de": "Molekül",
+    "category": "Laboratory",
+    "category_de": "Labor",
+    "path": "assets/illustrations/science/molecule.svg"
+  },
+  {
+    "id": "science-rack",
+    "title": "Test tube rack",
+    "title_de": "Reagenzglasständer",
+    "category": "Laboratory",
+    "category_de": "Labor",
+    "path": "assets/illustrations/science/rack.svg"
+  },
+  {
+    "id": "science-flask",
+    "title": "Conical flask",
+    "title_de": "Erlenmeyerkolben",
+    "category": "Laboratory",
+    "category_de": "Labor",
+    "path": "assets/illustrations/science/flask.svg"
+  },
+  {
+    "id": "science-caliper",
+    "title": "Measuring scale",
+    "title_de": "Messskala",
+    "category": "Laboratory",
+    "category_de": "Labor",
+    "path": "assets/illustrations/science/caliper.svg"
+  },
+  {
+    "id": "science-elements",
+    "title": "Periodic table",
+    "title_de": "Periodensystem",
+    "category": "Laboratory",
+    "category_de": "Labor",
+    "path": "assets/illustrations/science/elements.svg"
+  },
+  {
+    "id": "science-cell",
+    "title": "Cell division",
+    "title_de": "Zellteilung",
+    "category": "Laboratory",
+    "category_de": "Labor",
+    "path": "assets/illustrations/science/cell.svg"
+  },
+  {
+    "id": "earth-waterfall",
+    "title": "Waterfall",
+    "title_de": "Wasserfall",
+    "category": "Landscapes",
+    "category_de": "Landschaften",
+    "path": "assets/illustrations/earth/waterfall.svg"
+  },
+  {
+    "id": "earth-cave",
+    "title": "Limestone cave",
+    "title_de": "Tropfsteinhöhle",
+    "category": "Landscapes",
+    "category_de": "Landschaften",
+    "path": "assets/illustrations/earth/cave.svg"
+  },
+  {
+    "id": "earth-mesa",
+    "title": "Sandstone mesa",
+    "title_de": "Tafelberg",
+    "category": "Landscapes",
+    "category_de": "Landschaften",
+    "path": "assets/illustrations/earth/mesa.svg"
+  },
+  {
+    "id": "earth-canyon",
+    "title": "Canyon trail",
+    "title_de": "Weg durch die Schlucht",
+    "category": "Landscapes",
+    "category_de": "Landschaften",
+    "path": "assets/illustrations/earth/canyon.svg"
+  },
+  {
+    "id": "earth-wave",
+    "title": "Breaking wave",
+    "title_de": "Brandung",
+    "category": "Landscapes",
+    "category_de": "Landschaften",
+    "path": "assets/illustrations/earth/wave.svg"
+  },
+  {
+    "id": "earth-ice",
+    "title": "Drifting iceberg",
+    "title_de": "Treibender Eisberg",
+    "category": "Landscapes",
+    "category_de": "Landschaften",
+    "path": "assets/illustrations/earth/ice.svg"
+  },
+  {
+    "id": "earth-junction",
+    "title": "Fork in the road",
+    "title_de": "Weggabelung",
+    "category": "Landscapes",
+    "category_de": "Landschaften",
+    "path": "assets/illustrations/earth/junction.svg"
+  },
+  {
+    "id": "earth-summit",
+    "title": "Mountain peak",
+    "title_de": "Berggipfel",
+    "category": "Landscapes",
+    "category_de": "Landschaften",
+    "path": "assets/illustrations/earth/summit.svg"
+  },
+  {
+    "id": "earth-island",
+    "title": "Island retreat",
+    "title_de": "Inselidylle",
+    "category": "Landscapes",
+    "category_de": "Landschaften",
+    "path": "assets/illustrations/earth/island.svg"
+  },
+  {
+    "id": "earth-spring",
+    "title": "Hot spring",
+    "title_de": "Thermalquelle",
+    "category": "Landscapes",
+    "category_de": "Landschaften",
+    "path": "assets/illustrations/earth/spring.svg"
+  },
+  {
+    "id": "flora-succulent",
+    "title": "Succulent",
+    "title_de": "Sukkulente",
+    "category": "Botany",
+    "category_de": "Pflanzenwelt",
+    "path": "assets/illustrations/flora/succulent.svg"
+  },
+  {
+    "id": "flora-fir",
+    "title": "Fir grove",
+    "title_de": "Tannenhain",
+    "category": "Botany",
+    "category_de": "Pflanzenwelt",
+    "path": "assets/illustrations/flora/fir.svg"
+  },
+  {
+    "id": "flora-bamboo",
+    "title": "Bamboo stalks",
+    "title_de": "Bambus",
+    "category": "Botany",
+    "category_de": "Pflanzenwelt",
+    "path": "assets/illustrations/flora/bamboo.svg"
+  },
+  {
+    "id": "flora-dandelion",
+    "title": "Dandelion",
+    "title_de": "Pusteblume",
+    "category": "Botany",
+    "category_de": "Pflanzenwelt",
+    "path": "assets/illustrations/flora/dandelion.svg"
+  },
+  {
+    "id": "flora-poppy",
+    "title": "Poppy",
+    "title_de": "Mohnblume",
+    "category": "Botany",
+    "category_de": "Pflanzenwelt",
+    "path": "assets/illustrations/flora/poppy.svg"
+  },
+  {
+    "id": "flora-leaf",
+    "title": "Oak leaf",
+    "title_de": "Eichenblatt",
+    "category": "Botany",
+    "category_de": "Pflanzenwelt",
+    "path": "assets/illustrations/flora/leaf.svg"
+  },
+  {
+    "id": "flora-wheat",
+    "title": "Harvest",
+    "title_de": "Ernte",
+    "category": "Botany",
+    "category_de": "Pflanzenwelt",
+    "path": "assets/illustrations/flora/wheat.svg"
+  },
+  {
+    "id": "flora-tulip",
+    "title": "Tulip",
+    "title_de": "Tulpe",
+    "category": "Botany",
+    "category_de": "Pflanzenwelt",
+    "path": "assets/illustrations/flora/tulip.svg"
+  },
+  {
+    "id": "flora-bulb",
+    "title": "Sprouting bulb",
+    "title_de": "Keimende Zwiebel",
+    "category": "Botany",
+    "category_de": "Pflanzenwelt",
+    "path": "assets/illustrations/flora/bulb.svg"
+  },
+  {
+    "id": "flora-vine",
+    "title": "Grapevine",
+    "title_de": "Weinrebe",
+    "category": "Botany",
+    "category_de": "Pflanzenwelt",
+    "path": "assets/illustrations/flora/vine.svg"
+  },
+  {
+    "id": "fauna-whale",
+    "title": "Blue whale",
+    "title_de": "Blauwal",
+    "category": "Wildlife",
+    "category_de": "Tierwelt",
+    "path": "assets/illustrations/fauna/whale.svg"
+  },
+  {
+    "id": "fauna-owl",
+    "title": "Night owl",
+    "title_de": "Nachteule",
+    "category": "Wildlife",
+    "category_de": "Tierwelt",
+    "path": "assets/illustrations/fauna/owl.svg"
+  },
+  {
+    "id": "fauna-rabbit",
+    "title": "Hare",
+    "title_de": "Hase",
+    "category": "Wildlife",
+    "category_de": "Tierwelt",
+    "path": "assets/illustrations/fauna/rabbit.svg"
+  },
+  {
+    "id": "fauna-penguin",
+    "title": "Penguin",
+    "title_de": "Pinguin",
+    "category": "Wildlife",
+    "category_de": "Tierwelt",
+    "path": "assets/illustrations/fauna/penguin.svg"
+  },
+  {
+    "id": "fauna-swan",
+    "title": "Swan",
+    "title_de": "Schwan",
+    "category": "Wildlife",
+    "category_de": "Tierwelt",
+    "path": "assets/illustrations/fauna/swan.svg"
+  },
+  {
+    "id": "fauna-snail",
+    "title": "Snail",
+    "title_de": "Schnecke",
+    "category": "Wildlife",
+    "category_de": "Tierwelt",
+    "path": "assets/illustrations/fauna/snail.svg"
+  },
+  {
+    "id": "fauna-ladybird",
+    "title": "Ladybird",
+    "title_de": "Marienkäfer",
+    "category": "Wildlife",
+    "category_de": "Tierwelt",
+    "path": "assets/illustrations/fauna/ladybird.svg"
+  },
+  {
+    "id": "fauna-deer",
+    "title": "Deer",
+    "title_de": "Hirsch",
+    "category": "Wildlife",
+    "category_de": "Tierwelt",
+    "path": "assets/illustrations/fauna/deer.svg"
+  },
+  {
+    "id": "fauna-jellyfish",
+    "title": "Jellyfish",
+    "title_de": "Qualle",
+    "category": "Wildlife",
+    "category_de": "Tierwelt",
+    "path": "assets/illustrations/fauna/jellyfish.svg"
+  },
+  {
+    "id": "fauna-squirrel",
+    "title": "Squirrel",
+    "title_de": "Eichhörnchen",
+    "category": "Wildlife",
+    "category_de": "Tierwelt",
+    "path": "assets/illustrations/fauna/squirrel.svg"
+  },
+  {
+    "id": "city-towers",
+    "title": "Twin towers",
+    "title_de": "Zwillingstürme",
+    "category": "Architecture",
+    "category_de": "Architektur",
+    "path": "assets/illustrations/city/towers.svg"
+  },
+  {
+    "id": "city-brick",
+    "title": "Brickwork",
+    "title_de": "Mauerwerk",
+    "category": "Architecture",
+    "category_de": "Architektur",
+    "path": "assets/illustrations/city/brick.svg"
+  },
+  {
+    "id": "city-mill",
+    "title": "Factory",
+    "title_de": "Fabrik",
+    "category": "Architecture",
+    "category_de": "Architektur",
+    "path": "assets/illustrations/city/mill.svg"
+  },
+  {
+    "id": "city-pavilion",
+    "title": "Garden pavilion",
+    "title_de": "Gartenpavillon",
+    "category": "Architecture",
+    "category_de": "Architektur",
+    "path": "assets/illustrations/city/pavilion.svg"
+  },
+  {
+    "id": "city-museum",
+    "title": "Museum",
+    "title_de": "Museum",
+    "category": "Architecture",
+    "category_de": "Architektur",
+    "path": "assets/illustrations/city/museum.svg"
+  },
+  {
+    "id": "city-skyline",
+    "title": "City lights",
+    "title_de": "Lichter der Stadt",
+    "category": "Architecture",
+    "category_de": "Architektur",
+    "path": "assets/illustrations/city/skyline.svg"
+  },
+  {
+    "id": "city-stair",
+    "title": "Steps",
+    "title_de": "Treppenstufen",
+    "category": "Architecture",
+    "category_de": "Architektur",
+    "path": "assets/illustrations/city/stair.svg"
+  },
+  {
+    "id": "city-observatory",
+    "title": "Observatory",
+    "title_de": "Sternwarte",
+    "category": "Architecture",
+    "category_de": "Architektur",
+    "path": "assets/illustrations/city/observatory.svg"
+  },
+  {
+    "id": "city-arch",
+    "title": "Stone arch",
+    "title_de": "Steinbogen",
+    "category": "Architecture",
+    "category_de": "Architektur",
+    "path": "assets/illustrations/city/arch.svg"
+  },
+  {
+    "id": "city-houses",
+    "title": "Neighborhood",
+    "title_de": "Nachbarschaft",
+    "category": "Architecture",
+    "category_de": "Architektur",
+    "path": "assets/illustrations/city/houses.svg"
+  },
+  {
+    "id": "energy-turbine",
+    "title": "Wind turbine",
+    "title_de": "Windkraftanlage",
+    "category": "Energy",
+    "category_de": "Energie",
+    "path": "assets/illustrations/energy/turbine.svg"
+  },
+  {
+    "id": "energy-solar",
+    "title": "Solar array",
+    "title_de": "Solaranlage",
+    "category": "Energy",
+    "category_de": "Energie",
+    "path": "assets/illustrations/energy/solar.svg"
+  },
+  {
+    "id": "energy-hydro",
+    "title": "Reservoir",
+    "title_de": "Stausee",
+    "category": "Energy",
+    "category_de": "Energie",
+    "path": "assets/illustrations/energy/hydro.svg"
+  },
+  {
+    "id": "energy-cycle",
+    "title": "Material cycle",
+    "title_de": "Wertstoffkreislauf",
+    "category": "Energy",
+    "category_de": "Energie",
+    "path": "assets/illustrations/energy/cycle.svg"
+  },
+  {
+    "id": "energy-battery",
+    "title": "Charge level",
+    "title_de": "Ladezustand",
+    "category": "Energy",
+    "category_de": "Energie",
+    "path": "assets/illustrations/energy/battery.svg"
+  },
+  {
+    "id": "energy-plug",
+    "title": "Power plug",
+    "title_de": "Netzstecker",
+    "category": "Energy",
+    "category_de": "Energie",
+    "path": "assets/illustrations/energy/plug.svg"
+  },
+  {
+    "id": "energy-lamp",
+    "title": "Bright idea",
+    "title_de": "Idee",
+    "category": "Energy",
+    "category_de": "Energie",
+    "path": "assets/illustrations/energy/lamp.svg"
+  },
+  {
+    "id": "energy-bolt",
+    "title": "Lightning",
+    "title_de": "Blitz",
+    "category": "Energy",
+    "category_de": "Energie",
+    "path": "assets/illustrations/energy/bolt.svg"
+  },
+  {
+    "id": "energy-heat",
+    "title": "Geothermal energy",
+    "title_de": "Geothermie",
+    "category": "Energy",
+    "category_de": "Energie",
+    "path": "assets/illustrations/energy/heat.svg"
+  },
+  {
+    "id": "energy-line",
+    "title": "Power lines",
+    "title_de": "Stromleitungen",
+    "category": "Energy",
+    "category_de": "Energie",
+    "path": "assets/illustrations/energy/line.svg"
+  },
+  {
+    "id": "transit-metro",
+    "title": "Metro",
+    "title_de": "U-Bahn",
+    "category": "Transport",
+    "category_de": "Verkehr",
+    "path": "assets/illustrations/transit/metro.svg"
+  },
+  {
+    "id": "transit-scooter",
+    "title": "Kick scooter",
+    "title_de": "Tretroller",
+    "category": "Transport",
+    "category_de": "Verkehr",
+    "path": "assets/illustrations/transit/scooter.svg"
+  },
+  {
+    "id": "transit-sail",
+    "title": "Sailboat",
+    "title_de": "Segelboot",
+    "category": "Transport",
+    "category_de": "Verkehr",
+    "path": "assets/illustrations/transit/sail.svg"
+  },
+  {
+    "id": "transit-bus",
+    "title": "City bus",
+    "title_de": "Stadtbus",
+    "category": "Transport",
+    "category_de": "Verkehr",
+    "path": "assets/illustrations/transit/bus.svg"
+  },
+  {
+    "id": "transit-jet",
+    "title": "Airplane",
+    "title_de": "Flugzeug",
+    "category": "Transport",
+    "category_de": "Verkehr",
+    "path": "assets/illustrations/transit/jet.svg"
+  },
+  {
+    "id": "transit-ship",
+    "title": "Passenger ferry",
+    "title_de": "Fähre",
+    "category": "Transport",
+    "category_de": "Verkehr",
+    "path": "assets/illustrations/transit/ship.svg"
+  },
+  {
+    "id": "transit-cabin",
+    "title": "Cable car",
+    "title_de": "Seilbahn",
+    "category": "Transport",
+    "category_de": "Verkehr",
+    "path": "assets/illustrations/transit/cabin.svg"
+  },
+  {
+    "id": "transit-truck",
+    "title": "Delivery truck",
+    "title_de": "Lieferwagen",
+    "category": "Transport",
+    "category_de": "Verkehr",
+    "path": "assets/illustrations/transit/truck.svg"
+  },
+  {
+    "id": "transit-ticket",
+    "title": "Travel ticket",
+    "title_de": "Fahrkarte",
+    "category": "Transport",
+    "category_de": "Verkehr",
+    "path": "assets/illustrations/transit/ticket.svg"
+  },
+  {
+    "id": "transit-navigation",
+    "title": "Directions",
+    "title_de": "Wegweiser",
+    "category": "Transport",
+    "category_de": "Verkehr",
+    "path": "assets/illustrations/transit/navigation.svg"
+  },
+  {
+    "id": "shop-saw",
+    "title": "Hand saw",
+    "title_de": "Handsäge",
+    "category": "Workshop",
+    "category_de": "Werkstatt",
+    "path": "assets/illustrations/shop/saw.svg"
+  },
+  {
+    "id": "shop-hammer",
+    "title": "Claw hammer",
+    "title_de": "Klauenhammer",
+    "category": "Workshop",
+    "category_de": "Werkstatt",
+    "path": "assets/illustrations/shop/hammer.svg"
+  },
+  {
+    "id": "shop-driver",
+    "title": "Screwdriver",
+    "title_de": "Schraubendreher",
+    "category": "Workshop",
+    "category_de": "Werkstatt",
+    "path": "assets/illustrations/shop/driver.svg"
+  },
+  {
+    "id": "shop-wrench",
+    "title": "Wrench",
+    "title_de": "Schraubenschlüssel",
+    "category": "Workshop",
+    "category_de": "Werkstatt",
+    "path": "assets/illustrations/shop/wrench.svg"
+  },
+  {
+    "id": "shop-plane",
+    "title": "Wood plane",
+    "title_de": "Handhobel",
+    "category": "Workshop",
+    "category_de": "Werkstatt",
+    "path": "assets/illustrations/shop/plane.svg"
+  },
+  {
+    "id": "shop-vise",
+    "title": "Bench vise",
+    "title_de": "Schraubstock",
+    "category": "Workshop",
+    "category_de": "Werkstatt",
+    "path": "assets/illustrations/shop/vise.svg"
+  },
+  {
+    "id": "shop-bolt",
+    "title": "Threaded bolt",
+    "title_de": "Gewindebolzen",
+    "category": "Workshop",
+    "category_de": "Werkstatt",
+    "path": "assets/illustrations/shop/bolt.svg"
+  },
+  {
+    "id": "shop-helmet",
+    "title": "Hard hat",
+    "title_de": "Schutzhelm",
+    "category": "Workshop",
+    "category_de": "Werkstatt",
+    "path": "assets/illustrations/shop/helmet.svg"
+  },
+  {
+    "id": "shop-barrow",
+    "title": "Wheelbarrow",
+    "title_de": "Schubkarre",
+    "category": "Workshop",
+    "category_de": "Werkstatt",
+    "path": "assets/illustrations/shop/barrow.svg"
+  },
+  {
+    "id": "shop-trowel",
+    "title": "Trowel",
+    "title_de": "Maurerkelle",
+    "category": "Workshop",
+    "category_de": "Werkstatt",
+    "path": "assets/illustrations/shop/trowel.svg"
+  },
+  {
+    "id": "interface-browser",
+    "title": "Browser window",
+    "title_de": "Browserfenster",
+    "category": "Interface",
+    "category_de": "Oberfläche",
+    "path": "assets/illustrations/interface/browser.svg"
+  },
+  {
+    "id": "interface-phone",
+    "title": "Mobile view",
+    "title_de": "Mobilansicht",
+    "category": "Interface",
+    "category_de": "Oberfläche",
+    "path": "assets/illustrations/interface/phone.svg"
+  },
+  {
+    "id": "interface-dashboard",
+    "title": "Dashboard",
+    "title_de": "Übersicht",
+    "category": "Interface",
+    "category_de": "Oberfläche",
+    "path": "assets/illustrations/interface/dashboard.svg"
+  },
+  {
+    "id": "interface-search",
+    "title": "Search results",
+    "title_de": "Suchergebnisse",
+    "category": "Interface",
+    "category_de": "Oberfläche",
+    "path": "assets/illustrations/interface/search.svg"
+  },
+  {
+    "id": "interface-login",
+    "title": "Sign in",
+    "title_de": "Anmelden",
+    "category": "Interface",
+    "category_de": "Oberfläche",
+    "path": "assets/illustrations/interface/login.svg"
+  },
+  {
+    "id": "interface-share",
+    "title": "Share link",
+    "title_de": "Link teilen",
+    "category": "Interface",
+    "category_de": "Oberfläche",
+    "path": "assets/illustrations/interface/share.svg"
+  },
+  {
+    "id": "interface-settings",
+    "title": "Settings",
+    "title_de": "Einstellungen",
+    "category": "Interface",
+    "category_de": "Oberfläche",
+    "path": "assets/illustrations/interface/settings.svg"
+  },
+  {
+    "id": "interface-plugins",
+    "title": "Plug-ins",
+    "title_de": "Erweiterungen",
+    "category": "Interface",
+    "category_de": "Oberfläche",
+    "path": "assets/illustrations/interface/plugins.svg"
+  },
+  {
+    "id": "interface-sync",
+    "title": "Synchronization",
+    "title_de": "Abgleich",
+    "category": "Interface",
+    "category_de": "Oberfläche",
+    "path": "assets/illustrations/interface/sync.svg"
+  },
+  {
+    "id": "interface-tree",
+    "title": "Page hierarchy",
+    "title_de": "Seitenstruktur",
+    "category": "Interface",
+    "category_de": "Oberfläche",
+    "path": "assets/illustrations/interface/tree.svg"
+  },
+  {
+    "id": "tech-servers",
+    "title": "Server stack",
+    "title_de": "Serverstapel",
+    "category": "Hardware",
+    "category_de": "Hardware",
+    "path": "assets/illustrations/tech/servers.svg"
+  },
+  {
+    "id": "tech-memory",
+    "title": "Memory module",
+    "title_de": "Speichermodul",
+    "category": "Hardware",
+    "category_de": "Hardware",
+    "path": "assets/illustrations/tech/memory.svg"
+  },
+  {
+    "id": "tech-backup",
+    "title": "Backup cartridge",
+    "title_de": "Sicherungskassette",
+    "category": "Hardware",
+    "category_de": "Hardware",
+    "path": "assets/illustrations/tech/backup.svg"
+  },
+  {
+    "id": "tech-save",
+    "title": "Save",
+    "title_de": "Speichern",
+    "category": "Hardware",
+    "category_de": "Hardware",
+    "path": "assets/illustrations/tech/save.svg"
+  },
+  {
+    "id": "tech-signal",
+    "title": "Wireless signal",
+    "title_de": "Funksignal",
+    "category": "Hardware",
+    "category_de": "Hardware",
+    "path": "assets/illustrations/tech/signal.svg"
+  },
+  {
+    "id": "tech-robot",
+    "title": "Robotic arm",
+    "title_de": "Roboterarm",
+    "category": "Hardware",
+    "category_de": "Hardware",
+    "path": "assets/illustrations/tech/robot.svg"
+  },
+  {
+    "id": "tech-terminal",
+    "title": "Command line",
+    "title_de": "Befehlszeile",
+    "category": "Hardware",
+    "category_de": "Hardware",
+    "path": "assets/illustrations/tech/terminal.svg"
+  },
+  {
+    "id": "tech-port",
+    "title": "USB drive",
+    "title_de": "USB-Stick",
+    "category": "Hardware",
+    "category_de": "Hardware",
+    "path": "assets/illustrations/tech/port.svg"
+  },
+  {
+    "id": "tech-mouse",
+    "title": "Computer mouse",
+    "title_de": "Computermaus",
+    "category": "Hardware",
+    "category_de": "Hardware",
+    "path": "assets/illustrations/tech/mouse.svg"
+  },
+  {
+    "id": "tech-chip",
+    "title": "Microchip",
+    "title_de": "Mikrochip",
+    "category": "Hardware",
+    "category_de": "Hardware",
+    "path": "assets/illustrations/tech/chip.svg"
+  },
+  {
+    "id": "data-bars",
+    "title": "Bar chart",
+    "title_de": "Balkendiagramm",
+    "category": "Data and insights",
+    "category_de": "Daten und Analysen",
+    "path": "assets/illustrations/data/bars.svg"
+  },
+  {
+    "id": "data-distribution",
+    "title": "Distribution",
+    "title_de": "Verteilung",
+    "category": "Data and insights",
+    "category_de": "Daten und Analysen",
+    "path": "assets/illustrations/data/distribution.svg"
+  },
+  {
+    "id": "data-scatter",
+    "title": "Scatter plot",
+    "title_de": "Streudiagramm",
+    "category": "Data and insights",
+    "category_de": "Daten und Analysen",
+    "path": "assets/illustrations/data/scatter.svg"
+  },
+  {
+    "id": "data-trend",
+    "title": "Trend forecast",
+    "title_de": "Trendprognose",
+    "category": "Data and insights",
+    "category_de": "Daten und Analysen",
+    "path": "assets/illustrations/data/trend.svg"
+  },
+  {
+    "id": "data-funnel",
+    "title": "Filter by criteria",
+    "title_de": "Nach Kriterien filtern",
+    "category": "Data and insights",
+    "category_de": "Daten und Analysen",
+    "path": "assets/illustrations/data/funnel.svg"
+  },
+  {
+    "id": "data-table",
+    "title": "Data table",
+    "title_de": "Datentabelle",
+    "category": "Data and insights",
+    "category_de": "Daten und Analysen",
+    "path": "assets/illustrations/data/table.svg"
+  },
+  {
+    "id": "data-sort",
+    "title": "Sort by size",
+    "title_de": "Nach Größe sortieren",
+    "category": "Data and insights",
+    "category_de": "Daten und Analysen",
+    "path": "assets/illustrations/data/sort.svg"
+  },
+  {
+    "id": "data-uptime",
+    "title": "Uptime",
+    "title_de": "Verfügbarkeit",
+    "category": "Data and insights",
+    "category_de": "Daten und Analysen",
+    "path": "assets/illustrations/data/uptime.svg"
+  },
+  {
+    "id": "data-storage",
+    "title": "Database",
+    "title_de": "Datenbank",
+    "category": "Data and insights",
+    "category_de": "Daten und Analysen",
+    "path": "assets/illustrations/data/storage.svg"
+  },
+  {
+    "id": "data-matrix",
+    "title": "Heat map",
+    "title_de": "Heatmap",
+    "category": "Data and insights",
+    "category_de": "Daten und Analysen",
+    "path": "assets/illustrations/data/matrix.svg"
+  },
+  {
+    "id": "paper-draft",
+    "title": "Draft pages",
+    "title_de": "Entwurfsseiten",
+    "category": "Writing and publishing",
+    "category_de": "Schreiben und Publizieren",
+    "path": "assets/illustrations/paper/draft.svg"
+  },
+  {
+    "id": "paper-stamp",
+    "title": "Rubber stamp",
+    "title_de": "Stempel",
+    "category": "Writing and publishing",
+    "category_de": "Schreiben und Publizieren",
+    "path": "assets/illustrations/paper/stamp.svg"
+  },
+  {
+    "id": "paper-type",
+    "title": "Typography",
+    "title_de": "Typografie",
+    "category": "Writing and publishing",
+    "category_de": "Schreiben und Publizieren",
+    "path": "assets/illustrations/paper/type.svg"
+  },
+  {
+    "id": "paper-bookmark",
+    "title": "Reading list",
+    "title_de": "Leseliste",
+    "category": "Writing and publishing",
+    "category_de": "Schreiben und Publizieren",
+    "path": "assets/illustrations/paper/bookmark.svg"
+  },
+  {
+    "id": "paper-shelf",
+    "title": "Library shelf",
+    "title_de": "Bibliothek",
+    "category": "Writing and publishing",
+    "category_de": "Schreiben und Publizieren",
+    "path": "assets/illustrations/paper/shelf.svg"
+  },
+  {
+    "id": "paper-archive",
+    "title": "File archive",
+    "title_de": "Aktenarchiv",
+    "category": "Writing and publishing",
+    "category_de": "Schreiben und Publizieren",
+    "path": "assets/illustrations/paper/archive.svg"
+  },
+  {
+    "id": "paper-book",
+    "title": "Open book",
+    "title_de": "Offenes Buch",
+    "category": "Writing and publishing",
+    "category_de": "Schreiben und Publizieren",
+    "path": "assets/illustrations/paper/book.svg"
+  },
+  {
+    "id": "paper-certificate",
+    "title": "Certificate",
+    "title_de": "Urkunde",
+    "category": "Writing and publishing",
+    "category_de": "Schreiben und Publizieren",
+    "path": "assets/illustrations/paper/certificate.svg"
+  },
+  {
+    "id": "paper-discussion",
+    "title": "Conversation",
+    "title_de": "Gespräch",
+    "category": "Writing and publishing",
+    "category_de": "Schreiben und Publizieren",
+    "path": "assets/illustrations/paper/discussion.svg"
+  },
+  {
+    "id": "paper-letter",
+    "title": "Correspondence",
+    "title_de": "Briefwechsel",
+    "category": "Writing and publishing",
+    "category_de": "Schreiben und Publizieren",
+    "path": "assets/illustrations/paper/letter.svg"
+  },
+  {
+    "id": "studio-nib",
+    "title": "Fountain pen",
+    "title_de": "Füllfederhalter",
+    "category": "Graphic arts",
+    "category_de": "Gestaltung",
+    "path": "assets/illustrations/studio/nib.svg"
+  },
+  {
+    "id": "studio-picture",
+    "title": "Picture frame",
+    "title_de": "Bilderrahmen",
+    "category": "Graphic arts",
+    "category_de": "Gestaltung",
+    "path": "assets/illustrations/studio/picture.svg"
+  },
+  {
+    "id": "studio-crop",
+    "title": "Crop area",
+    "title_de": "Bildausschnitt",
+    "category": "Graphic arts",
+    "category_de": "Gestaltung",
+    "path": "assets/illustrations/studio/crop.svg"
+  },
+  {
+    "id": "studio-grid",
+    "title": "Page grid",
+    "title_de": "Seitenraster",
+    "category": "Graphic arts",
+    "category_de": "Gestaltung",
+    "path": "assets/illustrations/studio/grid.svg"
+  },
+  {
+    "id": "studio-vector",
+    "title": "Bézier curve",
+    "title_de": "Bézierkurve",
+    "category": "Graphic arts",
+    "category_de": "Gestaltung",
+    "path": "assets/illustrations/studio/vector.svg"
+  },
+  {
+    "id": "studio-colors",
+    "title": "Paint palette",
+    "title_de": "Farbpalette",
+    "category": "Graphic arts",
+    "category_de": "Gestaltung",
+    "path": "assets/illustrations/studio/colors.svg"
+  },
+  {
+    "id": "studio-swatch",
+    "title": "Color swatches",
+    "title_de": "Farbfächer",
+    "category": "Graphic arts",
+    "category_de": "Gestaltung",
+    "path": "assets/illustrations/studio/swatch.svg"
+  },
+  {
+    "id": "studio-easel",
+    "title": "Painting easel",
+    "title_de": "Staffelei",
+    "category": "Graphic arts",
+    "category_de": "Gestaltung",
+    "path": "assets/illustrations/studio/easel.svg"
+  },
+  {
+    "id": "studio-paintbrush",
+    "title": "Paintbrush",
+    "title_de": "Pinsel",
+    "category": "Graphic arts",
+    "category_de": "Gestaltung",
+    "path": "assets/illustrations/studio/paintbrush.svg"
+  },
+  {
+    "id": "studio-projector",
+    "title": "Slide projector",
+    "title_de": "Diaprojektor",
+    "category": "Graphic arts",
+    "category_de": "Gestaltung",
+    "path": "assets/illustrations/studio/projector.svg"
+  },
+  {
+    "id": "sound-brass",
+    "title": "Trumpet",
+    "title_de": "Trompete",
+    "category": "Music and audio",
+    "category_de": "Musik und Audio",
+    "path": "assets/illustrations/sound/brass.svg"
+  },
+  {
+    "id": "sound-harp",
+    "title": "Harp",
+    "title_de": "Harfe",
+    "category": "Music and audio",
+    "category_de": "Musik und Audio",
+    "path": "assets/illustrations/sound/harp.svg"
+  },
+  {
+    "id": "sound-keys",
+    "title": "Keyboard",
+    "title_de": "Klaviatur",
+    "category": "Music and audio",
+    "category_de": "Musik und Audio",
+    "path": "assets/illustrations/sound/keys.svg"
+  },
+  {
+    "id": "sound-drum",
+    "title": "Snare drum",
+    "title_de": "Kleine Trommel",
+    "category": "Music and audio",
+    "category_de": "Musik und Audio",
+    "path": "assets/illustrations/sound/drum.svg"
+  },
+  {
+    "id": "sound-mixer",
+    "title": "Audio mixer",
+    "title_de": "Mischpult",
+    "category": "Music and audio",
+    "category_de": "Musik und Audio",
+    "path": "assets/illustrations/sound/mixer.svg"
+  },
+  {
+    "id": "sound-phones",
+    "title": "Headphones",
+    "title_de": "Kopfhörer",
+    "category": "Music and audio",
+    "category_de": "Musik und Audio",
+    "path": "assets/illustrations/sound/phones.svg"
+  },
+  {
+    "id": "sound-volume",
+    "title": "Volume control",
+    "title_de": "Lautstärkeregler",
+    "category": "Music and audio",
+    "category_de": "Musik und Audio",
+    "path": "assets/illustrations/sound/volume.svg"
+  },
+  {
+    "id": "sound-wave",
+    "title": "Sound wave",
+    "title_de": "Schallwelle",
+    "category": "Music and audio",
+    "category_de": "Musik und Audio",
+    "path": "assets/illustrations/sound/wave.svg"
+  },
+  {
+    "id": "sound-note",
+    "title": "Eighth notes",
+    "title_de": "Achtelnoten",
+    "category": "Music and audio",
+    "category_de": "Musik und Audio",
+    "path": "assets/illustrations/sound/note.svg"
+  },
+  {
+    "id": "sound-speaker",
+    "title": "Loudspeaker",
+    "title_de": "Lautsprecher",
+    "category": "Music and audio",
+    "category_de": "Musik und Audio",
+    "path": "assets/illustrations/sound/speaker.svg"
+  },
+  {
+    "id": "food-bread",
+    "title": "Fresh bread",
+    "title_de": "Frisches Brot",
+    "category": "Kitchen",
+    "category_de": "Küche",
+    "path": "assets/illustrations/food/bread.svg"
+  },
+  {
+    "id": "food-coffee",
+    "title": "Coffee break",
+    "title_de": "Kaffeepause",
+    "category": "Kitchen",
+    "category_de": "Küche",
+    "path": "assets/illustrations/food/coffee.svg"
+  },
+  {
+    "id": "food-citrus",
+    "title": "Citrus slice",
+    "title_de": "Zitrusscheibe",
+    "category": "Kitchen",
+    "category_de": "Küche",
+    "path": "assets/illustrations/food/citrus.svg"
+  },
+  {
+    "id": "food-cherries",
+    "title": "Cherries",
+    "title_de": "Kirschen",
+    "category": "Kitchen",
+    "category_de": "Küche",
+    "path": "assets/illustrations/food/cherries.svg"
+  },
+  {
+    "id": "food-noodles",
+    "title": "Bowl of noodles",
+    "title_de": "Nudelschale",
+    "category": "Kitchen",
+    "category_de": "Küche",
+    "path": "assets/illustrations/food/noodles.svg"
+  },
+  {
+    "id": "food-maki",
+    "title": "Sushi rolls",
+    "title_de": "Sushirollen",
+    "category": "Kitchen",
+    "category_de": "Küche",
+    "path": "assets/illustrations/food/maki.svg"
+  },
+  {
+    "id": "food-apple",
+    "title": "Apple",
+    "title_de": "Apfel",
+    "category": "Kitchen",
+    "category_de": "Küche",
+    "path": "assets/illustrations/food/apple.svg"
+  },
+  {
+    "id": "food-pie",
+    "title": "Fruit pie",
+    "title_de": "Obstkuchen",
+    "category": "Kitchen",
+    "category_de": "Küche",
+    "path": "assets/illustrations/food/pie.svg"
+  },
+  {
+    "id": "food-carton",
+    "title": "Milk carton",
+    "title_de": "Milchpackung",
+    "category": "Kitchen",
+    "category_de": "Küche",
+    "path": "assets/illustrations/food/carton.svg"
+  },
+  {
+    "id": "food-spices",
+    "title": "Salt and pepper",
+    "title_de": "Salz und Pfeffer",
+    "category": "Kitchen",
+    "category_de": "Küche",
+    "path": "assets/illustrations/food/spices.svg"
+  },
+  {
+    "id": "market-bag",
+    "title": "Shopping bag",
+    "title_de": "Einkaufstasche",
+    "category": "Commerce",
+    "category_de": "Handel",
+    "path": "assets/illustrations/market/bag.svg"
+  },
+  {
+    "id": "market-payment",
+    "title": "Payment card",
+    "title_de": "Zahlungskarte",
+    "category": "Commerce",
+    "category_de": "Handel",
+    "path": "assets/illustrations/market/payment.svg"
+  },
+  {
+    "id": "market-coins",
+    "title": "Coin stack",
+    "title_de": "Münzstapel",
+    "category": "Commerce",
+    "category_de": "Handel",
+    "path": "assets/illustrations/market/coins.svg"
+  },
+  {
+    "id": "market-store",
+    "title": "Storefront",
+    "title_de": "Ladenfront",
+    "category": "Commerce",
+    "category_de": "Handel",
+    "path": "assets/illustrations/market/store.svg"
+  },
+  {
+    "id": "market-package",
+    "title": "Parcel",
+    "title_de": "Paket",
+    "category": "Commerce",
+    "category_de": "Handel",
+    "path": "assets/illustrations/market/package.svg"
+  },
+  {
+    "id": "market-tag",
+    "title": "Price tag",
+    "title_de": "Preisschild",
+    "category": "Commerce",
+    "category_de": "Handel",
+    "path": "assets/illustrations/market/tag.svg"
+  },
+  {
+    "id": "market-cart",
+    "title": "Shopping cart",
+    "title_de": "Warenkorb",
+    "category": "Commerce",
+    "category_de": "Handel",
+    "path": "assets/illustrations/market/cart.svg"
+  },
+  {
+    "id": "market-barcode",
+    "title": "Barcode",
+    "title_de": "Strichcode",
+    "category": "Commerce",
+    "category_de": "Handel",
+    "path": "assets/illustrations/market/barcode.svg"
+  },
+  {
+    "id": "market-receipt",
+    "title": "Receipt",
+    "title_de": "Kassenbon",
+    "category": "Commerce",
+    "category_de": "Handel",
+    "path": "assets/illustrations/market/receipt.svg"
+  },
+  {
+    "id": "market-gift",
+    "title": "Gift box",
+    "title_de": "Geschenkbox",
+    "category": "Commerce",
+    "category_de": "Handel",
+    "path": "assets/illustrations/market/gift.svg"
+  },
+  {
+    "id": "play-paddle",
+    "title": "Table tennis",
+    "title_de": "Tischtennis",
+    "category": "Games",
+    "category_de": "Spiele",
+    "path": "assets/illustrations/play/paddle.svg"
+  },
+  {
+    "id": "play-die",
+    "title": "Six-sided die",
+    "title_de": "Spielwürfel",
+    "category": "Games",
+    "category_de": "Spiele",
+    "path": "assets/illustrations/play/die.svg"
+  },
+  {
+    "id": "play-maze",
+    "title": "Maze",
+    "title_de": "Labyrinth",
+    "category": "Games",
+    "category_de": "Spiele",
+    "path": "assets/illustrations/play/maze.svg"
+  },
+  {
+    "id": "play-domino",
+    "title": "Domino",
+    "title_de": "Dominostein",
+    "category": "Games",
+    "category_de": "Spiele",
+    "path": "assets/illustrations/play/domino.svg"
+  },
+  {
+    "id": "play-cup",
+    "title": "Trophy",
+    "title_de": "Pokal",
+    "category": "Games",
+    "category_de": "Spiele",
+    "path": "assets/illustrations/play/cup.svg"
+  },
+  {
+    "id": "play-crown",
+    "title": "Crown",
+    "title_de": "Krone",
+    "category": "Games",
+    "category_de": "Spiele",
+    "path": "assets/illustrations/play/crown.svg"
+  },
+  {
+    "id": "play-rook",
+    "title": "Chess rook",
+    "title_de": "Schachturm",
+    "category": "Games",
+    "category_de": "Spiele",
+    "path": "assets/illustrations/play/rook.svg"
+  },
+  {
+    "id": "play-console",
+    "title": "Handheld console",
+    "title_de": "Handheld-Konsole",
+    "category": "Games",
+    "category_de": "Spiele",
+    "path": "assets/illustrations/play/console.svg"
+  },
+  {
+    "id": "play-joystick",
+    "title": "Joystick",
+    "title_de": "Joystick",
+    "category": "Games",
+    "category_de": "Spiele",
+    "path": "assets/illustrations/play/joystick.svg"
+  },
+  {
+    "id": "play-sword",
+    "title": "Adventure",
+    "title_de": "Abenteuer",
+    "category": "Games",
+    "category_de": "Spiele",
+    "path": "assets/illustrations/play/sword.svg"
+  },
+  {
+    "id": "outdoor-pack",
+    "title": "Backpack",
+    "title_de": "Rucksack",
+    "category": "Outdoors",
+    "category_de": "Unterwegs",
+    "path": "assets/illustrations/outdoor/pack.svg"
+  },
+  {
+    "id": "outdoor-camera",
+    "title": "Camera",
+    "title_de": "Kamera",
+    "category": "Outdoors",
+    "category_de": "Unterwegs",
+    "path": "assets/illustrations/outdoor/camera.svg"
+  },
+  {
+    "id": "outdoor-path",
+    "title": "Trail map",
+    "title_de": "Wanderkarte",
+    "category": "Outdoors",
+    "category_de": "Unterwegs",
+    "path": "assets/illustrations/outdoor/path.svg"
+  },
+  {
+    "id": "outdoor-rope",
+    "title": "Climbing rope",
+    "title_de": "Kletterseil",
+    "category": "Outdoors",
+    "category_de": "Unterwegs",
+    "path": "assets/illustrations/outdoor/rope.svg"
+  },
+  {
+    "id": "outdoor-buoy",
+    "title": "Life buoy",
+    "title_de": "Rettungsring",
+    "category": "Outdoors",
+    "category_de": "Unterwegs",
+    "path": "assets/illustrations/outdoor/buoy.svg"
+  },
+  {
+    "id": "outdoor-clip",
+    "title": "Carabiner",
+    "title_de": "Karabiner",
+    "category": "Outdoors",
+    "category_de": "Unterwegs",
+    "path": "assets/illustrations/outdoor/clip.svg"
+  },
+  {
+    "id": "outdoor-torch",
+    "title": "Flashlight",
+    "title_de": "Taschenlampe",
+    "category": "Outdoors",
+    "category_de": "Unterwegs",
+    "path": "assets/illustrations/outdoor/torch.svg"
+  },
+  {
+    "id": "outdoor-float",
+    "title": "Fishing float",
+    "title_de": "Angelschwimmer",
+    "category": "Outdoors",
+    "category_de": "Unterwegs",
+    "path": "assets/illustrations/outdoor/float.svg"
+  },
+  {
+    "id": "outdoor-board",
+    "title": "Surfboard",
+    "title_de": "Surfbrett",
+    "category": "Outdoors",
+    "category_de": "Unterwegs",
+    "path": "assets/illustrations/outdoor/board.svg"
+  },
+  {
+    "id": "outdoor-wheel",
+    "title": "Ship wheel",
+    "title_de": "Steuerrad",
+    "category": "Outdoors",
+    "category_de": "Unterwegs",
+    "path": "assets/illustrations/outdoor/wheel.svg"
+  }
+]

@@ -1,0 +1,9 @@
+{% extends 'doc.html.twig' %}
+
+{% block before_doc %}
+  {% include 'partials/api/summary.html.twig' with {api: page.header.api ?? {}} %}
+{% endblock %}
+
+{% block after_doc %}
+  {% include 'partials/api/details.html.twig' with {api: page.header.api ?? {}, embedded: false} %}
+{% endblock %}

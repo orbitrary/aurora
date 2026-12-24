@@ -1,0 +1,82 @@
+{% extends 'partials/base.html.twig' %}
+{% block layout_id %}course{% endblock %}
+{% block content %}
+  {% set lesson = page.template == 'lesson' %}
+  {% set course = lesson ? page.parent : page %}
+  {% set lessons = course.template == 'course' ? course.children.visible.routable|filter(item => item.template == 'lesson' and item.published) : [] %}
+  {% set track = lessons and (course.header.course.progress ?? true) %}
+  {% set position = null %}
+  {% set total = 0 %}
+  {% set minutes = 0 %}
+  {% for item in lessons %}
+    {% set duration = item.header.lesson.minutes|default(0) %}
+    {% if duration is iterable or not (duration matches '/^[1-9][0-9]{0,3}$/') or duration > 1440 %}
+      {% set duration = 0 %}
+    {% endif %}
+    {% if item.route == page.route %}
+      {% set position = loop.index0 %}
+      {% set minutes = duration %}
+    {% endif %}
+    {% set total = total + duration %}
+  {% endfor %}
+  <div class="orb-wrap orb-course"{% if track %} data-course="{{ course.route|e }}"{% endif %}>
+    {% if lessons %}
+      <aside class="course-index">
+        <a class="orb-kicker" href="{{ course.url|e }}">{{ course.title|e }}</a>
+        {% if track %}
+          <div class="course-progress" hidden>
+            <label>{{ 'ORB.PROGRESS'|t }} <output aria-live="polite"></output>
+              <progress max="{{ lessons|length }}" value="0"></progress>
+            </label>
+            <p class="orb-caption" data-temporary="{{ 'ORB.TEMP_PROGRESS'|t|e }}">{{ 'ORB.LOCAL_PROGRESS'|t }}</p>
+            <button type="button" class="orb-caption" data-reset="{{ 'ORB.CONFIRM_RESET'|t|e }}">{{ 'ORB.RESET'|t }}</button>
+          </div>
+        {% endif %}
+        <nav aria-label="{{ 'ORB.LESSONS'|t }}">
+          {% set group = '' %}
+          {% for item in lessons %}
+            {% if group != item.header.lesson.group %}
+              {% set group = item.header.lesson.group %}
+              {% if group %}<h2 class="orb-label">{{ group|e }}</h2>{% endif %}
+            {% endif %}
+            <a href="{{ item.url|e }}" data-lesson="{{ item.route|e }}"{% if position is same as(loop.index0) %} aria-current="page"{% endif %}>
+              <span>{{ item.title|e }}</span>
+              <span class="orb-caption" data-complete hidden>{{ 'ORB.DONE'|t }}</span>
+            </a>
+          {% endfor %}
+        </nav>
+      </aside>
+    {% endif %}
+    <div class="course-body">
+      <h1 class="orb-title">{{ page.title|e }}</h1>
+      {% if not lesson %}{% set minutes = total %}{% endif %}
+      {% if minutes > 0 %}<p class="orb-caption">{{ minutes|e }} {{ 'ORB.MINUTES'|t }}</p>{% endif %}
+      {% if opts.description %}<p class="orb-lead">{{ opts.description|e }}</p>{% endif %}
+      {% if lesson %}
+        {% set video = page.media.videos[page.header.lesson.video|default('')] ?? null %}
+        {% set captions = page.media[page.header.lesson.captions|default('')] ?? null %}
+        {% if video %}
+          <video controls playsinline preload="metadata">
+            <source src="{{ video.url|e }}">
+            {% if captions and captions.extension == 'vtt' %}
+              <track kind="captions" src="{{ captions.url|e }}" srclang="{{ lang|e }}" default>
+            {% endif %}
+          </video>
+        {% endif %}
+      {% endif %}
+      <article class="orb-prose" data-orb-profile="{{ opts.profile|default(cfg.profile)|e }}">{{ page.content|raw }}</article>
+      {% if lesson and position is not null %}
+        {% if track %}<label class="orb-complete" hidden><input type="checkbox"> {{ 'ORB.MARK_DONE'|t }}</label>{% endif %}
+        <nav class="doc-pager" aria-label="{{ 'ORB.LESSONS'|t }}">
+          {% for item in lessons %}
+            {% if loop.index0 == position - 1 %}<a rel="prev" href="{{ item.url|e }}">← {{ item.title|e }}</a>{% endif %}
+            {% if loop.index0 == position + 1 %}<a rel="next" href="{{ item.url|e }}">{{ item.title|e }} →</a>{% endif %}
+          {% endfor %}
+          {% if position == lessons|length - 1 %}<a href="{{ course.url|e }}">{{ 'ORB.COURSE'|t }} →</a>{% endif %}
+        </nav>
+      {% elseif not lesson and lessons %}
+        <a class="orb-button" data-resume="{{ 'ORB.RESUME'|t|e }}" href="{{ (lessons|first).url|e }}">{{ 'ORB.START'|t }}</a>
+      {% endif %}
+    </div>
+  </div>
+{% endblock %}

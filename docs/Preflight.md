@@ -1,0 +1,57 @@
+# Check an existing site before switching themes
+
+Run the read-only check from a checkout or unpacked copy of Aurora. Pass the root of the installed Grav site. You can leave the current theme active throughout the check.
+
+~~~sh
+php tools/preflight.php /path/to/grav
+~~~
+
+Use PHP CLI with the site's usual PHP version and extensions. The command loads Grav's installed Composer autoloader for YAML parsing. It does not initialise the site, run plugins, render Twig, clear caches, contact remote services or change any files.
+
+## Choose a target
+
+The default compares `user/pages/` against the Aurora copy containing the command. Add `--theme=slug` to include a child theme's layouts. The checker looks for the child under the selected user directory's `themes/` first, then beside Aurora. The child's theme stream must include `user://themes/aurora`.
+
+~~~sh
+php tools/preflight.php /path/to/grav --theme=comet
+php tools/preflight.php /path/to/grav --user=/path/to/site/user --json
+~~~
+
+For multisite installations, repeat the check for each physical user directory. Pass the directory containing `pages/`, `config/` and `plugins/`. Shared streams and environment-specific configuration can change the live result.
+
+## Interpret the findings
+
+A match means the theme supplies a layout with the expected name. A matching layout can still need changes to the page fields. For example, an existing gallery module can use the same template name while keeping the images under a different key.
+
+~~~text
+aurora: 2 of 3 Markdown files matched a layout. 2 findings.
+pages/01.home/_photos/gallery.en.md [gallery-fields] Use a list under gallery. Move gallery.items up one level if present.
+pages/02.news/post.en.md [unknown-template] No matching theme layout. Check for a plugin or site template.
+~~~
+
+| Finding | What to check |
+| --- | --- |
+| `unknown-template` | Check whether a plugin supplies the page type. Compare the page header with the [available layouts](../README.md#choose-a-layout) before changing any filenames. |
+| `gallery-fields`, `feature-fields`, `hero-fields` | Review nested galleries, older feature labels and top-level hero image fields. Compare a copy of the page with the [module examples](../examples/pages/04.modules/). |
+| `missing-media`, `invalid-media` | Check local filenames for hero images, covers, text modules, gallery images and videos, lesson videos and captions. Check case on the target filesystem. |
+| `plugin-missing`, `plugin-disabled`, `plugin-unknown` | Review the requested integration. A missing optional plugin may change the result without stopping the site. For example, a blog can display all posts without Pagination. |
+| `invalid-header`, `invalid-settings` | Check YAML syntax, closing delimiters and file readability. |
+| `symlink`, `unreadable`, `no-pages` | Inspect omitted content separately or select a different user directory. |
+
+The checker counts Markdown files, including translations and unpublished files. It recognises language suffixes such as `.en.md`, `.de-DE.md` and `.pt_BR.md`, numbered folders, underscore modules and explicit `template` headers. It skips hidden entries and reports symlinks inside the pages tree.
+
+Plugin checks cover explicitly selected search providers, account controls, comments, widgets, the guestbook, contact forms, blog pagination and gallery lightboxes. The checker reads the selected theme's site overrides, checks for the requested plugins' entry files and reads their YAML settings. Automatic choices and theme defaults alone do not trigger plugin findings. A reported missing plugin is a prompt to review the intended behaviour.
+
+The check cannot evaluate dynamic templates, access rules, custom route logic, page bodies or media codecs. Review the report on a private system because relative filenames can identify unpublished pages. Follow the [testing guide](QA.md) on a staging site before switching.
+
+## Automate the check
+
+Use `--json` for one object with `theme`, `files`, `matched` and `findings`. Each finding includes a relative `path`, a stable `code` and an English `message`. The report omits page bodies and YAML values. Invalid input writes an error to standard error.
+
+| Exit status | Meaning |
+| --- | --- |
+| 0 | Scan complete with no findings |
+| 1 | Review findings, including any skipped content |
+| 2 | Check the arguments, installation paths or child theme |
+
+From a source checkout, run `php tools/tests/preflight.php /path/to/grav` to test the command with temporary synthetic pages and configuration.

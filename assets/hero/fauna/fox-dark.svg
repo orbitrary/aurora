@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A violet fox sits on a ridge between the pines at moonrise."><title>Forest lookout</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="fauna-fox-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="fauna-fox-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+[data-orb-hero="fauna-fox-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-fauna-fox-dark-soft{50%{opacity:.93}}
+.hero-motion [data-orb-hero="fauna-fox-dark"] [data-layer="tail"]{animation:aurora-fauna-fox-dark-soft 12s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="fauna-fox-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><ellipse fill="#31295E" cx="915" cy="201" rx="146" ry="146"/><ellipse fill="#FDFBFF" cx="915" cy="201" rx="125" ry="125"/><g transform="translate(691 105) scale(0.3)"><path fill="#78B9FF" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="1079" cy="123" rx="3" ry="3"/><ellipse fill="#BCA6FF" data-fill="primary" cx="775" cy="246" rx="2" ry="2"/><g transform="translate(1121 71) scale(0.35)"><path fill="#BCA6FF" data-fill="primary" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><path fill="#1B3562" d="M0 375Q525 410 749 284Q1011 250 1200 216V440H0Z"/><path fill="#54438F" d="M0 388L504 385L842 326L952 359L1200 277V440H0Z"/><g transform="translate(718 312) scale(1.08)"><path fill="#45498B" d="M-4 0V-21L-30 -18L-12 -54L-23 -50L-9 -87L-15 -85L0 -133L15 -86L10 -89L23 -53L13 -55L33 -24L5 -25V0Z"/></g><g transform="translate(742 321) scale(0.8)"><path fill="#45498B" d="M-4 0V-21L-30 -18L-12 -54L-23 -50L-9 -87L-15 -85L0 -133L15 -86L10 -89L23 -53L13 -55L33 -24L5 -25V0Z"/></g><g transform="translate(1114 302) scale(1.34)"><path fill="#317ACE" d="M-4 0V-21L-30 -18L-12 -54L-23 -50L-9 -87L-15 -85L0 -133L15 -86L10 -89L23 -53L13 -55L33 -24L5 -25V0Z"/></g><path fill="#45498B" d="M0 418L680 359L740 287L832 356L951 376L1200 278V440H0Z"/><path fill="#090D28" d="M876 331L892 278L913 233L911 199L948 144L961 212C988 226 1034 292 997 338L957 354Z"/><path fill="#7C5DD4" d="M956 220Q1033 288 986 332L936 322Q980 266 956 220Z"/><path fill="#DFEAFF" d="M905 239L927 260L909 326L896 326L899 286L882 294Z"/><path fill="#7C5DD4" d="M907 207L884 171L913 173L950 144L959 216L911 258L864 223Z"/><path fill="#DFEAFF" d="M863 220L920 230L956 207L907 262Z"/><path fill="#090D28" d="M865 220L882 220L872 229Z M897 203L914 206L904 211Z M939 163L946 192L929 183Z"/><g data-layer="tail"><path fill="#BCA6FF" data-fill="primary" d="M930 311C970 330 1015 276 1080 270Q1070 350 929 336Z"/><path fill="#DFEAFF" d="M1040 280Q1057 273 1080 270L1061 311L1057 301L1042 305Z"/></g><path fill="#1B2253" d="M0 433L616 371L744 390L859 322L984 339L1200 295V440H0Z"/><path fill="#090D28" d="M0 438Q589 436 792 361L845 362L971 395L1200 343V440H0Z"/><g transform="translate(1185 348) scale(2.1)"><path fill="#090D28" d="M-4 0V-21L-30 -18L-12 -54L-23 -50L-9 -87L-15 -85L0 -133L15 -86L10 -89L23 -53L13 -55L33 -24L5 -25V0Z"/></g>
+</g>
+</svg>

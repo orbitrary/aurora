@@ -1,0 +1,8 @@
+home:
+  alias: /home
+pages:
+  theme: aurora
+languages:
+  supported: [en, de]
+  default_lang: en
+  include_default_lang: false

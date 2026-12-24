@@ -1,0 +1,5 @@
+{% if header.kicker %}<p class="orb-kicker">{{ header.kicker|e }}</p>{% endif %}
+{% if header.show_title ?? true %}<h2 class="orb-section">{{ page.title|e }}</h2>{% endif %}
+{% if content|trim %}
+  <div class="orb-prose" data-orb-profile="{{ header.orb.profile|default(config.theme.profile)|e }}">{{ content|raw }}</div>
+{% endif %}

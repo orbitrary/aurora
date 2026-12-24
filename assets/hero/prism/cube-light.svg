@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A star shines through a cube caught in a crack in the ice."><title>A frozen star</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="prism-cube-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="prism-cube-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+[data-orb-hero="prism-cube-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-prism-cube-light-pulse{50%{opacity:.79}}
+.hero-motion [data-orb-hero="prism-cube-light"] [data-layer="inside"]{animation:aurora-prism-cube-light-pulse 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="prism-cube-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="translate(735 122) scale(0.3)"><path fill="#1965D4" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#7146DA" data-fill="primary" cx="791" cy="235" rx="2" ry="2"/><g transform="translate(1154 205) scale(0.25)"><path fill="#7146DA" data-fill="primary" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><path fill="#E7E4FF" d="M0 397L590 341L1200 87V440H0Z"/><path fill="#ACD7FF" d="M0 420L778 338L1200 129V440H0Z"/><path fill="#7EB8FA" d="M0 391L479 360L795 322L1200 268V440H0Z"/><path fill="#D7D1FF" d="M587 440L936 274L1098 305L823 440Z"/><path fill="#295AC5" d="M746 287V163L938 65L1062 126V268L889 367Z"/><path fill="#8051E2" d="M745 287V163L889 226V367Z"/><path fill="#B7AAFB" d="M745 163L938 65L1062 126L889 226Z"/><path fill="#6BE1E9" d="M745 163L937 90L1051 129L888 217Z"/><path fill="none" stroke="#FCFAFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="M751 169L888 228L1058 130M888 228V358"/><path fill="#7146DA" data-fill="primary" d="M974 273L928 211L939 98L1043 130Z"/><g data-layer="inside"><g transform="translate(975 224) scale(3.2)"><path fill="#FFFFFF" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><g transform="translate(960 156) scale(0.55)"><path fill="#FFFFFF" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><g transform="translate(920 263) scale(0.35)"><path fill="#FFFFFF" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g></g><path fill="#6BE1E9" d="M595 422L893 372L714 440Z"/><path fill="#373479" d="M0 415L460 381L598 357L773 327L829 331L808 356L876 374L759 408L524 440H853L1013 367L1124 280L1200 273V440H0Z"/>
+</g>
+</svg>

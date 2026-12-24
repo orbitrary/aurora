@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Long cloud banks cross a moonlit snowfield, leaving a gap above a solitary pine."><title>Passing cloud</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="seasons-veil-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="seasons-veil-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="seasons-veil-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-seasons-veil-light-wash{50%{transform:translateX(4px)}}
+.hero-motion [data-orb-hero="seasons-veil-light"] [data-layer="cloud"]{animation:aurora-seasons-veil-light-wash 13s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="seasons-veil-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><path fill="#DEDCFF" d="M438 440Q622 288 686 217C835 39 918 173 1200 21V440Z"/><ellipse fill="#8F7BE6" cx="913" cy="188" rx="111" ry="111"/><ellipse fill="#7146DA" data-fill="primary" cx="913" cy="188" rx="97" ry="97"/><ellipse fill="#F4FFFF" cx="921" cy="184" rx="85" ry="85"/><g data-layer="cloud"><path fill="#A5CFF5" d="M547 231L720 198Q777 166 832 192L894 204L930 224L775 209Z M962 179Q1025 152 1084 155Q1127 119 1200 121V167Z"/><path fill="#1965D4" data-fill="accent" d="M868 248Q946 211 1009 232L1170 222L1200 243L1034 236Z"/></g><path fill="#AA90F7" d="M0 397Q665 340 808 267L972 327L1200 264V450H-20Z"/><path fill="#A5CFF5" d="M0 437Q782 285 938 359Q1038 302 1200 286V450H-20Z"/><path fill="#F4FFFF" d="M0 435Q690 365 815 322L973 361Q645 362 0 435"/><g transform="translate(931 356) scale(1.52)"><path fill="#322C6D" d="M0 -100L-12 -54H-9L-17 -31H-12L-22 -8H-3V0H3V-8H20L12 -31H17L8 -54H13Z"/></g><path fill="#1965D4" data-fill="accent" d="M934 353L1082 441H1051L927 356Z"/><path fill="none" stroke="#F4FFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M914 297L931 263L941 271M922 247L931 219L935 233"/><path fill="#192249" d="M0 422Q581 369 792 411L897 440H1122L1200 393V450H-20Z"/><g transform="translate(743 131) scale(0.4)"><path fill="#1965D4" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#1965D4" data-fill="accent" cx="743" cy="131" rx="1.12" ry="1.12"/><ellipse fill="#7146DA" data-fill="primary" cx="769" cy="101" rx="3" ry="3"/><g transform="translate(1087 100) scale(0.3)"><path fill="#7146DA" data-fill="primary" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#7146DA" data-fill="primary" cx="1087" cy="100" rx="0.8400000000000001" ry="0.8400000000000001"/>
+</g>
+</svg>

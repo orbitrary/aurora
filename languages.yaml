@@ -1,0 +1,152 @@
+en:
+  ORB:
+    FEEDS: "Feeds"
+    PLAY_VIDEO: "Play video"
+    VIEW_IMAGE: "View image"
+    ALL_POSTS: "All posts"
+    SEARCH_SCOPE: "Search in %s"
+    SEARCH_ALL: "Search the entire site"
+    API_OVERVIEW: "Endpoints"
+    EXAMPLES: "Examples"
+    TABS: "Tabs"
+    TAB: "Tab"
+    STEPS: "Steps"
+    STEP: "Step"
+    ACCORDION: "Accordion"
+    DISCLOSURE: "Section"
+    FILE_TREE: "File tree"
+    FILE_PATHS: "One path per line"
+    ART: "Illustration"
+    PANEL_OPEN: "Initially open"
+    SECONDARY: "More links"
+    SIGN_IN: "Sign in"
+    SOCIAL: "Social profiles"
+    LESSONS: "Lessons"
+    COURSE: "Course"
+    PROGRESS: "Your progress"
+    MARK_DONE: "Mark as complete"
+    DONE: "Completed"
+    RESUME: "Continue course"
+    START: "Start course"
+    MINUTES: "minutes"
+    RESET: "Reset progress"
+    CONFIRM_RESET: "Clear all completed lessons for this course?"
+    LOCAL_PROGRESS: "Progress is saved in this browser."
+    TEMP_PROGRESS: "Storage unavailable. Progress lasts until you leave the page."
+    NAV: Navigation
+    SKIP: Skip to content
+    TOP: Back to top
+    HOME: Go home
+    SEARCH: Search
+    FIND: Search navigation
+    NONE: No matching menu item.
+    CLOSE: Close
+    LANG: Language
+    LOOK: Appearance
+    MODE: Brightness
+    SYSTEM: System
+    LIGHT: Light
+    DARK: Dark
+    PALETTE: Palette
+    TOC: On this page
+    PAGES: Chapters
+    EDIT: Edit page
+    VERSION: Version
+    ROOT: Overview
+    ARCHIVE: You are reading an earlier edition.
+    LATEST: Go to version
+    PREV: Previous
+    NEXT: Next
+    BLOG_EMPTY: No posts yet.
+    PARAMETERS: Parameters
+    REQUIRED: Required
+    DATE_FORMAT: Y-m-d
+    VISITORS: Guestbook
+    MORE: More entries
+    AGAIN: Could not load entries. Please try again.
+    REQUEST: Request example
+    RESPONSE: Response example
+    RESPONSES: Responses
+    BREADCRUMBS: Breadcrumbs
+    ARCHIVES: Archives
+    TAGS: Tags
+    RELATED: Related pages
+    COPY: Copy
+    COPIED: Copied
+    COPY_MANUALLY: Copy manually
+de:
+  ORB:
+    FEEDS: "Feeds"
+    PLAY_VIDEO: "Video abspielen"
+    VIEW_IMAGE: "Bild ansehen"
+    ALL_POSTS: "Alle Beiträge"
+    SEARCH_SCOPE: "Suchen in %s"
+    SEARCH_ALL: "Gesamte Website durchsuchen"
+    API_OVERVIEW: "Endpunkte"
+    EXAMPLES: "Beispiele"
+    TABS: "Registerkarten"
+    TAB: "Registerkarte"
+    STEPS: "Schritte"
+    STEP: "Schritt"
+    ACCORDION: "Akkordeon"
+    DISCLOSURE: "Abschnitt"
+    FILE_TREE: "Dateibaum"
+    FILE_PATHS: "Ein Pfad pro Zeile"
+    ART: "Illustration"
+    PANEL_OPEN: "Anfangs geöffnet"
+    SECONDARY: "Weitere Links"
+    SIGN_IN: "Anmelden"
+    SOCIAL: "Soziale Profile"
+    LESSONS: "Lektionen"
+    COURSE: "Kurs"
+    PROGRESS: "Dein Fortschritt"
+    MARK_DONE: "Als erledigt markieren"
+    DONE: "Erledigt"
+    RESUME: "Kurs fortsetzen"
+    START: "Kurs beginnen"
+    MINUTES: "Minuten"
+    RESET: "Fortschritt zurücksetzen"
+    CONFIRM_RESET: "Alle abgeschlossenen Lektionen dieses Kurses zurücksetzen?"
+    LOCAL_PROGRESS: "Dein Fortschritt wird in diesem Browser gespeichert."
+    TEMP_PROGRESS: "Speicher nicht verfügbar. Dein Fortschritt gilt nur für diese Seite."
+    NAV: Navigation
+    SKIP: Zum Inhalt
+    TOP: Nach oben
+    HOME: Zur Startseite
+    SEARCH: Suchen
+    FIND: Navigation durchsuchen
+    NONE: Kein passender Menüeintrag.
+    CLOSE: Schließen
+    LANG: Sprache
+    LOOK: Darstellung
+    MODE: Helligkeit
+    SYSTEM: System
+    LIGHT: Hell
+    DARK: Dunkel
+    PALETTE: Farbwelt
+    TOC: Auf dieser Seite
+    PAGES: Kapitel
+    EDIT: Seite bearbeiten
+    VERSION: Version
+    ROOT: Übersicht
+    ARCHIVE: Du liest eine ältere Ausgabe.
+    LATEST: Zur Version
+    PREV: Zurück
+    NEXT: Weiter
+    BLOG_EMPTY: Noch keine Beiträge veröffentlicht.
+    PARAMETERS: Parameter
+    REQUIRED: Erforderlich
+    DATE_FORMAT: d.m.Y
+    VISITORS: Gästebuch
+    MORE: Weitere Einträge
+    AGAIN: Laden fehlgeschlagen. Bitte erneut versuchen.
+    REQUEST: Beispielanfrage
+    RESPONSE: Beispielantwort
+    RESPONSES: Antworten
+    BREADCRUMBS: Seitenpfad
+    ARCHIVES: Archiv
+    TAGS: Stichwörter
+    RELATED: Verwandte Seiten
+    COPY: Kopieren
+    COPIED: Kopiert
+    COPY_MANUALLY: Bitte manuell kopieren

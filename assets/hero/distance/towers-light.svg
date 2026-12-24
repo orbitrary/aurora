@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A white sun silhouettes three jagged snow-capped peaks."><title>Three pinnacles</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="distance-towers-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="distance-towers-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="distance-towers-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-distance-towers-light-wash{50%{transform:translateX(4px)}}
+.hero-motion [data-orb-hero="distance-towers-light"] [data-layer="veil"]{animation:aurora-distance-towers-light-wash 13s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="distance-towers-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="translate(686 97) scale(0.25)"><path fill="#7146DA" data-fill="primary" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#7146DA" data-fill="primary" cx="801" cy="168" rx="2" ry="2"/><g transform="translate(1035 78) scale(0.4)"><path fill="#1965D4" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#7146DA" data-fill="primary" cx="1101" cy="114" rx="3" ry="3"/><ellipse fill="#D7D1FF" cx="944" cy="217" rx="154" ry="154"/><ellipse fill="#FFFFFF" cx="944" cy="217" rx="128" ry="128"/><path fill="#ACD7FF" d="M0 418L563 328L719 236L769 261L923 235L985 215L1200 278V440H0Z"/><path fill="#6864BE" d="M0 437L627 344L699 284L774 133L821 229L853 257L887 195L926 43L984 186L1027 242L1095 137L1200 315V440H0Z"/><path fill="#373479" d="M774 133L749 242L770 231L723 335L842 291L819 231Z M928 44L933 192L894 253L836 344L1018 311L983 201Z M1095 137L1074 247L1104 235L1043 324L1169 309Z"/><path fill="#FCFAFF" d="M738 206L774 133L810 207L777 181L785 216L765 180L764 193Z M886 195L926 43L982 190L934 132L948 186L921 148L903 176L908 148Z M1062 191L1095 137L1134 199L1097 174L1105 204L1084 175Z"/><path fill="#6BE1E9" d="M926 43L919 112L885 192Z M744 196L774 133L766 175Z M1072 175L1095 137L1084 170Z"/><g data-layer="veil"><path fill="#ACD7FF" d="M746 266Q966 198 1178 252L902 234Z"/><path fill="#FCFAFF" d="M600 318L846 255L1009 258L863 264Z"/></g><path fill="#295AC5" d="M0 410C589 407 696 240 878 311L992 351L1200 242V440H0Z"/><path fill="#373479" d="M0 418Q506 379 772 351Q924 322 1133 374L1200 325V440H0Z"/><path fill="#18183E" d="M0 394L572 373L692 354L944 395L1200 386V440H0Z"/>
+</g>
+</svg>

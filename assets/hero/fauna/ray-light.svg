@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A ray trails a loop of light from a planet into the clouds."><title>Cloud rider</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="fauna-ray-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="fauna-ray-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="fauna-ray-light"] [data-stroke="accent"]{stroke:var(--orb-accent,#1965D4)}
+[data-orb-hero="fauna-ray-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-fauna-ray-light-drift{50%{transform:translate(-5px,3px)}}
+.hero-motion [data-orb-hero="fauna-ray-light"] [data-layer="glider"]{animation:aurora-fauna-ray-light-drift 17s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="fauna-ray-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><ellipse fill="#D7D1FF" cx="1084" cy="106" rx="92" ry="92"/><ellipse fill="#B7AAFB" cx="1084" cy="106" rx="65" ry="65"/><path fill="#7146DA" data-fill="primary" d="M1022 87A65 65 0 0 0 1149 111Q1074 155 1022 87Z"/><path fill="none" stroke="#1965D4" data-stroke="accent" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M1154 72C1278 36 1020 152 826 120C676 88 655 302 804 301"/><g transform="translate(712 82) scale(0.45)"><path fill="#7146DA" data-fill="primary" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><g transform="translate(849 189) scale(0.25)"><path fill="#1965D4" data-fill="accent" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#7146DA" data-fill="primary" cx="1189" cy="228" rx="2" ry="2"/><ellipse fill="#7146DA" data-fill="primary" cx="648" cy="181" rx="2" ry="2"/><path fill="#ACD7FF" d="M0 430Q474 378 689 324C927 405 969 286 1200 212V440H0Z"/><path fill="#7EB8FA" d="M0 402Q568 374 779 350C941 330 998 423 1200 292V440H0Z"/><g data-layer="glider"><path fill="none" stroke="#18183E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M932 257C840 269 769 339 711 268C665 208 762 176 838 204"/><path fill="#295AC5" d="M943 276Q870 252 800 125Q938 202 1036 198L1075 176L1070 240L1111 272Q1034 254 979 330Q943 371 882 404Q919 297 943 276Z"/><path fill="#18183E" d="M801 125Q918 195 1040 201L1068 189L1067 240Q999 220 935 256L894 223Z"/><path fill="#6BE1E9" d="M828 150L961 221L930 226L956 242Q899 217 828 150Z M1041 254Q949 323 907 369Q943 308 977 282Z"/><ellipse fill="#FFFFFF" cx="1044" cy="219" rx="3" ry="3"/><ellipse fill="#FFFFFF" cx="1002" cy="207" rx="3" ry="3"/><ellipse fill="#FFFFFF" cx="989" cy="214" rx="3" ry="3"/><ellipse fill="#FFFFFF" cx="980" cy="206" rx="2" ry="2"/></g><path fill="#6864BE" d="M0 380Q561 470 725 389Q840 355 905 398Q1043 383 1200 333V440H0Z"/><path fill="#373479" d="M0 433Q522 394 774 420T1200 383V440H0Z"/>
+</g>
+</svg>

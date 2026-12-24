@@ -1,0 +1,3536 @@
+[
+  {
+    "slug": "archives",
+    "name": "Archives",
+    "version": "2.0.6",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-archives",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.6.0"
+      }
+    ],
+    "integration": "theme",
+    "category": "Explicit Aurora integration",
+    "category_de": "Direkter Anschluss in Aurora",
+    "theme_files": [
+      "templates/partials/integrations/widgets.html.twig",
+      "templates/blog.html.twig"
+    ],
+    "plugin_template": "templates/partials/archives.html.twig",
+    "note": "Enable widgets.archives on a blog with archive data. Check year and month links.",
+    "review": "static-source",
+    "event_keys": [
+      "onPageProcessed",
+      "onPluginsInitialized",
+      "onTwigSiteVariables",
+      "onTwigTemplatePaths"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "breadcrumbs",
+    "name": "Breadcrumbs",
+    "version": "1.6.4",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-breadcrumbs",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.6.0"
+      }
+    ],
+    "integration": "theme",
+    "category": "Explicit Aurora integration",
+    "category_de": "Direkter Anschluss in Aurora",
+    "theme_files": [
+      "templates/layouts/standard.html.twig",
+      "templates/layouts/document.html.twig"
+    ],
+    "plugin_template": "templates/partials/breadcrumbs.html.twig",
+    "note": "Set breadcrumbs to true. A trail appears below the header on non-home pages with breadcrumb data.",
+    "review": "static-source",
+    "event_keys": [
+      "onPluginsInitialized",
+      "onTwigSiteVariables",
+      "onTwigTemplatePaths"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "comments",
+    "name": "Comments",
+    "version": "1.2.11",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-comments",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "form",
+        "version": "*"
+      },
+      {
+        "name": "email",
+        "version": "*"
+      }
+    ],
+    "integration": "theme",
+    "category": "Explicit Aurora integration",
+    "category_de": "Direkter Anschluss in Aurora",
+    "theme_files": [
+      "templates/partials/integrations/widgets.html.twig",
+      "templates/default.html.twig",
+      "templates/item.html.twig",
+      "templates/blog.html.twig"
+    ],
+    "plugin_template": "templates/partials/comments.html.twig",
+    "note": "Set comments to free and enable the target routes in Comments. A page may opt out with comments set to false. Verify submission and moderation.",
+    "review": "static-source",
+    "event_keys": [
+      "onAdminMenu",
+      "onDataTypeExcludeFromDataManagerPluginHook",
+      "onFormPageHeaderProcessed",
+      "onFormProcessed",
+      "onPageInitialized",
+      "onPluginsInitialized",
+      "onTwigSiteVariables",
+      "onTwigTemplatePaths"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "error",
+    "name": "Error",
+    "version": "2.0.6",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-error",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.7.0"
+      }
+    ],
+    "integration": "theme",
+    "category": "Explicit Aurora integration",
+    "category_de": "Direkter Anschluss in Aurora",
+    "theme_files": [
+      "templates/error.html.twig"
+    ],
+    "plugin_template": null,
+    "note": "The theme renders the HTML error status and illustration. Verify the response status and non-HTML requests separately.",
+    "review": "static-source",
+    "event_keys": [
+      "onCliInitialize",
+      "onGetPageTemplates",
+      "onPageNotFound",
+      "onTwigTemplatePaths"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "feed",
+    "name": "Feed",
+    "version": "1.10.4",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-feed",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.6.0"
+      }
+    ],
+    "integration": "theme",
+    "category": "Explicit Aurora integration",
+    "category_de": "Direkter Anschluss in Aurora",
+    "theme_files": [
+      "templates/layouts/document.html.twig",
+      "templates/partials/integrations/widgets.html.twig"
+    ],
+    "plugin_template": "templates/feed.rss.twig",
+    "note": "Enable widgets.feeds for RSS and Atom links on blog pages. Check both feed routes and the collection.",
+    "review": "static-source",
+    "event_keys": [
+      "onBlueprintCreated",
+      "onCollectionProcessed",
+      "onPageHeaders",
+      "onPageInitialized",
+      "onPluginsInitialized",
+      "onTwigExtensions",
+      "onTwigTemplatePaths"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "form",
+    "name": "Form",
+    "version": "9.2.17",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-form",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.7.51"
+      }
+    ],
+    "integration": "theme",
+    "category": "Explicit Aurora integration",
+    "category_de": "Direkter Anschluss in Aurora",
+    "theme_files": [
+      "templates/modular/contact.html.twig",
+      "templates/partials/base.html.twig"
+    ],
+    "plugin_template": "templates/forms/form.html.twig",
+    "note": "The contact module includes the configured form. The plugin also supplies its own form page. Check validation, process actions and redirects.",
+    "review": "static-source",
+    "event_keys": [
+      "onBuildTwigSandboxPolicy",
+      "onFormFieldTypes",
+      "onFormProcessed",
+      "onFormValidationError",
+      "onFormValidationProcessed",
+      "onGetPageTemplates",
+      "onPageContent",
+      "onPageInitialized",
+      "onPageProcessed",
+      "onPagesInitialized",
+      "onPluginsInitialized",
+      "onShortcodeHandlers",
+      "onTwigExtensions",
+      "onTwigInitialized",
+      "onTwigPageVariables",
+      "onTwigSiteVariables",
+      "onTwigTemplatePaths"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "langswitcher",
+    "name": "LangSwitcher",
+    "version": "3.4.3",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-langswitcher",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.7.37"
+      }
+    ],
+    "integration": "theme",
+    "category": "Explicit Aurora integration",
+    "category_de": "Direkter Anschluss in Aurora",
+    "theme_files": [
+      "templates/partials/languages.html.twig",
+      "templates/layouts/document.html.twig"
+    ],
+    "plugin_template": "templates/partials/langswitcher.html.twig",
+    "note": "Enable show_languages and configure multiple languages. Verify translated routes and the hreflang links in the document head.",
+    "review": "static-source",
+    "event_keys": [
+      "onPluginsInitialized",
+      "onTwigInitialized",
+      "onTwigSiteVariables",
+      "onTwigTemplatePaths"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "pagination",
+    "name": "Pagination",
+    "version": "1.4.10",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-pagination",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.6.0"
+      }
+    ],
+    "integration": "theme",
+    "category": "Explicit Aurora integration",
+    "category_de": "Direkter Anschluss in Aurora",
+    "theme_files": [
+      "templates/blog.html.twig"
+    ],
+    "plugin_template": "templates/partials/pagination.html.twig",
+    "note": "Enable pagination in the blog collection. Test the first, intermediate and last pages as well as an empty collection.",
+    "review": "static-source",
+    "event_keys": [
+      "onCollectionProcessed",
+      "onPageInitialized",
+      "onPluginsInitialized",
+      "onTwigExtensions",
+      "onTwigSiteVariables",
+      "onTwigTemplatePaths"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "readingtime",
+    "name": "Reading Time",
+    "version": "1.4.2",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-readingtime",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [],
+    "integration": "theme",
+    "category": "Explicit Aurora integration",
+    "category_de": "Direkter Anschluss in Aurora",
+    "theme_files": [
+      "templates/item.html.twig"
+    ],
+    "plugin_template": null,
+    "note": "Enable widgets.readingtime for the guarded readingtime filter on articles. Confirm translated units.",
+    "review": "static-source",
+    "event_keys": [
+      "onPluginsInitialized",
+      "onTwigExtensions"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "relatedpages",
+    "name": "Related Pages",
+    "version": "1.2.9",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-relatedpages",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.5.0"
+      }
+    ],
+    "integration": "theme",
+    "category": "Explicit Aurora integration",
+    "category_de": "Direkter Anschluss in Aurora",
+    "theme_files": [
+      "templates/partials/integrations/widgets.html.twig",
+      "templates/default.html.twig",
+      "templates/item.html.twig",
+      "templates/blog.html.twig"
+    ],
+    "plugin_template": "templates/partials/relatedpages.html.twig",
+    "note": "Enable widgets.related. Configure the plugin to supply related_pages on the intended page types.",
+    "review": "static-source",
+    "event_keys": [
+      "onPageInitialized",
+      "onPluginsInitialized",
+      "onTwigSiteVariables",
+      "onTwigTemplatePaths"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "shortcode-core",
+    "name": "Shortcode Core",
+    "version": "6.2.12",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-shortcode-core",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.7.32"
+      }
+    ],
+    "integration": "theme",
+    "category": "Explicit Aurora integration",
+    "category_de": "Direkter Anschluss in Aurora",
+    "theme_files": [
+      "src/Editor.php",
+      "templates/shortcodes/orb-accordion.html.twig",
+      "templates/shortcodes/orb-art.html.twig",
+      "templates/shortcodes/orb-files.html.twig",
+      "templates/shortcodes/orb-hero.html.twig",
+      "templates/shortcodes/orb-icon.html.twig",
+      "templates/shortcodes/orb-panel.html.twig",
+      "templates/shortcodes/orb-state.html.twig",
+      "templates/shortcodes/orb-step.html.twig",
+      "templates/shortcodes/orb-steps.html.twig",
+      "templates/shortcodes/orb-tab.html.twig",
+      "templates/shortcodes/orb-tabs.html.twig"
+    ],
+    "plugin_template": null,
+    "note": "Enable Shortcode Core 6 with its stack parser. Aurora registers eleven templates and preserves site definitions.",
+    "review": "static-source",
+    "event_keys": [
+      "onEditorProShortcodeRegister",
+      "onMarkdownInitialized",
+      "onPageContent",
+      "onPageContentProcessed",
+      "onPageContentRaw",
+      "onPluginsInitialized",
+      "onShortcodeHandlers",
+      "onThemeInitialized",
+      "onTwigInitialized",
+      "onTwigTemplatePaths"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "simplesearch",
+    "name": "SimpleSearch",
+    "version": "2.3.5",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-simplesearch",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.7.0"
+      }
+    ],
+    "integration": "theme",
+    "category": "Explicit Aurora integration",
+    "category_de": "Direkter Anschluss in Aurora",
+    "theme_files": [
+      "templates/partials/search/simple.html.twig",
+      "templates/simplesearch_results.html.twig",
+      "src/DocSearch.php",
+      "src/DocEvents.php",
+      "src/Navigation.php"
+    ],
+    "plugin_template": "templates/partials/simplesearch_searchbox.html.twig",
+    "note": "Set search to simplesearch. Test scoped and site-wide queries, language changes and the results page. Choose a separate route from TNTSearch.",
+    "review": "static-source",
+    "event_keys": [
+      "onGetPageTemplates",
+      "onPagesInitialized",
+      "onPluginsInitialized",
+      "onTwigSiteVariables",
+      "onTwigTemplatePaths"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "tailwind4",
+    "name": "Tailwind4",
+    "version": "1.0.10",
+    "publisher": "trilbymedia",
+    "repository": "https://github.com/trilbymedia/grav-plugin-tailwind4",
+    "advertised_grav": [
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=2.0.0"
+      }
+    ],
+    "integration": "theme",
+    "category": "Explicit Aurora integration",
+    "category_de": "Direkter Anschluss in Aurora",
+    "theme_files": [
+      "aurora.yaml",
+      "css/site.css",
+      "available-classes.md"
+    ],
+    "plugin_template": null,
+    "note": "Review tailwind4 input, output, sources and safelist_files. Rebuild and verify dynamic classes, including plugin templates.",
+    "review": "static-source",
+    "event_keys": [
+      "onAdminAfterSave",
+      "onApiMenubarAction",
+      "onApiMenubarItems",
+      "onApiPluginPageInfo",
+      "onApiRegisterRoutes",
+      "onApiSidebarItems",
+      "onPluginsInitialized"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "taxonomylist",
+    "name": "Taxonomy List",
+    "version": "1.4.3",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-taxonomylist",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.6.0"
+      }
+    ],
+    "integration": "theme",
+    "category": "Explicit Aurora integration",
+    "category_de": "Direkter Anschluss in Aurora",
+    "theme_files": [
+      "templates/partials/integrations/widgets.html.twig",
+      "templates/blog.html.twig"
+    ],
+    "plugin_template": "templates/partials/taxonomylist.html.twig",
+    "note": "Enable widgets.taxonomy on blog pages. Add tag values and verify filtered links.",
+    "review": "static-source",
+    "event_keys": [
+      "onPluginsInitialized",
+      "onTwigSiteVariables",
+      "onTwigTemplatePaths"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "tntsearch",
+    "name": "TNT Search",
+    "version": "3.4.11",
+    "publisher": "trilbymedia",
+    "repository": "https://github.com/trilbymedia/grav-plugin-tntsearch",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.7.0"
+      }
+    ],
+    "integration": "theme",
+    "category": "Explicit Aurora integration",
+    "category_de": "Direkter Anschluss in Aurora",
+    "theme_files": [
+      "templates/partials/header.html.twig",
+      "templates/layouts/document.html.twig"
+    ],
+    "plugin_template": "templates/partials/tntsearch.html.twig",
+    "note": "Set search to tntsearch. Build the plugin index and test dropdown, result page and empty queries. Check result route ownership.",
+    "review": "static-source",
+    "event_keys": [
+      "onAdminAfterDelete",
+      "onAdminAfterSave",
+      "onAdminAfterSaveAs",
+      "onAdminMenu",
+      "onAdminTaskExecute",
+      "onApiMenubarAction",
+      "onApiMenubarItems",
+      "onApiRegisterRoutes",
+      "onFlexObjectAfterDelete",
+      "onFlexObjectAfterSave",
+      "onPagesInitialized",
+      "onPluginsInitialized",
+      "onSchedulerInitialized",
+      "onTNTSearchIndex",
+      "onTNTSearchQuery",
+      "onTNTSearchReIndex",
+      "onTwigLoader",
+      "onTwigSiteVariables"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "flex-objects",
+    "name": "Flex Objects",
+    "version": "2.1.1",
+    "publisher": "trilbymedia",
+    "repository": "https://github.com/trilbymedia/grav-plugin-flex-objects",
+    "advertised_grav": [
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=2.2.47"
+      },
+      {
+        "name": "form",
+        "version": ">=6.0.0"
+      },
+      {
+        "name": "api",
+        "version": ">=1.1.37"
+      },
+      {
+        "name": "admin2",
+        "version": ">=2.2.32",
+        "if_installed": true
+      }
+    ],
+    "integration": "templates",
+    "category": "Plugin views and fields",
+    "category_de": "Ansichten und Felder der Plugins",
+    "theme_files": [
+      "templates/partials/base.html.twig"
+    ],
+    "plugin_template": "templates/flex-objects.html.twig",
+    "note": "Plugin pages extend the base layout. Verify the selected directory, front-end views and edit permissions separately.",
+    "review": "static-source",
+    "event_keys": [
+      "onApiBlueprintResolved",
+      "onApiRegisterRoutes",
+      "onApiSidebarItems",
+      "onApiTranslationSources",
+      "onBeforeFlexFormInitialize",
+      "onCliInitialize",
+      "onFlexDeletePlan",
+      "onFlexObjectAfterDelete",
+      "onFlexObjectBeforeDelete",
+      "onFlexObjectBeforeSave",
+      "onFlexObjectMedia",
+      "onFormRegisterTypes",
+      "onGetPageTemplates",
+      "onOutputGenerated",
+      "onPageInitialized",
+      "onPageTask",
+      "onPagesInitialized",
+      "onPluginsInitialized",
+      "onSchedulerInitialized",
+      "onShortcodeHandlers",
+      "onThemeInitialized",
+      "onTwigInitialized",
+      "onTwigTemplatePaths"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "form-captcha-hcaptcha",
+    "name": "Form Captcha hCaptcha",
+    "version": "1.0.4",
+    "publisher": "trilbymedia",
+    "repository": "https://github.com/trilbymedia/grav-plugin-form-captcha-hcaptcha",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.7.0"
+      },
+      {
+        "name": "form",
+        "version": ">=8.0.0"
+      }
+    ],
+    "integration": "templates",
+    "category": "Plugin views and fields",
+    "category_de": "Ansichten und Felder der Plugins",
+    "theme_files": [],
+    "plugin_template": "templates/forms/fields/hcaptcha/hcaptcha.html.twig",
+    "note": "Add the plugin field to a Grav form. Check site keys and challenge behavior with consent settings.",
+    "review": "static-source",
+    "event_keys": [
+      "onCaptchaErrorMessage",
+      "onFormRegisterCaptchaProviders",
+      "onPluginsInitialized",
+      "onTwigTemplatePaths"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "lightslider",
+    "name": "LightSlider",
+    "version": "1.5.5",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-lightslider",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [],
+    "integration": "templates",
+    "category": "Plugin views and fields",
+    "category_de": "Ansichten und Felder der Plugins",
+    "theme_files": [
+      "templates/modular.html.twig"
+    ],
+    "plugin_template": "templates/modular/lightslider.html.twig",
+    "note": "Use its own modular type. Check assets, navigation and focus in the modular page.",
+    "review": "static-source",
+    "event_keys": [
+      "onGetPageBlueprints",
+      "onPluginsInitialized",
+      "onTwigSiteVariables",
+      "onTwigTemplatePaths"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "login",
+    "name": "Login",
+    "version": "3.13.13",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-login",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.7.41"
+      },
+      {
+        "name": "form",
+        "version": ">=8.0.0"
+      },
+      {
+        "name": "email",
+        "version": ">=5.0.0"
+      },
+      {
+        "name": "shortcode-core",
+        "version": ">=6.0.0"
+      }
+    ],
+    "integration": "theme",
+    "category": "Explicit Aurora integration",
+    "category_de": "Direkter Anschluss in Aurora",
+    "theme_files": [
+      "templates/partials/account.html.twig",
+      "templates/partials/base.html.twig"
+    ],
+    "plugin_template": "templates/login.html.twig",
+    "note": "Enable account_menu for the sign-in link and login status. Login supplies account views and actions.",
+    "review": "static-source",
+    "event_keys": [
+      "onAdminSave",
+      "onAdminTwigTemplatePaths",
+      "onApiDashboardNotifications",
+      "onApiRegisterRoutes",
+      "onApiUserListColumnData",
+      "onApiUserListColumns",
+      "onApiUserListRowAction",
+      "onApiUserListRowActions",
+      "onBuildTwigSandboxPolicy",
+      "onFormProcessed",
+      "onPageFallBackUrl",
+      "onPageInitialized",
+      "onPagesInitialized",
+      "onPluginsInitialized",
+      "onShortcodeHandlers",
+      "onTwigInitialized",
+      "onTwigSiteVariables",
+      "onTwigTemplatePaths",
+      "onUserLogin",
+      "onUserLoginAuthenticate",
+      "onUserLoginAuthorize",
+      "onUserLoginAuthorized",
+      "onUserLoginFailure",
+      "onUserLoginGuest",
+      "onUserLogout"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "login-oauth",
+    "name": "Login Plugin OAuth Addon",
+    "version": "1.4.3",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-login-oauth",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "login",
+        "version": ">=2.5.0"
+      }
+    ],
+    "integration": "templates",
+    "category": "Plugin views and fields",
+    "category_de": "Ansichten und Felder der Plugins",
+    "theme_files": [],
+    "plugin_template": "login/templates/partials/login-oauth.html.twig",
+    "note": "Enable providers in the plugin. Review login form placement, provider redirects and account matching on staging.",
+    "review": "static-source",
+    "event_keys": [
+      "onLoginPage",
+      "onPluginsInitialized",
+      "onTwigSiteVariables",
+      "onTwigTemplatePaths",
+      "onUserLoginAuthenticate"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "login-oauth2",
+    "name": "Login OAuth2",
+    "version": "2.4.0",
+    "publisher": "trilbymedia",
+    "repository": "https://github.com/trilbymedia/grav-plugin-login-oauth2",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.7.0"
+      },
+      {
+        "name": "login",
+        "version": ">=3.4"
+      }
+    ],
+    "integration": "templates",
+    "category": "Plugin views and fields",
+    "category_de": "Ansichten und Felder der Plugins",
+    "theme_files": [],
+    "plugin_template": "templates/login-oauth2/login-oauth2.html.twig",
+    "note": "Login providers supply their own markup. Verify enabled buttons and callbacks individually.",
+    "review": "static-source",
+    "event_keys": [
+      "onAdminSave",
+      "onApiDashboardNotifications",
+      "onApiInvitationAccepted",
+      "onApiLoginCallback",
+      "onApiLoginProviders",
+      "onApiLoginStart",
+      "onLoginPage",
+      "onOAuth2Username",
+      "onPagesInitialized",
+      "onPluginsInitialized",
+      "onTwigLoader",
+      "onTwigSiteVariables",
+      "onTwigTemplatePaths",
+      "onUserLogin",
+      "onUserLoginAuthenticate",
+      "onUserLoginAuthorize",
+      "onUserLoginFailure",
+      "onUserLogout"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "login-oauth2-apple",
+    "name": "Login OAuth2 Apple",
+    "version": "1.0.4",
+    "publisher": "trilbymedia",
+    "repository": "https://github.com/trilbymedia/grav-plugin-login-oauth2-apple",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "login-oauth2",
+        "version": ">=2.2.0"
+      }
+    ],
+    "integration": "templates",
+    "category": "Plugin views and fields",
+    "category_de": "Ansichten und Felder der Plugins",
+    "theme_files": [],
+    "plugin_template": "templates/login-oauth2/providers/apple.html.twig",
+    "note": "Apple extends Login OAuth2. Check configured callback, provider credentials and sign-in state.",
+    "review": "static-source",
+    "event_keys": [
+      "onPluginsInitialized",
+      "onTwigLoader",
+      "onTwigSiteVariables",
+      "onTwigTemplatePaths"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "login-oauth2-extras",
+    "name": "Login OAuth2 Extras",
+    "version": "2.2.3",
+    "publisher": "trilbymedia",
+    "repository": "https://github.com/trilbymedia/grav-plugin-login-oauth2-extras",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "login-oauth2",
+        "version": ">=2.2.8"
+      }
+    ],
+    "integration": "templates",
+    "category": "Plugin views and fields",
+    "category_de": "Ansichten und Felder der Plugins",
+    "theme_files": [],
+    "plugin_template": "templates/login-oauth2/providers/keycloak.html.twig",
+    "note": "Provider templates extend Login OAuth2. Keycloak is one example. Verify the selected provider.",
+    "review": "static-source",
+    "event_keys": [
+      "onOAuth2ProvidersRegister",
+      "onPluginsInitialized",
+      "onTwigLoader",
+      "onTwigSiteVariables",
+      "onTwigTemplatePaths"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "maintenance",
+    "name": "Maintenance",
+    "version": "1.3.5",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-maintenance",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "login",
+        "version": "*"
+      }
+    ],
+    "integration": "templates",
+    "category": "Plugin views and fields",
+    "category_de": "Ansichten und Felder der Plugins",
+    "theme_files": [
+      "templates/partials/base.html.twig"
+    ],
+    "plugin_template": "templates/maintenance.html.twig",
+    "note": "Check anonymous offline mode and trusted-user access. The optional login form comes from Login.",
+    "review": "static-source",
+    "event_keys": [
+      "onPageInitialized",
+      "onPagesInitialized",
+      "onPluginsInitialized",
+      "onTwigSiteVariables",
+      "onTwigTemplatePaths"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "sitemap",
+    "name": "Sitemap",
+    "version": "5.3.5",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-sitemap",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.7.0"
+      }
+    ],
+    "integration": "templates",
+    "category": "Plugin views and fields",
+    "category_de": "Ansichten und Felder der Plugins",
+    "theme_files": [
+      "templates/partials/base.html.twig"
+    ],
+    "plugin_template": "templates/sitemap.html.twig",
+    "note": "Check the plugin HTML view and XML route separately. Machine-readable responses use the plugin renderer.",
+    "review": "static-source",
+    "event_keys": [
+      "onBlueprintCreated",
+      "onPageInitialized",
+      "onPagesInitialized",
+      "onPluginsInitialized",
+      "onTwigInitialized",
+      "onTwigSiteVariables",
+      "onTwigTemplatePaths"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "snipcart",
+    "name": "Snipcart",
+    "version": "1.7.3",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-snipcart",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [],
+    "integration": "templates",
+    "category": "Plugin views and fields",
+    "category_de": "Ansichten und Felder der Plugins",
+    "theme_files": [
+      "templates/partials/base.html.twig"
+    ],
+    "plugin_template": "templates/partials/snipcart_base.html.twig",
+    "note": "Product templates extend the base footer. Configure an account and test scripts, cart and checkout in a sandbox.",
+    "review": "static-source",
+    "event_keys": [
+      "onGetPageTemplates",
+      "onPageInitialized",
+      "onPluginsInitialized",
+      "onTwigSiteVariables",
+      "onTwigTemplatePaths"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "api-doc-import",
+    "name": "API Doc Import",
+    "version": "1.0.1",
+    "publisher": "trilbymedia",
+    "repository": "https://github.com/trilbymedia/grav-plugin-api-doc-import",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.7.0"
+      },
+      {
+        "name": "helios",
+        "version": ">=1.0.0"
+      }
+    ],
+    "integration": "manual",
+    "category": "Special requirements",
+    "category_de": "Besondere Voraussetzungen",
+    "theme_files": [
+      "templates/api-endpoint.html.twig"
+    ],
+    "plugin_template": null,
+    "note": "Renders existing nested API metadata. The import plugin declares a Helios dependency.",
+    "review": "static-source",
+    "event_keys": [
+      "onPluginsInitialized"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "ai-pro-deepseek",
+    "name": "AI Pro - DeepSeek Provider",
+    "version": "1.0.1",
+    "publisher": "trilbymedia",
+    "repository": "https://github.com/trilbymedia/grav-plugin-ai-pro-deepseek",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.7.0"
+      },
+      {
+        "name": "ai-pro",
+        "version": ">=1.0.0"
+      }
+    ],
+    "integration": "manual",
+    "category": "Special requirements",
+    "category_de": "Besondere Voraussetzungen",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "The provider is free and requires the separate AI Pro plugin. Review provider permissions and account configuration.",
+    "review": "static-source",
+    "event_keys": [
+      "onAIProvidersRegister",
+      "onPluginsInitialized"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "bootstrapper",
+    "name": "Bootstrapper",
+    "version": "3.0.1",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-bootstrapper",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [],
+    "integration": "manual",
+    "category": "Special requirements",
+    "category_de": "Besondere Voraussetzungen",
+    "theme_files": [
+      "templates/layouts/document.html.twig"
+    ],
+    "plugin_template": null,
+    "note": "Loading Bootstrap alongside Tailwind can change resets, forms and layout. Review the cascade or scope conflicting assets.",
+    "review": "static-source",
+    "event_keys": [
+      "onThemeInitialized",
+      "onTwigSiteVariables"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "guestbook",
+    "name": "Guestbook",
+    "version": "0.5.2",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-guestbook",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "form",
+        "version": "*"
+      },
+      {
+        "name": "email",
+        "version": "*"
+      }
+    ],
+    "integration": "manual",
+    "category": "Special requirements",
+    "category_de": "Besondere Voraussetzungen",
+    "theme_files": [
+      "templates/guestbook.html.twig",
+      "js/site.js"
+    ],
+    "plugin_template": "templates/guestbook.html.twig",
+    "note": "Theme template with Alpine pagination over the plugin page parameter. Check moderation and forms with the installed plugin.",
+    "review": "static-source",
+    "event_keys": [
+      "onAdminMenu",
+      "onDataTypeExcludeFromDataManagerPluginHook",
+      "onFormProcessed",
+      "onGetPageTemplates",
+      "onPageInitialized",
+      "onPluginsInitialized",
+      "onTwigTemplatePaths"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "sync-hub",
+    "name": "Sync Hub",
+    "version": "1.0.0",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-sync-hub",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.7.49"
+      },
+      {
+        "name": "php",
+        "version": ">=8.1"
+      },
+      {
+        "name": "sync",
+        "version": ">=1.1.9"
+      }
+    ],
+    "integration": "manual",
+    "category": "Special requirements",
+    "category_de": "Besondere Voraussetzungen",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "The inspected download contained a Windows executable and documentation. Verify the plugin package and server binary for your platform. No binary was run.",
+    "review": "archive-listing-and-readme",
+    "event_keys": [],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "ai-label",
+    "name": "AI Label",
+    "version": "1.0.0",
+    "publisher": "trilbymedia",
+    "repository": "https://github.com/trilbymedia/grav-plugin-ai-label",
+    "advertised_grav": [
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=2.0.0"
+      }
+    ],
+    "integration": "content",
+    "category": "Content, media and asset hooks",
+    "category_de": "Inhalt, Medien und Assets",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Flag images using the plugin. Check media transformations separately from direct SVGs. Markdown auto_stamp requires Grav 2.2.8 or newer per the plugin README.",
+    "review": "static-source",
+    "event_keys": [
+      "onPluginsInitialized",
+      "onTwigInitialized"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "anchors",
+    "name": "Anchors",
+    "version": "1.6.1",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-anchors",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.6.0"
+      }
+    ],
+    "integration": "content",
+    "category": "Content, media and asset hooks",
+    "category_de": "Inhalt, Medien und Assets",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "The plugin attaches anchors to headings. Check duplicate links and IDs with Page TOC and the documentation sidebar.",
+    "review": "static-source",
+    "event_keys": [
+      "onPageInitialized",
+      "onPluginsInitialized",
+      "onTwigExtensions",
+      "onTwigSiteVariables"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "assets",
+    "name": "Assets",
+    "version": "2.0.3",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-assets",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [],
+    "integration": "content",
+    "category": "Content, media and asset hooks",
+    "category_de": "Inhalt, Medien und Assets",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Add assets through page metadata. Verify final CSS and script placement, including the bottom group.",
+    "review": "static-source",
+    "event_keys": [
+      "onPageContentRaw",
+      "onPageInitialized"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "cdn",
+    "name": "CDN",
+    "version": "1.5.2",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-cdn",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [],
+    "integration": "content",
+    "category": "Content, media and asset hooks",
+    "category_de": "Inhalt, Medien und Assets",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Inspect rewritten paths for theme assets, subdirectory deployments and the two mode variants.",
+    "review": "static-source",
+    "event_keys": [
+      "onOutputGenerated",
+      "onPluginsInitialized"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "cloudflare-images",
+    "name": "Cloudflare Images",
+    "version": "1.0.1",
+    "publisher": "trilbymedia",
+    "repository": "https://github.com/trilbymedia/grav-plugin-cloudflare-images",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.7.0"
+      }
+    ],
+    "integration": "content",
+    "category": "Content, media and asset hooks",
+    "category_de": "Inhalt, Medien und Assets",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Check generated media URLs and fallback images. Files linked directly from the theme may bypass image transforms.",
+    "review": "static-source",
+    "event_keys": [
+      "onPluginsInitialized",
+      "onTwigInitialized"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "codesh",
+    "name": "Code Syntax Highlighter",
+    "version": "3.0.9",
+    "publisher": "trilbymedia",
+    "repository": "https://github.com/trilbymedia/grav-plugin-codesh",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.7.0"
+      },
+      {
+        "name": "shortcode-core",
+        "version": ">=5.0.0"
+      }
+    ],
+    "integration": "theme",
+    "category": "Explicit Aurora integration",
+    "category_de": "Direkter Anschluss in Aurora",
+    "theme_files": [
+      "templates/partials/api/details.html.twig",
+      "js/site.js"
+    ],
+    "plugin_template": null,
+    "note": "Highlight JSON and HTTP examples in API references. Keep plain code blocks when the filter is unavailable.",
+    "review": "static-source",
+    "event_keys": [
+      "onAdminTwigTemplatePaths",
+      "onApiRegisterRoutes",
+      "onAssetsInitialized",
+      "onEditorProShortcodeRegister",
+      "onOutputGenerated",
+      "onPagesInitialized",
+      "onPluginsInitialized",
+      "onShortcodeHandlers",
+      "onTwigInitialized",
+      "onTwigLoader",
+      "onTwigSiteVariables"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "consent",
+    "name": "Consent",
+    "version": "1.0.5",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-consent",
+    "advertised_grav": [
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=2.0.0"
+      },
+      {
+        "name": "php",
+        "version": ">=8.3"
+      }
+    ],
+    "integration": "content",
+    "category": "Content, media and asset hooks",
+    "category_de": "Inhalt, Medien und Assets",
+    "theme_files": [],
+    "plugin_template": "templates/partials/consent-banner.html.twig",
+    "note": "The plugin owns banner injection and preferences. Test before and after consent, cache behavior and third-party embeds.",
+    "review": "static-source",
+    "event_keys": [
+      "onApiPluginPageInfo",
+      "onApiRegisterRoutes",
+      "onApiSidebarItems",
+      "onBuildTwigSandboxPolicy",
+      "onOutputGenerated",
+      "onPluginsInitialized",
+      "onTwigExtensions",
+      "onTwigInitialized",
+      "onTwigTemplatePaths"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "custom-css",
+    "name": "Custom CSS",
+    "version": "0.2.3",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-custom-css",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [],
+    "integration": "content",
+    "category": "Content, media and asset hooks",
+    "category_de": "Inhalt, Medien und Assets",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Inspect rule order relative to build/css/site.css and theme variable overrides.",
+    "review": "static-source",
+    "event_keys": [
+      "onAssetsInitialized",
+      "onPluginsInitialized"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "featherlight",
+    "name": "Featherlight",
+    "version": "1.5.1",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-featherlight",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [],
+    "integration": "content",
+    "category": "Content, media and asset hooks",
+    "category_de": "Inhalt, Medien und Assets",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Enable the plugin for target media. Verify lightbox activation, Escape and focus after closing.",
+    "review": "static-source",
+    "event_keys": [
+      "onPageInitialized",
+      "onPluginsInitialized",
+      "onTwigSiteVariables"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "github-markdown-alerts",
+    "name": "Github Markdown Alerts",
+    "version": "2.0.4",
+    "publisher": "trilbymedia",
+    "repository": "https://github.com/trilbymedia/grav-plugin-github-markdown-alerts",
+    "advertised_grav": [
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=2.0.0-rc.6"
+      }
+    ],
+    "integration": "content",
+    "category": "Content, media and asset hooks",
+    "category_de": "Inhalt, Medien und Assets",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Use the Markdown alert syntax and check output in both color modes.",
+    "review": "static-source",
+    "event_keys": [
+      "onMarkdownInitialized",
+      "onTwigSiteVariables"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "highlight",
+    "name": "Highlight",
+    "version": "1.5.1",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-highlight",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.6.4"
+      }
+    ],
+    "integration": "content",
+    "category": "Content, media and asset hooks",
+    "category_de": "Inhalt, Medien und Assets",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Choose one highlighter. Confirm script order, supported languages and code copy controls.",
+    "review": "static-source",
+    "event_keys": [
+      "onPageInitialized",
+      "onTwigSiteVariables"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "image-captions",
+    "name": "Image Captions",
+    "version": "2.1.1",
+    "publisher": "trilbymedia",
+    "repository": "https://github.com/trilbymedia/grav-plugin-image-captions",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [],
+    "integration": "content",
+    "category": "Content, media and asset hooks",
+    "category_de": "Inhalt, Medien und Assets",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Test images with a title. Check for duplicate figure or caption markup in rich content.",
+    "review": "static-source",
+    "event_keys": [
+      "onOutputGenerated",
+      "onPageContentProcessed",
+      "onPluginsInitialized",
+      "onTwigSiteVariables"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "markdown-color",
+    "name": "Markdown Color",
+    "version": "1.0.2",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-markdown-color",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [],
+    "integration": "content",
+    "category": "Content, media and asset hooks",
+    "category_de": "Inhalt, Medien und Assets",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Confirm author-selected colors stay readable in both modes and in print.",
+    "review": "static-source",
+    "event_keys": [
+      "onMarkdownInitialized"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "markdown-notices",
+    "name": "Markdown Notices",
+    "version": "1.2.1",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-markdown-notices",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.7.0"
+      }
+    ],
+    "integration": "content",
+    "category": "Content, media and asset hooks",
+    "category_de": "Inhalt, Medien und Assets",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Review all configured notice types, nested content and heading spacing.",
+    "review": "static-source",
+    "event_keys": [
+      "onMarkdownInitialized",
+      "onPluginsInitialized",
+      "onTwigSiteVariables"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "page-inject",
+    "name": "Page Inject",
+    "version": "2.2.2",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-page-inject",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.7.25"
+      }
+    ],
+    "integration": "content",
+    "category": "Content, media and asset hooks",
+    "category_de": "Inhalt, Medien und Assets",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Check injected page and content fragments, heading IDs and caches on the host page.",
+    "review": "static-source",
+    "event_keys": [
+      "onAdminTaskExecute",
+      "onAssetsInitialized",
+      "onEditorProShortcodeRegister",
+      "onPageContentRaw",
+      "onPagesInitialized",
+      "onPluginsInitialized",
+      "onShortcodeHandlers"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "page-toc",
+    "name": "Page Toc",
+    "version": "4.0.5",
+    "publisher": "trilbymedia",
+    "repository": "https://github.com/trilbymedia/grav-plugin-page-toc",
+    "advertised_grav": [
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=2.0-beta.1"
+      },
+      {
+        "name": "php",
+        "version": ">=8.0"
+      }
+    ],
+    "integration": "content",
+    "category": "Content, media and asset hooks",
+    "category_de": "Inhalt, Medien und Assets",
+    "theme_files": [],
+    "plugin_template": "templates/components/page-toc.html.twig",
+    "note": "Use plugin anchors or its own table of contents. Set docs_toc to false when the plugin supplies the complete navigation.",
+    "review": "static-source",
+    "event_keys": [
+      "onBlueprintCreated",
+      "onPageContentProcessed",
+      "onPluginsInitialized",
+      "onShortcodeHandlers",
+      "onTwigInitialized",
+      "onTwigSiteVariables",
+      "onTwigTemplatePaths"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "prism-highlight",
+    "name": "Prism Highlight",
+    "version": "3.0.2",
+    "publisher": "trilbymedia",
+    "repository": "https://github.com/trilbymedia/grav-plugin-prism-highlight",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [],
+    "integration": "content",
+    "category": "Content, media and asset hooks",
+    "category_de": "Inhalt, Medien und Assets",
+    "theme_files": [],
+    "plugin_template": "templates/shortcodes/prism-highlight.html.twig",
+    "note": "Select a single highlighter. Verify theme CSS, shortcode markup and code copy controls.",
+    "review": "static-source",
+    "event_keys": [
+      "onPageInitialized",
+      "onShortcodeHandlers",
+      "onTwigSiteVariables",
+      "onTwigTemplatePaths"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "shortcode-assets",
+    "name": "Shortcode Assets",
+    "version": "1.0.3",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-shortcode-assets",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "shortcode-core",
+        "version": "*"
+      }
+    ],
+    "integration": "content",
+    "category": "Content, media and asset hooks",
+    "category_de": "Inhalt, Medien und Assets",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Register page-specific CSS and scripts through shortcodes. Check ordering in deferred asset groups.",
+    "review": "static-source",
+    "event_keys": [
+      "onShortcodeHandlers"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "shortcode-media",
+    "name": "Shortcode Media",
+    "version": "1.1.1",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-shortcode-media",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.6.4"
+      },
+      {
+        "name": "shortcode-core",
+        "version": ">=4.2.0"
+      }
+    ],
+    "integration": "content",
+    "category": "Content, media and asset hooks",
+    "category_de": "Inhalt, Medien und Assets",
+    "theme_files": [],
+    "plugin_template": "templates/shortcodes/media-iframe.html.twig",
+    "note": "Verify embed sizing, keyboard controls and provider consent handling.",
+    "review": "static-source",
+    "event_keys": [
+      "onEditorProShortcodeRegister",
+      "onPluginsInitialized",
+      "onShortcodeHandlers",
+      "onTwigTemplatePaths"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "shortcode-owl-carousel",
+    "name": "Shortcode Owl Carousel",
+    "version": "1.0.5",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-shortcode-owl-carousel",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "shortcode-core",
+        "version": ">=4.1.0"
+      }
+    ],
+    "integration": "content",
+    "category": "Content, media and asset hooks",
+    "category_de": "Inhalt, Medien und Assets",
+    "theme_files": [],
+    "plugin_template": "templates/partials/owl-carousel.html.twig",
+    "note": "Use the plugin shortcode. Verify JS dependencies, responsive sizing and reduced-motion behavior.",
+    "review": "static-source",
+    "event_keys": [
+      "onShortcodeHandlers",
+      "onTwigTemplatePaths"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "shortcode-ui",
+    "name": "Shortcode UI",
+    "version": "3.1.2",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-shortcode-ui",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.7.42"
+      },
+      {
+        "name": "shortcode-core",
+        "version": ">=5.3.0"
+      }
+    ],
+    "integration": "content",
+    "category": "Content, media and asset hooks",
+    "category_de": "Inhalt, Medien und Assets",
+    "theme_files": [],
+    "plugin_template": "templates/partials/ui-tabs.html.twig",
+    "note": "Check the specific component, especially tab focus, accordion controls and script order.",
+    "review": "static-source",
+    "event_keys": [
+      "onEditorProShortcodeRegister",
+      "onPluginsInitialized",
+      "onShortcodeHandlers",
+      "onTwigExtensions",
+      "onTwigTemplatePaths"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "smartypants",
+    "name": "Smartypants",
+    "version": "2.6.2",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-smartypants",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [],
+    "integration": "content",
+    "category": "Content, media and asset hooks",
+    "category_de": "Inhalt, Medien und Assets",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Review locale-specific punctuation in generated HTML, links and code spans.",
+    "review": "static-source",
+    "event_keys": [
+      "onBlueprintCreated",
+      "onPageContentProcessed",
+      "onPageProcessed",
+      "onPluginsInitialized",
+      "onTwigExtensions"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "youtube",
+    "name": "YouTube",
+    "version": "4.4.2",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-youtube",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [],
+    "integration": "content",
+    "category": "Content, media and asset hooks",
+    "category_de": "Inhalt, Medien und Assets",
+    "theme_files": [],
+    "plugin_template": "templates/partials/youtube.html.twig",
+    "note": "Verify supported links and shortcodes, fluid sizing, captions and the consent flow.",
+    "review": "static-source",
+    "event_keys": [
+      "onApiMarkdownEditorButtons",
+      "onApiRegisterRoutes",
+      "onEditorProShortcodeRegister",
+      "onPageContentProcessed",
+      "onPageContentRaw",
+      "onPluginsInitialized",
+      "onShortcodeHandlers",
+      "onTwigExtensions",
+      "onTwigSiteVariables",
+      "onTwigTemplatePaths",
+      "onXssAllowedIframeHosts"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "color-tools",
+    "name": "Color Tools",
+    "version": "1.1.2",
+    "publisher": "trilbymedia",
+    "repository": "https://github.com/trilbymedia/grav-plugin-color-tools",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.6.28"
+      }
+    ],
+    "integration": "extension",
+    "category": "Optional Twig helpers and counters",
+    "category_de": "Optionale Twig-Helfer und Zähler",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Use plugin color functions in trusted Twig. Check CSS output in both modes.",
+    "review": "static-source",
+    "event_keys": [
+      "onPluginsInitialized",
+      "onTwigInitialized"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "file-content",
+    "name": "File Content",
+    "version": "1.0.1",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-file-content",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [],
+    "integration": "extension",
+    "category": "Optional Twig helpers and counters",
+    "category_de": "Optionale Twig-Helfer und Zähler",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Use the plugin helper in trusted templates for deliberately selected files.",
+    "review": "static-source",
+    "event_keys": [
+      "onPluginsInitialized",
+      "onTwigExtensions"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "filter-strings",
+    "name": "Filter Strings",
+    "version": "1.1.1",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-filter-strings",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [],
+    "integration": "extension",
+    "category": "Optional Twig helpers and counters",
+    "category_de": "Optionale Twig-Helfer und Zähler",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Apply plugin Twig filters in custom partials. Check escaping after transformation.",
+    "review": "static-source",
+    "event_keys": [
+      "onPluginsInitialized",
+      "onTwigExtensions"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "github",
+    "name": "GitHub",
+    "version": "2.0.1",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-github",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [],
+    "integration": "extension",
+    "category": "Optional Twig helpers and counters",
+    "category_de": "Optionale Twig-Helfer und Zähler",
+    "theme_files": [],
+    "plugin_template": "templates/partials/github.html.twig",
+    "note": "Include the plugin partial where required. Check credentials, API limits and empty responses.",
+    "review": "static-source",
+    "event_keys": [
+      "onPageInitialized",
+      "onPluginsInitialized",
+      "onTwigTemplatePaths"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "intl",
+    "name": "Intl",
+    "version": "1.0.1",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-intl",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.7.0"
+      },
+      {
+        "name": "php",
+        "version": ">=7.3.6"
+      },
+      {
+        "name": "php-intl"
+      }
+    ],
+    "integration": "extension",
+    "category": "Optional Twig helpers and counters",
+    "category_de": "Optionale Twig-Helfer und Zähler",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Configure the PHP intl extension. Verify dates, numbers and currencies for each active locale.",
+    "review": "static-source",
+    "event_keys": [
+      "onPluginsInitialized",
+      "onTwigInitialized"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "likes-ratings",
+    "name": "Likes Ratings",
+    "version": "1.2.1",
+    "publisher": "trilbymedia",
+    "repository": "https://github.com/trilbymedia/grav-plugin-likes-ratings",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "database",
+        "version": ">=0.1.0"
+      }
+    ],
+    "integration": "extension",
+    "category": "Optional Twig helpers and counters",
+    "category_de": "Optionale Twig-Helfer und Zähler",
+    "theme_files": [],
+    "plugin_template": "templates/partials/likes-ratings.html.twig",
+    "note": "Use likes_ratings with stable IDs or a shortcode via Shortcode Core. Verify vote persistence and caches.",
+    "review": "static-source",
+    "event_keys": [
+      "onCliInitialize",
+      "onPageInitialized",
+      "onPluginsInitialized",
+      "onShortcodeHandlers",
+      "onTwigInitialized",
+      "onTwigLoader",
+      "onTwigSiteVariables",
+      "onTwigTemplatePaths"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "social-counters",
+    "name": "Social Counters",
+    "version": "2.0.1",
+    "publisher": "trilbymedia",
+    "repository": "https://github.com/trilbymedia/grav-plugin-social-counters",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "github",
+        "version": ">=2.0"
+      }
+    ],
+    "integration": "extension",
+    "category": "Optional Twig helpers and counters",
+    "category_de": "Optionale Twig-Helfer und Zähler",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Read the plugin variables in a custom partial and handle missing or stale counts.",
+    "review": "static-source",
+    "event_keys": [
+      "onPluginsInitialized",
+      "onTwigSiteVariables"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "star-ratings",
+    "name": "Star Ratings",
+    "version": "2.0.4",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-star-ratings",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [],
+    "integration": "extension",
+    "category": "Optional Twig helpers and counters",
+    "category_de": "Optionale Twig-Helfer und Zähler",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Call stars with a stable item ID in a trusted partial. Verify cache freshness after a vote.",
+    "review": "static-source",
+    "event_keys": [
+      "onPageContentRaw",
+      "onPageInitialized",
+      "onPluginsInitialized",
+      "onTwigInitialized",
+      "onTwigSiteVariables"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "twigcache",
+    "name": "Twig Cache",
+    "version": "1.4.0",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-twigcache",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [],
+    "integration": "extension",
+    "category": "Optional Twig helpers and counters",
+    "category_de": "Optionale Twig-Helfer und Zähler",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Scope cached fragments to page, language, palette and user-visible state. Check invalidation.",
+    "review": "static-source",
+    "event_keys": [
+      "onPluginsInitialized",
+      "onTwigExtensions"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "views",
+    "name": "Views",
+    "version": "1.3.4",
+    "publisher": "trilbymedia",
+    "repository": "https://github.com/trilbymedia/grav-plugin-views",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.7.0-rc.13"
+      },
+      {
+        "name": "database",
+        "version": ">=1.0.0"
+      }
+    ],
+    "integration": "extension",
+    "category": "Optional Twig helpers and counters",
+    "category_de": "Optionale Twig-Helfer und Zähler",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Verify which routes are counted before adding optional counters to a custom template.",
+    "review": "static-source",
+    "event_keys": [
+      "onAdminGenerateReports",
+      "onApiRegisterRoutes",
+      "onCliInitialize",
+      "onPageInitialized",
+      "onPluginsInitialized",
+      "onTwigInitialized",
+      "onTwigTemplatePaths"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "advanced-pagecache",
+    "name": "AdvancedPageCache",
+    "version": "3.1.2",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-advanced-pagecache",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.7.0"
+      }
+    ],
+    "integration": "services",
+    "category": "Services, responses and processing",
+    "category_de": "Dienste, Ausgaben und Verarbeitung",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Check vary and bypass rules for language, authentication, forms and consent before caching full pages.",
+    "review": "static-source",
+    "event_keys": [
+      "onOutputGenerated",
+      "onOutputRendered",
+      "onPluginsInitialized"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "api",
+    "name": "API",
+    "version": "1.1.43",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-api",
+    "advertised_grav": [
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=2.1.5"
+      },
+      {
+        "name": "login",
+        "version": ">=3.11.0"
+      }
+    ],
+    "integration": "services",
+    "category": "Services, responses and processing",
+    "category_de": "Dienste, Ausgaben und Verarbeitung",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Uses independent API routes. Check permissions and structured responses separately from HTML.",
+    "review": "static-source",
+    "event_keys": [
+      "onApiBlueprintResolved",
+      "onBeforeCacheClear",
+      "onGetPageBlueprints",
+      "onGetPageTemplates",
+      "onPageInitialized",
+      "onPluginsInitialized",
+      "onRequestHandlerInit",
+      "onThemeInitialized",
+      "onTwigExtensions",
+      "onTwigTemplatePaths"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "cors",
+    "name": "CORS",
+    "version": "1.0.3",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-cors",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [],
+    "integration": "services",
+    "category": "Services, responses and processing",
+    "category_de": "Dienste, Ausgaben und Verarbeitung",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Review configured origins and expected response headers on relevant routes.",
+    "review": "static-source",
+    "event_keys": [
+      "onPluginsInitialized"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "custom-http-headers",
+    "name": "Custom HTTP Headers",
+    "version": "1.0.4",
+    "publisher": "trilbymedia",
+    "repository": "https://github.com/trilbymedia/grav-plugin-custom-http-headers",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.7.0"
+      }
+    ],
+    "integration": "services",
+    "category": "Services, responses and processing",
+    "category_de": "Dienste, Ausgaben und Verarbeitung",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Inspect final response headers. A content policy may affect inline theme styles, SVG animations and plugin scripts.",
+    "review": "static-source",
+    "event_keys": [
+      "onPageInitialized",
+      "onPluginsInitialized"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "database",
+    "name": "Database",
+    "version": "1.2.0",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-database",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.6.0"
+      }
+    ],
+    "integration": "services",
+    "category": "Services, responses and processing",
+    "category_de": "Dienste, Ausgaben und Verarbeitung",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Configure a connection for plugins that store data independently of the theme.",
+    "review": "static-source",
+    "event_keys": [
+      "onCliInitialize",
+      "onPluginsInitialized"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "database-yetisql",
+    "name": "Database YetiSQL",
+    "version": "1.0.1",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-database-yetisql",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.7.0"
+      },
+      {
+        "name": "database",
+        "version": ">=1.2.0"
+      },
+      {
+        "name": "php",
+        "version": ">=8.3"
+      }
+    ],
+    "integration": "services",
+    "category": "Services, responses and processing",
+    "category_de": "Dienste, Ausgaben und Verarbeitung",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Select this driver through Database and exercise a consuming plugin.",
+    "review": "static-source",
+    "event_keys": [
+      "onDatabaseDrivers",
+      "onPluginsInitialized"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "dns-blacklist",
+    "name": "DNS Blacklist",
+    "version": "1.0.4",
+    "publisher": "trilbymedia",
+    "repository": "https://github.com/trilbymedia/grav-plugin-dns-blacklist",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.7.0"
+      }
+    ],
+    "integration": "services",
+    "category": "Services, responses and processing",
+    "category_de": "Dienste, Ausgaben und Verarbeitung",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Verify form processing behavior and displayed errors for both available and unavailable lookup services.",
+    "review": "static-source",
+    "event_keys": [
+      "onFormProcessed",
+      "onPluginsInitialized",
+      "onTwigPageVariables",
+      "onTwigSiteVariables"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "email",
+    "name": "Email",
+    "version": "5.3.8",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-email",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.7.41"
+      },
+      {
+        "name": "form",
+        "version": ">=8.0.0"
+      }
+    ],
+    "integration": "services",
+    "category": "Services, responses and processing",
+    "category_de": "Dienste, Ausgaben und Verarbeitung",
+    "theme_files": [],
+    "plugin_template": "templates/email/base.html.twig",
+    "note": "Use the email plugin configuration and a staging mailbox. Its mail layout is independent of page layouts.",
+    "review": "static-source",
+    "event_keys": [
+      "onAdminSave",
+      "onApiRegisterRoutes",
+      "onFormProcessed",
+      "onFormValidationProcessed",
+      "onPluginsInitialized",
+      "onSchedulerInitialized",
+      "onTwigTemplatePaths"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "login-ldap",
+    "name": "Login LDAP",
+    "version": "1.2.4",
+    "publisher": "trilbymedia",
+    "repository": "https://github.com/trilbymedia/grav-plugin-login-ldap",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "login",
+        "version": ">=3.0.0"
+      }
+    ],
+    "integration": "services",
+    "category": "Services, responses and processing",
+    "category_de": "Dienste, Ausgaben und Verarbeitung",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Authentication is delegated to Login. Test directory access, account mapping and failed sign-in.",
+    "review": "static-source",
+    "event_keys": [
+      "onPluginsInitialized",
+      "onUserLogin",
+      "onUserLoginAuthenticate",
+      "onUserLoginFailure",
+      "onUserLogout"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "mailersend",
+    "name": "MailerSend",
+    "version": "1.0.7",
+    "publisher": "trilbymedia",
+    "repository": "https://github.com/trilbymedia/grav-plugin-mailersend",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.7.9"
+      }
+    ],
+    "integration": "services",
+    "category": "Services, responses and processing",
+    "category_de": "Dienste, Ausgaben und Verarbeitung",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Verify form processing against its own configuration. Distinguish this package from the Email transport.",
+    "review": "static-source",
+    "event_keys": [
+      "onFormProcessed",
+      "onPluginsInitialized"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "optimus",
+    "name": "Optimus",
+    "version": "1.3.1",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-optimus",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [],
+    "integration": "services",
+    "category": "Services, responses and processing",
+    "category_de": "Dienste, Ausgaben und Verarbeitung",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Confirm image processing results and plugin service limits separately from SVG delivery.",
+    "review": "static-source",
+    "event_keys": [
+      "onImageMediumSaved",
+      "onPluginsInitialized"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "precache",
+    "name": "PreCache",
+    "version": "1.2.3",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-precache",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [],
+    "integration": "services",
+    "category": "Services, responses and processing",
+    "category_de": "Dienste, Ausgaben und Verarbeitung",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Review warmed URLs and repeat checks after changing page or theme settings.",
+    "review": "static-source",
+    "event_keys": [
+      "onPluginsInitialized",
+      "onShutdown"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "random",
+    "name": "Random",
+    "version": "1.5.1",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-random",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [],
+    "integration": "services",
+    "category": "Services, responses and processing",
+    "category_de": "Dienste, Ausgaben und Verarbeitung",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Test page selection, exclusions, redirects and cache behavior.",
+    "review": "static-source",
+    "event_keys": [
+      "onPageInitialized",
+      "onPluginsInitialized"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "scheduler-webhook",
+    "name": "Scheduler Webhook",
+    "version": "1.1.5",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-scheduler-webhook",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.7.49"
+      }
+    ],
+    "integration": "services",
+    "category": "Services, responses and processing",
+    "category_de": "Dienste, Ausgaben und Verarbeitung",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Check configuration and scheduler responses separately from page layouts.",
+    "review": "static-source",
+    "event_keys": [
+      "onPagesInitialized",
+      "onPluginsInitialized"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "slack-invite",
+    "name": "Slack Invite",
+    "version": "1.0.1",
+    "publisher": "trilbymedia",
+    "repository": "https://github.com/trilbymedia/grav-plugin-slack-invite",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "form",
+        "version": "~2.0"
+      }
+    ],
+    "integration": "services",
+    "category": "Services, responses and processing",
+    "category_de": "Dienste, Ausgaben und Verarbeitung",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Configure the required form processing action. Use an isolated test workspace for invitation checks.",
+    "review": "static-source",
+    "event_keys": [
+      "onFormProcessed",
+      "onPluginsInitialized",
+      "onTwigPageVariables",
+      "onTwigSiteVariables"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "sync",
+    "name": "Sync",
+    "version": "1.1.10",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-sync",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.7.49"
+      },
+      {
+        "name": "login",
+        "version": ">=3.8.0"
+      }
+    ],
+    "integration": "services",
+    "category": "Services, responses and processing",
+    "category_de": "Dienste, Ausgaben und Verarbeitung",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Check authentication, subscriptions and the configured transport with a consuming plugin.",
+    "review": "static-source",
+    "event_keys": [
+      "onApiCollectPublicRoutes",
+      "onApiPageUpdated",
+      "onApiRegisterRoutes",
+      "onPageInitialized",
+      "onPluginsInitialized",
+      "onSchedulerInitialized",
+      "onSyncRegisterTransports",
+      "onSyncResolveChannel"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "sync-mercure",
+    "name": "Sync Mercure",
+    "version": "1.2.5",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-sync-mercure",
+    "advertised_grav": [
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=2.0.0-beta.2"
+      },
+      {
+        "name": "api",
+        "version": ">=1.0.0-beta.13"
+      },
+      {
+        "name": "sync",
+        "version": ">=1.1.0"
+      }
+    ],
+    "integration": "services",
+    "category": "Services, responses and processing",
+    "category_de": "Dienste, Ausgaben und Verarbeitung",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Confirm the Mercure server, transport settings and fallback independently from the theme.",
+    "review": "static-source",
+    "event_keys": [
+      "onApiRegisterRoutes",
+      "onAssetsInitialized",
+      "onPluginsInitialized",
+      "onSyncAwareness",
+      "onSyncCapabilities",
+      "onSyncRegisterTransports",
+      "onSyncUpdate"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "vcard",
+    "name": "VCard",
+    "version": "0.1.3",
+    "publisher": "trilbymedia",
+    "repository": "https://github.com/trilbymedia/grav-plugin-vcard",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.6.0"
+      }
+    ],
+    "integration": "services",
+    "category": "Services, responses and processing",
+    "category_de": "Dienste, Ausgaben und Verarbeitung",
+    "theme_files": [],
+    "plugin_template": "templates/contact.vcf.twig",
+    "note": "Verify generated contact downloads and content type outside HTML layouts.",
+    "review": "static-source",
+    "event_keys": [
+      "onPluginsInitialized",
+      "onTwigInitialized"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "email-amazon",
+    "name": "Email Amazon",
+    "version": "1.2.1",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-email-amazon",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.7.0"
+      },
+      {
+        "name": "email",
+        "version": ">=4.0.0"
+      }
+    ],
+    "integration": "email",
+    "category": "Email transports",
+    "category_de": "E-Mail-Transporte",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Check SES region, sender verification and sandbox limits.",
+    "review": "static-source",
+    "event_keys": [
+      "onEmailEngines",
+      "onEmailProviders",
+      "onEmailTransportDsn"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "email-cloudflare",
+    "name": "Email Cloudflare",
+    "version": "1.0.0",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-email-cloudflare",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.7.0"
+      },
+      {
+        "name": "email",
+        "version": ">=5.3.3"
+      }
+    ],
+    "integration": "email",
+    "category": "Email transports",
+    "category_de": "E-Mail-Transporte",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Check provider settings, selected delivery mode and sender domain.",
+    "review": "static-source",
+    "event_keys": [
+      "onEmailEngines",
+      "onEmailProviders",
+      "onEmailTransportDsn"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "email-gmail",
+    "name": "Email Gmail",
+    "version": "1.1.0",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-email-gmail",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.7.0"
+      },
+      {
+        "name": "email",
+        "version": ">=4.0.0"
+      }
+    ],
+    "integration": "email",
+    "category": "Email transports",
+    "category_de": "E-Mail-Transporte",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Review Gmail account authorization and the sender address.",
+    "review": "static-source",
+    "event_keys": [
+      "onEmailEngines",
+      "onEmailTransportDsn"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "email-mailersend",
+    "name": "Email Mailersend",
+    "version": "1.2.2",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-email-mailersend",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.7.0"
+      },
+      {
+        "name": "email",
+        "version": ">=4.0.0"
+      }
+    ],
+    "integration": "email",
+    "category": "Email transports",
+    "category_de": "E-Mail-Transporte",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Check provider settings in Email and distinguish the standalone MailerSend package.",
+    "review": "static-source",
+    "event_keys": [
+      "onEmailEngines",
+      "onEmailProviders",
+      "onEmailTransportDsn"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "email-mailgun",
+    "name": "Email Mailgun",
+    "version": "1.2.0",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-email-mailgun",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.7.0"
+      },
+      {
+        "name": "email",
+        "version": ">=4.0.0"
+      }
+    ],
+    "integration": "email",
+    "category": "Email transports",
+    "category_de": "E-Mail-Transporte",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Check Mailgun domain and regional settings.",
+    "review": "static-source",
+    "event_keys": [
+      "onEmailEngines",
+      "onEmailProviders",
+      "onEmailTransportDsn"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "email-mailjet",
+    "name": "Email Mailjet",
+    "version": "1.1.0",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-email-mailjet",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.7.0"
+      },
+      {
+        "name": "email",
+        "version": ">=4.0.0"
+      }
+    ],
+    "integration": "email",
+    "category": "Email transports",
+    "category_de": "E-Mail-Transporte",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Verify Mailjet credentials and an approved sender.",
+    "review": "static-source",
+    "event_keys": [
+      "onEmailEngines",
+      "onEmailTransportDsn"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "email-mandrill",
+    "name": "Email Mandrill",
+    "version": "1.1.0",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-email-mandrill",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.7.0"
+      },
+      {
+        "name": "email",
+        "version": ">=4.0.0"
+      }
+    ],
+    "integration": "email",
+    "category": "Email transports",
+    "category_de": "E-Mail-Transporte",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Check transactional sender settings in the Mailchimp account.",
+    "review": "static-source",
+    "event_keys": [
+      "onEmailEngines",
+      "onEmailTransportDsn"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "email-ohmysmtp",
+    "name": "Email OhMySmtp",
+    "version": "1.1.0",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-email-ohmysmtp",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.7.0"
+      },
+      {
+        "name": "email",
+        "version": ">=4.0.0"
+      }
+    ],
+    "integration": "email",
+    "category": "Email transports",
+    "category_de": "E-Mail-Transporte",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Check provider credentials, sender identity and delivery status.",
+    "review": "static-source",
+    "event_keys": [
+      "onEmailEngines",
+      "onEmailTransportDsn"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "email-postmark",
+    "name": "Email Postmark",
+    "version": "1.3.0",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-email-postmark",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.7.0"
+      },
+      {
+        "name": "email",
+        "version": ">=4.0.0"
+      }
+    ],
+    "integration": "email",
+    "category": "Email transports",
+    "category_de": "E-Mail-Transporte",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Review Postmark sender verification and provider configuration.",
+    "review": "static-source",
+    "event_keys": [
+      "onEmailEngines",
+      "onEmailProviders",
+      "onEmailTransportDsn"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "email-resend",
+    "name": "Email Resend",
+    "version": "1.1.4",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-email-resend",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.7.0"
+      },
+      {
+        "name": "email",
+        "version": ">=4.0.0"
+      }
+    ],
+    "integration": "email",
+    "category": "Email transports",
+    "category_de": "E-Mail-Transporte",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Check sending-domain verification and delivery reports.",
+    "review": "static-source",
+    "event_keys": [
+      "onEmailEngines",
+      "onEmailProviders",
+      "onEmailTransportDsn"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "email-sendgrid",
+    "name": "Email Sendgrid",
+    "version": "1.2.0",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-email-sendgrid",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.7.0"
+      },
+      {
+        "name": "email",
+        "version": ">=4.0.0"
+      }
+    ],
+    "integration": "email",
+    "category": "Email transports",
+    "category_de": "E-Mail-Transporte",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Review sender identity and SendGrid account settings.",
+    "review": "static-source",
+    "event_keys": [
+      "onEmailEngines",
+      "onEmailProviders",
+      "onEmailTransportDsn"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "email-sendinblue",
+    "name": "Email Sendinblue",
+    "version": "1.1.0",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-email-sendinblue",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.7.0"
+      },
+      {
+        "name": "email",
+        "version": ">=4.0.0"
+      }
+    ],
+    "integration": "email",
+    "category": "Email transports",
+    "category_de": "E-Mail-Transporte",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Confirm the account and API settings required by this transport.",
+    "review": "static-source",
+    "event_keys": [
+      "onEmailEngines",
+      "onEmailTransportDsn"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "email-smtp2go",
+    "name": "Email SMTP2GO",
+    "version": "1.1.2",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-email-smtp2go",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.7.0"
+      },
+      {
+        "name": "email",
+        "version": ">=4.0.0"
+      }
+    ],
+    "integration": "email",
+    "category": "Email transports",
+    "category_de": "E-Mail-Transporte",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Verify the approved sender and SMTP2GO account settings.",
+    "review": "static-source",
+    "event_keys": [
+      "onEmailEngines",
+      "onEmailProviders",
+      "onEmailTransportDsn"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "admin2",
+    "name": "Admin2",
+    "version": "2.2.38",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-admin2",
+    "advertised_grav": [
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=2.2.35"
+      },
+      {
+        "name": "api",
+        "version": ">=1.1.41"
+      }
+    ],
+    "integration": "admin",
+    "category": "Administration and development",
+    "category_de": "Verwaltung und Entwicklung",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Uses its own administration UI and API. Check the theme blueprint, translated labels and page editor fields there.",
+    "review": "static-source",
+    "event_keys": [
+      "onApiBlueprintResolved",
+      "onPagesInitialized",
+      "onPluginsInitialized"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "auto-date",
+    "name": "Auto Date",
+    "version": "1.0.4",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-auto-date",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.7.0"
+      }
+    ],
+    "integration": "admin",
+    "category": "Administration and development",
+    "category_de": "Verwaltung und Entwicklung",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Create a draft in the editor and confirm its saved date appears correctly on the article.",
+    "review": "static-source",
+    "event_keys": [
+      "onAdminCreatePageFrontmatter"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "clockwork-web",
+    "name": "Clockwork Web",
+    "version": "1.0.2",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-clockwork-web",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.7.47"
+      }
+    ],
+    "integration": "admin",
+    "category": "Administration and development",
+    "category_de": "Verwaltung und Entwicklung",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Provides a separate debugging interface. Keep staging instrumentation apart from public site behavior.",
+    "review": "static-source",
+    "event_keys": [
+      "onPluginsInitialized"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "data-manager",
+    "name": "Data Manager",
+    "version": "1.4.6",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-data-manager",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [],
+    "integration": "admin",
+    "category": "Administration and development",
+    "category_de": "Verwaltung und Entwicklung",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Check records through the admin interface after submitting a staging form.",
+    "review": "static-source",
+    "event_keys": [
+      "onAdminMenu",
+      "onApiPluginPageInfo",
+      "onApiRegisterRoutes",
+      "onApiSidebarItems",
+      "onPagesInitialized",
+      "onPluginsInitialized",
+      "onTwigTemplatePaths"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "devtools",
+    "name": "DevTools",
+    "version": "2.0.2",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-devtools",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.7.0"
+      }
+    ],
+    "integration": "admin",
+    "category": "Administration and development",
+    "category_de": "Verwaltung und Entwicklung",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Generates development scaffolding. No public page integration is required.",
+    "review": "static-source",
+    "event_keys": [],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "editor-buttons",
+    "name": "Editor Buttons",
+    "version": "1.2.3",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-editor-buttons",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.7.0"
+      }
+    ],
+    "integration": "admin",
+    "category": "Administration and development",
+    "category_de": "Verwaltung und Entwicklung",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Test the installed editor and generated markup with the target page type.",
+    "review": "static-source",
+    "event_keys": [
+      "onTwigSiteVariables"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "git-sync",
+    "name": "Git Sync",
+    "version": "3.4.16",
+    "publisher": "trilbymedia",
+    "repository": "https://github.com/trilbymedia/grav-plugin-git-sync",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.7.0"
+      },
+      {
+        "name": "form",
+        "version": ">=3.0.0"
+      }
+    ],
+    "integration": "admin",
+    "category": "Administration and development",
+    "category_de": "Verwaltung und Entwicklung",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Review synchronized folders and rebuild generated CSS when relevant source files change.",
+    "review": "static-source",
+    "event_keys": [
+      "onAdminAfterAddMedia",
+      "onAdminAfterDelMedia",
+      "onAdminAfterDelete",
+      "onAdminAfterSave",
+      "onAdminAfterSaveAs",
+      "onAdminMenu",
+      "onAdminSave",
+      "onApiBlueprintResolved",
+      "onApiFloatingWidgets",
+      "onApiMenubarAction",
+      "onApiMenubarItems",
+      "onApiPluginPageInfo",
+      "onApiRegisterRoutes",
+      "onApiSidebarItems",
+      "onFormProcessed",
+      "onPageInitialized",
+      "onPluginsInitialized",
+      "onSchedulerInitialized",
+      "onTwigSiteVariables",
+      "onTwigTemplatePaths"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "grav-ray",
+    "name": "Grav Ray",
+    "version": "2.0.5",
+    "publisher": "trilbymedia",
+    "repository": "https://github.com/trilbymedia/grav-plugin-grav-ray",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.7.0"
+      }
+    ],
+    "integration": "admin",
+    "category": "Administration and development",
+    "category_de": "Verwaltung und Entwicklung",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "A debugging integration. Inspect diagnostic output independently from template rendering.",
+    "review": "static-source",
+    "event_keys": [
+      "onPluginsInitialized",
+      "onTwigInitialized"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "guard-helper",
+    "name": "Guard Helper",
+    "version": "1.0.10",
+    "publisher": "trilbymedia",
+    "repository": "https://github.com/trilbymedia/grav-plugin-guard-helper",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.7.51"
+      },
+      {
+        "name": "php",
+        "version": ">=7.3"
+      }
+    ],
+    "integration": "admin",
+    "category": "Administration and development",
+    "category_de": "Verwaltung und Entwicklung",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Review the administration workflow and its own service configuration.",
+    "review": "static-source",
+    "event_keys": [
+      "onAdminDashboard",
+      "onAdminMenu",
+      "onAdminSave",
+      "onAdminTwigTemplatePaths",
+      "onApiDashboardNotifications",
+      "onApiDashboardWidgets",
+      "onApiPluginPageInfo",
+      "onApiRegisterRoutes",
+      "onApiSidebarItems",
+      "onPagesInitialized",
+      "onPluginsInitialized",
+      "onSchedulerInitialized"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "license-manager",
+    "name": "License Manager",
+    "version": "2.0.7",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-license-manager",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=2.1.0"
+      }
+    ],
+    "integration": "admin",
+    "category": "Administration and development",
+    "category_de": "Verwaltung und Entwicklung",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Manages licenses through the administration interface. It does not activate front-end integrations by itself.",
+    "review": "static-source",
+    "event_keys": [
+      "onAdminMenu",
+      "onAdminTaskExecute",
+      "onApiPluginPageInfo",
+      "onApiRegisterRoutes",
+      "onApiSidebarItems",
+      "onDataTypeExcludeFromDataManagerPluginHook",
+      "onPluginsInitialized",
+      "onTwigSiteVariables",
+      "onTwigTemplatePaths"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "problems",
+    "name": "Problems",
+    "version": "3.0.2",
+    "publisher": "getgrav",
+    "repository": "https://github.com/getgrav/grav-plugin-problems",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [
+      {
+        "name": "grav",
+        "version": ">=1.7.11"
+      }
+    ],
+    "integration": "admin",
+    "category": "Administration and development",
+    "category_de": "Verwaltung und Entwicklung",
+    "theme_files": [],
+    "plugin_template": "templates/problems.html.twig",
+    "note": "Diagnostic and exception reports are separate from the public Error page.",
+    "review": "static-source",
+    "event_keys": [
+      "onAdminCompilePresetSCSS",
+      "onAdminGenerateReports",
+      "onApiGenerateReports",
+      "onFatalException",
+      "onPluginsInitialized"
+    ],
+    "runtime": "unassessed-here"
+  },
+  {
+    "slug": "quick-tray-links",
+    "name": "Quick Tray Links",
+    "version": "1.1.5",
+    "publisher": "trilbymedia",
+    "repository": "https://github.com/trilbymedia/grav-plugin-quick-tray-links",
+    "advertised_grav": [
+      "1.7",
+      "2.0"
+    ],
+    "dependencies": [],
+    "integration": "admin",
+    "category": "Administration and development",
+    "category_de": "Verwaltung und Entwicklung",
+    "theme_files": [],
+    "plugin_template": null,
+    "note": "Check configured links in the installed administration UI.",
+    "review": "static-source",
+    "event_keys": [
+      "onAdminMenu",
+      "onApiMenubarItems"
+    ],
+    "runtime": "unassessed-here"
+  }
+]

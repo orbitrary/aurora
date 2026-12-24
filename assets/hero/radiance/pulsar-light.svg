@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A narrow pair of blue jets pierces the edge of a tilted dust disc."><title>Pulsar</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="radiance-pulsar-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="radiance-pulsar-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="radiance-pulsar-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-radiance-pulsar-light-pulse{50%{opacity:.79}}
+.hero-motion [data-orb-hero="radiance-pulsar-light"] [data-layer="poles"]{animation:aurora-radiance-pulsar-light-pulse 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="radiance-pulsar-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><path fill="#DEDCFF" d="M81 440L954 163Q1068 113 1200 47V251Q1110 159 970 211L470 440Z"/><path fill="#A5CFF5" d="M214 440Q612 324 912 205Q874 125 817 0H908L954 185L1184 440H1084L927 238L478 440Z"/><g transform="translate(939 207) rotate(-25)"><ellipse fill="#8F7BE6" cx="0" cy="0" rx="288" ry="62"/><ellipse fill="#7146DA" data-fill="primary" cx="0" cy="-12" rx="251" ry="44"/><ellipse fill="#5844AE" cx="0" cy="-9" rx="197" ry="36"/><ellipse fill="#192249" cx="0" cy="-6" rx="111" ry="29"/><ellipse fill="none" stroke="#F4FFFF" stroke-width="1.5" cx="0" cy="0" rx="316" ry="77"/><path fill="#1965D4" data-fill="accent" d="M-49 -263L-9 -32Q-128 -91 -49 -18L-8 0L-26 289L27 292L9 16Q139 75 29 -15L8 -21L44 -240Z"/><path fill="none" stroke="#20B9D2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M-18 -229L-4 -37Q-130 -103 -36 -21M15 224L4 33Q134 95 56 24"/><g data-layer="poles"><path fill="#FFFFFF" d="M0 -258L6 -11L40 0L5 11L0 273L-6 10L-42 0L-6 -9Z"/><ellipse fill="#FFFFFF" cx="0" cy="0" rx="14" ry="14"/><g opacity="0.18"><ellipse fill="#FFFFFF" cx="0" cy="0" rx="21.28" ry="21.28"/></g></g><path fill="none" stroke="#F4FFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M-288 0A288 62 0 0 0 288 0M-221 4A221 45 0 0 0 -18 50"/></g><g transform="translate(747 129) scale(0.3)"><path fill="#7146DA" data-fill="primary" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#7146DA" data-fill="primary" cx="747" cy="129" rx="0.8400000000000001" ry="0.8400000000000001"/><ellipse fill="#1965D4" data-fill="accent" cx="791" cy="93" rx="3" ry="3"/><g transform="translate(1068 312) scale(0.4)"><path fill="#7146DA" data-fill="primary" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#7146DA" data-fill="primary" cx="1068" cy="312" rx="1.12" ry="1.12"/><ellipse fill="#1965D4" data-fill="accent" cx="1112" cy="329" rx="2" ry="2"/><g transform="translate(750 303) scale(0.35)"><path fill="#FFFFFF" d="M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20"/></g><ellipse fill="#FFFFFF" cx="750" cy="303" rx="0.9800000000000001" ry="0.9800000000000001"/>
+</g>
+</svg>
