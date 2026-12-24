@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Light passes through a pinhole and projects an inverted crescent onto the far wall."><title>Camera obscura</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="field-camera-obscura-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="field-camera-obscura-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="field-camera-obscura-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-field-camera-obscura-light-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="field-camera-obscura-light"] [data-layer="glints"]{animation:aurora-field-camera-obscura-light-glints 16s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="field-camera-obscura-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(329 44) scale(0.42)"><path fill="#7146DA" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#7146DA" data-fill="primary" cx="406" cy="38" rx="1.4" ry="1.4"/><ellipse fill="#1965D4" data-fill="accent" cx="478" cy="66" rx="1" ry="1"/><path fill="#E7E4FF" d="M0 198Q176 196 292 177L363 140 439 136 499 95 600 98V220H0Z"/><path fill="#ACD7FF" d="M0 212L253 209 327 188 407 183 466 158 528 164 600 148V220H0Z"/><ellipse fill="#7EB8FA" cx="398" cy="107" rx="39" ry="39"/><ellipse fill="#F2F1FF" data-fill="background-secondary" cx="383" cy="97" rx="33" ry="33"/><path fill="#302A63" d="M0 220H293L374 201 451 198 512 207 600 188V220Z"/><path fill="#171634" d="M408 172L439 125 529 79 581 105 595 169 541 203 461 209Z"/><path fill="#7146DA" data-fill="primary" d="M408 172L439 125 529 79 553 96 462 144 461 209Z"/><path fill="#7EB8FA" d="M408 172L439 125 462 144 461 209Z"/><path fill="#524197" d="M462 144L553 96 581 105 595 169 541 203 461 209Z"/><path fill="#1965D4" data-fill="accent" d="M474 151L547 108 573 119 585 163 537 192 474 197Z"/><path fill="#302A63" d="M493 153L541 124 561 132 567 159 537 180 500 182Z"/><path fill="#AC95F8" d="M525 159Q528 142 548 141Q547 157 556 158Q548 176 531 176Q523 169 525 159Z"/><ellipse fill="#26B8CA" cx="459" cy="143" rx="5.2" ry="5.2"/><path fill="none" stroke="#5D66A5" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" d="M425 175L448 137M480 199L542 195 589 167"/><path fill="none" stroke="#26B8CA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M448 152L431 174M509 197H542L576 170"/><ellipse fill="#26B8CA" cx="458" cy="143" rx="4.56" ry="4.56"/><g data-layer="glints"><path fill="none" stroke="#26B8CA" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" d="M411 75L460 144 549 167M416 134L460 144 550 141"/><g transform="translate(458 143) scale(0.84)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(549 160) scale(0.6)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(418 126) scale(0.44)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g></g></g>
+</g>
+</svg>

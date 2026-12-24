@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Two curved paths cross at a bright star set in a dark ring."><title>Looping meridian</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="charts-looping-meridian-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="charts-looping-meridian-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="charts-looping-meridian-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+[data-orb-hero="charts-looping-meridian-light"] [data-stroke="accent"]{stroke:var(--orb-accent,#1965D4)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-charts-looping-meridian-light-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="charts-looping-meridian-light"] [data-layer="glints"]{animation:aurora-charts-looping-meridian-light-glints 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="charts-looping-meridian-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(353 119) scale(0.42)"><path fill="#7146DA" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#7146DA" data-fill="primary" cx="393" cy="71" rx="1.4" ry="1.4"/><ellipse fill="#1965D4" data-fill="accent" cx="466" cy="83" rx="1" ry="1"/><g transform="translate(507 49) scale(0.32)"><path fill="#7146DA" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><path fill="#E7E4FF" d="M292 220Q422 170 600 75V220Z"/><path fill="#ACD7FF" d="M342 220C361 145 397 138 450 126Q531 102 600 102V220Z"/><path fill="#AC95F8" d="M467 147Q541 96 600 113V137Q545 130 467 147Z"/><g transform="translate(-113.5 -59.84) scale(1.22)"><path fill="none" stroke="#1965D4" data-stroke="accent" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" d="M393 210Q413 186 471 146Q527 107 584 103M407 122Q447 117 471 146Q518 197 583 174"/><path fill="none" stroke="#FFFFFF" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round" d="M393 210Q413 186 471 146Q527 107 584 103M407 122Q447 117 471 146Q518 197 583 174"/><ellipse fill="#524197" cx="471" cy="146" rx="24" ry="24"/><ellipse fill="#302A63" cx="471" cy="146" rx="14.44" ry="14.44"/><path fill="none" stroke="#5D66A5" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 4" d="M471 146Q498 98 539 82M471 146Q454 168 464 215"/></g><g data-layer="glints"><g transform="translate(-113.5 -59.84) scale(1.22)"><g transform="translate(471 146) scale(1.16)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(426 174) scale(0.45)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(436 129) scale(0.48)"><path fill="#5545AF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(516 119) scale(0.51)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(530 177) scale(0.5)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(584 103) scale(0.55)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(583 174) scale(0.48)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g></g></g></g>
+</g>
+</svg>

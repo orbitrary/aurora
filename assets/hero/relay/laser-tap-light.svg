@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A relay redirects a beam to two receivers at different heights."><title>Laser tap</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="relay-laser-tap-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="relay-laser-tap-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="relay-laser-tap-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+[data-orb-hero="relay-laser-tap-light"] [data-stroke="accent"]{stroke:var(--orb-accent,#1965D4)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-relay-laser-tap-light-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="relay-laser-tap-light"] [data-layer="glints"]{animation:aurora-relay-laser-tap-light-glints 12s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="relay-laser-tap-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(386 77) scale(0.42)"><path fill="#7146DA" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#7146DA" data-fill="primary" cx="451" cy="100" rx="1.4" ry="1.4"/><ellipse fill="#1965D4" data-fill="accent" cx="538" cy="34" rx="1" ry="1"/><path fill="#E7E4FF" d="M300 220Q390 176 600 74V220Z"/><path fill="#ACD7FF" d="M333 220L600 117V173L371 220Z"/><path fill="#302A63" d="M278 220L600 181V220Z"/><path fill="#302A63" d="M464 117L500 103 528 116 515 156 477 160 458 144Z"/><path fill="#7146DA" data-fill="primary" d="M477 124L499 113 514 122 507 145 484 150Z"/><path fill="#1965D4" data-fill="accent" d="M514 117L544 89 559 99 530 125Z"/><path fill="#524197" d="M465 142L435 165 421 154 459 132Z"/><path fill="#AC95F8" d="M368 177L382 157 404 169 392 188Z"/><path fill="#1965D4" data-fill="accent" d="M473 187L502 163 529 180 504 202Z"/><path fill="#AC95F8" d="M475 187L502 163 512 174 491 193Z"/><path fill="none" stroke="#1965D4" data-stroke="accent" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M399 171L487 132 502 183"/><path fill="none" stroke="#FFFFFF" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round" d="M399 171L487 132 502 183"/><path fill="none" stroke="#26B8CA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M464 117L500 103 518 110M486 181L502 168"/><g data-layer="glints"><path fill="none" stroke="#26B8CA" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M398 169L487 133 578 69"/><g transform="translate(487 133) scale(0.88)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(398 169) scale(0.44)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(578 69) scale(0.59)"><path fill="#5545AF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#FFFFFF" cx="573" cy="75" rx="1.2" ry="1.2"/><g transform="translate(502 182) scale(0.7)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g></g></g>
+</g>
+</svg>

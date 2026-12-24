@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A narrow ribbon of mist settles in the hollow between two peaks."><title>Cold trap</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="weather-cold-trap-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="weather-cold-trap-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="weather-cold-trap-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-weather-cold-trap-dark-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="weather-cold-trap-dark"] [data-layer="glints"]{animation:aurora-weather-cold-trap-dark-glints 16s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="weather-cold-trap-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(418 77) scale(0.42)"><path fill="#BCA6FF" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="517" cy="63" rx="1.4" ry="1.4"/><ellipse fill="#78B9FF" data-fill="accent" cx="574" cy="42" rx="1" ry="1"/><path fill="#202045" d="M0 184Q180 191 297 176L356 141 417 136 449 106 506 103 548 70 600 82V220H0Z"/><path fill="#1B3562" d="M0 204L250 199 325 177 370 176 425 150 463 159 507 113 545 105 600 109V220Z"/><path fill="#29275D" d="M0 220H251L344 188 403 181 427 154 466 179 488 203 513 184 544 132 600 115V220Z"/><path fill="#8563D9" d="M296 220L368 196 397 203 435 177 462 186 476 208 505 215 530 180 548 169 600 148V165L550 184 532 220Z"/><path fill="#78B9FF" data-fill="accent" d="M509 220L529 179 545 155 554 127 600 118V131L576 151 573 171 549 195 546 220Z"/><path fill="#8563D9" d="M274 220L436 128 500 165 532 138 600 65V125L510 220Z"/><path fill="#29275D" d="M332 220L435 158 492 184 517 156 600 93V151L511 220Z"/><g opacity="0.62"><path fill="#202045" d="M367 193Q398 177 427 179Q454 174 486 187Q512 203 542 169Q570 150 600 148V158Q561 165 538 190Q499 216 474 196Q437 180 367 193Z"/></g><g opacity="0.87"><path fill="#1B3562" d="M383 201Q441 185 474 202Q502 218 539 187Q563 175 600 166V179Q553 182 529 206Q500 220 475 212Q430 198 383 201Z"/></g><path fill="none" stroke="#31518E" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M527 205L553 170 575 154 600 142M536 215L565 188 599 175M549 158L561 154"/><path fill="none" stroke="#74E0E2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M531 161L558 138 581 133M443 201Q483 221 515 204"/><g data-layer="glints"><g transform="translate(487 204) scale(0.66)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(523 200) scale(0.54)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(557 180) scale(0.58)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(584 157) scale(0.42)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><path fill="none" stroke="#FDFBFF" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" d="M412 195Q454 190 479 205Q504 220 533 196"/></g></g>
+</g>
+</svg>

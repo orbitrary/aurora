@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Opposing jets of light cross a cluster of tilted rings around a dense star."><title>Magnetar jets</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="radiance-magnetar-jets-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="radiance-magnetar-jets-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="radiance-magnetar-jets-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+[data-orb-hero="radiance-magnetar-jets-light"] [data-stroke="accent"]{stroke:var(--orb-accent,#1965D4)}
+[data-orb-hero="radiance-magnetar-jets-light"] [data-stroke="primary"]{stroke:var(--orb-primary,#7146DA)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-radiance-magnetar-jets-light-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="radiance-magnetar-jets-light"] [data-layer="glints"]{animation:aurora-radiance-magnetar-jets-light-glints 10s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="radiance-magnetar-jets-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(350 129) scale(0.42)"><path fill="#7146DA" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#7146DA" data-fill="primary" cx="428" cy="73" rx="1.4" ry="1.4"/><ellipse fill="#1965D4" data-fill="accent" cx="481" cy="51" rx="1" ry="1"/><path fill="#E7E4FF" d="M340 220Q409 130 473 118L600 60V220Z"/><path fill="#ACD7FF" d="M358 220L463 159 481 136 499 96 600 33 531 113 512 137 490 169 425 220Z"/><path fill="#AC95F8" d="M393 220L476 153 486 132 502 119 600 49 525 129 509 144 495 167 420 220Z"/><ellipse fill="#302A63" cx="496" cy="142" rx="38" ry="29"/><ellipse fill="#524197" cx="496" cy="142" rx="26" ry="19"/><ellipse fill="#1965D4" data-fill="accent" cx="496" cy="142" rx="14" ry="14"/><path fill="none" stroke="#1965D4" data-stroke="accent" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" d="M365 209Q429 166 457 182Q482 201 531 171Q569 150 542 136M446 134Q458 101 493 98Q529 94 558 65"/><path fill="none" stroke="#7146DA" data-stroke="primary" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" d="M440 123C527 32 616 156 506 189M488 90C391 99 387 215 512 191"/><path fill="none" stroke="#26B8CA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M468 105C559 94 563 167 518 172"/><g data-layer="glints"><path fill="#FFFFFF" d="M435 202L492 141 553 91 503 147Z"/><g transform="translate(496 142) scale(1.06)"><path fill="#5545AF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(558 83) scale(0.35)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(443 191) scale(0.32)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g></g></g>
+</g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A chain of small stars lights the inner rim of a cavity in a dust cloud."><title>Lantern cavity</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="veil-lantern-cavity-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="veil-lantern-cavity-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="veil-lantern-cavity-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-veil-lantern-cavity-dark-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="veil-lantern-cavity-dark"] [data-layer="glints"]{animation:aurora-veil-lantern-cavity-dark-glints 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="veil-lantern-cavity-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(378 135) scale(0.42)"><path fill="#BCA6FF" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="442" cy="97" rx="1.4" ry="1.4"/><ellipse fill="#78B9FF" data-fill="accent" cx="521" cy="52" rx="1" ry="1"/><path fill="#202045" d="M354 220C393 159 419 92 497 58Q545 30 600 42V220Z"/><path fill="#8563D9" d="M395 220C418 175 425 173 438 148Q445 68 509 75Q561 32 600 74V220Z"/><path fill="#55458F" d="M411 220Q431 184 462 163Q454 115 495 110Q529 83 553 94Q569 104 600 88V220Z"/><path fill="#0F122D" d="M443 220Q477 197 497 172Q491 147 507 127Q533 108 557 116Q581 125 600 110V220Z"/><path fill="#78B9FF" data-fill="accent" d="M461 220Q489 201 508 178Q519 169 532 169Q553 164 600 138V150Q568 177 548 181Q520 187 498 220Z"/><path fill="none" stroke="#74E0E2" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" d="M458 201Q478 188 495 170Q491 147 510 127Q531 112 551 117"/><path fill="#8563D9" d="M417 220Q442 175 471 157Q458 189 417 220Z"/><path fill="none" stroke="#74E0E2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M476 166Q486 86 553 118Q577 126 600 111"/><ellipse fill="#BCA6FF" data-fill="primary" cx="530" cy="115" rx="5.32" ry="5.32"/><g transform="translate(530 115) scale(0.7)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g data-layer="glints"><g transform="translate(512 129) scale(0.52)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(526 122) scale(0.32)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#FDFBFF" cx="554" cy="119" rx="2" ry="2"/><ellipse fill="#FDFBFF" cx="498" cy="143" rx="1.4" ry="1.4"/><ellipse fill="#FDFBFF" cx="574" cy="135" rx="1" ry="1"/></g></g>
+</g>
+</svg>

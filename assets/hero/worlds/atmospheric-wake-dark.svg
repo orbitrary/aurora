@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A small planet leaves three sweeping trails in its wake."><title>Atmospheric wake</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="worlds-atmospheric-wake-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="worlds-atmospheric-wake-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="worlds-atmospheric-wake-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-worlds-atmospheric-wake-dark-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="worlds-atmospheric-wake-dark"] [data-layer="glints"]{animation:aurora-worlds-atmospheric-wake-dark-glints 10s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="worlds-atmospheric-wake-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(376 113) scale(0.42)"><path fill="#BCA6FF" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="445" cy="68" rx="1.4" ry="1.4"/><ellipse fill="#78B9FF" data-fill="accent" cx="494" cy="51" rx="1" ry="1"/><path fill="#202045" d="M277 220Q396 168 600 74V220Z"/><path fill="#1B3562" d="M391 185Q471 89 600 78V109Q478 124 436 180Z"/><path fill="#8563D9" d="M456 168Q502 143 600 136V154Q502 157 456 179Z"/><path fill="#78B9FF" data-fill="accent" d="M460 114Q541 105 552 42Q567 90 481 136Z"/><path fill="#BCA6FF" data-fill="primary" d="M468 158C495 112 537 155 600 69Q570 135 493 157Z"/><ellipse fill="#78B9FF" data-fill="accent" cx="452" cy="156" rx="48" ry="48"/><ellipse fill="#29275D" cx="440" cy="162" rx="38" ry="38"/><path fill="#BCA6FF" data-fill="primary" d="M421 183Q449 204 479 185Q456 219 430 199Z"/><path fill="none" stroke="#74E0E2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M472 112C539 102 538 65 579 56"/><g data-layer="glints"><g transform="translate(478 119) scale(0.72)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(492 134) scale(0.4)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(531 105) scale(0.29)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#FDFBFF" cx="560" cy="98" rx="2.1" ry="2.1"/><path fill="none" stroke="#74E0E2" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M482 139Q525 121 581 114"/></g></g>
+</g>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A shaft of light strikes a tilted reflector mounted on an ice floe."><title>Reflector floe</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="relay-reflector-floe-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="relay-reflector-floe-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="relay-reflector-floe-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+[data-orb-hero="relay-reflector-floe-dark"] [data-stroke="primary"]{stroke:var(--orb-primary,#BCA6FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-relay-reflector-floe-dark-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="relay-reflector-floe-dark"] [data-layer="glints"]{animation:aurora-relay-reflector-floe-dark-glints 15s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="relay-reflector-floe-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(407 90) scale(0.42)"><path fill="#BCA6FF" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="457" cy="56" rx="1.4" ry="1.4"/><ellipse fill="#78B9FF" data-fill="accent" cx="559" cy="71" rx="1" ry="1"/><path fill="#202045" d="M303 220Q375 152 469 147Q544 105 600 96V220Z"/><path fill="#1B3562" d="M275 220Q378 183 447 174L600 167V220Z"/><path fill="#78B9FF" data-fill="accent" d="M344 220L412 198 463 205 438 220Z"/><path fill="#8563D9" d="M460 217L511 188 567 190 538 220Z"/><path fill="#31518E" d="M548 219L588 190 600 197V220Z"/><path fill="#29275D" d="M333 220L493 192 528 184 564 192 471 208Z"/><path fill="#55458F" d="M495 196L505 152 526 136 523 190Z"/><path fill="#BCA6FF" data-fill="primary" d="M466 101L522 84 552 126 503 154Z"/><path fill="#55458F" d="M466 101L522 84 509 124 503 154Z"/><path fill="none" stroke="#BCA6FF" data-stroke="primary" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M466 101L522 84 552 125"/><path fill="none" stroke="#74E0E2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M495 196L506 171M480 205L551 194"/><g data-layer="glints"><g opacity="0.8"><path fill="#74E0E2" d="M316 168L507 113 519 123 362 173Z"/></g><g transform="translate(514 119) scale(0.88)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(527 163) scale(0.3)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(441 181) scale(0.28)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g></g></g>
+</g>
+</svg>

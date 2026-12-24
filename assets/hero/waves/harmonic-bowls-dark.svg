@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A fine wave runs along the rims of three bowls of different sizes."><title>Harmonic bowls</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="waves-harmonic-bowls-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="waves-harmonic-bowls-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="waves-harmonic-bowls-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+[data-orb-hero="waves-harmonic-bowls-dark"] [data-stroke="accent"]{stroke:var(--orb-accent,#78B9FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-waves-harmonic-bowls-dark-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="waves-harmonic-bowls-dark"] [data-layer="glints"]{animation:aurora-waves-harmonic-bowls-dark-glints 13s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="waves-harmonic-bowls-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(356 86) scale(0.42)"><path fill="#BCA6FF" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="442" cy="61" rx="1.4" ry="1.4"/><ellipse fill="#78B9FF" data-fill="accent" cx="534" cy="36" rx="1" ry="1"/><path fill="#202045" d="M279 220Q389 168 600 86V220Z"/><path fill="#1B3562" d="M314 220L397 182 475 187 600 147V220Z"/><path fill="#29275D" d="M274 220L455 186 600 89V220Z"/><path fill="#BCA6FF" data-fill="primary" d="M352 171Q451 224 492 132Q454 257 352 171Z"/><path fill="#78B9FF" data-fill="accent" d="M445 135Q523 185 553 92Q541 202 445 135Z"/><path fill="#8563D9" d="M514 101Q557 128 594 60Q576 162 514 101Z"/><path fill="none" stroke="#78B9FF" data-stroke="accent" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M341 163C383 184 415 108 456 133C488 155 511 84 536 97Q559 111 591 59"/><path fill="none" stroke="#FDFBFF" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round" d="M341 163C383 184 415 108 456 133C488 155 511 84 536 97Q559 111 591 59"/><g data-layer="glints"><g transform="translate(443 128) scale(0.6)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(521 96) scale(0.6)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(572 83) scale(0.6)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g></g></g>
+</g>
+</svg>

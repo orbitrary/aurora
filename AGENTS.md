@@ -22,6 +22,8 @@ Every panorama needs two lighting variants and a subtle seamless loop. Keep it l
 
 For the bundled collection, edit the drawings and bilingual text under `tools/`. Aurora owns shared state copy in `tools/states/content.json`. Run the affected builder, then `node tools/system/artwork.cjs` to refresh the Grav translations. Review the SVGs, public JSON exports and generated `artwork/{en,de}.yaml` together. Keep manual drawings at distinct paths.
 
+Run `npm run build` after regenerating bundled artwork, even for label changes. Tailwind can pick up utility names in the catalogue. Review `git diff -- build/css/site.css` before committing.
+
 For inline SVGs, use scoped classes or data attributes for styling and CSS keyframes or independent offsets for timing. Avoid CSS ID selectors such as `#star` and SMIL timing references such as `begin="pulse.end+1s"`. The inline renderer prefixes IDs even on the first insertion. It updates local references such as `url(#gradient)` and `href="#shape"`, but leaves selectors and timing expressions unchanged. Check two copies of the drawing on the same page.
 
 ## Verify the change

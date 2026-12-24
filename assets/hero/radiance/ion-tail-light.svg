@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Bright tails fan out behind a small, rocky comet."><title>Ion tail</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="radiance-ion-tail-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="radiance-ion-tail-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="radiance-ion-tail-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-radiance-ion-tail-light-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="radiance-ion-tail-light"] [data-layer="glints"]{animation:aurora-radiance-ion-tail-light-glints 16s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="radiance-ion-tail-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(372 133) scale(0.42)"><path fill="#7146DA" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#7146DA" data-fill="primary" cx="440" cy="64" rx="1.4" ry="1.4"/><ellipse fill="#1965D4" data-fill="accent" cx="518" cy="35" rx="1" ry="1"/><path fill="#E7E4FF" d="M300 220C407 184 484 75 600 26V220Z"/><path fill="#ACD7FF" d="M400 181Q467 42 581 17Q497 77 470 137Z"/><path fill="#1965D4" data-fill="accent" d="M411 173Q497 35 600 23Q530 50 496 109Q462 144 411 173Z"/><path fill="#AC95F8" d="M414 177Q475 93 600 81Q546 105 501 142Q462 171 414 177Z"/><path fill="#7146DA" data-fill="primary" d="M420 176Q504 130 586 121Q506 151 475 168Q446 183 420 176Z"/><path fill="none" stroke="#26B8CA" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M429 163Q498 70 568 43M445 166Q511 123 586 98"/><path fill="#302A63" d="M391 192L399 177 414 169 426 176 429 187 413 200 395 198Z"/><path fill="none" stroke="#26B8CA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M392 191L399 177 417 169M431 169Q480 100 534 63"/><path fill="#7146DA" data-fill="primary" d="M301 220Q356 207 384 181L365 204Z"/><g data-layer="glints"><g transform="translate(423 175)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(525 88) scale(0.34)"><path fill="#5545AF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#FFFFFF" cx="552" cy="127" rx="2" ry="2"/><g transform="translate(574 50) scale(0.31)"><path fill="#5545AF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#FFFFFF" cx="404" cy="186" rx="1.6" ry="1.6"/></g></g>
+</g>
+</svg>

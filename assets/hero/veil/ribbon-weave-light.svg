@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Two ribbons of gas cross and separate into long strands."><title>Ribbon weave</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="veil-ribbon-weave-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="veil-ribbon-weave-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="veil-ribbon-weave-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+[data-orb-hero="veil-ribbon-weave-light"] [data-stroke="accent"]{stroke:var(--orb-accent,#1965D4)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-veil-ribbon-weave-light-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="veil-ribbon-weave-light"] [data-layer="glints"]{animation:aurora-veil-ribbon-weave-light-glints 16s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="veil-ribbon-weave-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(367 102) scale(0.42)"><path fill="#7146DA" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#7146DA" data-fill="primary" cx="423" cy="65" rx="1.4" ry="1.4"/><ellipse fill="#1965D4" data-fill="accent" cx="521" cy="33" rx="1" ry="1"/><path fill="#E7E4FF" d="M255 220C375 208 395 109 471 95Q526 106 600 43V220Z"/><path fill="#ACD7FF" d="M327 220C430 178 405 68 484 61Q549 54 600 16V52Q547 83 494 80Q443 77 425 135Q416 194 369 220Z"/><path fill="#AC95F8" d="M258 220C351 204 387 137 447 128C497 119 537 171 600 110V137Q562 173 529 162C485 155 474 140 440 148Q372 162 310 220Z"/><path fill="#1965D4" data-fill="accent" d="M439 149Q478 192 531 196Q565 199 600 183V205Q572 220 534 220Q478 206 458 178Z"/><path fill="#7146DA" data-fill="primary" d="M407 168Q437 136 454 136Q471 136 496 148Q469 147 453 150Q434 153 407 168Z"/><path fill="none" stroke="#FFFFFF" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" d="M430 117Q442 87 479 74M548 81Q580 68 600 54M334 209Q382 179 408 155M543 156Q574 155 594 135"/><path fill="#7146DA" data-fill="primary" d="M498 151Q535 179 600 133Q557 181 498 151Z"/><path fill="#26B8CA" d="M396 160Q440 121 454 85Q455 111 396 160Z"/><path fill="none" stroke="#1965D4" data-stroke="accent" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M437 125Q468 78 542 70"/><g data-layer="glints"><g transform="translate(449 139) scale(0.68)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(496 151) scale(0.35)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(458 86) scale(0.38)"><path fill="#5545AF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(531 193) scale(0.32)"><path fill="#5545AF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#FFFFFF" cx="579" cy="60" rx="1.2" ry="1.2"/></g></g>
+</g>
+</svg>

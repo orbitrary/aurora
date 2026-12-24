@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A narrow river of light winds between banks of dust."><title>River of glass</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="veil-glass-river-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="veil-glass-river-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="veil-glass-river-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-veil-glass-river-dark-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="veil-glass-river-dark"] [data-layer="glints"]{animation:aurora-veil-glass-river-dark-glints 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="veil-glass-river-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(385 109) scale(0.42)"><path fill="#BCA6FF" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="485" cy="94" rx="1.4" ry="1.4"/><ellipse fill="#78B9FF" data-fill="accent" cx="519" cy="54" rx="1" ry="1"/><path fill="#202045" d="M309 220Q369 165 440 166Q503 166 545 114L600 71V220Z"/><path fill="#1B3562" d="M405 220C350 185 398 131 478 136C549 145 514 85 562 58Q579 48 600 48V79Q545 83 551 126Q552 172 480 173Q416 177 461 220Z"/><path fill="#78B9FF" data-fill="accent" d="M431 220Q392 172 441 154C473 143 510 160 528 136Q535 124 534 105Q559 150 529 166Q514 176 469 172Q427 176 446 220Z"/><path fill="#8563D9" d="M462 220Q424 183 475 183Q564 187 600 137V185Q560 214 511 205Q496 211 502 220Z"/><path fill="none" stroke="#74E0E2" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" d="M423 209Q404 183 437 164Q453 155 485 158Q529 161 537 137M556 102Q549 78 578 66"/><path fill="#BCA6FF" data-fill="primary" d="M392 220Q337 137 470 136Q375 148 392 220Z"/><path fill="#74E0E2" d="M532 129Q559 118 554 78Q567 90 564 112Z"/><path fill="none" stroke="#FDFBFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M418 191Q408 155 467 153M539 185Q574 182 597 158"/><g data-layer="glints"><g transform="translate(484 162) scale(0.62)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(531 151) scale(0.38)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#FDFBFF" cx="558" cy="90" rx="2" ry="2"/><ellipse fill="#FDFBFF" cx="471" cy="178" rx="1.4" ry="1.4"/><ellipse fill="#FDFBFF" cx="534" cy="183" rx="1" ry="1"/></g></g>
+</g>
+</svg>

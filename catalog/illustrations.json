@@ -80,6 +80,86 @@
     "path": "assets/illustrations/flight/tracking.svg"
   },
   {
+    "id": "flight-cryogenic-tug",
+    "title": "Cryogenic tug",
+    "title_de": "Schlepper für kryogene Fracht",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/illustrations/flight/cryogenic-tug.svg"
+  },
+  {
+    "id": "flight-flight-recorder",
+    "title": "Recovered flight recorder",
+    "title_de": "Geborgener Flugschreiber",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/illustrations/flight/flight-recorder.svg"
+  },
+  {
+    "id": "flight-free-flyer",
+    "title": "Free-flying survey camera",
+    "title_de": "Frei fliegende Vermessungskamera",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/illustrations/flight/free-flyer.svg"
+  },
+  {
+    "id": "flight-ice-driller",
+    "title": "Ice field lander",
+    "title_de": "Landefähre auf einem Eisfeld",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/illustrations/flight/ice-driller.svg"
+  },
+  {
+    "id": "flight-launch-abort",
+    "title": "Capsule abort test",
+    "title_de": "Startabbruchtest einer Kapsel",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/illustrations/flight/launch-abort.svg"
+  },
+  {
+    "id": "flight-magnetic-sail",
+    "title": "Magnetic sail",
+    "title_de": "Magnetsegel",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/illustrations/flight/magnetic-sail.svg"
+  },
+  {
+    "id": "flight-micrometeor-shield",
+    "title": "Micrometeor shield",
+    "title_de": "Schutzschild gegen Mikrometeoriten",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/illustrations/flight/micrometeor-shield.svg"
+  },
+  {
+    "id": "flight-relay-kite",
+    "title": "Folded relay antenna",
+    "title_de": "Gefaltete Relaisantenne",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/illustrations/flight/relay-kite.svg"
+  },
+  {
+    "id": "flight-sample-return",
+    "title": "Sample return capsule",
+    "title_de": "Probenrückkehrkapsel",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/illustrations/flight/sample-return.svg"
+  },
+  {
+    "id": "flight-space-elevator",
+    "title": "Orbital lift",
+    "title_de": "Aufzug in die Umlaufbahn",
+    "category": "Spaceflight",
+    "category_de": "Raumfahrt",
+    "path": "assets/illustrations/flight/space-elevator.svg"
+  },
+  {
     "id": "sky-quasar",
     "title": "Quasar",
     "title_de": "Quasar",
@@ -158,6 +238,86 @@
     "category": "Deep sky",
     "category_de": "Tiefer Weltraum",
     "path": "assets/illustrations/sky/eclipse.svg"
+  },
+  {
+    "id": "sky-comet-tail-split",
+    "title": "Split tail comet",
+    "title_de": "Komet mit geteiltem Schweif",
+    "category": "Deep sky",
+    "category_de": "Tiefer Weltraum",
+    "path": "assets/illustrations/sky/comet-tail-split.svg"
+  },
+  {
+    "id": "sky-dust-front",
+    "title": "Interstellar dust front",
+    "title_de": "Interstellare Staubfront",
+    "category": "Deep sky",
+    "category_de": "Tiefer Weltraum",
+    "path": "assets/illustrations/sky/dust-front.svg"
+  },
+  {
+    "id": "sky-gravitational-arc",
+    "title": "Gravitational lens arc",
+    "title_de": "Lichtbogen einer Gravitationslinse",
+    "category": "Deep sky",
+    "category_de": "Tiefer Weltraum",
+    "path": "assets/illustrations/sky/gravitational-arc.svg"
+  },
+  {
+    "id": "sky-moon-chain",
+    "title": "Resonant moon chain",
+    "title_de": "Mondkette in Bahnresonanz",
+    "category": "Deep sky",
+    "category_de": "Tiefer Weltraum",
+    "path": "assets/illustrations/sky/moon-chain.svg"
+  },
+  {
+    "id": "sky-noctilucent",
+    "title": "Noctilucent cloud",
+    "title_de": "Leuchtende Nachtwolke",
+    "category": "Deep sky",
+    "category_de": "Tiefer Weltraum",
+    "path": "assets/illustrations/sky/noctilucent.svg"
+  },
+  {
+    "id": "sky-occultation",
+    "title": "Star occultation",
+    "title_de": "Sternbedeckung",
+    "category": "Deep sky",
+    "category_de": "Tiefer Weltraum",
+    "path": "assets/illustrations/sky/occultation.svg"
+  },
+  {
+    "id": "sky-ring-shepherd",
+    "title": "Shepherd moon at the ring gap",
+    "title_de": "Hirtenmond an einer Ringlücke",
+    "category": "Deep sky",
+    "category_de": "Tiefer Weltraum",
+    "path": "assets/illustrations/sky/ring-shepherd.svg"
+  },
+  {
+    "id": "sky-rogue-world",
+    "title": "Rogue world in the star stream",
+    "title_de": "Heimatloser Planet im Sternstrom",
+    "category": "Deep sky",
+    "category_de": "Tiefer Weltraum",
+    "path": "assets/illustrations/sky/rogue-world.svg"
+  },
+  {
+    "id": "sky-shadow-transit",
+    "title": "Twin shadows on a cloud giant",
+    "title_de": "Zwei Schatten auf einem Gasriesen",
+    "category": "Deep sky",
+    "category_de": "Tiefer Weltraum",
+    "path": "assets/illustrations/sky/shadow-transit.svg"
+  },
+  {
+    "id": "sky-solar-thread",
+    "title": "Solar filament",
+    "title_de": "Sonnenfilament",
+    "category": "Deep sky",
+    "category_de": "Tiefer Weltraum",
+    "path": "assets/illustrations/sky/solar-thread.svg"
   },
   {
     "id": "science-helix",
@@ -240,6 +400,86 @@
     "path": "assets/illustrations/science/cell.svg"
   },
   {
+    "id": "science-bubble-trap",
+    "title": "Bubble trap",
+    "title_de": "Blasenfalle",
+    "category": "Laboratory",
+    "category_de": "Labor",
+    "path": "assets/illustrations/science/bubble-trap.svg"
+  },
+  {
+    "id": "science-centrifuge",
+    "title": "Microgravity centrifuge",
+    "title_de": "Zentrifuge für Schwerelosigkeit",
+    "category": "Laboratory",
+    "category_de": "Labor",
+    "path": "assets/illustrations/science/centrifuge.svg"
+  },
+  {
+    "id": "science-cryostat",
+    "title": "Cryostat cross section",
+    "title_de": "Querschnitt eines Kryostaten",
+    "category": "Laboratory",
+    "category_de": "Labor",
+    "path": "assets/illustrations/science/cryostat.svg"
+  },
+  {
+    "id": "science-laser-target",
+    "title": "Reflector experiment",
+    "title_de": "Reflektorversuch",
+    "category": "Laboratory",
+    "category_de": "Labor",
+    "path": "assets/illustrations/science/laser-target.svg"
+  },
+  {
+    "id": "science-petri-growth",
+    "title": "Culture in orbit",
+    "title_de": "Zellkultur in der Umlaufbahn",
+    "category": "Laboratory",
+    "category_de": "Labor",
+    "path": "assets/illustrations/science/petri-growth.svg"
+  },
+  {
+    "id": "science-pressure-gauge",
+    "title": "Airlock pressure test",
+    "title_de": "Druckprüfung der Luftschleuse",
+    "category": "Laboratory",
+    "category_de": "Labor",
+    "path": "assets/illustrations/science/pressure-gauge.svg"
+  },
+  {
+    "id": "science-radiation-badge",
+    "title": "Crew dosimeter",
+    "title_de": "Dosimeter der Besatzung",
+    "category": "Laboratory",
+    "category_de": "Labor",
+    "path": "assets/illustrations/science/radiation-badge.svg"
+  },
+  {
+    "id": "science-sample-corral",
+    "title": "Lunar sample tray",
+    "title_de": "Schale mit Mondproben",
+    "category": "Laboratory",
+    "category_de": "Labor",
+    "path": "assets/illustrations/science/sample-corral.svg"
+  },
+  {
+    "id": "science-soil-column",
+    "title": "Regolith test column",
+    "title_de": "Testsäule mit Regolith",
+    "category": "Laboratory",
+    "category_de": "Labor",
+    "path": "assets/illustrations/science/soil-column.svg"
+  },
+  {
+    "id": "science-spectral-slit",
+    "title": "Slit spectrometry",
+    "title_de": "Spaltspektrometrie",
+    "category": "Laboratory",
+    "category_de": "Labor",
+    "path": "assets/illustrations/science/spectral-slit.svg"
+  },
+  {
     "id": "earth-waterfall",
     "title": "Waterfall",
     "title_de": "Wasserfall",
@@ -318,6 +558,86 @@
     "category": "Landscapes",
     "category_de": "Landschaften",
     "path": "assets/illustrations/earth/spring.svg"
+  },
+  {
+    "id": "earth-basalt-fan",
+    "title": "Basalt fan",
+    "title_de": "Basaltfächer",
+    "category": "Landscapes",
+    "category_de": "Landschaften",
+    "path": "assets/illustrations/earth/basalt-fan.svg"
+  },
+  {
+    "id": "earth-geyser-basin",
+    "title": "Ice geyser basin",
+    "title_de": "Becken mit Eisgeysir",
+    "category": "Landscapes",
+    "category_de": "Landschaften",
+    "path": "assets/illustrations/earth/geyser-basin.svg"
+  },
+  {
+    "id": "earth-glacial-moraine",
+    "title": "Glacial moraine",
+    "title_de": "Gletschermoräne",
+    "category": "Landscapes",
+    "category_de": "Landschaften",
+    "path": "assets/illustrations/earth/glacial-moraine.svg"
+  },
+  {
+    "id": "earth-lava-levee",
+    "title": "Lava levee",
+    "title_de": "Lavadamm",
+    "category": "Landscapes",
+    "category_de": "Landschaften",
+    "path": "assets/illustrations/earth/lava-levee.svg"
+  },
+  {
+    "id": "earth-regolith-ripples",
+    "title": "Wind-shaped dunes",
+    "title_de": "Vom Wind geformte Dünen",
+    "category": "Landscapes",
+    "category_de": "Landschaften",
+    "path": "assets/illustrations/earth/regolith-ripples.svg"
+  },
+  {
+    "id": "earth-salt-polygon",
+    "title": "Polygonal salt flats",
+    "title_de": "Vieleckige Salzfelder",
+    "category": "Landscapes",
+    "category_de": "Landschaften",
+    "path": "assets/illustrations/earth/salt-polygon.svg"
+  },
+  {
+    "id": "earth-silt-delta",
+    "title": "Branching silt delta",
+    "title_de": "Verzweigtes Schlickdelta",
+    "category": "Landscapes",
+    "category_de": "Landschaften",
+    "path": "assets/illustrations/earth/silt-delta.svg"
+  },
+  {
+    "id": "earth-sinkhole",
+    "title": "Lunar skylight",
+    "title_de": "Deckenöffnung einer lunaren Lavahöhle",
+    "category": "Landscapes",
+    "category_de": "Landschaften",
+    "path": "assets/illustrations/earth/sinkhole.svg"
+  },
+  {
+    "id": "earth-spires",
+    "title": "Weathered rock spires",
+    "title_de": "Verwitterte Felsnadeln",
+    "category": "Landscapes",
+    "category_de": "Landschaften",
+    "path": "assets/illustrations/earth/spires.svg"
+  },
+  {
+    "id": "earth-terraced-crater",
+    "title": "Terraces in an impact crater",
+    "title_de": "Terrassen in einem Einschlagkrater",
+    "category": "Landscapes",
+    "category_de": "Landschaften",
+    "path": "assets/illustrations/earth/terraced-crater.svg"
   },
   {
     "id": "flora-succulent",
@@ -400,6 +720,86 @@
     "path": "assets/illustrations/flora/vine.svg"
   },
   {
+    "id": "flora-glass-fern",
+    "title": "Lunar glasshouse fern",
+    "title_de": "Farn im Gewächshaus auf dem Mond",
+    "category": "Botany",
+    "category_de": "Pflanzenwelt",
+    "path": "assets/illustrations/flora/glass-fern.svg"
+  },
+  {
+    "id": "flora-kelp-tube",
+    "title": "Kelp in a water column",
+    "title_de": "Seetang in einer Wassersäule",
+    "category": "Botany",
+    "category_de": "Pflanzenwelt",
+    "path": "assets/illustrations/flora/kelp-tube.svg"
+  },
+  {
+    "id": "flora-lichen-chip",
+    "title": "Lichen colony on basalt",
+    "title_de": "Flechtenkolonie auf Basalt",
+    "category": "Botany",
+    "category_de": "Pflanzenwelt",
+    "path": "assets/illustrations/flora/lichen-chip.svg"
+  },
+  {
+    "id": "flora-moss-carpet",
+    "title": "Moss on a solar tile",
+    "title_de": "Moos auf einer Solarziegelplatte",
+    "category": "Botany",
+    "category_de": "Pflanzenwelt",
+    "path": "assets/illustrations/flora/moss-carpet.svg"
+  },
+  {
+    "id": "flora-mycelium-map",
+    "title": "Mycelium network",
+    "title_de": "Myzelgeflecht",
+    "category": "Botany",
+    "category_de": "Pflanzenwelt",
+    "path": "assets/illustrations/flora/mycelium-map.svg"
+  },
+  {
+    "id": "flora-orchid-nursery",
+    "title": "Orbital orchid",
+    "title_de": "Orchidee in der Umlaufbahn",
+    "category": "Botany",
+    "category_de": "Pflanzenwelt",
+    "path": "assets/illustrations/flora/orchid-nursery.svg"
+  },
+  {
+    "id": "flora-pollination-loop",
+    "title": "Pollination loop",
+    "title_de": "Bestäubungskreislauf",
+    "category": "Botany",
+    "category_de": "Pflanzenwelt",
+    "path": "assets/illustrations/flora/pollination-loop.svg"
+  },
+  {
+    "id": "flora-root-bridge",
+    "title": "Root bridge over a trench",
+    "title_de": "Wurzelbrücke über einem Graben",
+    "category": "Botany",
+    "category_de": "Pflanzenwelt",
+    "path": "assets/illustrations/flora/root-bridge.svg"
+  },
+  {
+    "id": "flora-seed-vault",
+    "title": "Seed vault drawer",
+    "title_de": "Schublade einer Saatgutbank",
+    "category": "Botany",
+    "category_de": "Pflanzenwelt",
+    "path": "assets/illustrations/flora/seed-vault.svg"
+  },
+  {
+    "id": "flora-spore-cloche",
+    "title": "Spores under a cloche",
+    "title_de": "Sporen unter einer Glasglocke",
+    "category": "Botany",
+    "category_de": "Pflanzenwelt",
+    "path": "assets/illustrations/flora/spore-cloche.svg"
+  },
+  {
     "id": "fauna-whale",
     "title": "Blue whale",
     "title_de": "Blauwal",
@@ -478,6 +878,86 @@
     "category": "Wildlife",
     "category_de": "Tierwelt",
     "path": "assets/illustrations/fauna/squirrel.svg"
+  },
+  {
+    "id": "fauna-axolotl",
+    "title": "Axolotl in a specimen channel",
+    "title_de": "Axolotl im Beobachtungskanal",
+    "category": "Wildlife",
+    "category_de": "Tierwelt",
+    "path": "assets/illustrations/fauna/axolotl.svg"
+  },
+  {
+    "id": "fauna-bee-orbit",
+    "title": "Bee in a greenhouse orbit",
+    "title_de": "Biene im orbitalen Gewächshaus",
+    "category": "Wildlife",
+    "category_de": "Tierwelt",
+    "path": "assets/illustrations/fauna/bee-orbit.svg"
+  },
+  {
+    "id": "fauna-coral-fan",
+    "title": "Coral fan at dawn",
+    "title_de": "Korallenfächer im Morgengrauen",
+    "category": "Wildlife",
+    "category_de": "Tierwelt",
+    "path": "assets/illustrations/fauna/coral-fan.svg"
+  },
+  {
+    "id": "fauna-crane",
+    "title": "Crane at the salt pool",
+    "title_de": "Kranich am Salzbecken",
+    "category": "Wildlife",
+    "category_de": "Tierwelt",
+    "path": "assets/illustrations/fauna/crane.svg"
+  },
+  {
+    "id": "fauna-gecko",
+    "title": "Gecko on a thermal wall",
+    "title_de": "Gecko an einer warmen Wand",
+    "category": "Wildlife",
+    "category_de": "Tierwelt",
+    "path": "assets/illustrations/fauna/gecko.svg"
+  },
+  {
+    "id": "fauna-horseshoe-crab",
+    "title": "Horseshoe crab in a tide tray",
+    "title_de": "Pfeilschwanzkrebs im Gezeitenbecken",
+    "category": "Wildlife",
+    "category_de": "Tierwelt",
+    "path": "assets/illustrations/fauna/horseshoe-crab.svg"
+  },
+  {
+    "id": "fauna-manta",
+    "title": "Manta under ice",
+    "title_de": "Mantarochen unter dem Eis",
+    "category": "Wildlife",
+    "category_de": "Tierwelt",
+    "path": "assets/illustrations/fauna/manta.svg"
+  },
+  {
+    "id": "fauna-mountain-goat",
+    "title": "Ridge goat under a pale planet",
+    "title_de": "Bergziege unter einem blassen Planeten",
+    "category": "Wildlife",
+    "category_de": "Tierwelt",
+    "path": "assets/illustrations/fauna/mountain-goat.svg"
+  },
+  {
+    "id": "fauna-seahorse",
+    "title": "Seahorse among drifting fronds",
+    "title_de": "Seepferdchen zwischen treibenden Algen",
+    "category": "Wildlife",
+    "category_de": "Tierwelt",
+    "path": "assets/illustrations/fauna/seahorse.svg"
+  },
+  {
+    "id": "fauna-silkmoth",
+    "title": "Silkmoth near a window",
+    "title_de": "Seidenspinner am Fenster",
+    "category": "Wildlife",
+    "category_de": "Tierwelt",
+    "path": "assets/illustrations/fauna/silkmoth.svg"
   },
   {
     "id": "city-towers",
@@ -560,6 +1040,86 @@
     "path": "assets/illustrations/city/houses.svg"
   },
   {
+    "id": "city-antenna-terrace",
+    "title": "Antenna terrace",
+    "title_de": "Antennenterrasse",
+    "category": "Architecture",
+    "category_de": "Architektur",
+    "path": "assets/illustrations/city/antenna-terrace.svg"
+  },
+  {
+    "id": "city-canal-lock",
+    "title": "Canal lock",
+    "title_de": "Kanalschleuse",
+    "category": "Architecture",
+    "category_de": "Architektur",
+    "path": "assets/illustrations/city/canal-lock.svg"
+  },
+  {
+    "id": "city-dome-terraces",
+    "title": "Habitat terraces",
+    "title_de": "Terrassen eines Habitats",
+    "category": "Architecture",
+    "category_de": "Architektur",
+    "path": "assets/illustrations/city/dome-terraces.svg"
+  },
+  {
+    "id": "city-eclipse-amphitheatre",
+    "title": "Eclipse amphitheatre",
+    "title_de": "Amphitheater bei einer Finsternis",
+    "category": "Architecture",
+    "category_de": "Architektur",
+    "path": "assets/illustrations/city/eclipse-amphitheatre.svg"
+  },
+  {
+    "id": "city-ferry-quay",
+    "title": "Quay beneath a crater wall",
+    "title_de": "Kai unter einem Kraterwall",
+    "category": "Architecture",
+    "category_de": "Architektur",
+    "path": "assets/illustrations/city/ferry-quay.svg"
+  },
+  {
+    "id": "city-gravity-courtyard",
+    "title": "Rotating courtyard",
+    "title_de": "Rotierender Innenhof",
+    "category": "Architecture",
+    "category_de": "Architektur",
+    "path": "assets/illustrations/city/gravity-courtyard.svg"
+  },
+  {
+    "id": "city-hangar-atrium",
+    "title": "Sunken hangar atrium",
+    "title_de": "Tiefer gelegener Hangarvorhof",
+    "category": "Architecture",
+    "category_de": "Architektur",
+    "path": "assets/illustrations/city/hangar-atrium.svg"
+  },
+  {
+    "id": "city-ice-sanctuary",
+    "title": "Ice sanctuary",
+    "title_de": "Heiligtum aus Eis",
+    "category": "Architecture",
+    "category_de": "Architektur",
+    "path": "assets/illustrations/city/ice-sanctuary.svg"
+  },
+  {
+    "id": "city-night-shutters",
+    "title": "Night shutters",
+    "title_de": "Fensterläden bei Nacht",
+    "category": "Architecture",
+    "category_de": "Architektur",
+    "path": "assets/illustrations/city/night-shutters.svg"
+  },
+  {
+    "id": "city-pressurized-street",
+    "title": "Pressurised lane",
+    "title_de": "Druckgeschützter Verbindungsgang",
+    "category": "Architecture",
+    "category_de": "Architektur",
+    "path": "assets/illustrations/city/pressurized-street.svg"
+  },
+  {
     "id": "energy-turbine",
     "title": "Wind turbine",
     "title_de": "Windkraftanlage",
@@ -638,6 +1198,86 @@
     "category": "Energy",
     "category_de": "Energie",
     "path": "assets/illustrations/energy/line.svg"
+  },
+  {
+    "id": "energy-arc-relay",
+    "title": "Arc relay",
+    "title_de": "Lichtbogenrelais",
+    "category": "Energy",
+    "category_de": "Energie",
+    "path": "assets/illustrations/energy/arc-relay.svg"
+  },
+  {
+    "id": "energy-dust-alternator",
+    "title": "Electrostatic dust curtain",
+    "title_de": "Elektrostatischer Staubvorhang",
+    "category": "Energy",
+    "category_de": "Energie",
+    "path": "assets/illustrations/energy/dust-alternator.svg"
+  },
+  {
+    "id": "energy-flywheel",
+    "title": "Flywheel energy store",
+    "title_de": "Schwungradspeicher",
+    "category": "Energy",
+    "category_de": "Energie",
+    "path": "assets/illustrations/energy/flywheel.svg"
+  },
+  {
+    "id": "energy-geothermal-core",
+    "title": "Geothermal wells",
+    "title_de": "Geothermiebohrungen",
+    "category": "Energy",
+    "category_de": "Energie",
+    "path": "assets/illustrations/energy/geothermal-core.svg"
+  },
+  {
+    "id": "energy-ice-cell",
+    "title": "Hydrogen ice cell",
+    "title_de": "Zelle mit Wasserstoffeis",
+    "category": "Energy",
+    "category_de": "Energie",
+    "path": "assets/illustrations/energy/ice-cell.svg"
+  },
+  {
+    "id": "energy-radiator-fins",
+    "title": "Heat rejection wing",
+    "title_de": "Kühlflügel",
+    "category": "Energy",
+    "category_de": "Energie",
+    "path": "assets/illustrations/energy/radiator-fins.svg"
+  },
+  {
+    "id": "energy-reactor-loop",
+    "title": "Closed coolant loop",
+    "title_de": "Geschlossener Kühlkreislauf",
+    "category": "Energy",
+    "category_de": "Energie",
+    "path": "assets/illustrations/energy/reactor-loop.svg"
+  },
+  {
+    "id": "energy-solar-lens",
+    "title": "Concentrated sunlight",
+    "title_de": "Gebündeltes Sonnenlicht",
+    "category": "Energy",
+    "category_de": "Energie",
+    "path": "assets/illustrations/energy/solar-lens.svg"
+  },
+  {
+    "id": "energy-sunlight-vault",
+    "title": "Rooftop light storage",
+    "title_de": "Lichtspeicher auf dem Dach",
+    "category": "Energy",
+    "category_de": "Energie",
+    "path": "assets/illustrations/energy/sunlight-vault.svg"
+  },
+  {
+    "id": "energy-tidal-dynamo",
+    "title": "Tidal dynamo",
+    "title_de": "Gezeitendynamo",
+    "category": "Energy",
+    "category_de": "Energie",
+    "path": "assets/illustrations/energy/tidal-dynamo.svg"
   },
   {
     "id": "transit-metro",
@@ -720,6 +1360,86 @@
     "path": "assets/illustrations/transit/navigation.svg"
   },
   {
+    "id": "transit-arrival-beacon",
+    "title": "Arrival lane marker",
+    "title_de": "Markierung der Ankunftsspur",
+    "category": "Transport",
+    "category_de": "Verkehr",
+    "path": "assets/illustrations/transit/arrival-beacon.svg"
+  },
+  {
+    "id": "transit-container-crawler",
+    "title": "Container crawler",
+    "title_de": "Raupenfahrzeug für Container",
+    "category": "Transport",
+    "category_de": "Verkehr",
+    "path": "assets/illustrations/transit/container-crawler.svg"
+  },
+  {
+    "id": "transit-dock-pontoon",
+    "title": "Docking pontoon",
+    "title_de": "Anlegeponton",
+    "category": "Transport",
+    "category_de": "Verkehr",
+    "path": "assets/illustrations/transit/dock-pontoon.svg"
+  },
+  {
+    "id": "transit-low-gravity-bike",
+    "title": "Low-gravity cargo bike",
+    "title_de": "Lastenrad für geringe Schwerkraft",
+    "category": "Transport",
+    "category_de": "Verkehr",
+    "path": "assets/illustrations/transit/low-gravity-bike.svg"
+  },
+  {
+    "id": "transit-lunar-tram",
+    "title": "Lunar tramway",
+    "title_de": "Straßenbahn auf dem Mond",
+    "category": "Transport",
+    "category_de": "Verkehr",
+    "path": "assets/illustrations/transit/lunar-tram.svg"
+  },
+  {
+    "id": "transit-orbital-ferry",
+    "title": "Orbital ferry",
+    "title_de": "Orbitalfähre",
+    "category": "Transport",
+    "category_de": "Verkehr",
+    "path": "assets/illustrations/transit/orbital-ferry.svg"
+  },
+  {
+    "id": "transit-rover-tracks",
+    "title": "Creeping rover tracks",
+    "title_de": "Spuren eines Raupenrovers",
+    "category": "Transport",
+    "category_de": "Verkehr",
+    "path": "assets/illustrations/transit/rover-tracks.svg"
+  },
+  {
+    "id": "transit-skip-glider",
+    "title": "Glider over the crater lip",
+    "title_de": "Gleiter über dem Kraterrand",
+    "category": "Transport",
+    "category_de": "Verkehr",
+    "path": "assets/illustrations/transit/skip-glider.svg"
+  },
+  {
+    "id": "transit-switchyard",
+    "title": "Switching yard",
+    "title_de": "Rangierbahnhof",
+    "category": "Transport",
+    "category_de": "Verkehr",
+    "path": "assets/illustrations/transit/switchyard.svg"
+  },
+  {
+    "id": "transit-transfer-map",
+    "title": "Orbital transfer map",
+    "title_de": "Karte der Transferbahnen",
+    "category": "Transport",
+    "category_de": "Verkehr",
+    "path": "assets/illustrations/transit/transfer-map.svg"
+  },
+  {
     "id": "shop-saw",
     "title": "Hand saw",
     "title_de": "Handsäge",
@@ -798,6 +1518,86 @@
     "category": "Workshop",
     "category_de": "Werkstatt",
     "path": "assets/illustrations/shop/trowel.svg"
+  },
+  {
+    "id": "shop-alignment-clamp",
+    "title": "Alignment clamp on the bench",
+    "title_de": "Justierklemme an der Werkbank",
+    "category": "Workshop",
+    "category_de": "Werkstatt",
+    "path": "assets/illustrations/shop/alignment-clamp.svg"
+  },
+  {
+    "id": "shop-diamond-cut",
+    "title": "Grinder cutting a basalt core",
+    "title_de": "Trennschleifer an einem Basaltkern",
+    "category": "Workshop",
+    "category_de": "Werkstatt",
+    "path": "assets/illustrations/shop/diamond-cut.svg"
+  },
+  {
+    "id": "shop-inspection-mirror",
+    "title": "Inspection around a corner",
+    "title_de": "Inspektion um die Ecke",
+    "category": "Workshop",
+    "category_de": "Werkstatt",
+    "path": "assets/illustrations/shop/inspection-mirror.svg"
+  },
+  {
+    "id": "shop-print-head",
+    "title": "Ceramic extrusion head",
+    "title_de": "Extrusionskopf für Keramik",
+    "category": "Workshop",
+    "category_de": "Werkstatt",
+    "path": "assets/illustrations/shop/print-head.svg"
+  },
+  {
+    "id": "shop-rivet-gun",
+    "title": "Riveting the hull seam",
+    "title_de": "Vernieten einer Rumpfnaht",
+    "category": "Workshop",
+    "category_de": "Werkstatt",
+    "path": "assets/illustrations/shop/rivet-gun.svg"
+  },
+  {
+    "id": "shop-solder-jig",
+    "title": "Soldering a sensor fin",
+    "title_de": "Löten einer Sensorlamelle",
+    "category": "Workshop",
+    "category_de": "Werkstatt",
+    "path": "assets/illustrations/shop/solder-jig.svg"
+  },
+  {
+    "id": "shop-tension-spool",
+    "title": "Tensioned spool",
+    "title_de": "Spule unter Spannung",
+    "category": "Workshop",
+    "category_de": "Werkstatt",
+    "path": "assets/illustrations/shop/tension-spool.svg"
+  },
+  {
+    "id": "shop-thread-gauge",
+    "title": "Thread pitch gauge",
+    "title_de": "Gewindelehre",
+    "category": "Workshop",
+    "category_de": "Werkstatt",
+    "path": "assets/illustrations/shop/thread-gauge.svg"
+  },
+  {
+    "id": "shop-torque-collar",
+    "title": "Torque collar in the assembly jig",
+    "title_de": "Drehmomentring in der Montagevorrichtung",
+    "category": "Workshop",
+    "category_de": "Werkstatt",
+    "path": "assets/illustrations/shop/torque-collar.svg"
+  },
+  {
+    "id": "shop-vacuum-gripper",
+    "title": "Vacuum gripper lifting a tile",
+    "title_de": "Vakuumgreifer hebt eine Platte",
+    "category": "Workshop",
+    "category_de": "Werkstatt",
+    "path": "assets/illustrations/shop/vacuum-gripper.svg"
   },
   {
     "id": "interface-browser",
@@ -880,6 +1680,86 @@
     "path": "assets/illustrations/interface/tree.svg"
   },
   {
+    "id": "interface-bookmark-dock",
+    "title": "Saved viewport",
+    "title_de": "Gespeicherter Bildausschnitt",
+    "category": "Interface",
+    "category_de": "Oberfläche",
+    "path": "assets/illustrations/interface/bookmark-dock.svg"
+  },
+  {
+    "id": "interface-breakpoint",
+    "title": "Responsive viewport breakpoints",
+    "title_de": "Umbruchpunkte für verschiedene Bildschirmbreiten",
+    "category": "Interface",
+    "category_de": "Oberfläche",
+    "path": "assets/illustrations/interface/breakpoint.svg"
+  },
+  {
+    "id": "interface-command-tray",
+    "title": "Mission command tray",
+    "title_de": "Befehlsleiste der Mission",
+    "category": "Interface",
+    "category_de": "Oberfläche",
+    "path": "assets/illustrations/interface/command-tray.svg"
+  },
+  {
+    "id": "interface-crop-orbit",
+    "title": "Viewport focal point",
+    "title_de": "Fokuspunkt im Bildausschnitt",
+    "category": "Interface",
+    "category_de": "Oberfläche",
+    "path": "assets/illustrations/interface/crop-orbit.svg"
+  },
+  {
+    "id": "interface-cursor-dock",
+    "title": "Cursor docking target",
+    "title_de": "Einrastpunkt für den Mauszeiger",
+    "category": "Interface",
+    "category_de": "Oberfläche",
+    "path": "assets/illustrations/interface/cursor-dock.svg"
+  },
+  {
+    "id": "interface-layers-fan",
+    "title": "Layer visibility fan",
+    "title_de": "Sichtbarkeit aufgefächerter Ebenen",
+    "category": "Interface",
+    "category_de": "Oberfläche",
+    "path": "assets/illustrations/interface/layers-fan.svg"
+  },
+  {
+    "id": "interface-mission-switcher",
+    "title": "Mission switcher",
+    "title_de": "Missionsauswahl",
+    "category": "Interface",
+    "category_de": "Oberfläche",
+    "path": "assets/illustrations/interface/mission-switcher.svg"
+  },
+  {
+    "id": "interface-queue-progress",
+    "title": "Transmission queue",
+    "title_de": "Warteschlange für Übertragungen",
+    "category": "Interface",
+    "category_de": "Oberfläche",
+    "path": "assets/illustrations/interface/queue-progress.svg"
+  },
+  {
+    "id": "interface-route-stepper",
+    "title": "Mission route stepper",
+    "title_de": "Etappen der Missionsroute",
+    "category": "Interface",
+    "category_de": "Oberfläche",
+    "path": "assets/illustrations/interface/route-stepper.svg"
+  },
+  {
+    "id": "interface-telemetry-card",
+    "title": "Telemetry detail card",
+    "title_de": "Detailkarte für Telemetriedaten",
+    "category": "Interface",
+    "category_de": "Oberfläche",
+    "path": "assets/illustrations/interface/telemetry-card.svg"
+  },
+  {
     "id": "tech-servers",
     "title": "Server stack",
     "title_de": "Serverstapel",
@@ -958,6 +1838,86 @@
     "category": "Hardware",
     "category_de": "Hardware",
     "path": "assets/illustrations/tech/chip.svg"
+  },
+  {
+    "id": "tech-fibre-splice",
+    "title": "Fibre splice enclosure",
+    "title_de": "Spleißbox für Glasfasern",
+    "category": "Hardware",
+    "category_de": "Hardware",
+    "path": "assets/illustrations/tech/fibre-splice.svg"
+  },
+  {
+    "id": "tech-inertial-core",
+    "title": "Inertial measurement unit",
+    "title_de": "Inertiale Messeinheit",
+    "category": "Hardware",
+    "category_de": "Hardware",
+    "path": "assets/illustrations/tech/inertial-core.svg"
+  },
+  {
+    "id": "tech-patch-panel",
+    "title": "Patch panel loopback",
+    "title_de": "Prüfschleife am Patchfeld",
+    "category": "Hardware",
+    "category_de": "Hardware",
+    "path": "assets/illustrations/tech/patch-panel.svg"
+  },
+  {
+    "id": "tech-phased-tile",
+    "title": "Phased antenna tile",
+    "title_de": "Antennenmodul mit Phasensteuerung",
+    "category": "Hardware",
+    "category_de": "Hardware",
+    "path": "assets/illustrations/tech/phased-tile.svg"
+  },
+  {
+    "id": "tech-radiation-board",
+    "title": "Radiation-hardened board",
+    "title_de": "Strahlungsfeste Platine",
+    "category": "Hardware",
+    "category_de": "Hardware",
+    "path": "assets/illustrations/tech/radiation-board.svg"
+  },
+  {
+    "id": "tech-relay-cage",
+    "title": "Redundant relay cage",
+    "title_de": "Redundanter Relaiseinschub",
+    "category": "Hardware",
+    "category_de": "Hardware",
+    "path": "assets/illustrations/tech/relay-cage.svg"
+  },
+  {
+    "id": "tech-seal-scope",
+    "title": "Seal inspection scope",
+    "title_de": "Prüfoptik für Dichtungen",
+    "category": "Hardware",
+    "category_de": "Hardware",
+    "path": "assets/illustrations/tech/seal-scope.svg"
+  },
+  {
+    "id": "tech-sensor-buoy",
+    "title": "Modular sensor buoy",
+    "title_de": "Modulare Sensorboje",
+    "category": "Hardware",
+    "category_de": "Hardware",
+    "path": "assets/illustrations/tech/sensor-buoy.svg"
+  },
+  {
+    "id": "tech-signal-bridge",
+    "title": "Optical downlink bridge",
+    "title_de": "Optische Datenverbindung zur Bodenstation",
+    "category": "Hardware",
+    "category_de": "Hardware",
+    "path": "assets/illustrations/tech/signal-bridge.svg"
+  },
+  {
+    "id": "tech-star-tracker",
+    "title": "Star tracker firing pattern",
+    "title_de": "Impulsmuster eines Sternsensors",
+    "category": "Hardware",
+    "category_de": "Hardware",
+    "path": "assets/illustrations/tech/star-tracker.svg"
   },
   {
     "id": "data-bars",
@@ -1040,6 +2000,86 @@
     "path": "assets/illustrations/data/matrix.svg"
   },
   {
+    "id": "data-coverage-mosaic",
+    "title": "Survey coverage mosaic",
+    "title_de": "Mosaik der erfassten Gebiete",
+    "category": "Data and insights",
+    "category_de": "Daten und Analysen",
+    "path": "assets/illustrations/data/coverage-mosaic.svg"
+  },
+  {
+    "id": "data-flow-fork",
+    "title": "Branching material flow",
+    "title_de": "Verzweigter Materialfluss",
+    "category": "Data and insights",
+    "category_de": "Daten und Analysen",
+    "path": "assets/illustrations/data/flow-fork.svg"
+  },
+  {
+    "id": "data-histogram-fan",
+    "title": "Particle count distribution",
+    "title_de": "Verteilung der Teilchenzahlen",
+    "category": "Data and insights",
+    "category_de": "Daten und Analysen",
+    "path": "assets/illustrations/data/histogram-fan.svg"
+  },
+  {
+    "id": "data-occultation-curve",
+    "title": "Light curve during a transit",
+    "title_de": "Lichtkurve eines Transits",
+    "category": "Data and insights",
+    "category_de": "Daten und Analysen",
+    "path": "assets/illustrations/data/occultation-curve.svg"
+  },
+  {
+    "id": "data-packet-loss",
+    "title": "Missing telemetry intervals",
+    "title_de": "Lücken in den Telemetriedaten",
+    "category": "Data and insights",
+    "category_de": "Daten und Analysen",
+    "path": "assets/illustrations/data/packet-loss.svg"
+  },
+  {
+    "id": "data-radar-sector",
+    "title": "Radar sector return",
+    "title_de": "Radarecho eines Sektors",
+    "category": "Data and insights",
+    "category_de": "Daten und Analysen",
+    "path": "assets/illustrations/data/radar-sector.svg"
+  },
+  {
+    "id": "data-range-band",
+    "title": "Range uncertainty band",
+    "title_de": "Unsicherheitsband einer Entfernungsmessung",
+    "category": "Data and insights",
+    "category_de": "Daten und Analysen",
+    "path": "assets/illustrations/data/range-band.svg"
+  },
+  {
+    "id": "data-resonance-stack",
+    "title": "Orbital resonance stack",
+    "title_de": "Gestaffelte Bahnresonanzen",
+    "category": "Data and insights",
+    "category_de": "Daten und Analysen",
+    "path": "assets/illustrations/data/resonance-stack.svg"
+  },
+  {
+    "id": "data-spectral-lines",
+    "title": "Spectrum with absorption lines",
+    "title_de": "Spektrum mit Absorptionslinien",
+    "category": "Data and insights",
+    "category_de": "Daten und Analysen",
+    "path": "assets/illustrations/data/spectral-lines.svg"
+  },
+  {
+    "id": "data-time-ladder",
+    "title": "Observation timeline",
+    "title_de": "Zeitachse der Beobachtungen",
+    "category": "Data and insights",
+    "category_de": "Daten und Analysen",
+    "path": "assets/illustrations/data/time-ladder.svg"
+  },
+  {
     "id": "paper-draft",
     "title": "Draft pages",
     "title_de": "Entwurfsseiten",
@@ -1118,6 +2158,86 @@
     "category": "Writing and publishing",
     "category_de": "Schreiben und Publizieren",
     "path": "assets/illustrations/paper/letter.svg"
+  },
+  {
+    "id": "paper-field-foldout",
+    "title": "Lunar field guide foldout",
+    "title_de": "Ausklappkarte eines Mondführers",
+    "category": "Writing and publishing",
+    "category_de": "Schreiben und Publizieren",
+    "path": "assets/illustrations/paper/field-foldout.svg"
+  },
+  {
+    "id": "paper-index-wheel",
+    "title": "Rotating reference index",
+    "title_de": "Drehbares Nachschlageregister",
+    "category": "Writing and publishing",
+    "category_de": "Schreiben und Publizieren",
+    "path": "assets/illustrations/paper/index-wheel.svg"
+  },
+  {
+    "id": "paper-press-board",
+    "title": "Mission press board",
+    "title_de": "Klemmbrett der Missionspressestelle",
+    "category": "Writing and publishing",
+    "category_de": "Schreiben und Publizieren",
+    "path": "assets/illustrations/paper/press-board.svg"
+  },
+  {
+    "id": "paper-proof-galley",
+    "title": "Proof galley with corrections",
+    "title_de": "Korrekturfahne mit Anmerkungen",
+    "category": "Writing and publishing",
+    "category_de": "Schreiben und Publizieren",
+    "path": "assets/illustrations/paper/proof-galley.svg"
+  },
+  {
+    "id": "paper-return-envelope",
+    "title": "Signal postcard",
+    "title_de": "Postkarte mit Funksignal",
+    "category": "Writing and publishing",
+    "category_de": "Schreiben und Publizieren",
+    "path": "assets/illustrations/paper/return-envelope.svg"
+  },
+  {
+    "id": "paper-runbook-tabs",
+    "title": "Mission runbook tabs",
+    "title_de": "Register im Missionshandbuch",
+    "category": "Writing and publishing",
+    "category_de": "Schreiben und Publizieren",
+    "path": "assets/illustrations/paper/runbook-tabs.svg"
+  },
+  {
+    "id": "paper-specimen-label",
+    "title": "Specimen label sheet",
+    "title_de": "Bogen mit Probenetiketten",
+    "category": "Writing and publishing",
+    "category_de": "Schreiben und Publizieren",
+    "path": "assets/illustrations/paper/specimen-label.svg"
+  },
+  {
+    "id": "paper-stencil-sheet",
+    "title": "Stencil test sheet",
+    "title_de": "Testbogen für Schablonen",
+    "category": "Writing and publishing",
+    "category_de": "Schreiben und Publizieren",
+    "path": "assets/illustrations/paper/stencil-sheet.svg"
+  },
+  {
+    "id": "paper-thermal-ticker",
+    "title": "Thermal telemetry printout",
+    "title_de": "Thermoausdruck von Telemetriedaten",
+    "category": "Writing and publishing",
+    "category_de": "Schreiben und Publizieren",
+    "path": "assets/illustrations/paper/thermal-ticker.svg"
+  },
+  {
+    "id": "paper-wayfinding-map",
+    "title": "Wayfinding map with folds",
+    "title_de": "Gefalteter Orientierungsplan",
+    "category": "Writing and publishing",
+    "category_de": "Schreiben und Publizieren",
+    "path": "assets/illustrations/paper/wayfinding-map.svg"
   },
   {
     "id": "studio-nib",
@@ -1200,6 +2320,86 @@
     "path": "assets/illustrations/studio/projector.svg"
   },
   {
+    "id": "studio-aperture-wheel",
+    "title": "Studio aperture wheel",
+    "title_de": "Blendenrad im Studio",
+    "category": "Graphic arts",
+    "category_de": "Gestaltung",
+    "path": "assets/illustrations/studio/aperture-wheel.svg"
+  },
+  {
+    "id": "studio-gel-frame",
+    "title": "Coloured light gels",
+    "title_de": "Farbfilterfolien",
+    "category": "Graphic arts",
+    "category_de": "Gestaltung",
+    "path": "assets/illustrations/studio/gel-frame.svg"
+  },
+  {
+    "id": "studio-halftone-disc",
+    "title": "Halftone study of a moon",
+    "title_de": "Rasterstudie eines Mondes",
+    "category": "Graphic arts",
+    "category_de": "Gestaltung",
+    "path": "assets/illustrations/studio/halftone-disc.svg"
+  },
+  {
+    "id": "studio-lens-shift",
+    "title": "Lens shift study",
+    "title_de": "Studie zur Objektivverschiebung",
+    "category": "Graphic arts",
+    "category_de": "Gestaltung",
+    "path": "assets/illustrations/studio/lens-shift.svg"
+  },
+  {
+    "id": "studio-nebula-pigment",
+    "title": "Wet-on-wet nebula wash",
+    "title_de": "Nass in nass gemalter Nebel",
+    "category": "Graphic arts",
+    "category_de": "Gestaltung",
+    "path": "assets/illustrations/studio/nebula-pigment.svg"
+  },
+  {
+    "id": "studio-orbit-ink",
+    "title": "Orbit drawn in wet ink",
+    "title_de": "Umlaufbahn in nasser Tusche",
+    "category": "Graphic arts",
+    "category_de": "Gestaltung",
+    "path": "assets/illustrations/studio/orbit-ink.svg"
+  },
+  {
+    "id": "studio-perspective-rig",
+    "title": "Perspective drawing rig",
+    "title_de": "Zeichengerät für Perspektiven",
+    "category": "Graphic arts",
+    "category_de": "Gestaltung",
+    "path": "assets/illustrations/studio/perspective-rig.svg"
+  },
+  {
+    "id": "studio-registration-marks",
+    "title": "Two-colour registration proof",
+    "title_de": "Zweifarbiger Passerabzug",
+    "category": "Graphic arts",
+    "category_de": "Gestaltung",
+    "path": "assets/illustrations/studio/registration-marks.svg"
+  },
+  {
+    "id": "studio-relief-print",
+    "title": "Relief print of a crater edge",
+    "title_de": "Hochdruck eines Kraterrands",
+    "category": "Graphic arts",
+    "category_de": "Gestaltung",
+    "path": "assets/illustrations/studio/relief-print.svg"
+  },
+  {
+    "id": "studio-storyboard-flight",
+    "title": "Orbital flight storyboard",
+    "title_de": "Storyboard eines Orbitalflugs",
+    "category": "Graphic arts",
+    "category_de": "Gestaltung",
+    "path": "assets/illustrations/studio/storyboard-flight.svg"
+  },
+  {
     "id": "sound-brass",
     "title": "Trumpet",
     "title_de": "Trompete",
@@ -1278,6 +2478,86 @@
     "category": "Music and audio",
     "category_de": "Musik und Audio",
     "path": "assets/illustrations/sound/speaker.svg"
+  },
+  {
+    "id": "sound-bowed-glass",
+    "title": "Bowed glass resonator",
+    "title_de": "Glasresonator mit Streichbogen",
+    "category": "Music and audio",
+    "category_de": "Musik und Audio",
+    "path": "assets/illustrations/sound/bowed-glass.svg"
+  },
+  {
+    "id": "sound-cable-coil",
+    "title": "Balanced cable coil",
+    "title_de": "Aufgerolltes symmetrisches Kabel",
+    "category": "Music and audio",
+    "category_de": "Musik und Audio",
+    "path": "assets/illustrations/sound/cable-coil.svg"
+  },
+  {
+    "id": "sound-contact-pickup",
+    "title": "Seismic contact pickup",
+    "title_de": "Seismischer Kontaktaufnehmer",
+    "category": "Music and audio",
+    "category_de": "Musik und Audio",
+    "path": "assets/illustrations/sound/contact-pickup.svg"
+  },
+  {
+    "id": "sound-hydrophone",
+    "title": "Hydrophone beneath the ice",
+    "title_de": "Hydrofon unter dem Eis",
+    "category": "Music and audio",
+    "category_de": "Musik und Audio",
+    "path": "assets/illustrations/sound/hydrophone.svg"
+  },
+  {
+    "id": "sound-listening-cup",
+    "title": "Listening horn at the bulkhead",
+    "title_de": "Hörtrichter am Schott",
+    "category": "Music and audio",
+    "category_de": "Musik und Audio",
+    "path": "assets/illustrations/sound/listening-cup.svg"
+  },
+  {
+    "id": "sound-reel-archive",
+    "title": "Reel from the mission archive",
+    "title_de": "Tonbandspule aus dem Missionsarchiv",
+    "category": "Music and audio",
+    "category_de": "Musik und Audio",
+    "path": "assets/illustrations/sound/reel-archive.svg"
+  },
+  {
+    "id": "sound-room-mic",
+    "title": "Microphone in a dome",
+    "title_de": "Mikrofon in einer Kuppel",
+    "category": "Music and audio",
+    "category_de": "Musik und Audio",
+    "path": "assets/illustrations/sound/room-mic.svg"
+  },
+  {
+    "id": "sound-signal-meter",
+    "title": "Peak hold meter",
+    "title_de": "Pegelanzeige mit Spitzenwertspeicher",
+    "category": "Music and audio",
+    "category_de": "Musik und Audio",
+    "path": "assets/illustrations/sound/signal-meter.svg"
+  },
+  {
+    "id": "sound-sound-diffuser",
+    "title": "Acoustic diffuser wall",
+    "title_de": "Akustische Diffusorwand",
+    "category": "Music and audio",
+    "category_de": "Musik und Audio",
+    "path": "assets/illustrations/sound/sound-diffuser.svg"
+  },
+  {
+    "id": "sound-waveguide",
+    "title": "Acoustic waveguide horn",
+    "title_de": "Akustischer Trichterwellenleiter",
+    "category": "Music and audio",
+    "category_de": "Musik und Audio",
+    "path": "assets/illustrations/sound/waveguide.svg"
   },
   {
     "id": "food-bread",
@@ -1360,6 +2640,86 @@
     "path": "assets/illustrations/food/spices.svg"
   },
   {
+    "id": "food-crumb-trap",
+    "title": "Crumb-catching biscuit tray",
+    "title_de": "Kekstablett mit Krümelfang",
+    "category": "Kitchen",
+    "category_de": "Küche",
+    "path": "assets/illustrations/food/crumb-trap.svg"
+  },
+  {
+    "id": "food-culture-jar",
+    "title": "Fermentation jar in the galley",
+    "title_de": "Gärglas in der Bordküche",
+    "category": "Kitchen",
+    "category_de": "Küche",
+    "path": "assets/illustrations/food/culture-jar.svg"
+  },
+  {
+    "id": "food-galley-press",
+    "title": "Galley sandwich press",
+    "title_de": "Sandwichpresse in der Bordküche",
+    "category": "Kitchen",
+    "category_de": "Küche",
+    "path": "assets/illustrations/food/galley-press.svg"
+  },
+  {
+    "id": "food-hydroponic-salad",
+    "title": "Hydroponic harvest bowl",
+    "title_de": "Schale mit Ernte aus Hydrokultur",
+    "category": "Kitchen",
+    "category_de": "Küche",
+    "path": "assets/illustrations/food/hydroponic-salad.svg"
+  },
+  {
+    "id": "food-orbital-bento",
+    "title": "Orbital bento tray",
+    "title_de": "Bentobox in der Umlaufbahn",
+    "category": "Kitchen",
+    "category_de": "Küche",
+    "path": "assets/illustrations/food/orbital-bento.svg"
+  },
+  {
+    "id": "food-orbital-spoon",
+    "title": "Captured drop on a spoon",
+    "title_de": "Tropfen auf einem Löffel",
+    "category": "Kitchen",
+    "category_de": "Küche",
+    "path": "assets/illustrations/food/orbital-spoon.svg"
+  },
+  {
+    "id": "food-ration-tube",
+    "title": "Squeeze-tube serving",
+    "title_de": "Mahlzeit aus der Tube",
+    "category": "Kitchen",
+    "category_de": "Küche",
+    "path": "assets/illustrations/food/ration-tube.svg"
+  },
+  {
+    "id": "food-seed-cracker",
+    "title": "Seed crackers from the galley",
+    "title_de": "Saatencracker aus der Bordküche",
+    "category": "Kitchen",
+    "category_de": "Küche",
+    "path": "assets/illustrations/food/seed-cracker.svg"
+  },
+  {
+    "id": "food-stew-pouch",
+    "title": "Warm meal pouch",
+    "title_de": "Warme Mahlzeit im Beutel",
+    "category": "Kitchen",
+    "category_de": "Küche",
+    "path": "assets/illustrations/food/stew-pouch.svg"
+  },
+  {
+    "id": "food-tea-sphere",
+    "title": "Tea brewing in microgravity",
+    "title_de": "Teezubereitung in Schwerelosigkeit",
+    "category": "Kitchen",
+    "category_de": "Küche",
+    "path": "assets/illustrations/food/tea-sphere.svg"
+  },
+  {
     "id": "market-bag",
     "title": "Shopping bag",
     "title_de": "Einkaufstasche",
@@ -1438,6 +2798,86 @@
     "category": "Commerce",
     "category_de": "Handel",
     "path": "assets/illustrations/market/gift.svg"
+  },
+  {
+    "id": "market-dispatch-scale",
+    "title": "Batch pick-up slots",
+    "title_de": "Abholzeiten für Sammelbestellungen",
+    "category": "Commerce",
+    "category_de": "Handel",
+    "path": "assets/illustrations/market/dispatch-scale.svg"
+  },
+  {
+    "id": "market-dock-locker",
+    "title": "Parcel locker on the concourse",
+    "title_de": "Paketstation in der Halle",
+    "category": "Commerce",
+    "category_de": "Handel",
+    "path": "assets/illustrations/market/dock-locker.svg"
+  },
+  {
+    "id": "market-food-kiosk",
+    "title": "Station market kiosk",
+    "title_de": "Marktstand auf der Station",
+    "category": "Commerce",
+    "category_de": "Handel",
+    "path": "assets/illustrations/market/food-kiosk.svg"
+  },
+  {
+    "id": "market-ledger-loop",
+    "title": "Reusable packaging",
+    "title_de": "Mehrwegverpackung",
+    "category": "Commerce",
+    "category_de": "Handel",
+    "path": "assets/illustrations/market/ledger-loop.svg"
+  },
+  {
+    "id": "market-parcel-chute",
+    "title": "Parcel chute transfer",
+    "title_de": "Paketübergabe per Rutsche",
+    "category": "Commerce",
+    "category_de": "Handel",
+    "path": "assets/illustrations/market/parcel-chute.svg"
+  },
+  {
+    "id": "market-stock-diagram",
+    "title": "Stock reconciliation",
+    "title_de": "Bestandsabgleich",
+    "category": "Commerce",
+    "category_de": "Handel",
+    "path": "assets/illustrations/market/stock-diagram.svg"
+  },
+  {
+    "id": "market-tap-reader",
+    "title": "Contactless berth payment",
+    "title_de": "Kontaktlose Zahlung am Liegeplatz",
+    "category": "Commerce",
+    "category_de": "Handel",
+    "path": "assets/illustrations/market/tap-reader.svg"
+  },
+  {
+    "id": "market-token-exchange",
+    "title": "Two-way trade exchange",
+    "title_de": "Warentausch in beide Richtungen",
+    "category": "Commerce",
+    "category_de": "Handel",
+    "path": "assets/illustrations/market/token-exchange.svg"
+  },
+  {
+    "id": "market-trade-seal",
+    "title": "Seal on a cargo manifest",
+    "title_de": "Siegel auf einer Frachtliste",
+    "category": "Commerce",
+    "category_de": "Handel",
+    "path": "assets/illustrations/market/trade-seal.svg"
+  },
+  {
+    "id": "market-weight-counter",
+    "title": "Freight weighing station",
+    "title_de": "Wiegestation für Fracht",
+    "category": "Commerce",
+    "category_de": "Handel",
+    "path": "assets/illustrations/market/weight-counter.svg"
   },
   {
     "id": "play-paddle",
@@ -1520,6 +2960,86 @@
     "path": "assets/illustrations/play/sword.svg"
   },
   {
+    "id": "play-air-hockey",
+    "title": "Air hockey in the habitat",
+    "title_de": "Airhockey im Habitat",
+    "category": "Games",
+    "category_de": "Spiele",
+    "path": "assets/illustrations/play/air-hockey.svg"
+  },
+  {
+    "id": "play-crater-bocce",
+    "title": "Crater bocce",
+    "title_de": "Boccia im Krater",
+    "category": "Games",
+    "category_de": "Spiele",
+    "path": "assets/illustrations/play/crater-bocce.svg"
+  },
+  {
+    "id": "play-derby-ring",
+    "title": "Micro-rover derby",
+    "title_de": "Rennen der Minirover",
+    "category": "Games",
+    "category_de": "Spiele",
+    "path": "assets/illustrations/play/derby-ring.svg"
+  },
+  {
+    "id": "play-gravity-domino",
+    "title": "Falling dominoes on an arc",
+    "title_de": "Fallende Dominosteine im Bogen",
+    "category": "Games",
+    "category_de": "Spiele",
+    "path": "assets/illustrations/play/gravity-domino.svg"
+  },
+  {
+    "id": "play-lunar-hopscotch",
+    "title": "Hopscotch under low gravity",
+    "title_de": "Hüpfspiel bei geringer Schwerkraft",
+    "category": "Games",
+    "category_de": "Spiele",
+    "path": "assets/illustrations/play/lunar-hopscotch.svg"
+  },
+  {
+    "id": "play-maze-beads",
+    "title": "Two beads in a maze box",
+    "title_de": "Zwei Kugeln im Labyrinth",
+    "category": "Games",
+    "category_de": "Spiele",
+    "path": "assets/illustrations/play/maze-beads.svg"
+  },
+  {
+    "id": "play-orbit-knucklebones",
+    "title": "Magnetic toss game",
+    "title_de": "Magnetisches Wurfspiel",
+    "category": "Games",
+    "category_de": "Spiele",
+    "path": "assets/illustrations/play/orbit-knucklebones.svg"
+  },
+  {
+    "id": "play-signal-cards",
+    "title": "Signal matching cards",
+    "title_de": "Karten mit Signalpaaren",
+    "category": "Games",
+    "category_de": "Spiele",
+    "path": "assets/illustrations/play/signal-cards.svg"
+  },
+  {
+    "id": "play-solar-kite-race",
+    "title": "Solar kite race",
+    "title_de": "Rennen mit Sonnendrachen",
+    "category": "Games",
+    "category_de": "Spiele",
+    "path": "assets/illustrations/play/solar-kite-race.svg"
+  },
+  {
+    "id": "play-tether-ball",
+    "title": "Tether ball in a rotating bay",
+    "title_de": "Fesselballspiel in einer rotierenden Halle",
+    "category": "Games",
+    "category_de": "Spiele",
+    "path": "assets/illustrations/play/tether-ball.svg"
+  },
+  {
     "id": "outdoor-pack",
     "title": "Backpack",
     "title_de": "Rucksack",
@@ -1598,5 +3118,85 @@
     "category": "Outdoors",
     "category_de": "Unterwegs",
     "path": "assets/illustrations/outdoor/wheel.svg"
+  },
+  {
+    "id": "outdoor-canyon-line",
+    "title": "Traverse line over a fissure",
+    "title_de": "Seilquerung über einer Spalte",
+    "category": "Outdoors",
+    "category_de": "Unterwegs",
+    "path": "assets/illustrations/outdoor/canyon-line.svg"
+  },
+  {
+    "id": "outdoor-ice-axe-anchor",
+    "title": "Ice axe in a frozen channel",
+    "title_de": "Eispickel in einer gefrorenen Rinne",
+    "category": "Outdoors",
+    "category_de": "Unterwegs",
+    "path": "assets/illustrations/outdoor/ice-axe-anchor.svg"
+  },
+  {
+    "id": "outdoor-moondial",
+    "title": "Moondial at the bivouac",
+    "title_de": "Monduhr am Biwak",
+    "category": "Outdoors",
+    "category_de": "Unterwegs",
+    "path": "assets/illustrations/outdoor/moondial.svg"
+  },
+  {
+    "id": "outdoor-rangefinder",
+    "title": "Rangefinder over a scree slope",
+    "title_de": "Entfernungsmesser über einem Geröllhang",
+    "category": "Outdoors",
+    "category_de": "Unterwegs",
+    "path": "assets/illustrations/outdoor/rangefinder.svg"
+  },
+  {
+    "id": "outdoor-ridge-shelter",
+    "title": "Ridge shelter at first light",
+    "title_de": "Berghütte im ersten Licht",
+    "category": "Outdoors",
+    "category_de": "Unterwegs",
+    "path": "assets/illustrations/outdoor/ridge-shelter.svg"
+  },
+  {
+    "id": "outdoor-storm-lamp",
+    "title": "Storm lamp at the trail fork",
+    "title_de": "Sturmlaterne an einer Weggabelung",
+    "category": "Outdoors",
+    "category_de": "Unterwegs",
+    "path": "assets/illustrations/outdoor/storm-lamp.svg"
+  },
+  {
+    "id": "outdoor-tarp-wind",
+    "title": "Wind-loaded tarp",
+    "title_de": "Zeltplane im Wind",
+    "category": "Outdoors",
+    "category_de": "Unterwegs",
+    "path": "assets/illustrations/outdoor/tarp-wind.svg"
+  },
+  {
+    "id": "outdoor-thermal-mat",
+    "title": "Thermal mat unrolled",
+    "title_de": "Ausgerollte Isomatte",
+    "category": "Outdoors",
+    "category_de": "Unterwegs",
+    "path": "assets/illustrations/outdoor/thermal-mat.svg"
+  },
+  {
+    "id": "outdoor-trail-kern",
+    "title": "Cairn on a crater rim",
+    "title_de": "Steinmännchen auf einem Kraterrand",
+    "category": "Outdoors",
+    "category_de": "Unterwegs",
+    "path": "assets/illustrations/outdoor/trail-kern.svg"
+  },
+  {
+    "id": "outdoor-weather-flag",
+    "title": "Weather flag on the ridge",
+    "title_de": "Wetterfahne auf dem Grat",
+    "category": "Outdoors",
+    "category_de": "Unterwegs",
+    "path": "assets/illustrations/outdoor/weather-flag.svg"
   }
 ]

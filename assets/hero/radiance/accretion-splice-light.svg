@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A stream of matter links a large star to a bright disc around its smaller companion."><title>Accretion splice</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="radiance-accretion-splice-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="radiance-accretion-splice-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="radiance-accretion-splice-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+[data-orb-hero="radiance-accretion-splice-light"] [data-stroke="accent"]{stroke:var(--orb-accent,#1965D4)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-radiance-accretion-splice-light-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="radiance-accretion-splice-light"] [data-layer="glints"]{animation:aurora-radiance-accretion-splice-light-glints 16s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="radiance-accretion-splice-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(361 63) scale(0.42)"><path fill="#7146DA" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#7146DA" data-fill="primary" cx="485" cy="67" rx="1.4" ry="1.4"/><ellipse fill="#1965D4" data-fill="accent" cx="536" cy="32" rx="1" ry="1"/><path fill="#E7E4FF" d="M351 206Q366 96 542 49L600 30V220H336Z"/><ellipse fill="#ACD7FF" cx="428" cy="144" rx="58" ry="58"/><ellipse fill="#524197" cx="428" cy="144" rx="51" ry="51"/><ellipse fill="#7146DA" data-fill="primary" cx="429" cy="140" rx="45" ry="45"/><path fill="#AC95F8" d="M389 153Q390 118 421 104Q449 99 466 122Q443 119 420 138Q398 161 389 153Z"/><path fill="#1965D4" data-fill="accent" d="M455 157Q498 124 532 110L556 104Q516 130 482 156Z"/><path fill="#302A63" d="M512 116C485 102 534 72 572 72C612 76 569 108 545 118Q524 125 512 116Z"/><path fill="none" stroke="#7EB8FA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M505 111Q550 102 579 78M519 116Q565 108 588 81"/><path fill="none" stroke="#1965D4" data-stroke="accent" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M505 107Q526 73 579 74M483 150Q520 119 537 117"/><path fill="none" stroke="#26B8CA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M508 117Q537 126 584 79"/><path fill="#AC95F8" d="M389 159Q425 206 464 151Q425 225 389 159Z"/><g data-layer="glints"><g transform="translate(545 96) scale(1.25)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(469 149) scale(0.38)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(494 126) scale(0.32)"><path fill="#5545AF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#FFFFFF" cx="546" cy="77" rx="2.1" ry="2.1"/><ellipse fill="#FFFFFF" cx="412" cy="122" rx="1.3" ry="1.3"/></g></g>
+</g>
+</svg>

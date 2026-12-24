@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A pair of dividers spans a tilted scale beneath a bright pivot."><title>Polar calipers</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="field-polar-calipers-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="field-polar-calipers-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="field-polar-calipers-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-field-polar-calipers-dark-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="field-polar-calipers-dark"] [data-layer="glints"]{animation:aurora-field-polar-calipers-dark-glints 13s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="field-polar-calipers-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(369 65) scale(0.42)"><path fill="#BCA6FF" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="544" cy="55" rx="1.4" ry="1.4"/><ellipse fill="#78B9FF" data-fill="accent" cx="417" cy="106" rx="1" ry="1"/><path fill="#202045" d="M293 220Q415 156 600 74V220Z"/><path fill="#1B3562" d="M322 220L469 151 600 135V220Z"/><path fill="#8563D9" d="M374 215L450 174 535 181 600 163V220Z"/><path fill="#29275D" d="M233 220L395 190 600 153V220Z"/><path fill="#8563D9" d="M319 220L392 205 600 177V199L404 220Z"/><path fill="#0F122D" d="M416 206L481 72 496 72 561 188 540 192 486 109 432 206Z"/><path fill="#55458F" d="M406 210L419 195 441 202 555 185 576 189 524 198Z"/><path fill="#BCA6FF" data-fill="primary" d="M411 205L474 74 485 89 425 204Z"/><path fill="#78B9FF" data-fill="accent" d="M488 90L497 75 564 189 547 192Z"/><path fill="none" stroke="#74E0E2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M419 205L555 189M449 146L529 137"/><path fill="none" stroke="#FDFBFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M440 204L438 198M466 200L463 194M488 198L486 189M510 196L507 191M534 193L531 187"/><ellipse fill="#29275D" cx="486" cy="76" rx="23" ry="23"/><ellipse fill="#8563D9" cx="486" cy="76" rx="16" ry="16"/><ellipse fill="#78B9FF" data-fill="accent" cx="486" cy="76" rx="10" ry="10"/><g data-layer="glints"><g transform="translate(486 76) scale(0.7)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(419 205) scale(0.6)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(555 189) scale(0.6)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g></g></g>
+</g>
+</svg>

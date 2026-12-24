@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A tall probe and three smaller antennas exchange signals on an icy slope."><title>Meridian probe</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="relay-meridian-probe-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="relay-meridian-probe-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="relay-meridian-probe-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+[data-orb-hero="relay-meridian-probe-dark"] [data-stroke="accent"]{stroke:var(--orb-accent,#78B9FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-relay-meridian-probe-dark-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="relay-meridian-probe-dark"] [data-layer="glints"]{animation:aurora-relay-meridian-probe-dark-glints 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="relay-meridian-probe-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(388 111) scale(0.42)"><path fill="#BCA6FF" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="470" cy="69" rx="1.4" ry="1.4"/><ellipse fill="#78B9FF" data-fill="accent" cx="557" cy="45" rx="1" ry="1"/><path fill="#202045" d="M291 220Q399 190 600 103V220Z"/><path fill="#1B3562" d="M319 220L377 172 425 189 483 154 504 169 565 121 600 125V220Z"/><path fill="#31518E" d="M339 220L399 193 448 203 500 173 526 186 600 149V220Z"/><path fill="#29275D" d="M501 172L509 85 523 71 536 87 529 181 511 205Z"/><path fill="#BCA6FF" data-fill="primary" d="M513 96L520 82 528 91 524 158 514 152Z"/><path fill="none" stroke="#78B9FF" data-stroke="accent" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M409 198L418 171M456 192L464 150M562 166L568 124"/><path fill="#29275D" d="M246 220L381 205 472 210 517 200 600 166V220Z"/><path fill="#74E0E2" d="M408 198L418 171 417 202Z"/><path fill="#BCA6FF" data-fill="primary" d="M454 198L464 150 465 195Z"/><path fill="#78B9FF" data-fill="accent" d="M557 171L568 124 566 174Z"/><ellipse fill="#BCA6FF" data-fill="primary" cx="418" cy="171" rx="4.56" ry="4.56"/><g transform="translate(418 171) scale(0.6)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="464" cy="150" rx="5.32" ry="5.32"/><g transform="translate(464 150) scale(0.7)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="568" cy="124" rx="5.32" ry="5.32"/><g transform="translate(568 124) scale(0.7)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><path fill="none" stroke="#78B9FF" data-stroke="accent" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M511 86L523 72 535 87"/><g data-layer="glints"><g transform="translate(521 101) scale(0.7)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><path fill="none" stroke="#74E0E2" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 4" d="M418 170L464 149 521 101 568 123"/></g></g>
+</g>
+</svg>

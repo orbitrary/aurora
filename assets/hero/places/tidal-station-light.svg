@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A station with a rooftop antenna stands on three stilts above the water."><title>Tidal station</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="places-tidal-station-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="places-tidal-station-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="places-tidal-station-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+[data-orb-hero="places-tidal-station-light"] [data-stroke="primary"]{stroke:var(--orb-primary,#7146DA)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-places-tidal-station-light-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="places-tidal-station-light"] [data-layer="glints"]{animation:aurora-places-tidal-station-light-glints 14s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="places-tidal-station-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(353 80) scale(0.42)"><path fill="#7146DA" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#7146DA" data-fill="primary" cx="463" cy="58" rx="1.4" ry="1.4"/><ellipse fill="#1965D4" data-fill="accent" cx="576" cy="77" rx="1" ry="1"/><path fill="#E7E4FF" d="M259 220Q424 161 600 92V220Z"/><ellipse fill="#D7D1FF" cx="504" cy="114" rx="77" ry="77"/><path fill="#ACD7FF" d="M0 220H187Q347 188 416 174Q512 161 600 176V220Z"/><path fill="#1965D4" data-fill="accent" d="M259 220Q420 194 482 184Q520 176 600 187V202Q521 192 481 200L377 220Z"/><path fill="#171634" d="M402 166L507 135 566 153 526 170 439 180Z"/><path fill="#AC95F8" d="M402 166L439 151 485 142 512 148 470 164 437 172Z"/><path fill="#524197" d="M430 159L451 112 507 103 534 145 487 158Z"/><path fill="#1965D4" data-fill="accent" d="M451 112L490 86 518 92 507 105Z"/><path fill="#302A63" d="M491 152L507 103 518 92 544 140Z"/><path fill="#7EB8FA" d="M449 133L459 118 501 110 495 126Z"/><path fill="none" stroke="#7146DA" data-stroke="primary" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M506 89V55M494 79L519 75"/><path fill="none" stroke="#302A63" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" d="M442 177L435 199M487 175L481 192M524 161L543 186"/><path fill="none" stroke="#26B8CA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M435 199L447 217M481 192L497 215M543 186L532 200"/><path fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M421 201H450M467 194H497M511 198H542"/><g data-layer="glints"><g transform="translate(506 55) scale(0.7)"><path fill="#1965D4" data-fill="accent" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(467 121) scale(0.6)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g></g></g>
+</g>
+</svg>

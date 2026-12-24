@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Two waves cross at four bright nodes between two supports."><title>Standing nodes</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="waves-standing-nodes-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="waves-standing-nodes-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="waves-standing-nodes-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+[data-orb-hero="waves-standing-nodes-light"] [data-stroke="accent"]{stroke:var(--orb-accent,#1965D4)}
+[data-orb-hero="waves-standing-nodes-light"] [data-stroke="primary"]{stroke:var(--orb-primary,#7146DA)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-waves-standing-nodes-light-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="waves-standing-nodes-light"] [data-layer="glints"]{animation:aurora-waves-standing-nodes-light-glints 13s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="waves-standing-nodes-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(366 91) scale(0.42)"><path fill="#7146DA" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#7146DA" data-fill="primary" cx="452" cy="61" rx="1.4" ry="1.4"/><ellipse fill="#1965D4" data-fill="accent" cx="526" cy="51" rx="1" ry="1"/><path fill="#E7E4FF" d="M272 220Q397 177 600 91V220Z"/><path fill="#ACD7FF" d="M293 220L390 179 455 184 518 160 600 164V220Z"/><path fill="#302A63" d="M0 220H340L412 207 472 216 600 190V220Z"/><path fill="#302A63" d="M316 220L357 131 374 127 387 220Z"/><path fill="#171634" d="M519 220L566 126H583L600 220Z"/><path fill="#1965D4" data-fill="accent" d="M342 201L358 143 369 135 360 195Z"/><path fill="#7146DA" data-fill="primary" d="M555 206L576 136 579 201Z"/><path fill="none" stroke="#AC95F8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 4" d="M367 144H577"/><path fill="none" stroke="#1965D4" data-stroke="accent" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M367 144Q400 39 435 144Q470 218 505 144Q540 39 577 144"/><path fill="none" stroke="#7146DA" data-stroke="primary" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" d="M367 144Q400 222 435 144Q470 66 505 144Q540 222 577 144"/><ellipse fill="#26B8CA" cx="367" cy="144" rx="7" ry="7"/><ellipse fill="#26B8CA" cx="435" cy="144" rx="7" ry="7"/><ellipse fill="#26B8CA" cx="505" cy="144" rx="7" ry="7"/><ellipse fill="#26B8CA" cx="577" cy="144" rx="7" ry="7"/><g data-layer="glints"><g transform="translate(367 144) scale(0.6)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(435 144) scale(0.6)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(505 144) scale(0.6)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(577 144) scale(0.6)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g></g></g>
+</g>
+</svg>

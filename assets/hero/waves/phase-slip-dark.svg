@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Parallel waves shift as they pass a pointed rock."><title>Phase slip</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="waves-phase-slip-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="waves-phase-slip-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="waves-phase-slip-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+[data-orb-hero="waves-phase-slip-dark"] [data-stroke="primary"]{stroke:var(--orb-primary,#BCA6FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-waves-phase-slip-dark-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="waves-phase-slip-dark"] [data-layer="glints"]{animation:aurora-waves-phase-slip-dark-glints 16s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="waves-phase-slip-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(424 76) scale(0.42)"><path fill="#BCA6FF" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="503" cy="49" rx="1.4" ry="1.4"/><ellipse fill="#78B9FF" data-fill="accent" cx="534" cy="92" rx="1" ry="1"/><path fill="#202045" d="M274 220Q407 172 600 68V220Z"/><path fill="#1B3562" d="M303 220L600 96V170L405 220Z"/><path fill="none" stroke="#BCA6FF" data-stroke="primary" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M347 205Q423 183 455 145Q471 121 505 127Q550 137 600 109M380 211Q449 188 474 158Q493 137 523 145Q558 153 600 129M413 220Q472 198 495 173Q514 155 542 164Q570 173 600 154"/><path fill="#BCA6FF" data-fill="primary" d="M308 209Q437 176 472 112L490 122Q432 196 308 209Z"/><path fill="#78B9FF" data-fill="accent" d="M492 142Q546 167 600 137V151Q536 187 492 159Z"/><path fill="#29275D" d="M323 220L486 193 600 179V220Z"/><path fill="#29275D" d="M466 178L479 133 510 104 515 153 494 191Z"/><path fill="#78B9FF" data-fill="accent" d="M479 133L510 104 500 144 475 159Z"/><path fill="none" stroke="#74E0E2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M478 133L510 104 501 141"/><g data-layer="glints"><g transform="translate(479 135) scale(0.75)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(497 161) scale(0.5)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(472 187) scale(0.48)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(533 146) scale(0.3)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#FDFBFF" cx="559" cy="129" rx="1.9" ry="1.9"/></g></g>
+</g>
+</svg>

@@ -31,8 +31,9 @@ def git(root: Path, *args: str) -> str:
 
 
 def revision(root: Path, draft: bool) -> str:
-    if not draft and git(root, 'status', '--porcelain'):
-        raise SystemExit(f'Uncommitted changes in {root}. Use --draft for a local rehearsal.')
+    changes = '' if draft else git(root, 'status', '--porcelain')
+    if changes:
+        raise SystemExit(f'Uncommitted changes in {root}. Use --draft for a local rehearsal.\n{changes.rstrip()}')
     return git(root, 'rev-parse', 'HEAD').strip()
 
 

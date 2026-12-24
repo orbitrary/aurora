@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A small eruption sends a fan of light above a jagged ridge."><title>Microflare</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="radiance-microflare-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="radiance-microflare-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="radiance-microflare-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-radiance-microflare-light-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="radiance-microflare-light"] [data-layer="glints"]{animation:aurora-radiance-microflare-light-glints 13s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="radiance-microflare-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(375 98) scale(0.42)"><path fill="#7146DA" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#7146DA" data-fill="primary" cx="464" cy="48" rx="1.4" ry="1.4"/><ellipse fill="#1965D4" data-fill="accent" cx="536" cy="78" rx="1" ry="1"/><path fill="#E7E4FF" d="M304 220Q402 169 503 107L600 88V220Z"/><path fill="#ACD7FF" d="M350 220L435 186 470 147 489 154 505 133 536 143 569 120 600 126V220Z"/><path fill="#302A63" d="M0 220L368 220 430 206 453 207 472 184 495 197 520 163 544 168 576 151 600 146V220Z"/><g transform="translate(-167.02 -65.67) scale(1.33)"><path fill="#7146DA" data-fill="primary" d="M493 199Q471 161 431 134Q482 147 493 199ZM493 199Q507 142 488 98Q524 143 493 199ZM493 199Q531 168 575 166Q539 179 493 199Z"/><path fill="#1965D4" data-fill="accent" d="M493 199Q485 151 468 120Q498 138 493 199ZM493 199Q523 155 550 145Q525 164 493 199Z"/></g><path fill="#AC95F8" d="M302 220Q449 214 494 195Q531 207 574 199Q531 219 473 212Z"/><path fill="none" stroke="#26B8CA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M491 198Q531 168 560 154"/><g data-layer="glints"><g transform="translate(-167.02 -65.67) scale(1.33)"><g transform="translate(493 198) scale(1.5)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(469 154) scale(0.38)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(522 167) scale(0.29)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#FFFFFF" cx="505" cy="147" rx="2" ry="2"/><ellipse fill="#FFFFFF" cx="546" cy="154" rx="1.5" ry="1.5"/></g></g></g>
+</g>
+</svg>

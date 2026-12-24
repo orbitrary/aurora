@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Folded rock layers break along a steep fault beside a thin stream of light."><title>Folded fault</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="distance-folded-fault-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="distance-folded-fault-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="distance-folded-fault-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-distance-folded-fault-light-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="distance-folded-fault-light"] [data-layer="glints"]{animation:aurora-distance-folded-fault-light-glints 13s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="distance-folded-fault-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(484 54) scale(0.42)"><path fill="#7146DA" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#7146DA" data-fill="primary" cx="383" cy="82" rx="1.4" ry="1.4"/><ellipse fill="#1965D4" data-fill="accent" cx="562" cy="33" rx="1" ry="1"/><path fill="#E7E4FF" d="M0 167Q195 172 288 168L352 126 411 104 444 66 499 82 543 49 600 43V220H0Z"/><path fill="#ACD7FF" d="M0 199Q162 195 278 186L379 128 416 124 453 91 492 106 529 77 600 59V220H0Z"/><path fill="#302A63" d="M0 220H139Q272 214 347 168Q393 133 428 126Q453 120 469 155Q492 194 522 177Q534 168 548 142Q570 95 600 96V220Z"/><path fill="#AC95F8" d="M244 220Q318 209 369 170Q416 128 443 146C473 165 466 207 509 198Q545 190 553 155Q569 117 600 114V131Q575 130 566 167Q549 207 508 215Q463 220 442 183Q428 151 399 167Q360 201 317 220Z"/><path fill="#1965D4" data-fill="accent" d="M323 220Q401 184 422 194Q435 200 444 212L454 220ZM518 220Q561 208 579 176L600 151V183Q591 208 567 220Z"/><path fill="#171634" d="M371 184L423 170 443 178 469 144 477 155 450 196 442 220H421L430 191 419 182Z"/><path fill="none" stroke="#7EB8FA" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M298 215Q366 185 405 158Q430 143 442 155M454 166Q482 212 517 200Q545 188 560 154M569 155Q580 127 600 125"/><path fill="none" stroke="#26B8CA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M467 165Q496 210 522 177T576 97"/><ellipse fill="#7146DA" data-fill="primary" cx="458" cy="153" rx="3.8" ry="3.8"/><g transform="translate(458 153) scale(0.5)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g data-layer="glints"><path fill="none" stroke="#26B8CA" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" d="M472 162Q488 185 497 194Q510 207 535 190M554 213Q579 198 591 176"/><g transform="translate(495 192) scale(0.64)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(535 190) scale(0.52)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(582 191) scale(0.58)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g></g></g>
+</g>
+</svg>

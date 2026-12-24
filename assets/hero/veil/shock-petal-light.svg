@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A billowing cloud curls above a thin, bright wave."><title>Shock petal</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="veil-shock-petal-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="veil-shock-petal-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="veil-shock-petal-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-veil-shock-petal-light-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="veil-shock-petal-light"] [data-layer="glints"]{animation:aurora-veil-shock-petal-light-glints 12s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="veil-shock-petal-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(361 112) scale(0.42)"><path fill="#7146DA" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#7146DA" data-fill="primary" cx="413" cy="75" rx="1.4" ry="1.4"/><ellipse fill="#1965D4" data-fill="accent" cx="488" cy="35" rx="1" ry="1"/><path fill="#E7E4FF" d="M289 220C386 164 388 72 447 52Q517 25 600 64V220Z"/><path fill="#AC95F8" d="M369 220Q374 177 403 168Q386 130 426 114Q414 67 475 77Q500 41 532 75Q568 54 600 94V220Z"/><path fill="#ACD7FF" d="M291 220C366 213 376 181 418 168C474 148 510 173 600 106V178C542 197 490 170 415 199Q387 207 388 220Z"/><path fill="#7146DA" data-fill="primary" d="M414 173Q459 140 438 115Q467 86 478 115Q515 124 519 91Q556 106 545 132C512 164 466 166 414 173Z"/><path fill="none" stroke="#7EB8FA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M320 214Q386 201 414 173Q464 153 526 147Q564 143 600 118"/><path fill="#1965D4" data-fill="accent" d="M340 199Q441 138 532 148Q447 155 340 199Z"/><path fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M374 182Q447 143 531 148"/><path fill="none" stroke="#26B8CA" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M515 87Q543 139 467 151"/><g data-layer="glints"><g transform="translate(511 109) scale(0.5)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(479 135) scale(0.31)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(556 92) scale(0.38)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(433 156) scale(0.38)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g></g></g>
+</g>
+</svg>

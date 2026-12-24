@@ -71,8 +71,8 @@ The panorama stays still by default. To allow subtle loops across the site, enab
 - [Courses](docs/Courses.md) · Organise lessons, include video captions and track reading progress locally.
 - [Colours and typography](docs/Design.md) · Pin palettes to sections, adjust spacing, apply custom CSS and compile Tailwind.
 - [Add site artwork](docs/Artwork.md) · Install a project identity with three trusted SVGs and a cache clear.
-- [Panoramas](docs/Hero.md) · Choose from 150 day and night pairs or use page media.
-- [Illustrations and icons](docs/Illustrations.md) · Place one of 200 illustrations or 210 icons in your content.
+- [Panoramas](docs/Hero.md) · Choose from 300 day and night pairs or use page media.
+- [Illustrations and icons](docs/Illustrations.md) · Place one of 400 illustrations or 210 icons in your content.
 - [Empty states](docs/States.md) · Choose a message, drawing and next step for 50 situations.
 - [SVG motion](docs/Motion.md) · Control supported inline SVGs and provide a still image for external artwork.
 - [Plugin integrations](docs/PLUGINS.md) · Configure search, forms, comments, downloads and other optional services.

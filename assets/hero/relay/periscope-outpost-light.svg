@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A periscope on a ridge projects a wide beam of light."><title>Periscope outpost</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="relay-periscope-outpost-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="relay-periscope-outpost-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="relay-periscope-outpost-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+[data-orb-hero="relay-periscope-outpost-light"] [data-stroke="accent"]{stroke:var(--orb-accent,#1965D4)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-relay-periscope-outpost-light-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="relay-periscope-outpost-light"] [data-layer="glints"]{animation:aurora-relay-periscope-outpost-light-glints 10s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="relay-periscope-outpost-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(401 68) scale(0.42)"><path fill="#7146DA" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#7146DA" data-fill="primary" cx="496" cy="45" rx="1.4" ry="1.4"/><ellipse fill="#1965D4" data-fill="accent" cx="573" cy="29" rx="1" ry="1"/><path fill="#E7E4FF" d="M271 220Q398 201 480 126Q555 86 600 93V220Z"/><path fill="#ACD7FF" d="M283 220L350 187 384 167 426 180 467 158 510 175 555 144 600 164V220Z"/><path fill="#302A63" d="M277 220L394 190 444 190 463 177 512 174 533 220Z"/><ellipse fill="#ACD7FF" cx="478" cy="119" rx="63" ry="63"/><path fill="#7146DA" data-fill="primary" d="M455 189L475 108 486 109 481 187Z"/><path fill="#171634" d="M468 108L481 88 510 91 507 106 484 116Z"/><path fill="#FFFFFF" d="M494 90L506 92 503 100 491 101Z"/><g opacity="0.6"><path fill="#1965D4" data-fill="accent" d="M501 95L600 38V124Z"/></g><path fill="none" stroke="#1965D4" data-stroke="accent" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M468 108L481 88 510 92 505 104"/><path fill="none" stroke="#26B8CA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M455 189L475 108M522 93L590 68"/><path fill="#AC95F8" d="M342 220L460 188 510 182 479 203Z"/><g data-layer="glints"><path fill="#26B8CA" d="M501 95L600 70V79Z"/><g transform="translate(501 95) scale(0.62)"><path fill="#5545AF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#FFFFFF" cx="530" cy="109" rx="1.6" ry="1.6"/><g transform="translate(567 60) scale(0.31)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g></g></g>
+</g>
+</svg>

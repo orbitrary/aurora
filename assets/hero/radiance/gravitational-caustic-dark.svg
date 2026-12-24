@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Two bright arcs bend around a dark disc with a pinpoint of light at its centre."><title>Gravitational caustic</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="radiance-gravitational-caustic-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="radiance-gravitational-caustic-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="radiance-gravitational-caustic-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-radiance-gravitational-caustic-dark-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="radiance-gravitational-caustic-dark"] [data-layer="glints"]{animation:aurora-radiance-gravitational-caustic-dark-glints 16s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="radiance-gravitational-caustic-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(382 98) scale(0.42)"><path fill="#BCA6FF" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="460" cy="58" rx="1.4" ry="1.4"/><ellipse fill="#78B9FF" data-fill="accent" cx="564" cy="57" rx="1" ry="1"/><path fill="#202045" d="M338 220Q367 143 442 118Q510 72 600 41V220Z"/><ellipse fill="#31295E" cx="476" cy="132" rx="62" ry="62"/><ellipse fill="#29275D" cx="476" cy="132" rx="42" ry="42"/><ellipse fill="#0F122D" cx="476" cy="132" rx="32" ry="32"/><path fill="#1B3562" d="M391 185C363 149 404 95 460 80C506 63 569 64 588 103C546 80 505 80 460 94C421 107 382 148 391 185Z"/><path fill="#8563D9" d="M406 176C389 144 434 103 469 93C513 80 558 84 580 112C532 93 504 98 480 107C433 124 419 151 406 176Z"/><path fill="#BCA6FF" data-fill="primary" d="M473 168Q501 132 568 132Q588 133 600 143Q545 139 473 168Z"/><path fill="none" stroke="#FDFBFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M417 147Q451 107 504 101M504 153Q552 137 579 139"/><path fill="none" stroke="#74E0E2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M401 169Q418 116 490 96M473 168Q502 137 564 136"/><ellipse fill="#78B9FF" data-fill="accent" cx="477" cy="137" rx="6.84" ry="6.84"/><g transform="translate(477 137) scale(0.9)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g data-layer="glints"><g transform="translate(442 120) scale(0.71)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(481 148) scale(0.34)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(543 103) scale(0.39)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(552 138) scale(0.51)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#FDFBFF" cx="566" cy="82" rx="1.4" ry="1.4"/></g></g>
+</g>
+</svg>

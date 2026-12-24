@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A small capsule follows a beam of light away from an open docking clamp."><title>Data drop</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="relay-drop-capsule-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="relay-drop-capsule-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="relay-drop-capsule-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-relay-drop-capsule-light-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="relay-drop-capsule-light"] [data-layer="glints"]{animation:aurora-relay-drop-capsule-light-glints 16s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="relay-drop-capsule-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(390 103) scale(0.42)"><path fill="#7146DA" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#7146DA" data-fill="primary" cx="431" cy="51" rx="1.4" ry="1.4"/><ellipse fill="#1965D4" data-fill="accent" cx="587" cy="64" rx="1" ry="1"/><path fill="#E7E4FF" d="M281 220Q394 183 600 67V220Z"/><path fill="#ACD7FF" d="M299 220Q472 161 600 113V134Q501 168 370 220Z"/><path fill="#302A63" d="M195 220Q429 207 600 131V220Z"/><path fill="#7146DA" data-fill="primary" d="M363 220L449 180 494 197 465 220Z"/><path fill="#26B8CA" d="M292 220L429 171 441 182 354 220Z"/><path fill="#171634" d="M452 148L466 68 506 47 565 51 589 111 563 138 539 109 534 79 511 92 496 154 472 160Z"/><path fill="#7146DA" data-fill="primary" d="M466 68L506 47 565 51 534 79 511 92 489 94Z"/><path fill="#1965D4" data-fill="accent" d="M489 94L511 92 496 154 472 160Z"/><path fill="#AC95F8" d="M534 79L565 51 589 111 563 138Z"/><path fill="#302A63" d="M412 164L456 135 488 170 447 203 416 187Z"/><path fill="#1965D4" data-fill="accent" d="M412 164L456 135 467 159 433 185Z"/><path fill="#7EB8FA" d="M447 203L433 185 467 159 488 170Z"/><path fill="#26B8CA" d="M433 164L451 152 459 161 443 174Z"/><path fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M451 148L433 162 442 174M495 100L482 148M536 79L555 122"/><path fill="none" stroke="#26B8CA" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M455 136L468 158 489 169"/><g data-layer="glints"><g transform="translate(443 163) scale(0.6)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(489 88) scale(0.6)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(567 120) scale(0.6)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g></g></g>
+</g>
+</svg>

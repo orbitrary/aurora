@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Three moons in different phases follow a diagonal path."><title>The three dawns</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="seasons-terminator-chain-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="seasons-terminator-chain-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="seasons-terminator-chain-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+[data-orb-hero="seasons-terminator-chain-dark"] [data-stroke="primary"]{stroke:var(--orb-primary,#BCA6FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-seasons-terminator-chain-dark-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="seasons-terminator-chain-dark"] [data-layer="glints"]{animation:aurora-seasons-terminator-chain-dark-glints 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="seasons-terminator-chain-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(378 100) scale(0.42)"><path fill="#BCA6FF" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="461" cy="62" rx="1.4" ry="1.4"/><ellipse fill="#78B9FF" data-fill="accent" cx="503" cy="38" rx="1" ry="1"/><path fill="#202045" d="M257 220Q370 205 419 157Q498 97 600 59V220Z"/><path fill="#1B3562" d="M317 220Q423 139 514 117L600 81V116Q516 144 414 181L349 220Z"/><ellipse fill="#78B9FF" data-fill="accent" cx="395" cy="181" rx="29" ry="29"/><ellipse fill="#29275D" cx="391" cy="177" rx="25" ry="25"/><ellipse fill="#8563D9" cx="471" cy="136" rx="42" ry="42"/><ellipse fill="#29275D" cx="464" cy="126" rx="37" ry="37"/><ellipse fill="#BCA6FF" data-fill="primary" cx="551" cy="85" rx="51" ry="51"/><ellipse fill="#29275D" cx="534" cy="78" rx="32" ry="32"/><path fill="none" stroke="#74E0E2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 6" d="M310 210L364 191M417 166L434 155M508 115L519 107"/><ellipse fill="none" stroke="#BCA6FF" data-stroke="primary" stroke-width="2" cx="550" cy="86" rx="50" ry="50"/><g data-layer="glints"><g transform="translate(408 193) scale(0.5)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(493 147) scale(0.52)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(580 107) scale(0.62)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#FDFBFF" cx="524" cy="141" rx="1.5" ry="1.5"/><ellipse fill="#FDFBFF" cx="437" cy="150" rx="1.7" ry="1.7"/></g></g>
+</g>
+</svg>

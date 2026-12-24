@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Four thin sheets of mica fan out from a single bright point."><title>Mica fan</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="prism-mica-fan-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="prism-mica-fan-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="prism-mica-fan-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+[data-orb-hero="prism-mica-fan-light"] [data-stroke="primary"]{stroke:var(--orb-primary,#7146DA)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-prism-mica-fan-light-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="prism-mica-fan-light"] [data-layer="glints"]{animation:aurora-prism-mica-fan-light-glints 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="prism-mica-fan-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(386 87) scale(0.42)"><path fill="#7146DA" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#7146DA" data-fill="primary" cx="455" cy="52" rx="1.4" ry="1.4"/><ellipse fill="#1965D4" data-fill="accent" cx="527" cy="35" rx="1" ry="1"/><path fill="#E7E4FF" d="M284 220Q412 183 493 111Q549 78 600 82V220Z"/><path fill="#ACD7FF" d="M359 220L397 182 471 188 520 161 600 173V220Z"/><path fill="#302A63" d="M338 220L446 198 496 202 545 190 600 196V220Z"/><path fill="#7146DA" data-fill="primary" d="M483 204L406 139 466 146 496 199Z"/><path fill="#1965D4" data-fill="accent" d="M488 204L443 91 496 118 504 202Z"/><path fill="#AC95F8" d="M496 204L503 72 533 119 511 205Z"/><path fill="#7EB8FA" d="M503 207L571 101 581 151 518 208Z"/><path fill="none" stroke="#5D66A5" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M485 197L467 148M497 194L483 127M507 191L517 118M518 193L562 147"/><path fill="#302A63" d="M355 220L459 191 497 206 534 192 600 183V220Z"/><path fill="#26B8CA" d="M432 220L488 206 498 211 552 192 508 220Z"/><path fill="none" stroke="#7146DA" data-stroke="primary" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M503 72L533 119 504 193"/><g data-layer="glints"><g transform="translate(500 203) scale(0.94)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(478 148) scale(0.4)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(516 122) scale(0.38)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(568 146) scale(0.4)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g></g></g>
+</g>
+</svg>

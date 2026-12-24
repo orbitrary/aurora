@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A small capsule skims the atmosphere, trailing broad ribbons of light."><title>Aerobrake</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="flight-aerobrake-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="flight-aerobrake-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="flight-aerobrake-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-flight-aerobrake-light-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="flight-aerobrake-light"] [data-layer="glints"]{animation:aurora-flight-aerobrake-light-glints 12s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="flight-aerobrake-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(397 73) scale(0.42)"><path fill="#7146DA" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#7146DA" data-fill="primary" cx="472" cy="78" rx="1.4" ry="1.4"/><ellipse fill="#1965D4" data-fill="accent" cx="516" cy="42" rx="1" ry="1"/><path fill="#E7E4FF" d="M309 220Q348 161 451 134Q532 109 600 107V220Z"/><path fill="#ACD7FF" d="M340 220Q406 181 502 169Q560 169 600 147V220Z"/><path fill="#302A63" d="M355 220Q460 192 600 184V220Z"/><path fill="#AC95F8" d="M378 151Q451 85 535 87Q510 107 476 118Q424 136 378 151Z"/><path fill="#7146DA" data-fill="primary" d="M344 172Q452 126 519 105L542 100Q508 127 449 143Z"/><path fill="#1965D4" data-fill="accent" d="M410 156Q489 122 535 115Q494 143 453 154Z"/><path fill="#171634" d="M510 105Q522 85 548 82L565 105Q543 124 510 105Z"/><path fill="#7EB8FA" d="M542 86L555 91 561 101 548 103Z"/><path fill="none" stroke="#26B8CA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M428 108Q516 58 572 103M520 106L541 89"/><path fill="#1965D4" data-fill="accent" d="M390 220Q494 180 600 149V176Q494 184 390 220Z"/><g data-layer="glints"><g transform="translate(523 108) scale(0.7)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(486 122) scale(0.38)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(458 138) scale(0.29)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><path fill="none" stroke="#26B8CA" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M403 151Q458 130 493 121"/></g></g>
+</g>
+</svg>

@@ -602,6 +602,606 @@ ORB_ART:
         TITLE: "Jenseits der Nachtseite"
         CATEGORY: "Horizonte"
         ALT: "Eine Sonne steigt über der blauen Atmosphäre einer Welt auf, auf deren Nachtseite noch Lichter brennen."
+      "VEIL_GHOST_REEF":
+        TITLE: "Nebelriff"
+        CATEGORY: "Nebel"
+        ALT: "Sterne leuchten in den gewölbten Einbuchtungen einer aufsteigenden Staubwand."
+      "VEIL_GLASS_RIVER":
+        TITLE: "Gläserner Nebelfluss"
+        CATEGORY: "Nebel"
+        ALT: "Ein schmaler Lichtfluss schlängelt sich zwischen Staubbänken hindurch."
+      "VEIL_HOURGLASS_OUTFLOW":
+        TITLE: "Nebelstunde"
+        CATEGORY: "Nebel"
+        ALT: "Zwei Gasfahnen treffen an einem hellen Stern aufeinander. Ein schmales dunkles Band kreuzt ihn."
+      "VEIL_ICE_BLOOM":
+        TITLE: "Eisblüte im Nebel"
+        CATEGORY: "Nebel"
+        ALT: "Spitze, blütenblattförmige Fäden biegen sich von einem hellen Stern nach außen."
+      "VEIL_LANTERN_CAVITY":
+        TITLE: "Leuchtkammer"
+        CATEGORY: "Nebel"
+        ALT: "Eine Kette kleiner Sterne erhellt den Innenrand eines Hohlraums in einer Staubwolke."
+      "VEIL_PELAGIC_WINDOW":
+        TITLE: "Fenster im Sternenmeer"
+        CATEGORY: "Nebel"
+        ALT: "Durch eine Lücke zwischen fließenden Staubbändern ist eine kleine Sterngruppe zu sehen."
+      "VEIL_RIBBON_WEAVE":
+        TITLE: "Verflochtene Nebelbänder"
+        CATEGORY: "Nebel"
+        ALT: "Zwei Gasbänder kreuzen sich und teilen sich in lange Stränge."
+      "VEIL_SHOCK_PETAL":
+        TITLE: "Stoßblüte"
+        CATEGORY: "Nebel"
+        ALT: "Eine bauschige Wolke wölbt sich über einer schmalen, hellen Welle."
+      "VEIL_SPLIT_PILLAR":
+        TITLE: "Die gespaltene Säule"
+        CATEGORY: "Nebel"
+        ALT: "Eine helle Naht spaltet eine hohe Staubsäule unter einer Reihe von Sternen."
+      "VEIL_TIDAL_SHELL":
+        TITLE: "Gezeitenschale"
+        CATEGORY: "Nebel"
+        ALT: "Gebogene Gasschichten umschließen eine kleine Gruppe von Sternen."
+      "RADIANCE_ACCRETION_SPLICE":
+        TITLE: "Glühende Akkretionsbrücke"
+        CATEGORY: "Sternenlicht"
+        ALT: "Ein Materiestrom verbindet einen großen Stern mit der leuchtenden Scheibe um seinen kleinen Begleiter."
+      "RADIANCE_BLUE_ECHO":
+        TITLE: "Blaues Lichtecho"
+        CATEGORY: "Sternenlicht"
+        ALT: "Unterbrochene Lichtringe breiten sich um einen hellen Stern aus."
+      "RADIANCE_CORONAL_ARCADE":
+        TITLE: "Koronabögen"
+        CATEGORY: "Sternenlicht"
+        ALT: "Drei Lichtbögen überspannen zwei dunkle Flecken auf der Oberfläche eines Sterns."
+      "RADIANCE_FIVE_MINUTE_LIGHT":
+        TITLE: "Fünf-Minuten-Licht"
+        CATEGORY: "Sternenlicht"
+        ALT: "Ein vierzackiger Stern leuchtet durch mehrere Lichtringe über einem flachen Horizont."
+      "RADIANCE_FLARESIDE":
+        TITLE: "Flammensaum"
+        CATEGORY: "Sternenlicht"
+        ALT: "Zwei Plasmaschleifen steigen vom gewölbten Rand eines Sterns auf."
+      "RADIANCE_GRAVITATIONAL_CAUSTIC":
+        TITLE: "Gravitative Lichtfalte"
+        CATEGORY: "Sternenlicht"
+        ALT: "Zwei helle Bögen krümmen sich um eine dunkle Scheibe mit einem Lichtpunkt in der Mitte."
+      "RADIANCE_HELIOPAUSE":
+        TITLE: "Die Heliopause"
+        CATEGORY: "Sternenlicht"
+        ALT: "Ein Sternwind trifft auf eine bogenförmige Grenze aus Lichtbändern."
+      "RADIANCE_ION_TAIL":
+        TITLE: "Ionenschweif"
+        CATEGORY: "Sternenlicht"
+        ALT: "Hinter einem kleinen felsigen Kometen fächern sich leuchtende Schweife auf."
+      "RADIANCE_MAGNETAR_JETS":
+        TITLE: "Magnetarstrahlen"
+        CATEGORY: "Sternenlicht"
+        ALT: "Zwei gegenläufige Lichtstrahlen durchqueren die geneigten Ringe um einen dichten Stern."
+      "RADIANCE_MICROFLARE":
+        TITLE: "Mikroeruption"
+        CATEGORY: "Sternenlicht"
+        ALT: "Eine kleine Eruption schleudert einen Lichtfächer über einen zerklüfteten Grat."
+      "SEASONS_ECLIPSE_PENUMBRA":
+        TITLE: "Halbschatten"
+        CATEGORY: "Mondphasen"
+        ALT: "Ein kleiner Mond zieht vor eine helle Scheibe und wirft einen breiten Schattenkegel."
+      "SEASONS_GRAZING_TRANSIT":
+        TITLE: "Streifender Transit"
+        CATEGORY: "Mondphasen"
+        ALT: "Auf einer geneigten Bahn streift ein kleiner Mond den Rand eines hellen Sterns."
+      "SEASONS_MOONLET_SHEPHERD":
+        TITLE: "Hirtenmond"
+        CATEGORY: "Mondphasen"
+        ALT: "Ein kleiner Mond liegt in einer Lücke zwischen den Ringen eines Planeten."
+      "SEASONS_MOONRISE_PARALLAX":
+        TITLE: "Mondaufgang mit Parallaxe"
+        CATEGORY: "Mondphasen"
+        ALT: "Zwei unterschiedlich große Monde überlagern sich über einer gezackten Bergkette."
+      "SEASONS_POLAR_MIDNIGHT":
+        TITLE: "Polarmitternacht"
+        CATEGORY: "Mondphasen"
+        ALT: "Ein schmaler Bogen aus Tageslicht folgt dem Planetenrand über einer dunklen Ebene."
+      "SEASONS_RED_MOON_NIGHT":
+        TITLE: "Mond im Kernschatten"
+        CATEGORY: "Mondphasen"
+        ALT: "Ein rötlicher Mond steht in einem breiten Schattenband über einem fernen Bergrücken."
+      "SEASONS_TERMINATOR_CHAIN":
+        TITLE: "Dreifacher Morgen"
+        CATEGORY: "Mondphasen"
+        ALT: "Drei Monde in unterschiedlichen Phasen folgen einer schrägen Bahn."
+      "SEASONS_VERNAL_NODE":
+        TITLE: "Frühlingspunkt"
+        CATEGORY: "Mondphasen"
+        ALT: "Zwei geneigte Umlaufbahnen kreuzen sich an leuchtenden Markierungen über dem Rand eines Planeten."
+      "SEASONS_WAXING_LIMB":
+        TITLE: "Zunehmende Sichel"
+        CATEGORY: "Mondphasen"
+        ALT: "Kleine Krater zeichnen sich am beleuchteten Rand eines zunehmenden Mondes ab."
+      "SEASONS_WINTER_TERMINATOR":
+        TITLE: "Winterliche Schattengrenze"
+        CATEGORY: "Mondphasen"
+        ALT: "Eine Reihe sonnenbeschienener Gipfel säumt die Nachtgrenze eines Eismondes."
+      "FLIGHT_AEROBRAKE":
+        TITLE: "Aerobremsung"
+        CATEGORY: "Flugbahnen"
+        ALT: "Eine kleine Kapsel streift die Atmosphäre und zieht breite Lichtbänder hinter sich her."
+      "FLIGHT_ARROWHEAD_FORMATION":
+        TITLE: "Pfeilformation"
+        CATEGORY: "Flugbahnen"
+        ALT: "Drei pfeilförmige Raumschiffe steigen auf getrennten Bahnen über einem Bergkamm auf."
+      "FLIGHT_BUOYANT_ENTRY":
+        TITLE: "Abstieg am Ballon"
+        CATEGORY: "Flugbahnen"
+        ALT: "Eine Sonde hängt unter einem Ballon. Feine Linien zeichnen die Luftströmung nach."
+      "FLIGHT_COURIER_BURN":
+        TITLE: "Kurierzündung"
+        CATEGORY: "Flugbahnen"
+        ALT: "Ein schlankes Kurierschiff steigt mit einer hellen Leuchtspur über den Horizont."
+      "FLIGHT_HANGAR_LOCK":
+        TITLE: "Hangarschleuse"
+        CATEGORY: "Flugbahnen"
+        ALT: "Leitlichter weisen einem kleinen Schiff den Weg in die dunkle Öffnung eines Hangars."
+      "FLIGHT_LANDER_HOP":
+        TITLE: "Landersprung"
+        CATEGORY: "Flugbahnen"
+        ALT: "Eine Landefähre zündet mit ausgefahrenen Stützen das Triebwerk über einem gezackten Grat."
+      "FLIGHT_MINING_RUN":
+        TITLE: "Flug durch den Trümmerstrom"
+        CATEGORY: "Flugbahnen"
+        ALT: "Ein keilförmiges Raumschiff fliegt zwischen zwei taumelnden Felsbrocken hindurch."
+      "FLIGHT_SAIL_RELEASE":
+        TITLE: "Segelentfaltung"
+        CATEGORY: "Flugbahnen"
+        ALT: "Über einer kleinen Sonde entfaltet sich ein rautenförmiges Sonnensegel."
+      "FLIGHT_SLINGSHOT":
+        TITLE: "Gravitationsmanöver"
+        CATEGORY: "Flugbahnen"
+        ALT: "Ein Raumschiff zieht bei seinem Manöver um einen kleinen Planeten eine gebogene Leuchtspur."
+      "FLIGHT_TETHER_WALK":
+        TITLE: "Am Sicherungsseil"
+        CATEGORY: "Flugbahnen"
+        ALT: "Ein locker gespanntes Seil verbindet eine schwebende Person im Raumanzug mit einer hell erleuchteten Luke."
+      "RELAY_ARRAY_CANYON":
+        TITLE: "Die lauschende Schlucht"
+        CATEGORY: "Raumfahrt"
+        ALT: "Feine Kabel hängen zwischen zwei Antennentürmen an den Rändern einer Schlucht."
+      "RELAY_BEACON_DESCENT":
+        TITLE: "Baken im Abstieg"
+        CATEGORY: "Raumfahrt"
+        ALT: "Drei Baken markieren einen steilen Abstieg in eine felsige Senke."
+      "RELAY_DROP_CAPSULE":
+        TITLE: "Datenkapsel"
+        CATEGORY: "Raumfahrt"
+        ALT: "Eine kleine Kapsel folgt einem Lichtstrahl aus einer geöffneten Halteklammer."
+      "RELAY_ECLIPSE_NETWORK":
+        TITLE: "Funknetz im Schatten"
+        CATEGORY: "Raumfahrt"
+        ALT: "Eine gepunktete Signalspur verbindet drei Stationen um einen im Schatten liegenden Planeten."
+      "RELAY_LASER_TAP":
+        TITLE: "Optische Relaisstrecke"
+        CATEGORY: "Raumfahrt"
+        ALT: "Ein Relais lenkt einen Strahl zu zwei Empfängern auf unterschiedlicher Höhe."
+      "RELAY_LONG_BASELINE":
+        TITLE: "Lange Basislinie"
+        CATEGORY: "Raumfahrt"
+        ALT: "Zwei Schüsseln auf gegenüberliegenden Bergrücken sind auf denselben Stern gerichtet."
+      "RELAY_MERIDIAN_PROBE":
+        TITLE: "Meridiansonde"
+        CATEGORY: "Raumfahrt"
+        ALT: "Eine hohe Sonde und drei kleinere Antennen tauschen an einem eisigen Hang Signale aus."
+      "RELAY_PERISCOPE_OUTPOST":
+        TITLE: "Periskopstation"
+        CATEGORY: "Raumfahrt"
+        ALT: "Ein Periskop auf einem Felsgrat wirft einen breiten Lichtkegel in die Ferne."
+      "RELAY_REFLECTOR_FLOE":
+        TITLE: "Reflektorscholle"
+        CATEGORY: "Raumfahrt"
+        ALT: "Ein Lichtstrahl trifft einen geneigten Reflektor auf einer Eisscholle."
+      "RELAY_SOLAR_SPINE":
+        TITLE: "Solarrückgrat"
+        CATEGORY: "Raumfahrt"
+        ALT: "Drei Solarmodule reihen sich neben einem kleinen Messgerät auf einem schrägen Träger aneinander."
+      "PLACES_BOREAL_DRYDOCK":
+        TITLE: "Trockendock am Pol"
+        CATEGORY: "Ferne Welten"
+        ALT: "Ein Kran ragt über ein erhöhtes Dock zwischen polaren Eisschollen."
+      "PLACES_CRATER_STEPS":
+        TITLE: "Kraterstufen"
+        CATEGORY: "Ferne Welten"
+        ALT: "Eine geschwungene Treppe führt an der Innenwand eines Kraters empor."
+      "PLACES_GATE_SCAR":
+        TITLE: "Tor an der Verwerfung"
+        CATEGORY: "Ferne Welten"
+        ALT: "Ein leuchtender Riss durchzieht ein Tor in einer Felswand."
+      "PLACES_ICE_VAULT":
+        TITLE: "Gewölbe im Eis"
+        CATEGORY: "Ferne Welten"
+        ALT: "Beleuchtete Eingänge folgen dem Gefälle einer zerklüfteten Eisplatte."
+      "PLACES_MOON_RESERVOIR":
+        TITLE: "Mondspeicher"
+        CATEGORY: "Ferne Welten"
+        ALT: "Eine Mondsichel spiegelt sich in hellen Streifen auf einem stillen Stausee."
+      "PLACES_RIME_GREENHOUSE":
+        TITLE: "Gewächshaus im Eis"
+        CATEGORY: "Ferne Welten"
+        ALT: "Hinter den schrägen Scheiben eines flachen Gewächshauses wachsen zwei junge Pflanzen."
+      "PLACES_RING_TERRACES":
+        TITLE: "Ringterrassen"
+        CATEGORY: "Ferne Welten"
+        ALT: "Häuser säumen den oberen Rand geschwungener Terrassen über einem Wasserbecken."
+      "PLACES_TERRACE_OBSERVATORY":
+        TITLE: "Terrassenobservatorium"
+        CATEGORY: "Ferne Welten"
+        ALT: "Ein Stufenweg führt zur Kuppel einer Sternwarte unter einer Mondsichel."
+      "PLACES_TIDAL_STATION":
+        TITLE: "Gezeitenstation"
+        CATEGORY: "Ferne Welten"
+        ALT: "Eine Station mit Dachantenne steht auf drei Stelzen über dem Wasser."
+      "PLACES_UMBRA_RAIL":
+        TITLE: "Trasse im Kernschatten"
+        CATEGORY: "Ferne Welten"
+        ALT: "Ein flacher Zug mit hellem Scheinwerfer überquert eine Schlucht auf einer Hochbahntrasse."
+      "FLORA_CUP_FUNGI":
+        TITLE: "Mondbecherlinge"
+        CATEGORY: "Himmelsgärten"
+        ALT: "An den geschwungenen Rändern dreier Becherlinge glitzern kleine Lichtpunkte."
+      "FLORA_NIGHT_IVY":
+        TITLE: "Nachtefeu"
+        CATEGORY: "Himmelsgärten"
+        ALT: "Eine Efeuranke mit sternförmigen Blättern klettert einen felsigen Hang hinauf."
+      "FLORA_ORBITAL_KELP":
+        TITLE: "Tang im Orbit"
+        CATEGORY: "Himmelsgärten"
+        ALT: "Lange Tangblätter winden sich zwischen aufsteigenden Luftblasen nach oben."
+      "FLORA_PETAL_ORBIT":
+        TITLE: "Blütenblätter im Orbit"
+        CATEGORY: "Himmelsgärten"
+        ALT: "Eine dünne Ranke umschlingt einen schwebenden Felsen. Einzelne Blütenblätter treiben davon."
+      "FLORA_ROOT_LATTICE":
+        TITLE: "Wurzelgeflecht"
+        CATEGORY: "Himmelsgärten"
+        ALT: "Vier Triebe wachsen aus einem Geflecht leuchtender Wurzeln."
+      "FLORA_SEAGLASS_REED":
+        TITLE: "Glasröhricht"
+        CATEGORY: "Himmelsgärten"
+        ALT: "Drei gläserne Schilfhalme neigen sich über die Lichtreflexe auf einem Teich."
+      "FLORA_SPORE_HOLLOWS":
+        TITLE: "Sporenkammern"
+        CATEGORY: "Himmelsgärten"
+        ALT: "Leuchtende Sporen wehen von einer kleinen Gruppe Pilze davon."
+      "FLORA_STAR_THISTLE":
+        TITLE: "Sterndistel"
+        CATEGORY: "Himmelsgärten"
+        ALT: "Winzige leuchtende Samen wehen vom stacheligen Blütenkopf einer Distel."
+      "FLORA_SUN_TRAP":
+        TITLE: "Sonnenfänger"
+        CATEGORY: "Himmelsgärten"
+        ALT: "Kantige Blütenblätter an einem gebogenen Stängel richten sich auf einen hellen Stern aus."
+      "FLORA_VIOLET_CANOPY":
+        TITLE: "Violettes Blätterdach"
+        CATEGORY: "Himmelsgärten"
+        ALT: "Zwischen den breiten Blättern eines verzweigten Baums scheint eine Mondsichel hindurch."
+      "FAUNA_CRANE_REFLECTION":
+        TITLE: "Kranichspiegelung"
+        CATEGORY: "Formen am Himmel"
+        ALT: "Ein Kranich steht im flachen Wasser. Kleine Wellen brechen sein Spiegelbild."
+      "FAUNA_CRATER_SPIDER":
+        TITLE: "Kraterspinne"
+        CATEGORY: "Formen am Himmel"
+        ALT: "Eine Spinne steht breitbeinig über einem feinen Netz in einer Felsspalte."
+      "FAUNA_DUST_MANTAS":
+        TITLE: "Staubrochen"
+        CATEGORY: "Formen am Himmel"
+        ALT: "Zwei Mantarochen gleiten auf unterschiedlicher Höhe durch Staubbänder."
+      "FAUNA_ICE_PETREL":
+        TITLE: "Eissturmvogel"
+        CATEGORY: "Formen am Himmel"
+        ALT: "Ein Sturmvogel gleitet mit einem Flügel hoch in der Luft über zerklüftete Eisschollen."
+      "FAUNA_LUNAR_HARE":
+        TITLE: "Mondhase"
+        CATEGORY: "Formen am Himmel"
+        ALT: "Ein Hase kauert auf einem Felsgrat. Seine langen Ohren heben sich vor einer Mondsichel ab."
+      "FAUNA_MOON_SNAIL":
+        TITLE: "Mondschnecke"
+        CATEGORY: "Formen am Himmel"
+        ALT: "Eine Schnecke mit spiralförmigem Gehäuse zieht eine lange Spur über einen Grat."
+      "FAUNA_MOTH_LANTERN":
+        TITLE: "Laternenfalter"
+        CATEGORY: "Formen am Himmel"
+        ALT: "Ein Nachtfalter breitet seine gemusterten Flügel vor einem hellen Ring aus."
+      "FAUNA_REEF_SEAHORSE":
+        TITLE: "Riffseepferd"
+        CATEGORY: "Formen am Himmel"
+        ALT: "Ein Seepferdchen rollt zwischen zwei Seegrashalmen den Schwanz ein. Luftblasen steigen auf."
+      "FAUNA_RIBBON_EEL":
+        TITLE: "Bandaal"
+        CATEGORY: "Formen am Himmel"
+        ALT: "Ein Bandaal schlängelt sich an den Windungen eines Felsvorsprungs entlang."
+      "FAUNA_SCORPION_LEDGES":
+        TITLE: "Skorpion am Felsgrat"
+        CATEGORY: "Formen am Himmel"
+        ALT: "Ein Skorpion hebt die Scheren und krümmt seinen gestreiften Schwanz über einer zerklüfteten Felskante."
+      "PRISM_AEROGEL_CUBE":
+        TITLE: "Aerogelwürfel"
+        CATEGORY: "Kristalle"
+        ALT: "Ein Lichtstrahl fächert sich in einem durchscheinenden Würfel auf."
+      "PRISM_BRITTLE_RAIN":
+        TITLE: "Kristallregen"
+        CATEGORY: "Kristalle"
+        ALT: "Ein großer Kristall zerbricht in einen Schauer kantiger Splitter."
+      "PRISM_DOUBLE_REFRACTION":
+        TITLE: "Doppelbrechung"
+        CATEGORY: "Kristalle"
+        ALT: "Ein geneigter Kristall spaltet einen Lichtstrahl in zwei auseinanderlaufende Strahlen."
+      "PRISM_FLUORITE_RAFT":
+        TITLE: "Fluoritfloß"
+        CATEGORY: "Kristalle"
+        ALT: "Drei geschliffene Kristalle stehen dicht über einem schmalen Spiegelbild."
+      "PRISM_FRACTURE_LANTERN":
+        TITLE: "Licht im Gesteinsbruch"
+        CATEGORY: "Kristalle"
+        ALT: "Ein leuchtender Splitter ragt aus einem Spalt im dunklen Fels."
+      "PRISM_FROST_DENDRITE":
+        TITLE: "Frostzeichnung"
+        CATEGORY: "Kristalle"
+        ALT: "Sechs verzweigte Arme eines Eiskristalls gehen von einer hellen Mitte aus."
+      "PRISM_GEODE_TIDE":
+        TITLE: "Drusengezeiten"
+        CATEGORY: "Kristalle"
+        ALT: "Kristalle hängen vom Gewölbe einer Druse über leicht bewegtem Wasser."
+      "PRISM_HALITE_STEPS":
+        TITLE: "Halitstufen"
+        CATEGORY: "Kristalle"
+        ALT: "Drei Salzkristalle bilden eine Treppe an einem Hang."
+      "PRISM_INTERFERENCE_SHEETS":
+        TITLE: "Interferenzschichten"
+        CATEGORY: "Kristalle"
+        ALT: "Überlappende, durchscheinende Platten bilden einen schmalen Lichtstreifen."
+      "PRISM_MICA_FAN":
+        TITLE: "Glimmerfächer"
+        CATEGORY: "Kristalle"
+        ALT: "Vier dünne Glimmerblättchen fächern sich von einem hellen Punkt aus auf."
+      "CHARTS_CICADA":
+        TITLE: "Die Zikade"
+        CATEGORY: "Erfundene Sternbilder"
+        ALT: "Sterne zeichnen die kantigen Flügel einer Zikade über einem flachen Bergrücken nach."
+      "CHARTS_CIRCUMPOLAR_NEEDLE":
+        TITLE: "Polarsternnadel"
+        CATEGORY: "Erfundene Sternbilder"
+        ALT: "Eine lange Nadel zeigt zur Mitte kreisförmiger Sternspuren."
+      "CHARTS_COMPASS_ROSE":
+        TITLE: "Äußere Windrose"
+        CATEGORY: "Erfundene Sternbilder"
+        ALT: "Die Nordspitze einer achtzackigen Windrose reicht bis zu einem Stern."
+      "CHARTS_FISHHOOK_TRACE":
+        TITLE: "Der Angelhaken"
+        CATEGORY: "Erfundene Sternbilder"
+        ALT: "Unter einem breiten Lichtbogen krümmt sich eine Sternenkette zu einem Haken."
+      "CHARTS_FOLDED_BRIDGE":
+        TITLE: "Gefaltete Sternenbrücke"
+        CATEGORY: "Erfundene Sternbilder"
+        ALT: "Drei durch Sterne verbundene Spitzen bilden eine gefaltete Brücke über einer Schlucht."
+      "CHARTS_HELICAL_ZODIAC":
+        TITLE: "Schraubenförmiger Tierkreis"
+        CATEGORY: "Erfundene Sternbilder"
+        ALT: "Zwei Lichtbänder winden sich um eine geneigte Achse mit Sternmarken."
+      "CHARTS_LATTICE_SKATER":
+        TITLE: "Die Schlittschuhläuferin"
+        CATEGORY: "Erfundene Sternbilder"
+        ALT: "Ein Sternbild in Gestalt einer Schlittschuhläuferin gleitet über geschwungene Eisspuren."
+      "CHARTS_LILY_COMPASS":
+        TITLE: "Die Lilie"
+        CATEGORY: "Erfundene Sternbilder"
+        ALT: "Eine Lilie aus vier Sternen erhebt sich über einer feinen Horizontlinie."
+      "CHARTS_LOOPING_MERIDIAN":
+        TITLE: "Geschlungener Meridian"
+        CATEGORY: "Erfundene Sternbilder"
+        ALT: "Zwei geschwungene Bahnen kreuzen sich an einem hellen Stern in einem dunklen Ring."
+      "CHARTS_PAIR_OF_OARS":
+        TITLE: "Die beiden Ruder"
+        CATEGORY: "Erfundene Sternbilder"
+        ALT: "Zwei Ruder mit Sternen an den Enden ragen über die Bordwände eines kantigen Boots."
+      "FIELD_BATHYMETRY_PLATE":
+        TITLE: "Reliefkarte"
+        CATEGORY: "Messinstrumente"
+        ALT: "Höhenlinien auf einer schrägen Messplatte zeigen die Senke darunter."
+      "FIELD_CAMERA_OBSCURA":
+        TITLE: "Camera obscura"
+        CATEGORY: "Messinstrumente"
+        ALT: "Licht fällt durch ein winziges Loch und wirft eine umgekehrte Mondsichel an die gegenüberliegende Wand."
+      "FIELD_GIMBAL_MAPS":
+        TITLE: "Kardanische Karten"
+        CATEGORY: "Messinstrumente"
+        ALT: "Ein Messgerät in zwei geneigten Rahmen wirft ein Lichtdreieck auf den Boden."
+      "FIELD_LONG_EXPOSURE":
+        TITLE: "Langzeitbelichtung"
+        CATEGORY: "Messinstrumente"
+        ALT: "Eine Kamera ist auf die gebogenen Sternspuren über dem Horizont gerichtet."
+      "FIELD_PARALLAX_RULE":
+        TITLE: "Parallaxmaßstab"
+        CATEGORY: "Messinstrumente"
+        ALT: "Zwei Peillinien von einer Messskala treffen sich an einem hellen Stern."
+      "FIELD_POLAR_CALIPERS":
+        TITLE: "Polarmesszirkel"
+        CATEGORY: "Messinstrumente"
+        ALT: "Ein Stechzirkel mit leuchtendem Gelenk überspannt eine geneigte Skala."
+      "FIELD_SEISMIC_FOOT":
+        TITLE: "Seismometerfuß"
+        CATEGORY: "Messinstrumente"
+        ALT: "Ein Bodensensor steht über den kreisförmigen Wellen einer Erschütterung."
+      "FIELD_STEREO_BASELINE":
+        TITLE: "Stereobasis"
+        CATEGORY: "Messinstrumente"
+        ALT: "Strahlen aus zwei schrägen Rahmen treffen sich in einem Punkt am Boden."
+      "FIELD_SUN_THREAD":
+        TITLE: "Sonnenfaden"
+        CATEGORY: "Messinstrumente"
+        ALT: "Ein Lichtstrahl fällt durch eine Blende auf eine gebogene Skala."
+      "FIELD_TRANSIT_CIRCLE":
+        TITLE: "Meridiankreis"
+        CATEGORY: "Messinstrumente"
+        ALT: "Ein Fernrohr liegt schräg über der Skala eines Meridiankreises."
+      "WAVES_BOW_RESONANCE":
+        TITLE: "Bugresonanz"
+        CATEGORY: "Wellenformen"
+        ALT: "Eine Welle wölbt sich über einen kantigen Felsen und fällt dahinter steil ab."
+      "WAVES_CROSSCURRENT":
+        TITLE: "Gekreuzte Strömungen"
+        CATEGORY: "Wellenformen"
+        ALT: "Zwei Lichtströme kreuzen eine breite aufsteigende Welle."
+      "WAVES_CYMATIC_ISLAND":
+        TITLE: "Klangmusterinsel"
+        CATEGORY: "Wellenformen"
+        ALT: "Ein blütenförmiges Muster füllt die Mitte einer runden Platte."
+      "WAVES_DELAYED_ECHO":
+        TITLE: "Verzögertes Echo"
+        CATEGORY: "Wellenformen"
+        ALT: "Drei Paare gebogener Echowellen breiten sich von einem Licht neben einer Steilwand aus."
+      "WAVES_HARMONIC_BOWLS":
+        TITLE: "Schwingungsschalen"
+        CATEGORY: "Wellenformen"
+        ALT: "Eine feine Welle verläuft über die Ränder dreier unterschiedlich großer Schalen."
+      "WAVES_PHASE_SLIP":
+        TITLE: "Phasensprung"
+        CATEGORY: "Wellenformen"
+        ALT: "Parallele Wellen versetzen sich an einer spitzen Felsnadel."
+      "WAVES_SPECTRUM_PRISM":
+        TITLE: "Spektralbänder"
+        CATEGORY: "Wellenformen"
+        ALT: "An einem kleinen Prisma fächert sich eine einzelne Welle in schmale Bänder auf."
+      "WAVES_STANDING_NODES":
+        TITLE: "Schwingungsknoten"
+        CATEGORY: "Wellenformen"
+        ALT: "Zwischen zwei Stützen kreuzen sich zwei Wellen an vier leuchtenden Knoten."
+      "WAVES_TRANSVERSE_GATE":
+        TITLE: "Wellentor"
+        CATEGORY: "Wellenformen"
+        ALT: "Eine Welle steigt und fällt zwischen zwei geneigten Pfeilern."
+      "WAVES_WAKE_TRAIN":
+        TITLE: "Wellenzug"
+        CATEGORY: "Wellenformen"
+        ALT: "Eine spitze Wellenkrone zieht mehrere kleinere Wellen hinter sich her."
+      "WORLDS_ATMOSPHERIC_WAKE":
+        TITLE: "Atmosphärischer Nachlauf"
+        CATEGORY: "Planetensysteme"
+        ALT: "Ein kleiner Planet zieht drei geschwungene Spuren hinter sich her."
+      "WORLDS_BASIN_PLANET":
+        TITLE: "Beckenplanet"
+        CATEGORY: "Planetensysteme"
+        ALT: "Ein helles, ovales Meer füllt ein Becken auf der unteren Hälfte eines Planeten."
+      "WORLDS_FROZEN_TERMINUS":
+        TITLE: "Gefrorener Weltrand"
+        CATEGORY: "Planetensysteme"
+        ALT: "Kantige Eisflächen ragen unter dem dünnen Bogen einer Atmosphäre auf."
+      "WORLDS_LAGRANGIAN_SIBLINGS":
+        TITLE: "Lagrange-Gefährten"
+        CATEGORY: "Planetensysteme"
+        ALT: "Zwei kleine Welten begleiten einen größeren Planeten auf einer gekrümmten Bahn."
+      "WORLDS_LAVA_HEMISPHERE":
+        TITLE: "Lavahalbkugel"
+        CATEGORY: "Planetensysteme"
+        ALT: "Leuchtende Risse verzweigen sich über die Nachtseite eines Planeten."
+      "WORLDS_OCEAN_PLATES":
+        TITLE: "Ozeanplatten"
+        CATEGORY: "Planetensysteme"
+        ALT: "Kantige Eisplatten treiben auf einer Ozeanwelt auseinander."
+      "WORLDS_PALE_GAS_GIANT":
+        TITLE: "Blasser Gasriese"
+        CATEGORY: "Planetensysteme"
+        ALT: "Zwei Sturmaugen unterbrechen die gewellten Wolkenbänder eines Gasriesen."
+      "WORLDS_RING_IN_SHADOW":
+        TITLE: "Ring im Schatten"
+        CATEGORY: "Planetensysteme"
+        ALT: "Der Schatten eines Planeten teilt die Vorderseite seines Rings in zwei helle Bögen."
+      "WORLDS_TIDAL_RIFT_WORLD":
+        TITLE: "Welt der Gezeitenrisse"
+        CATEGORY: "Planetensysteme"
+        ALT: "Ein heller Riss durchzieht einen Mond zwischen unterbrochenen Ringen und schwebenden Bruchstücken."
+      "WORLDS_UNBOUND_WORLD":
+        TITLE: "Heimatlose Welt"
+        CATEGORY: "Planetensysteme"
+        ALT: "Eine schmale Lichtsichel krönt einen einsamen Planeten über einer blassen Gasspur."
+      "WEATHER_ARC_DOWNBURST":
+        TITLE: "Fallböenbogen"
+        CATEGORY: "Kosmisches Wetter"
+        ALT: "Eine Luftsäule fällt aus einer Wolke und breitet sich am Boden in zwei Richtungen aus."
+      "WEATHER_COLD_TRAP":
+        TITLE: "Kältefalle"
+        CATEGORY: "Kosmisches Wetter"
+        ALT: "Ein schmales Nebelband legt sich in die Senke zwischen zwei Gipfeln."
+      "WEATHER_DUST_DEVILS":
+        TITLE: "Staubteufel"
+        CATEGORY: "Kosmisches Wetter"
+        ALT: "Zwei wirbelnde Trichter heben Staub von einer flachen Ebene auf."
+      "WEATHER_FROST_HALO":
+        TITLE: "Frosthalo"
+        CATEGORY: "Kosmisches Wetter"
+        ALT: "Ein schräger Lichtring schwebt über gezackten Reifkämmen."
+      "WEATHER_GUST_FRONT":
+        TITLE: "Böenfront"
+        CATEGORY: "Kosmisches Wetter"
+        ALT: "Eine niedrige Wolkenbank zieht über Streifen aus aufgewirbeltem Staub hinweg."
+      "WEATHER_HAIL_GATE":
+        TITLE: "Hagelschleuse"
+        CATEGORY: "Kosmisches Wetter"
+        ALT: "Ein spitzer Berggrat teilt einen Vorhang aus fallenden Hagelkörnern."
+      "WEATHER_PLASMA_SNOW":
+        TITLE: "Plasmaschnee"
+        CATEGORY: "Kosmisches Wetter"
+        ALT: "Leuchtende Flocken fallen schräg über einen zerklüfteten Berghang."
+      "WEATHER_SUNDOG_ARCHES":
+        TITLE: "Nebensonnen"
+        CATEGORY: "Kosmisches Wetter"
+        ALT: "Helle Punkte leuchten auf gebogenen Lichtbändern um die Sonne auf."
+      "WEATHER_THERMAL_COLUMNS":
+        TITLE: "Thermiksäulen"
+        CATEGORY: "Kosmisches Wetter"
+        ALT: "Drei aufsteigende Luftströmungen tragen leuchtende Teilchen von einem Bergrücken fort."
+      "WEATHER_VIRGA_VEIL":
+        TITLE: "Virgaschleier"
+        CATEGORY: "Kosmisches Wetter"
+        ALT: "Unter einer breiten Wolkenbank lösen sich Regenstreifen noch in der Luft auf."
+      "DISTANCE_BRIDGE_OF_SHADOW":
+        TITLE: "Schattenbrücke"
+        CATEGORY: "Horizonte"
+        ALT: "Ein Felsbogen wirft einen langen Schatten über ein helles Tal."
+      "DISTANCE_FOLDED_FAULT":
+        TITLE: "Gefaltete Verwerfung"
+        CATEGORY: "Horizonte"
+        ALT: "Neben einem schmalen Lichtstrom brechen gefaltete Gesteinsschichten an einer steilen Verwerfung ab."
+      "DISTANCE_LIBRATION_CAVERN":
+        TITLE: "Librationsgrotte"
+        CATEGORY: "Horizonte"
+        ALT: "Der gezackte Rand einer Höhlendecke rahmt einen Vollmond über fernen Hügeln ein."
+      "DISTANCE_MELTWATER_SLOT":
+        TITLE: "Schmelzwasserrinne"
+        CATEGORY: "Horizonte"
+        ALT: "Ein heller Bach schlängelt sich zwischen steilen Felswänden hindurch und wird im Vordergrund breiter."
+      "DISTANCE_NEEDLE_PASS":
+        TITLE: "Nadelpass"
+        CATEGORY: "Horizonte"
+        ALT: "Zwei Felsnadeln flankieren einen Pass im Licht der aufgehenden Sonne."
+      "DISTANCE_SALT_MEANDERS":
+        TITLE: "Salzmäander"
+        CATEGORY: "Horizonte"
+        ALT: "Ein heller Fluss schlängelt sich unter der tief stehenden Sonne über eine Salzebene."
+      "DISTANCE_SHELF_OF_GLASS":
+        TITLE: "Gläserner Schelf"
+        CATEGORY: "Horizonte"
+        ALT: "Licht blitzt an der Kante eines gläsernen Vorsprungs über einer stillen Bucht auf."
+      "DISTANCE_SLUMP_BLOCKS":
+        TITLE: "Rutschschollen"
+        CATEGORY: "Horizonte"
+        ALT: "Drei Felsblöcke kippen in eine Senke. Licht fällt auf ihre oberen Kanten."
+      "DISTANCE_UNDER_THE_TERRACES":
+        TITLE: "Unter den Terrassen"
+        CATEGORY: "Horizonte"
+        ALT: "Ein stufenförmiger Felsüberhang wirft seinen Schatten ins Tal."
+      "DISTANCE_VOLCANIC_TERRACES":
+        TITLE: "Vulkanterrassen"
+        CATEGORY: "Horizonte"
+        ALT: "Eine geschwungene Rauchfahne steigt über den Stufen eines Vulkans auf."
     ILLUSTRATIONS:
       "FLIGHT_SHUTTLECRAFT":
         TITLE: "Raumfähre"
@@ -633,6 +1233,36 @@ ORB_ART:
       "FLIGHT_TRACKING":
         TITLE: "Peilantenne"
         CATEGORY: "Raumfahrt"
+      "FLIGHT_CRYOGENIC_TUG":
+        TITLE: "Schlepper für kryogene Fracht"
+        CATEGORY: "Raumfahrt"
+      "FLIGHT_FLIGHT_RECORDER":
+        TITLE: "Geborgener Flugschreiber"
+        CATEGORY: "Raumfahrt"
+      "FLIGHT_FREE_FLYER":
+        TITLE: "Frei fliegende Vermessungskamera"
+        CATEGORY: "Raumfahrt"
+      "FLIGHT_ICE_DRILLER":
+        TITLE: "Landefähre auf einem Eisfeld"
+        CATEGORY: "Raumfahrt"
+      "FLIGHT_LAUNCH_ABORT":
+        TITLE: "Startabbruchtest einer Kapsel"
+        CATEGORY: "Raumfahrt"
+      "FLIGHT_MAGNETIC_SAIL":
+        TITLE: "Magnetsegel"
+        CATEGORY: "Raumfahrt"
+      "FLIGHT_MICROMETEOR_SHIELD":
+        TITLE: "Schutzschild gegen Mikrometeoriten"
+        CATEGORY: "Raumfahrt"
+      "FLIGHT_RELAY_KITE":
+        TITLE: "Gefaltete Relaisantenne"
+        CATEGORY: "Raumfahrt"
+      "FLIGHT_SAMPLE_RETURN":
+        TITLE: "Probenrückkehrkapsel"
+        CATEGORY: "Raumfahrt"
+      "FLIGHT_SPACE_ELEVATOR":
+        TITLE: "Aufzug in die Umlaufbahn"
+        CATEGORY: "Raumfahrt"
       "SKY_QUASAR":
         TITLE: "Quasar"
         CATEGORY: "Tiefer Weltraum"
@@ -662,6 +1292,36 @@ ORB_ART:
         CATEGORY: "Tiefer Weltraum"
       "SKY_ECLIPSE":
         TITLE: "Mondfinsternis"
+        CATEGORY: "Tiefer Weltraum"
+      "SKY_COMET_TAIL_SPLIT":
+        TITLE: "Komet mit geteiltem Schweif"
+        CATEGORY: "Tiefer Weltraum"
+      "SKY_DUST_FRONT":
+        TITLE: "Interstellare Staubfront"
+        CATEGORY: "Tiefer Weltraum"
+      "SKY_GRAVITATIONAL_ARC":
+        TITLE: "Lichtbogen einer Gravitationslinse"
+        CATEGORY: "Tiefer Weltraum"
+      "SKY_MOON_CHAIN":
+        TITLE: "Mondkette in Bahnresonanz"
+        CATEGORY: "Tiefer Weltraum"
+      "SKY_NOCTILUCENT":
+        TITLE: "Leuchtende Nachtwolke"
+        CATEGORY: "Tiefer Weltraum"
+      "SKY_OCCULTATION":
+        TITLE: "Sternbedeckung"
+        CATEGORY: "Tiefer Weltraum"
+      "SKY_RING_SHEPHERD":
+        TITLE: "Hirtenmond an einer Ringlücke"
+        CATEGORY: "Tiefer Weltraum"
+      "SKY_ROGUE_WORLD":
+        TITLE: "Heimatloser Planet im Sternstrom"
+        CATEGORY: "Tiefer Weltraum"
+      "SKY_SHADOW_TRANSIT":
+        TITLE: "Zwei Schatten auf einem Gasriesen"
+        CATEGORY: "Tiefer Weltraum"
+      "SKY_SOLAR_THREAD":
+        TITLE: "Sonnenfilament"
         CATEGORY: "Tiefer Weltraum"
       "SCIENCE_HELIX":
         TITLE: "Doppelhelix"
@@ -693,6 +1353,36 @@ ORB_ART:
       "SCIENCE_CELL":
         TITLE: "Zellteilung"
         CATEGORY: "Labor"
+      "SCIENCE_BUBBLE_TRAP":
+        TITLE: "Blasenfalle"
+        CATEGORY: "Labor"
+      "SCIENCE_CENTRIFUGE":
+        TITLE: "Zentrifuge für Schwerelosigkeit"
+        CATEGORY: "Labor"
+      "SCIENCE_CRYOSTAT":
+        TITLE: "Querschnitt eines Kryostaten"
+        CATEGORY: "Labor"
+      "SCIENCE_LASER_TARGET":
+        TITLE: "Reflektorversuch"
+        CATEGORY: "Labor"
+      "SCIENCE_PETRI_GROWTH":
+        TITLE: "Zellkultur in der Umlaufbahn"
+        CATEGORY: "Labor"
+      "SCIENCE_PRESSURE_GAUGE":
+        TITLE: "Druckprüfung der Luftschleuse"
+        CATEGORY: "Labor"
+      "SCIENCE_RADIATION_BADGE":
+        TITLE: "Dosimeter der Besatzung"
+        CATEGORY: "Labor"
+      "SCIENCE_SAMPLE_CORRAL":
+        TITLE: "Schale mit Mondproben"
+        CATEGORY: "Labor"
+      "SCIENCE_SOIL_COLUMN":
+        TITLE: "Testsäule mit Regolith"
+        CATEGORY: "Labor"
+      "SCIENCE_SPECTRAL_SLIT":
+        TITLE: "Spaltspektrometrie"
+        CATEGORY: "Labor"
       "EARTH_WATERFALL":
         TITLE: "Wasserfall"
         CATEGORY: "Landschaften"
@@ -722,6 +1412,36 @@ ORB_ART:
         CATEGORY: "Landschaften"
       "EARTH_SPRING":
         TITLE: "Thermalquelle"
+        CATEGORY: "Landschaften"
+      "EARTH_BASALT_FAN":
+        TITLE: "Basaltfächer"
+        CATEGORY: "Landschaften"
+      "EARTH_GEYSER_BASIN":
+        TITLE: "Becken mit Eisgeysir"
+        CATEGORY: "Landschaften"
+      "EARTH_GLACIAL_MORAINE":
+        TITLE: "Gletschermoräne"
+        CATEGORY: "Landschaften"
+      "EARTH_LAVA_LEVEE":
+        TITLE: "Lavadamm"
+        CATEGORY: "Landschaften"
+      "EARTH_REGOLITH_RIPPLES":
+        TITLE: "Vom Wind geformte Dünen"
+        CATEGORY: "Landschaften"
+      "EARTH_SALT_POLYGON":
+        TITLE: "Vieleckige Salzfelder"
+        CATEGORY: "Landschaften"
+      "EARTH_SILT_DELTA":
+        TITLE: "Verzweigtes Schlickdelta"
+        CATEGORY: "Landschaften"
+      "EARTH_SINKHOLE":
+        TITLE: "Deckenöffnung einer lunaren Lavahöhle"
+        CATEGORY: "Landschaften"
+      "EARTH_SPIRES":
+        TITLE: "Verwitterte Felsnadeln"
+        CATEGORY: "Landschaften"
+      "EARTH_TERRACED_CRATER":
+        TITLE: "Terrassen in einem Einschlagkrater"
         CATEGORY: "Landschaften"
       "FLORA_SUCCULENT":
         TITLE: "Sukkulente"
@@ -753,6 +1473,36 @@ ORB_ART:
       "FLORA_VINE":
         TITLE: "Weinrebe"
         CATEGORY: "Pflanzenwelt"
+      "FLORA_GLASS_FERN":
+        TITLE: "Farn im Gewächshaus auf dem Mond"
+        CATEGORY: "Pflanzenwelt"
+      "FLORA_KELP_TUBE":
+        TITLE: "Seetang in einer Wassersäule"
+        CATEGORY: "Pflanzenwelt"
+      "FLORA_LICHEN_CHIP":
+        TITLE: "Flechtenkolonie auf Basalt"
+        CATEGORY: "Pflanzenwelt"
+      "FLORA_MOSS_CARPET":
+        TITLE: "Moos auf einer Solarziegelplatte"
+        CATEGORY: "Pflanzenwelt"
+      "FLORA_MYCELIUM_MAP":
+        TITLE: "Myzelgeflecht"
+        CATEGORY: "Pflanzenwelt"
+      "FLORA_ORCHID_NURSERY":
+        TITLE: "Orchidee in der Umlaufbahn"
+        CATEGORY: "Pflanzenwelt"
+      "FLORA_POLLINATION_LOOP":
+        TITLE: "Bestäubungskreislauf"
+        CATEGORY: "Pflanzenwelt"
+      "FLORA_ROOT_BRIDGE":
+        TITLE: "Wurzelbrücke über einem Graben"
+        CATEGORY: "Pflanzenwelt"
+      "FLORA_SEED_VAULT":
+        TITLE: "Schublade einer Saatgutbank"
+        CATEGORY: "Pflanzenwelt"
+      "FLORA_SPORE_CLOCHE":
+        TITLE: "Sporen unter einer Glasglocke"
+        CATEGORY: "Pflanzenwelt"
       "FAUNA_WHALE":
         TITLE: "Blauwal"
         CATEGORY: "Tierwelt"
@@ -782,6 +1532,36 @@ ORB_ART:
         CATEGORY: "Tierwelt"
       "FAUNA_SQUIRREL":
         TITLE: "Eichhörnchen"
+        CATEGORY: "Tierwelt"
+      "FAUNA_AXOLOTL":
+        TITLE: "Axolotl im Beobachtungskanal"
+        CATEGORY: "Tierwelt"
+      "FAUNA_BEE_ORBIT":
+        TITLE: "Biene im orbitalen Gewächshaus"
+        CATEGORY: "Tierwelt"
+      "FAUNA_CORAL_FAN":
+        TITLE: "Korallenfächer im Morgengrauen"
+        CATEGORY: "Tierwelt"
+      "FAUNA_CRANE":
+        TITLE: "Kranich am Salzbecken"
+        CATEGORY: "Tierwelt"
+      "FAUNA_GECKO":
+        TITLE: "Gecko an einer warmen Wand"
+        CATEGORY: "Tierwelt"
+      "FAUNA_HORSESHOE_CRAB":
+        TITLE: "Pfeilschwanzkrebs im Gezeitenbecken"
+        CATEGORY: "Tierwelt"
+      "FAUNA_MANTA":
+        TITLE: "Mantarochen unter dem Eis"
+        CATEGORY: "Tierwelt"
+      "FAUNA_MOUNTAIN_GOAT":
+        TITLE: "Bergziege unter einem blassen Planeten"
+        CATEGORY: "Tierwelt"
+      "FAUNA_SEAHORSE":
+        TITLE: "Seepferdchen zwischen treibenden Algen"
+        CATEGORY: "Tierwelt"
+      "FAUNA_SILKMOTH":
+        TITLE: "Seidenspinner am Fenster"
         CATEGORY: "Tierwelt"
       "CITY_TOWERS":
         TITLE: "Zwillingstürme"
@@ -813,6 +1593,36 @@ ORB_ART:
       "CITY_HOUSES":
         TITLE: "Nachbarschaft"
         CATEGORY: "Architektur"
+      "CITY_ANTENNA_TERRACE":
+        TITLE: "Antennenterrasse"
+        CATEGORY: "Architektur"
+      "CITY_CANAL_LOCK":
+        TITLE: "Kanalschleuse"
+        CATEGORY: "Architektur"
+      "CITY_DOME_TERRACES":
+        TITLE: "Terrassen eines Habitats"
+        CATEGORY: "Architektur"
+      "CITY_ECLIPSE_AMPHITHEATRE":
+        TITLE: "Amphitheater bei einer Finsternis"
+        CATEGORY: "Architektur"
+      "CITY_FERRY_QUAY":
+        TITLE: "Kai unter einem Kraterwall"
+        CATEGORY: "Architektur"
+      "CITY_GRAVITY_COURTYARD":
+        TITLE: "Rotierender Innenhof"
+        CATEGORY: "Architektur"
+      "CITY_HANGAR_ATRIUM":
+        TITLE: "Tiefer gelegener Hangarvorhof"
+        CATEGORY: "Architektur"
+      "CITY_ICE_SANCTUARY":
+        TITLE: "Heiligtum aus Eis"
+        CATEGORY: "Architektur"
+      "CITY_NIGHT_SHUTTERS":
+        TITLE: "Fensterläden bei Nacht"
+        CATEGORY: "Architektur"
+      "CITY_PRESSURIZED_STREET":
+        TITLE: "Druckgeschützter Verbindungsgang"
+        CATEGORY: "Architektur"
       "ENERGY_TURBINE":
         TITLE: "Windkraftanlage"
         CATEGORY: "Energie"
@@ -842,6 +1652,36 @@ ORB_ART:
         CATEGORY: "Energie"
       "ENERGY_LINE":
         TITLE: "Stromleitungen"
+        CATEGORY: "Energie"
+      "ENERGY_ARC_RELAY":
+        TITLE: "Lichtbogenrelais"
+        CATEGORY: "Energie"
+      "ENERGY_DUST_ALTERNATOR":
+        TITLE: "Elektrostatischer Staubvorhang"
+        CATEGORY: "Energie"
+      "ENERGY_FLYWHEEL":
+        TITLE: "Schwungradspeicher"
+        CATEGORY: "Energie"
+      "ENERGY_GEOTHERMAL_CORE":
+        TITLE: "Geothermiebohrungen"
+        CATEGORY: "Energie"
+      "ENERGY_ICE_CELL":
+        TITLE: "Zelle mit Wasserstoffeis"
+        CATEGORY: "Energie"
+      "ENERGY_RADIATOR_FINS":
+        TITLE: "Kühlflügel"
+        CATEGORY: "Energie"
+      "ENERGY_REACTOR_LOOP":
+        TITLE: "Geschlossener Kühlkreislauf"
+        CATEGORY: "Energie"
+      "ENERGY_SOLAR_LENS":
+        TITLE: "Gebündeltes Sonnenlicht"
+        CATEGORY: "Energie"
+      "ENERGY_SUNLIGHT_VAULT":
+        TITLE: "Lichtspeicher auf dem Dach"
+        CATEGORY: "Energie"
+      "ENERGY_TIDAL_DYNAMO":
+        TITLE: "Gezeitendynamo"
         CATEGORY: "Energie"
       "TRANSIT_METRO":
         TITLE: "U-Bahn"
@@ -873,6 +1713,36 @@ ORB_ART:
       "TRANSIT_NAVIGATION":
         TITLE: "Wegweiser"
         CATEGORY: "Verkehr"
+      "TRANSIT_ARRIVAL_BEACON":
+        TITLE: "Markierung der Ankunftsspur"
+        CATEGORY: "Verkehr"
+      "TRANSIT_CONTAINER_CRAWLER":
+        TITLE: "Raupenfahrzeug für Container"
+        CATEGORY: "Verkehr"
+      "TRANSIT_DOCK_PONTOON":
+        TITLE: "Anlegeponton"
+        CATEGORY: "Verkehr"
+      "TRANSIT_LOW_GRAVITY_BIKE":
+        TITLE: "Lastenrad für geringe Schwerkraft"
+        CATEGORY: "Verkehr"
+      "TRANSIT_LUNAR_TRAM":
+        TITLE: "Straßenbahn auf dem Mond"
+        CATEGORY: "Verkehr"
+      "TRANSIT_ORBITAL_FERRY":
+        TITLE: "Orbitalfähre"
+        CATEGORY: "Verkehr"
+      "TRANSIT_ROVER_TRACKS":
+        TITLE: "Spuren eines Raupenrovers"
+        CATEGORY: "Verkehr"
+      "TRANSIT_SKIP_GLIDER":
+        TITLE: "Gleiter über dem Kraterrand"
+        CATEGORY: "Verkehr"
+      "TRANSIT_SWITCHYARD":
+        TITLE: "Rangierbahnhof"
+        CATEGORY: "Verkehr"
+      "TRANSIT_TRANSFER_MAP":
+        TITLE: "Karte der Transferbahnen"
+        CATEGORY: "Verkehr"
       "SHOP_SAW":
         TITLE: "Handsäge"
         CATEGORY: "Werkstatt"
@@ -902,6 +1772,36 @@ ORB_ART:
         CATEGORY: "Werkstatt"
       "SHOP_TROWEL":
         TITLE: "Maurerkelle"
+        CATEGORY: "Werkstatt"
+      "SHOP_ALIGNMENT_CLAMP":
+        TITLE: "Justierklemme an der Werkbank"
+        CATEGORY: "Werkstatt"
+      "SHOP_DIAMOND_CUT":
+        TITLE: "Trennschleifer an einem Basaltkern"
+        CATEGORY: "Werkstatt"
+      "SHOP_INSPECTION_MIRROR":
+        TITLE: "Inspektion um die Ecke"
+        CATEGORY: "Werkstatt"
+      "SHOP_PRINT_HEAD":
+        TITLE: "Extrusionskopf für Keramik"
+        CATEGORY: "Werkstatt"
+      "SHOP_RIVET_GUN":
+        TITLE: "Vernieten einer Rumpfnaht"
+        CATEGORY: "Werkstatt"
+      "SHOP_SOLDER_JIG":
+        TITLE: "Löten einer Sensorlamelle"
+        CATEGORY: "Werkstatt"
+      "SHOP_TENSION_SPOOL":
+        TITLE: "Spule unter Spannung"
+        CATEGORY: "Werkstatt"
+      "SHOP_THREAD_GAUGE":
+        TITLE: "Gewindelehre"
+        CATEGORY: "Werkstatt"
+      "SHOP_TORQUE_COLLAR":
+        TITLE: "Drehmomentring in der Montagevorrichtung"
+        CATEGORY: "Werkstatt"
+      "SHOP_VACUUM_GRIPPER":
+        TITLE: "Vakuumgreifer hebt eine Platte"
         CATEGORY: "Werkstatt"
       "INTERFACE_BROWSER":
         TITLE: "Browserfenster"
@@ -933,6 +1833,36 @@ ORB_ART:
       "INTERFACE_TREE":
         TITLE: "Seitenstruktur"
         CATEGORY: "Oberfläche"
+      "INTERFACE_BOOKMARK_DOCK":
+        TITLE: "Gespeicherter Bildausschnitt"
+        CATEGORY: "Oberfläche"
+      "INTERFACE_BREAKPOINT":
+        TITLE: "Umbruchpunkte für verschiedene Bildschirmbreiten"
+        CATEGORY: "Oberfläche"
+      "INTERFACE_COMMAND_TRAY":
+        TITLE: "Befehlsleiste der Mission"
+        CATEGORY: "Oberfläche"
+      "INTERFACE_CROP_ORBIT":
+        TITLE: "Fokuspunkt im Bildausschnitt"
+        CATEGORY: "Oberfläche"
+      "INTERFACE_CURSOR_DOCK":
+        TITLE: "Einrastpunkt für den Mauszeiger"
+        CATEGORY: "Oberfläche"
+      "INTERFACE_LAYERS_FAN":
+        TITLE: "Sichtbarkeit aufgefächerter Ebenen"
+        CATEGORY: "Oberfläche"
+      "INTERFACE_MISSION_SWITCHER":
+        TITLE: "Missionsauswahl"
+        CATEGORY: "Oberfläche"
+      "INTERFACE_QUEUE_PROGRESS":
+        TITLE: "Warteschlange für Übertragungen"
+        CATEGORY: "Oberfläche"
+      "INTERFACE_ROUTE_STEPPER":
+        TITLE: "Etappen der Missionsroute"
+        CATEGORY: "Oberfläche"
+      "INTERFACE_TELEMETRY_CARD":
+        TITLE: "Detailkarte für Telemetriedaten"
+        CATEGORY: "Oberfläche"
       "TECH_SERVERS":
         TITLE: "Serverstapel"
         CATEGORY: "Hardware"
@@ -962,6 +1892,36 @@ ORB_ART:
         CATEGORY: "Hardware"
       "TECH_CHIP":
         TITLE: "Mikrochip"
+        CATEGORY: "Hardware"
+      "TECH_FIBRE_SPLICE":
+        TITLE: "Spleißbox für Glasfasern"
+        CATEGORY: "Hardware"
+      "TECH_INERTIAL_CORE":
+        TITLE: "Inertiale Messeinheit"
+        CATEGORY: "Hardware"
+      "TECH_PATCH_PANEL":
+        TITLE: "Prüfschleife am Patchfeld"
+        CATEGORY: "Hardware"
+      "TECH_PHASED_TILE":
+        TITLE: "Antennenmodul mit Phasensteuerung"
+        CATEGORY: "Hardware"
+      "TECH_RADIATION_BOARD":
+        TITLE: "Strahlungsfeste Platine"
+        CATEGORY: "Hardware"
+      "TECH_RELAY_CAGE":
+        TITLE: "Redundanter Relaiseinschub"
+        CATEGORY: "Hardware"
+      "TECH_SEAL_SCOPE":
+        TITLE: "Prüfoptik für Dichtungen"
+        CATEGORY: "Hardware"
+      "TECH_SENSOR_BUOY":
+        TITLE: "Modulare Sensorboje"
+        CATEGORY: "Hardware"
+      "TECH_SIGNAL_BRIDGE":
+        TITLE: "Optische Datenverbindung zur Bodenstation"
+        CATEGORY: "Hardware"
+      "TECH_STAR_TRACKER":
+        TITLE: "Impulsmuster eines Sternsensors"
         CATEGORY: "Hardware"
       "DATA_BARS":
         TITLE: "Balkendiagramm"
@@ -993,6 +1953,36 @@ ORB_ART:
       "DATA_MATRIX":
         TITLE: "Heatmap"
         CATEGORY: "Daten und Analysen"
+      "DATA_COVERAGE_MOSAIC":
+        TITLE: "Mosaik der erfassten Gebiete"
+        CATEGORY: "Daten und Analysen"
+      "DATA_FLOW_FORK":
+        TITLE: "Verzweigter Materialfluss"
+        CATEGORY: "Daten und Analysen"
+      "DATA_HISTOGRAM_FAN":
+        TITLE: "Verteilung der Teilchenzahlen"
+        CATEGORY: "Daten und Analysen"
+      "DATA_OCCULTATION_CURVE":
+        TITLE: "Lichtkurve eines Transits"
+        CATEGORY: "Daten und Analysen"
+      "DATA_PACKET_LOSS":
+        TITLE: "Lücken in den Telemetriedaten"
+        CATEGORY: "Daten und Analysen"
+      "DATA_RADAR_SECTOR":
+        TITLE: "Radarecho eines Sektors"
+        CATEGORY: "Daten und Analysen"
+      "DATA_RANGE_BAND":
+        TITLE: "Unsicherheitsband einer Entfernungsmessung"
+        CATEGORY: "Daten und Analysen"
+      "DATA_RESONANCE_STACK":
+        TITLE: "Gestaffelte Bahnresonanzen"
+        CATEGORY: "Daten und Analysen"
+      "DATA_SPECTRAL_LINES":
+        TITLE: "Spektrum mit Absorptionslinien"
+        CATEGORY: "Daten und Analysen"
+      "DATA_TIME_LADDER":
+        TITLE: "Zeitachse der Beobachtungen"
+        CATEGORY: "Daten und Analysen"
       "PAPER_DRAFT":
         TITLE: "Entwurfsseiten"
         CATEGORY: "Schreiben und Publizieren"
@@ -1022,6 +2012,36 @@ ORB_ART:
         CATEGORY: "Schreiben und Publizieren"
       "PAPER_LETTER":
         TITLE: "Briefwechsel"
+        CATEGORY: "Schreiben und Publizieren"
+      "PAPER_FIELD_FOLDOUT":
+        TITLE: "Ausklappkarte eines Mondführers"
+        CATEGORY: "Schreiben und Publizieren"
+      "PAPER_INDEX_WHEEL":
+        TITLE: "Drehbares Nachschlageregister"
+        CATEGORY: "Schreiben und Publizieren"
+      "PAPER_PRESS_BOARD":
+        TITLE: "Klemmbrett der Missionspressestelle"
+        CATEGORY: "Schreiben und Publizieren"
+      "PAPER_PROOF_GALLEY":
+        TITLE: "Korrekturfahne mit Anmerkungen"
+        CATEGORY: "Schreiben und Publizieren"
+      "PAPER_RETURN_ENVELOPE":
+        TITLE: "Postkarte mit Funksignal"
+        CATEGORY: "Schreiben und Publizieren"
+      "PAPER_RUNBOOK_TABS":
+        TITLE: "Register im Missionshandbuch"
+        CATEGORY: "Schreiben und Publizieren"
+      "PAPER_SPECIMEN_LABEL":
+        TITLE: "Bogen mit Probenetiketten"
+        CATEGORY: "Schreiben und Publizieren"
+      "PAPER_STENCIL_SHEET":
+        TITLE: "Testbogen für Schablonen"
+        CATEGORY: "Schreiben und Publizieren"
+      "PAPER_THERMAL_TICKER":
+        TITLE: "Thermoausdruck von Telemetriedaten"
+        CATEGORY: "Schreiben und Publizieren"
+      "PAPER_WAYFINDING_MAP":
+        TITLE: "Gefalteter Orientierungsplan"
         CATEGORY: "Schreiben und Publizieren"
       "STUDIO_NIB":
         TITLE: "Füllfederhalter"
@@ -1053,6 +2073,36 @@ ORB_ART:
       "STUDIO_PROJECTOR":
         TITLE: "Diaprojektor"
         CATEGORY: "Gestaltung"
+      "STUDIO_APERTURE_WHEEL":
+        TITLE: "Blendenrad im Studio"
+        CATEGORY: "Gestaltung"
+      "STUDIO_GEL_FRAME":
+        TITLE: "Farbfilterfolien"
+        CATEGORY: "Gestaltung"
+      "STUDIO_HALFTONE_DISC":
+        TITLE: "Rasterstudie eines Mondes"
+        CATEGORY: "Gestaltung"
+      "STUDIO_LENS_SHIFT":
+        TITLE: "Studie zur Objektivverschiebung"
+        CATEGORY: "Gestaltung"
+      "STUDIO_NEBULA_PIGMENT":
+        TITLE: "Nass in nass gemalter Nebel"
+        CATEGORY: "Gestaltung"
+      "STUDIO_ORBIT_INK":
+        TITLE: "Umlaufbahn in nasser Tusche"
+        CATEGORY: "Gestaltung"
+      "STUDIO_PERSPECTIVE_RIG":
+        TITLE: "Zeichengerät für Perspektiven"
+        CATEGORY: "Gestaltung"
+      "STUDIO_REGISTRATION_MARKS":
+        TITLE: "Zweifarbiger Passerabzug"
+        CATEGORY: "Gestaltung"
+      "STUDIO_RELIEF_PRINT":
+        TITLE: "Hochdruck eines Kraterrands"
+        CATEGORY: "Gestaltung"
+      "STUDIO_STORYBOARD_FLIGHT":
+        TITLE: "Storyboard eines Orbitalflugs"
+        CATEGORY: "Gestaltung"
       "SOUND_BRASS":
         TITLE: "Trompete"
         CATEGORY: "Musik und Audio"
@@ -1082,6 +2132,36 @@ ORB_ART:
         CATEGORY: "Musik und Audio"
       "SOUND_SPEAKER":
         TITLE: "Lautsprecher"
+        CATEGORY: "Musik und Audio"
+      "SOUND_BOWED_GLASS":
+        TITLE: "Glasresonator mit Streichbogen"
+        CATEGORY: "Musik und Audio"
+      "SOUND_CABLE_COIL":
+        TITLE: "Aufgerolltes symmetrisches Kabel"
+        CATEGORY: "Musik und Audio"
+      "SOUND_CONTACT_PICKUP":
+        TITLE: "Seismischer Kontaktaufnehmer"
+        CATEGORY: "Musik und Audio"
+      "SOUND_HYDROPHONE":
+        TITLE: "Hydrofon unter dem Eis"
+        CATEGORY: "Musik und Audio"
+      "SOUND_LISTENING_CUP":
+        TITLE: "Hörtrichter am Schott"
+        CATEGORY: "Musik und Audio"
+      "SOUND_REEL_ARCHIVE":
+        TITLE: "Tonbandspule aus dem Missionsarchiv"
+        CATEGORY: "Musik und Audio"
+      "SOUND_ROOM_MIC":
+        TITLE: "Mikrofon in einer Kuppel"
+        CATEGORY: "Musik und Audio"
+      "SOUND_SIGNAL_METER":
+        TITLE: "Pegelanzeige mit Spitzenwertspeicher"
+        CATEGORY: "Musik und Audio"
+      "SOUND_SOUND_DIFFUSER":
+        TITLE: "Akustische Diffusorwand"
+        CATEGORY: "Musik und Audio"
+      "SOUND_WAVEGUIDE":
+        TITLE: "Akustischer Trichterwellenleiter"
         CATEGORY: "Musik und Audio"
       "FOOD_BREAD":
         TITLE: "Frisches Brot"
@@ -1113,6 +2193,36 @@ ORB_ART:
       "FOOD_SPICES":
         TITLE: "Salz und Pfeffer"
         CATEGORY: "Küche"
+      "FOOD_CRUMB_TRAP":
+        TITLE: "Kekstablett mit Krümelfang"
+        CATEGORY: "Küche"
+      "FOOD_CULTURE_JAR":
+        TITLE: "Gärglas in der Bordküche"
+        CATEGORY: "Küche"
+      "FOOD_GALLEY_PRESS":
+        TITLE: "Sandwichpresse in der Bordküche"
+        CATEGORY: "Küche"
+      "FOOD_HYDROPONIC_SALAD":
+        TITLE: "Schale mit Ernte aus Hydrokultur"
+        CATEGORY: "Küche"
+      "FOOD_ORBITAL_BENTO":
+        TITLE: "Bentobox in der Umlaufbahn"
+        CATEGORY: "Küche"
+      "FOOD_ORBITAL_SPOON":
+        TITLE: "Tropfen auf einem Löffel"
+        CATEGORY: "Küche"
+      "FOOD_RATION_TUBE":
+        TITLE: "Mahlzeit aus der Tube"
+        CATEGORY: "Küche"
+      "FOOD_SEED_CRACKER":
+        TITLE: "Saatencracker aus der Bordküche"
+        CATEGORY: "Küche"
+      "FOOD_STEW_POUCH":
+        TITLE: "Warme Mahlzeit im Beutel"
+        CATEGORY: "Küche"
+      "FOOD_TEA_SPHERE":
+        TITLE: "Teezubereitung in Schwerelosigkeit"
+        CATEGORY: "Küche"
       "MARKET_BAG":
         TITLE: "Einkaufstasche"
         CATEGORY: "Handel"
@@ -1142,6 +2252,36 @@ ORB_ART:
         CATEGORY: "Handel"
       "MARKET_GIFT":
         TITLE: "Geschenkbox"
+        CATEGORY: "Handel"
+      "MARKET_DISPATCH_SCALE":
+        TITLE: "Abholzeiten für Sammelbestellungen"
+        CATEGORY: "Handel"
+      "MARKET_DOCK_LOCKER":
+        TITLE: "Paketstation in der Halle"
+        CATEGORY: "Handel"
+      "MARKET_FOOD_KIOSK":
+        TITLE: "Marktstand auf der Station"
+        CATEGORY: "Handel"
+      "MARKET_LEDGER_LOOP":
+        TITLE: "Mehrwegverpackung"
+        CATEGORY: "Handel"
+      "MARKET_PARCEL_CHUTE":
+        TITLE: "Paketübergabe per Rutsche"
+        CATEGORY: "Handel"
+      "MARKET_STOCK_DIAGRAM":
+        TITLE: "Bestandsabgleich"
+        CATEGORY: "Handel"
+      "MARKET_TAP_READER":
+        TITLE: "Kontaktlose Zahlung am Liegeplatz"
+        CATEGORY: "Handel"
+      "MARKET_TOKEN_EXCHANGE":
+        TITLE: "Warentausch in beide Richtungen"
+        CATEGORY: "Handel"
+      "MARKET_TRADE_SEAL":
+        TITLE: "Siegel auf einer Frachtliste"
+        CATEGORY: "Handel"
+      "MARKET_WEIGHT_COUNTER":
+        TITLE: "Wiegestation für Fracht"
         CATEGORY: "Handel"
       "PLAY_PADDLE":
         TITLE: "Tischtennis"
@@ -1173,6 +2313,36 @@ ORB_ART:
       "PLAY_SWORD":
         TITLE: "Abenteuer"
         CATEGORY: "Spiele"
+      "PLAY_AIR_HOCKEY":
+        TITLE: "Airhockey im Habitat"
+        CATEGORY: "Spiele"
+      "PLAY_CRATER_BOCCE":
+        TITLE: "Boccia im Krater"
+        CATEGORY: "Spiele"
+      "PLAY_DERBY_RING":
+        TITLE: "Rennen der Minirover"
+        CATEGORY: "Spiele"
+      "PLAY_GRAVITY_DOMINO":
+        TITLE: "Fallende Dominosteine im Bogen"
+        CATEGORY: "Spiele"
+      "PLAY_LUNAR_HOPSCOTCH":
+        TITLE: "Hüpfspiel bei geringer Schwerkraft"
+        CATEGORY: "Spiele"
+      "PLAY_MAZE_BEADS":
+        TITLE: "Zwei Kugeln im Labyrinth"
+        CATEGORY: "Spiele"
+      "PLAY_ORBIT_KNUCKLEBONES":
+        TITLE: "Magnetisches Wurfspiel"
+        CATEGORY: "Spiele"
+      "PLAY_SIGNAL_CARDS":
+        TITLE: "Karten mit Signalpaaren"
+        CATEGORY: "Spiele"
+      "PLAY_SOLAR_KITE_RACE":
+        TITLE: "Rennen mit Sonnendrachen"
+        CATEGORY: "Spiele"
+      "PLAY_TETHER_BALL":
+        TITLE: "Fesselballspiel in einer rotierenden Halle"
+        CATEGORY: "Spiele"
       "OUTDOOR_PACK":
         TITLE: "Rucksack"
         CATEGORY: "Unterwegs"
@@ -1202,6 +2372,36 @@ ORB_ART:
         CATEGORY: "Unterwegs"
       "OUTDOOR_WHEEL":
         TITLE: "Steuerrad"
+        CATEGORY: "Unterwegs"
+      "OUTDOOR_CANYON_LINE":
+        TITLE: "Seilquerung über einer Spalte"
+        CATEGORY: "Unterwegs"
+      "OUTDOOR_ICE_AXE_ANCHOR":
+        TITLE: "Eispickel in einer gefrorenen Rinne"
+        CATEGORY: "Unterwegs"
+      "OUTDOOR_MOONDIAL":
+        TITLE: "Monduhr am Biwak"
+        CATEGORY: "Unterwegs"
+      "OUTDOOR_RANGEFINDER":
+        TITLE: "Entfernungsmesser über einem Geröllhang"
+        CATEGORY: "Unterwegs"
+      "OUTDOOR_RIDGE_SHELTER":
+        TITLE: "Berghütte im ersten Licht"
+        CATEGORY: "Unterwegs"
+      "OUTDOOR_STORM_LAMP":
+        TITLE: "Sturmlaterne an einer Weggabelung"
+        CATEGORY: "Unterwegs"
+      "OUTDOOR_TARP_WIND":
+        TITLE: "Zeltplane im Wind"
+        CATEGORY: "Unterwegs"
+      "OUTDOOR_THERMAL_MAT":
+        TITLE: "Ausgerollte Isomatte"
+        CATEGORY: "Unterwegs"
+      "OUTDOOR_TRAIL_KERN":
+        TITLE: "Steinmännchen auf einem Kraterrand"
+        CATEGORY: "Unterwegs"
+      "OUTDOOR_WEATHER_FLAG":
+        TITLE: "Wetterfahne auf dem Grat"
         CATEGORY: "Unterwegs"
     STATES:
       "EMPTY":

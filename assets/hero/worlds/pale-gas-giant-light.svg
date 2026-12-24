@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Two storm eyes punctuate the wavy cloud bands of a gas giant."><title>Pale gas giant</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="worlds-pale-gas-giant-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="worlds-pale-gas-giant-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="worlds-pale-gas-giant-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-worlds-pale-gas-giant-light-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="worlds-pale-gas-giant-light"] [data-layer="glints"]{animation:aurora-worlds-pale-gas-giant-light-glints 13s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="worlds-pale-gas-giant-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(379 72) scale(0.42)"><path fill="#7146DA" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#7146DA" data-fill="primary" cx="434" cy="47" rx="1.4" ry="1.4"/><ellipse fill="#1965D4" data-fill="accent" cx="547" cy="32" rx="1" ry="1"/><path fill="#E7E4FF" d="M284 220Q404 163 600 59V220Z"/><ellipse fill="#ACD7FF" cx="500" cy="119" rx="95" ry="95"/><ellipse fill="#AC95F8" cx="500" cy="119" rx="87" ry="87"/><path fill="#7146DA" data-fill="primary" d="M417 95Q462 104 499 75Q525 54 555 53Q574 72 583 92Q551 82 524 100Q469 128 413 120Z"/><path fill="#1965D4" data-fill="accent" d="M415 125Q473 143 516 114Q559 94 585 110V134Q546 125 518 144Q465 167 426 157Z"/><path fill="#302A63" d="M426 159Q471 173 510 155Q539 142 581 147Q560 198 514 206Q455 204 426 159Z"/><ellipse fill="#26B8CA" cx="536" cy="134" rx="16" ry="7"/><path fill="#1965D4" data-fill="accent" d="M424 85Q443 70 477 83Q503 94 544 60Q494 110 469 91Z"/><ellipse fill="#7146DA" data-fill="primary" cx="461" cy="85" rx="23" ry="10"/><ellipse fill="#26B8CA" cx="461" cy="85" rx="13" ry="5"/><path fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M425 85C434 74 481 74 476 86C469 93 436 91 453 84"/><g data-layer="glints"><path fill="none" stroke="#FFFFFF" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" d="M458 138Q498 140 529 119Q553 109 574 118M518 137Q537 124 551 133Q545 142 534 140"/><g transform="translate(535 135) scale(0.56)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g></g></g>
+</g>
+</svg>

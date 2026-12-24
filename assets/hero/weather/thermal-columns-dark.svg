@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Three rising plumes carry bright particles away from a ridge."><title>Thermal columns</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="weather-thermal-columns-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="weather-thermal-columns-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="weather-thermal-columns-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-weather-thermal-columns-dark-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="weather-thermal-columns-dark"] [data-layer="glints"]{animation:aurora-weather-thermal-columns-dark-glints 12s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="weather-thermal-columns-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(345 61) scale(0.42)"><path fill="#BCA6FF" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="397" cy="28" rx="1.4" ry="1.4"/><ellipse fill="#78B9FF" data-fill="accent" cx="497" cy="39" rx="1" ry="1"/><path fill="#202045" d="M0 186Q197 186 297 175L366 155 434 150 472 122 542 122 600 111V220H0Z"/><path fill="#1B3562" d="M0 204H233L327 197 378 175 464 174 521 151 600 156V220Z"/><path fill="#29275D" d="M0 220H251L348 208 415 199 447 184 477 195 525 171 568 185 600 176V220Z"/><path fill="#8563D9" d="M349 220L412 208 450 192 473 203 525 181 567 195 600 188V197L569 206 527 193 477 211 452 207 417 220Z"/><path fill="#202045" d="M305 106Q346 66 392 66Q430 32 467 49Q499 16 554 23Q574 13 600 23V62Q562 82 522 64Q484 84 445 73Q414 87 378 88Z"/><path fill="#8563D9" d="M416 207C404 167 426 121 375 101Q346 89 334 105Q394 35 424 141Q462 155 416 207Z"/><path fill="#78B9FF" data-fill="accent" d="M477 202C427 127 469 62 406 49C497 43 472 132 477 129Q464 51 554 37Q508 65 513 104Q518 142 477 202Z"/><path fill="#BCA6FF" data-fill="primary" d="M484 189Q493 125 471 95Q478 64 434 46C491 49 512 136 484 189Z"/><path fill="#74E0E2" d="M534 178Q513 117 552 83L590 67Q557 105 558 132L534 178Z"/><path fill="none" stroke="#FDFBFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 7" d="M479 194Q458 169 465 118M413 182Q432 141 393 98M535 171L541 121"/><g data-layer="glints"><g transform="translate(418 164) scale(0.6)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(475 130) scale(0.6)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(501 108) scale(0.6)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(540 127) scale(0.6)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g></g></g>
+</g>
+</svg>

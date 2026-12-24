@@ -62,6 +62,14 @@ try {
   }
   for (const [file, source] of Object.entries(probe)) compare(file, source)
   for (const file of fs.readdirSync(path.join(cwd, 'catalog'))) compare('catalog/' + file)
+  // A catalogue can still match when a brush changes the actual drawing.
+  for (const set of ['hero', 'illustrations']) {
+    const records = JSON.parse(fs.readFileSync(path.join(cwd, 'catalog', set + '.json'), 'utf8'))
+    for (const record of records) {
+      compare(record.path)
+      if (set === 'hero') compare(record.dark)
+    }
+  }
   for (const file of ['artwork/en.yaml', 'artwork/de.yaml', 'forms/settings.yaml']) compare(file)
   for (const file of ['blueprints.yaml', 'package.json', 'package-lock.json', 'languages.yaml']) {
     assert(!fs.existsSync(path.join(cwd, file)), 'Generator created ' + file)

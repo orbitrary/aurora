@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Three arches of light span two dark spots on the surface of a star."><title>Coronal arcade</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="radiance-coronal-arcade-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="radiance-coronal-arcade-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="radiance-coronal-arcade-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-radiance-coronal-arcade-light-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="radiance-coronal-arcade-light"] [data-layer="glints"]{animation:aurora-radiance-coronal-arcade-light-glints 13s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="radiance-coronal-arcade-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(338 120) scale(0.42)"><path fill="#7146DA" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#7146DA" data-fill="primary" cx="386" cy="64" rx="1.4" ry="1.4"/><ellipse fill="#1965D4" data-fill="accent" cx="513" cy="50" rx="1" ry="1"/><path fill="#E7E4FF" d="M344 220Q376 190 489 116Q557 62 600 67V220Z"/><path fill="#302A63" d="M302 220Q457 148 600 144V220Z"/><path fill="#AC95F8" d="M336 220Q472 161 600 159V220Z"/><path fill="#7146DA" data-fill="primary" d="M377 201C393 41 476 34 543 164C472 59 411 70 396 198Z"/><path fill="#1965D4" data-fill="accent" d="M380 199C437 107 505 50 548 162C499 83 464 98 389 199Z"/><path fill="none" stroke="#26B8CA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M389 198C405 116 509 100 549 162M385 196Q497 137 549 162"/><ellipse fill="#171634" cx="387" cy="199" rx="24" ry="8"/><ellipse fill="#171634" cx="546" cy="164" rx="22" ry="6"/><path fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M387 199Q443 177 546 164"/><g data-layer="glints"><g transform="translate(387 198) scale(1.2)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(545 163) scale(0.9)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(448 96) scale(0.5)"><path fill="#5545AF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g></g></g>
+</g>
+</svg>

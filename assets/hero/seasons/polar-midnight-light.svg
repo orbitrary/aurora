@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A thin arc of daylight follows the curve of a planet above a dark plain."><title>Polar midnight</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="seasons-polar-midnight-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="seasons-polar-midnight-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="seasons-polar-midnight-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-seasons-polar-midnight-light-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="seasons-polar-midnight-light"] [data-layer="glints"]{animation:aurora-seasons-polar-midnight-light-glints 14s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="seasons-polar-midnight-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(387 92) scale(0.42)"><path fill="#7146DA" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#7146DA" data-fill="primary" cx="474" cy="67" rx="1.4" ry="1.4"/><ellipse fill="#1965D4" data-fill="accent" cx="543" cy="48" rx="1" ry="1"/><path fill="#E7E4FF" d="M330 220Q357 98 600 48V220Z"/><path fill="#ACD7FF" d="M358 220Q394 118 472 98Q524 80 600 98V220Z"/><path fill="#7146DA" data-fill="primary" d="M386 220Q420 114 518 107Q559 105 600 122V220Z"/><path fill="#302A63" d="M393 220Q438 125 518 118Q557 117 600 132V220Z"/><path fill="#AC95F8" d="M438 161Q470 128 520 126Q555 125 578 141Q540 133 501 141Q469 149 438 161Z"/><path fill="#171634" d="M0 220Q236 217 368 208L508 213 600 200V220Z"/><path fill="#1965D4" data-fill="accent" d="M387 211Q449 79 600 122L600 130Q453 87 387 211Z"/><path fill="#302A63" d="M221 220L351 214 411 207 492 216 600 198V220Z"/><path fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M413 169Q473 89 583 120"/><g transform="translate(504 115)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g data-layer="glints"><g transform="translate(513 112) scale(0.62)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(425 141) scale(0.39)"><path fill="#5545AF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(553 124) scale(0.38)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#FFFFFF" cx="455" cy="85" rx="1.1" ry="1.1"/></g></g>
+</g>
+</svg>

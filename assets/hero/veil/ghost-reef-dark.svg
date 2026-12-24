@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Stars shine in the scalloped hollows of a rising wall of dust."><title>Ghost reef</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="veil-ghost-reef-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="veil-ghost-reef-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="veil-ghost-reef-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-veil-ghost-reef-dark-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="veil-ghost-reef-dark"] [data-layer="glints"]{animation:aurora-veil-ghost-reef-dark-glints 14s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="veil-ghost-reef-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(397 89) scale(0.42)"><path fill="#BCA6FF" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="480" cy="63" rx="1.4" ry="1.4"/><ellipse fill="#78B9FF" data-fill="accent" cx="512" cy="45" rx="1" ry="1"/><path fill="#202045" d="M288 220C342 201 377 116 400 112Q426 113 445 73L475 41Q515 44 543 12L600 22V220Z"/><path fill="#1B3562" d="M344 220Q385 179 404 148Q417 139 430 144Q414 173 420 187Q447 194 455 150Q464 132 468 108Q487 130 509 99Q522 84 537 36Q571 76 600 56V220Z"/><path fill="#55458F" d="M371 220Q420 193 432 178Q445 140 459 138Q468 170 494 142Q516 140 522 113Q534 109 544 81Q552 104 567 99Q589 95 600 80V220Z"/><path fill="#BCA6FF" data-fill="primary" d="M422 220Q459 184 466 164Q489 182 511 163Q535 151 547 126Q569 151 600 121V220Z"/><path fill="#29275D" d="M451 220L478 191 510 192 533 168 560 181 580 148 600 161V220Z"/><path fill="none" stroke="#CA8DF7" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" d="M392 204Q428 183 436 154M473 168Q502 166 519 140M546 114Q575 133 588 101"/><path fill="none" stroke="#74E0E2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M387 208Q423 183 433 156M465 175Q495 194 528 145M548 100Q557 137 589 104"/><path fill="#78B9FF" data-fill="accent" d="M313 220Q385 171 389 145Q389 185 360 220Z"/><g data-layer="glints"><g transform="translate(393 168) scale(0.35)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(453 115) scale(0.39)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(485 128) scale(0.5)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(538 97) scale(0.69)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(558 80) scale(0.3)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#FDFBFF" cx="572" cy="139" rx="1.5" ry="1.5"/></g></g>
+</g>
+</svg>

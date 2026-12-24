@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A four-pointed star shines through concentric halos above a low horizon."><title>Five-minute light</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="radiance-five-minute-light-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="radiance-five-minute-light-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="radiance-five-minute-light-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-radiance-five-minute-light-dark-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="radiance-five-minute-light-dark"] [data-layer="glints"]{animation:aurora-radiance-five-minute-light-dark-glints 12s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="radiance-five-minute-light-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(388 90) scale(0.42)"><path fill="#BCA6FF" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="560" cy="56" rx="1.4" ry="1.4"/><ellipse fill="#78B9FF" data-fill="accent" cx="487" cy="28" rx="1" ry="1"/><path fill="#202045" d="M228 220Q371 200 474 154Q542 143 600 86V220Z"/><path fill="#1B3562" d="M307 219Q400 182 456 162Q542 158 600 116L600 151Q548 181 471 179Q427 185 360 220Z"/><ellipse fill="#1B3562" cx="471" cy="122" rx="76" ry="76"/><ellipse fill="#8563D9" cx="471" cy="122" rx="58" ry="58"/><ellipse fill="#BCA6FF" data-fill="primary" cx="471" cy="122" rx="46" ry="46"/><ellipse fill="#78B9FF" data-fill="accent" cx="471" cy="122" rx="29" ry="29"/><ellipse fill="#55458F" cx="471" cy="122" rx="18" ry="18"/><g data-layer="glints"><g transform="translate(471 122) scale(5.4)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g></g><path fill="#29275D" d="M183 220Q379 211 471 171Q530 146 600 134V220Z"/><path fill="#78B9FF" data-fill="accent" d="M316 220Q470 167 600 151V163Q482 179 403 220Z"/><path fill="#8563D9" d="M443 220Q550 197 600 187V220Z"/><path fill="none" stroke="#74E0E2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M333 207Q458 186 498 159L569 140"/><g data-layer="glints"><g transform="translate(531 67) scale(0.7)"><path fill="#78B9FF" data-fill="accent" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(347 143) scale(0.6)"><path fill="#BCA6FF" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(499 159) scale(0.8)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g></g></g>
+</g>
+</svg>

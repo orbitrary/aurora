@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Angular plates of ice drift apart on an ocean world."><title>Ocean plates</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="worlds-ocean-plates-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="worlds-ocean-plates-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="worlds-ocean-plates-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-worlds-ocean-plates-light-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="worlds-ocean-plates-light"] [data-layer="glints"]{animation:aurora-worlds-ocean-plates-light-glints 11s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="worlds-ocean-plates-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(390 109) scale(0.42)"><path fill="#7146DA" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#7146DA" data-fill="primary" cx="449" cy="54" rx="1.4" ry="1.4"/><ellipse fill="#1965D4" data-fill="accent" cx="528" cy="35" rx="1" ry="1"/><path fill="#E7E4FF" d="M300 220Q387 147 459 113Q535 78 600 80V220Z"/><ellipse fill="#ACD7FF" cx="506" cy="136" rx="89" ry="89"/><ellipse fill="#1965D4" data-fill="accent" cx="506" cy="136" rx="79" ry="79"/><path fill="#302A63" d="M437 106Q489 47 543 68Q570 85 579 110L541 126 513 113 483 135 454 122Z"/><path fill="#AC95F8" d="M435 145L465 135 487 152 479 176 457 179 443 165Z"/><path fill="#ACD7FF" d="M486 143L518 124 548 138 537 167 507 177Z"/><path fill="#7146DA" data-fill="primary" d="M543 178L567 141 578 152Q567 177 539 193Z"/><path fill="#7EB8FA" d="M473 185L499 181 524 191 510 203Q492 204 473 185Z"/><path fill="none" stroke="#26B8CA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M467 131L495 149 514 174M523 180L554 148M435 145L457 131"/><path fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M471 135L485 145 518 124 552 136"/><g data-layer="glints"><g transform="translate(518 125) scale(0.6)"><path fill="#5545AF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(457 136) scale(0.6)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(561 160) scale(0.6)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g></g></g>
+</g>
+</svg>

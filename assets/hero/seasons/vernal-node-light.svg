@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Two tilted orbits cross at bright markers above the curve of a planet."><title>Vernal node</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="seasons-vernal-node-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="seasons-vernal-node-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="seasons-vernal-node-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+[data-orb-hero="seasons-vernal-node-light"] [data-stroke="primary"]{stroke:var(--orb-primary,#7146DA)}
+[data-orb-hero="seasons-vernal-node-light"] [data-stroke="accent"]{stroke:var(--orb-accent,#1965D4)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-seasons-vernal-node-light-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="seasons-vernal-node-light"] [data-layer="glints"]{animation:aurora-seasons-vernal-node-light-glints 12s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="seasons-vernal-node-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(351 81) scale(0.42)"><path fill="#7146DA" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#7146DA" data-fill="primary" cx="423" cy="51" rx="1.4" ry="1.4"/><ellipse fill="#1965D4" data-fill="accent" cx="509" cy="40" rx="1" ry="1"/><path fill="#E7E4FF" d="M311 220Q366 140 471 132L600 58V220Z"/><path fill="#ACD7FF" d="M360 220Q454 168 600 151V220Z"/><path fill="#1965D4" data-fill="accent" d="M410 220Q487 163 600 180V220Z"/><path fill="none" stroke="#7146DA" data-stroke="primary" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M347 183C347 153 407 105 469 82C518 62 563 56 569 74C576 91 526 133 478 156C424 184 347 203 347 183Z"/><path fill="none" stroke="#7EB8FA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M380 96C420 60 495 88 524 136C549 180 517 200 481 188C438 177 356 120 380 96Z"/><ellipse fill="#1965D4" data-fill="accent" cx="457" cy="85" rx="11" ry="11"/><ellipse fill="#7146DA" data-fill="primary" cx="457" cy="85" rx="6.84" ry="6.84"/><ellipse fill="#26B8CA" cx="516" cy="136" rx="6" ry="6"/><path fill="none" stroke="#1965D4" data-stroke="accent" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M426 77L459 85 478 94"/><g data-layer="glints"><g transform="translate(457 85) scale(0.8)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(516 136) scale(0.5)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g></g></g>
+</g>
+</svg>

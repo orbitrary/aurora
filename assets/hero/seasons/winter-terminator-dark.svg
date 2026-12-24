@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A row of sunlit peaks follows the edge of night on a frozen moon."><title>Winter terminator</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="seasons-winter-terminator-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="seasons-winter-terminator-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="seasons-winter-terminator-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+[data-orb-hero="seasons-winter-terminator-dark"] [data-stroke="accent"]{stroke:var(--orb-accent,#78B9FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-seasons-winter-terminator-dark-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="seasons-winter-terminator-dark"] [data-layer="glints"]{animation:aurora-seasons-winter-terminator-dark-glints 14s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="seasons-winter-terminator-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(370 71) scale(0.42)"><path fill="#BCA6FF" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="433" cy="42" rx="1.4" ry="1.4"/><ellipse fill="#78B9FF" data-fill="accent" cx="561" cy="66" rx="1" ry="1"/><path fill="#202045" d="M291 220Q365 172 442 118Q535 90 600 44V220Z"/><ellipse fill="#1B3562" cx="481" cy="125" rx="86" ry="86"/><ellipse fill="#78B9FF" data-fill="accent" cx="481" cy="125" rx="78" ry="78"/><ellipse fill="#29275D" cx="491" cy="117" rx="67" ry="67"/><path fill="#BCA6FF" data-fill="primary" d="M412 157L430 146 442 164 464 158 476 174 499 167 527 176 498 199Q441 208 412 157Z"/><path fill="#0F122D" d="M0 220Q237 216 329 203Q449 197 514 207L600 197V220Z"/><path fill="#74E0E2" d="M419 157L430 146 442 158 430 153Z"/><path fill="#FDFBFF" d="M453 163L464 158 477 176 465 169Z"/><path fill="#8563D9" d="M490 172L501 168 514 173 505 178Z"/><path fill="none" stroke="#78B9FF" data-stroke="accent" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M373 215L431 201 480 217"/><path fill="none" stroke="#FDFBFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M412 122Q410 87 445 70"/><g data-layer="glints"><path fill="#FDFBFF" d="M415 155L430 146 441 164 432 159 426 161ZM463 159L476 174 484 171 478 177Z"/><g transform="translate(526 164) scale(0.62)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#FDFBFF" cx="436" cy="61" rx="2" ry="2"/></g></g>
+</g>
+</svg>

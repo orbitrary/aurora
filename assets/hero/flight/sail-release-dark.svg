@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A diamond-shaped solar sail opens above a small probe."><title>Sail release</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="flight-sail-release-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="flight-sail-release-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="flight-sail-release-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-flight-sail-release-dark-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="flight-sail-release-dark"] [data-layer="glints"]{animation:aurora-flight-sail-release-dark-glints 13s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="flight-sail-release-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(365 83) scale(0.42)"><path fill="#BCA6FF" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="435" cy="71" rx="1.4" ry="1.4"/><ellipse fill="#78B9FF" data-fill="accent" cx="543" cy="63" rx="1" ry="1"/><path fill="#202045" d="M288 220Q385 196 438 132Q493 71 600 91V220Z"/><path fill="#1B3562" d="M319 220Q459 171 600 170V220Z"/><path fill="#BCA6FF" data-fill="primary" d="M419 135L485 65 565 122 473 172Z"/><path fill="#8563D9" d="M419 135L485 65 484 130 473 172Z"/><path fill="#78B9FF" data-fill="accent" d="M485 65L565 122 484 130Z"/><path fill="none" stroke="#FDFBFF" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" d="M419 135L484 130 565 122M485 65L473 172M451 101L522 147"/><path fill="#29275D" d="M469 169L484 157 504 168 491 184 470 177Z"/><path fill="#78B9FF" data-fill="accent" d="M469 169L484 157 504 167 479 170Z"/><path fill="#29275D" d="M396 220L530 206 600 183V220Z"/><path fill="none" stroke="#74E0E2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M419 135L469 169 486 136 504 167 565 122"/><g data-layer="glints"><g transform="translate(484 132) scale(0.75)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(523 103) scale(0.44)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(449 123) scale(0.31)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><path fill="none" stroke="#74E0E2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M450 197L469 178M462 204L478 184"/></g></g>
+</g>
+</svg>

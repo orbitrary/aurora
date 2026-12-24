@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A bright rift cuts across a moon surrounded by broken rings and drifting fragments."><title>Tidal rift world</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="worlds-tidal-rift-world-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="worlds-tidal-rift-world-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="worlds-tidal-rift-world-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-worlds-tidal-rift-world-light-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="worlds-tidal-rift-world-light"] [data-layer="glints"]{animation:aurora-worlds-tidal-rift-world-light-glints 12s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="worlds-tidal-rift-world-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(367 102) scale(0.42)"><path fill="#7146DA" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#7146DA" data-fill="primary" cx="468" cy="68" rx="1.4" ry="1.4"/><ellipse fill="#1965D4" data-fill="accent" cx="541" cy="69" rx="1" ry="1"/><path fill="#E7E4FF" d="M283 220Q407 169 600 62V220Z"/><path fill="#ACD7FF" d="M314 220Q440 151 600 89V220Z"/><path fill="#AC95F8" d="M347 183C423 123 515 87 600 74V92Q478 107 382 190Z"/><ellipse fill="#1965D4" data-fill="accent" cx="480" cy="143" rx="53" ry="53"/><path fill="#302A63" d="M425 139Q428 114 455 97Q477 89 509 100L491 122 473 129 449 147Z"/><path fill="#7146DA" data-fill="primary" d="M428 152L450 147 474 130 493 127 519 111Q550 169 498 191Q448 209 428 152Z"/><path fill="#AC95F8" d="M397 208Q457 168 548 149L600 141V155Q522 164 437 213Z"/><path fill="#7146DA" data-fill="primary" d="M344 180L365 169 396 186 373 191Z"/><path fill="#AC95F8" d="M390 206L406 197 438 203 416 216Z"/><path fill="#1965D4" data-fill="accent" d="M317 170L340 163 335 179Z"/><path fill="#302A63" d="M355 212L369 194 383 205Z"/><path fill="#26B8CA" d="M432 151L458 146 474 130 481 134 506 103 493 133 474 145 451 152Z"/><path fill="#7146DA" data-fill="primary" d="M293 201L313 191 325 202 310 209Z"/><path fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M447 150L475 134 482 137 498 121"/><g data-layer="glints"><g transform="translate(477 134) scale(0.69)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(533 160) scale(0.5)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(553 149) scale(0.38)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#FFFFFF" cx="581" cy="142" rx="2" ry="2"/><g transform="translate(415 199) scale(0.31)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g></g></g>
+</g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A large crystal breaks into a shower of angular fragments."><title>Brittle rain</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="prism-brittle-rain-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="prism-brittle-rain-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="prism-brittle-rain-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-prism-brittle-rain-light-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="prism-brittle-rain-light"] [data-layer="glints"]{animation:aurora-prism-brittle-rain-light-glints 14s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="prism-brittle-rain-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(347 92) scale(0.42)"><path fill="#7146DA" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#7146DA" data-fill="primary" cx="415" cy="52" rx="1.4" ry="1.4"/><ellipse fill="#1965D4" data-fill="accent" cx="548" cy="47" rx="1" ry="1"/><path fill="#E7E4FF" d="M268 220Q386 180 600 42V220Z"/><path fill="#ACD7FF" d="M300 220L600 79V122Q458 163 370 220Z"/><path fill="#302A63" d="M301 220L450 192 600 152V220Z"/><path fill="#1965D4" data-fill="accent" d="M387 220L507 172 600 168V181L504 196Z"/><path fill="#AC95F8" d="M397 102L447 49 484 58 469 98 483 118 456 157 425 138Z"/><path fill="#7146DA" data-fill="primary" d="M397 102L447 102 469 98 482 121 455 157 421 136Z"/><path fill="#302A63" d="M397 102L424 136 456 157 447 102Z"/><path fill="#1965D4" data-fill="accent" d="M492 64L531 79 518 110 488 118 480 95Z"/><path fill="#7EB8FA" d="M536 85L551 95 556 124 532 109Z"/><path fill="#7146DA" data-fill="primary" d="M499 124L523 116 545 136 520 161 501 154Z"/><path fill="#AC95F8" d="M523 116L545 136 537 144 519 135Z"/><path fill="#1965D4" data-fill="accent" d="M480 146L490 129 497 149 488 163Z"/><path fill="#7EB8FA" d="M551 131L572 129 561 146Z"/><path fill="#7146DA" data-fill="primary" d="M540 169L553 155 557 170Z"/><path fill="#26B8CA" d="M569 112L579 85 585 98Z"/><path fill="#AC95F8" d="M456 174L475 155 474 176Z"/><path fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M448 103L468 98 483 118 456 157M493 123L520 116"/><g data-layer="glints"><g transform="translate(489 120) scale(1.1)"><path fill="#5545AF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(447 104) scale(0.6)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(537 140) scale(0.6)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g></g></g>
+</g>
+</svg>

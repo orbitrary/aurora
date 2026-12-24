@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A small moon crosses a bright disc and casts a widening cone of shadow."><title>Penumbra</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="seasons-eclipse-penumbra-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="seasons-eclipse-penumbra-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="seasons-eclipse-penumbra-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+[data-orb-hero="seasons-eclipse-penumbra-dark"] [data-stroke="accent"]{stroke:var(--orb-accent,#78B9FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-seasons-eclipse-penumbra-dark-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="seasons-eclipse-penumbra-dark"] [data-layer="glints"]{animation:aurora-seasons-eclipse-penumbra-dark-glints 16s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="seasons-eclipse-penumbra-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(368 81) scale(0.42)"><path fill="#BCA6FF" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="434" cy="46" rx="1.4" ry="1.4"/><ellipse fill="#78B9FF" data-fill="accent" cx="502" cy="73" rx="1" ry="1"/><path fill="#202045" d="M295 220Q345 150 450 140Q526 137 600 72V220Z"/><ellipse fill="#1B3562" cx="433" cy="137" rx="41" ry="41"/><ellipse fill="#BCA6FF" data-fill="primary" cx="433" cy="137" rx="32" ry="32"/><path fill="#8563D9" d="M451 125L600 49V179L451 152Z"/><path fill="#55458F" d="M461 119L600 69V169L452 150Z"/><path fill="#29275D" d="M456 132L600 93V158L455 138Z"/><path fill="none" stroke="#78B9FF" data-stroke="accent" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M466 103L600 56M461 151L600 174"/><g transform="translate(-39.36 -10.96) scale(1.08)"><ellipse fill="#29275D" cx="467" cy="137" rx="35" ry="35"/><ellipse fill="#55458F" cx="467" cy="137" rx="30" ry="30"/><path fill="none" stroke="#FDFBFF" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M438 123Q452 100 476 105M451 166Q469 178 487 158"/></g><path fill="none" stroke="#74E0E2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M430 139Q429 116 452 103"/><g data-layer="glints"><g transform="translate(443 115) scale(0.62)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(491 151) scale(0.41)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#FDFBFF" cx="553" cy="115" rx="1.5" ry="1.5"/><ellipse fill="#FDFBFF" cx="577" cy="163" rx="1.8" ry="1.8"/></g></g>
+</g>
+</svg>

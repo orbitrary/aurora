@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A planet's shadow breaks the near side of its ring into two bright arcs."><title>Ring in shadow</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="worlds-ring-in-shadow-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="worlds-ring-in-shadow-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="worlds-ring-in-shadow-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-worlds-ring-in-shadow-light-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="worlds-ring-in-shadow-light"] [data-layer="glints"]{animation:aurora-worlds-ring-in-shadow-light-glints 14s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="worlds-ring-in-shadow-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(377 107) scale(0.42)"><path fill="#7146DA" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#7146DA" data-fill="primary" cx="472" cy="37" rx="1.4" ry="1.4"/><ellipse fill="#1965D4" data-fill="accent" cx="560" cy="39" rx="1" ry="1"/><path fill="#E7E4FF" d="M267 220Q407 173 600 65V220Z"/><g transform="translate(-20 -6)"><path fill="#ACD7FF" d="M323 206C284 173 481 58 572 69Q654 81 559 147C500 191 356 229 323 206ZM344 199Q408 209 538 153Q623 110 592 88Q552 68 452 121Q363 169 344 199Z"/><path fill="#AC95F8" d="M332 190Q384 154 446 119Q558 57 592 80Q558 72 482 114Q396 153 342 199Z"/><ellipse fill="#302A63" cx="492" cy="127" rx="63" ry="63"/><path fill="#1965D4" data-fill="accent" d="M439 106Q457 66 492 64Q531 67 551 101Q513 84 483 95Z"/><path fill="#7146DA" data-fill="primary" d="M327 203Q386 210 471 180L489 183Q392 224 327 210ZM529 159Q604 119 604 96L600 125Q582 146 540 169Z"/><path fill="none" stroke="#26B8CA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M438 102Q488 35 544 88M327 204Q372 216 465 184"/></g><g data-layer="glints"><g transform="translate(-20 -6)"><g transform="translate(491 74) scale(0.69)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(469 181) scale(0.56)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(544 163) scale(0.56)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(367 204) scale(0.32)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g></g></g></g>
+</g>
+</svg>

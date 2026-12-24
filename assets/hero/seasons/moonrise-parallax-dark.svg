@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Two moons of different sizes overlap above a jagged mountain range."><title>Moonrise parallax</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="seasons-moonrise-parallax-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="seasons-moonrise-parallax-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="seasons-moonrise-parallax-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-seasons-moonrise-parallax-dark-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="seasons-moonrise-parallax-dark"] [data-layer="glints"]{animation:aurora-seasons-moonrise-parallax-dark-glints 13s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="seasons-moonrise-parallax-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(374 97) scale(0.42)"><path fill="#BCA6FF" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="419" cy="64" rx="1.4" ry="1.4"/><ellipse fill="#78B9FF" data-fill="accent" cx="559" cy="46" rx="1" ry="1"/><path fill="#202045" d="M311 220Q398 186 424 116Q483 60 600 70V220Z"/><ellipse fill="#1B3562" cx="492" cy="110" rx="67" ry="67"/><ellipse fill="#78B9FF" data-fill="accent" cx="492" cy="110" rx="58" ry="58"/><ellipse fill="#29275D" cx="477" cy="117" rx="47" ry="47"/><ellipse fill="#8563D9" cx="547" cy="125" rx="36" ry="36"/><ellipse fill="#55458F" cx="540" cy="129" rx="29" ry="29"/><path fill="#0F122D" d="M0 220Q255 219 357 203L412 170 453 196 489 188 536 199 571 164 600 174V220Z"/><path fill="none" stroke="#8563D9" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M453 197L489 188 536 199M521 62Q550 82 550 108"/><path fill="none" stroke="#74E0E2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M432 113Q432 66 481 54M518 116Q538 85 571 107"/><path fill="#BCA6FF" data-fill="primary" d="M302 220L412 170 453 197 412 187Z"/><path fill="#78B9FF" data-fill="accent" d="M493 220L566 164 600 182 574 181Z"/><g data-layer="glints"><g transform="translate(549 109) scale(0.62)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(568 139) scale(0.41)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(460 67) scale(0.3)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#FDFBFF" cx="411" cy="148" rx="1.3" ry="1.3"/></g></g>
+</g>
+</svg>

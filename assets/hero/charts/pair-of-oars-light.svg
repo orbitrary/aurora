@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Two oars tipped with stars cross the sides of an angular boat."><title>Pair of oars</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="charts-pair-of-oars-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="charts-pair-of-oars-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="charts-pair-of-oars-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-charts-pair-of-oars-light-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="charts-pair-of-oars-light"] [data-layer="glints"]{animation:aurora-charts-pair-of-oars-light-glints 16s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="charts-pair-of-oars-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(386 86) scale(0.42)"><path fill="#7146DA" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#7146DA" data-fill="primary" cx="472" cy="67" rx="1.4" ry="1.4"/><ellipse fill="#1965D4" data-fill="accent" cx="515" cy="34" rx="1" ry="1"/><path fill="#E7E4FF" d="M258 220Q372 175 600 92V220Z"/><path fill="#ACD7FF" d="M286 220Q393 181 600 126V220Z"/><path fill="#302A63" d="M356 220L529 140 600 121V220Z"/><path fill="#AC95F8" d="M370 220L526 157 600 146V155L419 220Z"/><path fill="#302A63" d="M339 123L460 156 579 85 541 146 462 184 384 167Z"/><path fill="#1965D4" data-fill="accent" d="M339 123L460 156 462 184 384 167Z"/><path fill="#7146DA" data-fill="primary" d="M455 165L544 114 531 133 456 178Z"/><path fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M339 123L460 156 579 85"/><path fill="none" stroke="#524197" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" d="M365 201L449 124M475 204L539 101"/><path fill="#7146DA" data-fill="primary" d="M336 207L358 178 392 171 376 198Z"/><path fill="#1965D4" data-fill="accent" d="M447 212L462 177 489 168 483 202Z"/><path fill="none" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M336 207L449 124M447 212L539 101"/><g data-layer="glints"><g transform="translate(449 124) scale(0.6)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(539 101) scale(0.6)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(385 162) scale(0.6)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(490 160) scale(0.6)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(461 156) scale(0.6)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(359 184) scale(0.6)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g></g></g>
+</g>
+</svg>

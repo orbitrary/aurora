@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A thin crescent of light crowns a solitary planet above a faint trail of gas."><title>Unbound world</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="worlds-unbound-world-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="worlds-unbound-world-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="worlds-unbound-world-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-worlds-unbound-world-light-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="worlds-unbound-world-light"] [data-layer="glints"]{animation:aurora-worlds-unbound-world-light-glints 12s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="worlds-unbound-world-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(358 113) scale(0.42)"><path fill="#7146DA" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#7146DA" data-fill="primary" cx="432" cy="60" rx="1.4" ry="1.4"/><ellipse fill="#1965D4" data-fill="accent" cx="546" cy="42" rx="1" ry="1"/><path fill="#E7E4FF" d="M285 220Q398 183 461 116Q538 55 600 52V220Z"/><path fill="#ACD7FF" d="M291 220C365 185 419 180 453 160Q520 128 600 138V220Z"/><ellipse fill="#1965D4" data-fill="accent" cx="493" cy="130" rx="83" ry="75"/><ellipse fill="#302A63" cx="493" cy="130" rx="81" ry="73"/><path fill="#1965D4" data-fill="accent" d="M420 105Q439 60 495 57Q549 65 568 111Q534 88 491 91Q448 96 420 133Z"/><path fill="none" stroke="#26B8CA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M422 117Q459 25 557 105"/><path fill="#7146DA" data-fill="primary" d="M295 220Q347 185 404 169Q362 192 329 220Z"/><g data-layer="glints"><path fill="none" stroke="#FFFFFF" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" d="M421 118Q441 72 484 66M511 68Q546 75 559 101"/><g transform="translate(488 66)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(553 91) scale(0.45)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g></g></g>
+</g>
+</svg>

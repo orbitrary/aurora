@@ -7,9 +7,10 @@ function art(dark){
  const [p,b,n,g,w,a,h,i,j,k]=palettes[+dark]
  const t=(x,y,s,r=0,q=1)=>'<g transform="translate('+x+' '+y+')'+(r?' rotate('+r+')':'')+(q!==1?' scale('+q+')':'')+'">'+s+'</g>'
  const path=(c,z)=>'<path fill="'+c+'" d="'+z+'"/>'
- const l=(c,z,b=2,d='')=>'<path fill="none" stroke="'+c+'" stroke-width="'+b+'" stroke-linecap="round" stroke-linejoin="round"'+(d?' stroke-dasharray="'+d+'"':'')+' d="'+z+'"/>'
+ const rounded=' stroke-linecap="round" stroke-linejoin="round"'
+ const l=(c,z,b=2,d='')=>'<path fill="none" stroke="'+c+'" stroke-width="'+b+'"'+rounded+(d?' stroke-dasharray="'+d+'"':'')+' d="'+z+'"/>'
  const e=(c,x,y,r,s=r)=>'<ellipse fill="'+c+'" cx="'+x+'" cy="'+y+'" rx="'+r+'" ry="'+s+'"/>'
- const o=(c,x,y,r,s=r,b=2)=>'<ellipse fill="none" stroke="'+c+'" stroke-width="'+b+'" cx="'+x+'" cy="'+y+'" rx="'+r+'" ry="'+s+'"/>'
+ const o=(c,x,y,r,s=r,b=2,round=false)=>'<ellipse fill="none" stroke="'+c+'" stroke-width="'+b+'"'+(round?rounded:'')+' cx="'+x+'" cy="'+y+'" rx="'+r+'" ry="'+s+'"/>'
  const rep=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join('')
  const sp=(x,y,r=12,c=w)=>t(x,y,path(c,'M0 -20Q2 -2 17 0Q2 2 0 20Q-2 2 -17 0Q-2 -2 0 -20'),0,r/20)
  const moon=(x,y,r,c=p)=>t(x,y,path(c,'M0 -100A100 100 0 1 0 100 0A86 86 0 0 1 0 -100'),0,r/100)

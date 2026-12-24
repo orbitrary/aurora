@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Two small worlds flank a larger planet along a curved path."><title>Lagrangian siblings</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="worlds-lagrangian-siblings-dark"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#151936)}
+[data-orb-hero="worlds-lagrangian-siblings-dark"] [data-fill="primary"]{fill:var(--orb-primary,#BCA6FF)}
+[data-orb-hero="worlds-lagrangian-siblings-dark"] [data-fill="accent"]{fill:var(--orb-accent,#78B9FF)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-worlds-lagrangian-siblings-dark-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="worlds-lagrangian-siblings-dark"] [data-layer="glints"]{animation:aurora-worlds-lagrangian-siblings-dark-glints 12s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="worlds-lagrangian-siblings-dark">
+<path fill="#151936" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(364 100) scale(0.42)"><path fill="#BCA6FF" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#BCA6FF" data-fill="primary" cx="473" cy="53" rx="1.4" ry="1.4"/><ellipse fill="#78B9FF" data-fill="accent" cx="543" cy="32" rx="1" ry="1"/><path fill="#202045" d="M285 220Q398 163 600 51V220Z"/><path fill="#1B3562" d="M316 220Q363 160 456 170Q558 170 600 110V154Q546 203 451 195Q398 195 371 220Z"/><path fill="none" stroke="#74E0E2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 6" d="M368 175Q484 55 584 79"/><ellipse fill="#29275D" cx="502" cy="134" rx="61" ry="61"/><path fill="#BCA6FF" data-fill="primary" d="M447 123Q467 74 516 75Q540 83 552 101Q517 91 493 110Q465 129 447 123Z"/><ellipse fill="#78B9FF" data-fill="accent" cx="408" cy="180" rx="24" ry="24"/><ellipse fill="#29275D" cx="401" cy="174" rx="19" ry="19"/><ellipse fill="#8563D9" cx="567" cy="79" rx="24" ry="24"/><ellipse fill="#55458F" cx="559" cy="74" rx="17" ry="17"/><path fill="none" stroke="#31518E" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M378 182Q403 199 429 188Q465 172 489 185Q534 200 580 154"/><path fill="none" stroke="#8563D9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M450 139Q467 170 541 167M545 85L557 95M388 187L401 196"/><g data-layer="glints"><g transform="translate(417 190) scale(0.52)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(577 89) scale(0.59)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(515 78) scale(0.52)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(519 190) scale(0.34)"><path fill="#FDFBFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g></g></g>
+</g>
+</svg>

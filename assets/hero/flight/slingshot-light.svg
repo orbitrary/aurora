@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="A spacecraft leaves a bright, curved trail as it swings around a small planet."><title>Gravity slingshot</title>
+<style>
+@supports (color: var(--orb-test)) {
+[data-orb-hero="flight-slingshot-light"] [data-fill="background-secondary"]{fill:var(--orb-background-secondary,#F2F1FF)}
+[data-orb-hero="flight-slingshot-light"] [data-fill="primary"]{fill:var(--orb-primary,#7146DA)}
+[data-orb-hero="flight-slingshot-light"] [data-fill="accent"]{fill:var(--orb-accent,#1965D4)}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@keyframes aurora-flight-slingshot-light-glints{50%{opacity:.76}}
+.hero-motion [data-orb-hero="flight-slingshot-light"] [data-layer="glints"]{animation:aurora-flight-slingshot-light-glints 10s ease-in-out infinite}
+}
+</style>
+<g data-orb-hero="flight-slingshot-light">
+<path fill="#F2F1FF" data-fill="background-secondary" d="M0 0H1200V440H0Z"/><g transform="scale(2)"><g transform="translate(379 100) scale(0.42)"><path fill="#7146DA" data-fill="primary" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#7146DA" data-fill="primary" cx="453" cy="42" rx="1.4" ry="1.4"/><ellipse fill="#1965D4" data-fill="accent" cx="513" cy="50" rx="1" ry="1"/><path fill="#E7E4FF" d="M288 220Q398 202 464 130Q502 74 600 64V220Z"/><ellipse fill="#ACD7FF" cx="475" cy="144" rx="60" ry="60"/><ellipse fill="#1965D4" data-fill="accent" cx="475" cy="144" rx="50" ry="50"/><ellipse fill="#302A63" cx="467" cy="152" rx="39" ry="39"/><path fill="#AC95F8" d="M439 171Q450 193 479 192Q505 182 514 164Q489 177 439 171Z"/><path fill="#7146DA" data-fill="primary" d="M349 211C446 235 541 201 551 153C561 112 531 89 495 79C551 78 587 124 560 171C520 240 428 237 349 211Z"/><path fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M390 217C482 233 557 191 562 149Q563 110 521 88"/><path fill="#171634" d="M502 78L539 81 529 87 529 96Z"/><path fill="#7146DA" data-fill="primary" d="M438 151Q482 159 500 124Q490 149 438 151Z"/><path fill="none" stroke="#26B8CA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M404 132Q422 79 477 76M528 81L557 88"/><g data-layer="glints"><g transform="translate(518 87) scale(0.69)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(563 127) scale(0.38)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><g transform="translate(554 174) scale(0.38)"><path fill="#FFFFFF" d="M0 -10Q1 -1 9 0Q1 1 0 10Q-1 1 -9 0Q-1 -1 0 -10Z"/></g><ellipse fill="#FFFFFF" cx="429" cy="217" rx="1.4" ry="1.4"/></g></g>
+</g>
+</svg>
