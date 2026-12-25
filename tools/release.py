@@ -12,13 +12,13 @@ import zipfile
 PARENT = Path(__file__).resolve().parents[1]
 # Include the Tailwind input and safelist for sites that compile their own CSS.
 RUNTIME = {
-    'LICENSE', 'CHANGELOG.md', 'SECURITY.md', 'available-classes.md', 'blueprints.yaml',
+    'languages.yaml', 'LICENSE', 'CHANGELOG.md', 'SECURITY.md', 'available-classes.md', 'blueprints.yaml',
     'build/css/site.css', 'css/site.css', 'forms/settings.yaml', 'artwork/en.yaml',
     'artwork/de.yaml', 'screenshot.jpg', 'thumbnail.jpg', 'docs/Release.md',
 }
-FOLDERS = ('artwork/', 'assets/', 'blueprints/', 'catalog/', 'css/', 'forms/', 'src/')
+FOLDERS = ('artwork/', 'assets/', 'blueprints/', 'catalog/', 'css/', 'forms/', 'src/', 'templates/', 'admin-next/')
 AURORA = {
-    'languages.yaml', 'editor.yaml', 'js/vendor/alpine.csp.min.js', 'js/vendor/htmx.min.js',
+    'admin-next/fields/orb-artwork.js', 'editor.yaml', 'js/vendor/alpine.csp.min.js', 'js/vendor/htmx.min.js',
     'templates/default.html.twig', 'templates/partials/base.html.twig',
     'assets/fonts/core.css', 'assets/fonts/fonts.css', 'tools/preflight.php',
     'tools/preflight/cli.php', 'tools/preflight/Input.php', 'tools/preflight/Page.php',
@@ -56,7 +56,7 @@ def runtime(slug: str, files: list[str]) -> list[str]:
     folders = FOLDERS
     if slug == 'aurora':
         required |= AURORA
-        folders += ('js/', 'licenses/', 'templates/', 'tools/preflight/')
+        folders += ('js/', 'licenses/', 'tools/preflight/')
     selected = [name for name in files if name in required or name.startswith(folders)]
     missing = required.difference(selected)
     if missing:

@@ -31,6 +31,9 @@
 @import "./parts/components.css" layer(components);
 @import "./parts/course.css" layer(components);
 @import "./parts/publishing.css" layer(components);
+@import "./parts/status.css" layer(components);
+@import "./parts/projects.css" layer(components);
+@import "./parts/reference.css" layer(components);
 @import "./parts/versions.css" layer(components);
 @import "./parts/modules.css" layer(components);
 @import "./parts/plugins.css";

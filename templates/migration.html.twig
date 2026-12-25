@@ -1,0 +1,49 @@
+{% extends 'doc.html.twig' %}
+
+{% block before_doc %}
+  {{ parent() }}
+  {% set migration = page.header.migration ?? {} %}
+  {% if migration.from|default('') is not empty or migration.to|default('') is not empty %}
+    <dl class="orb-migration">
+      {% for key,label in {from: 'ORB.MIGRATION_FROM', to: 'ORB.MIGRATION_TO'} %}
+        {% if migration[key]|default('') is not empty %}
+          <div><dt>{{ label|t|e }}</dt><dd>{{ migration[key]|e }}</dd></div>
+        {% endif %}
+      {% endfor %}
+    </dl>
+  {% endif %}
+  {% if migration.requirements|default('') is not empty %}
+    <section class="orb-prose orb-migration-note">
+      <h2>{{ 'ORB.MIGRATION_REQUIREMENTS'|t|e }}</h2>
+      <p>{{ migration.requirements|e }}</p>
+    </section>
+  {% endif %}
+{% endblock %}
+
+{% block after_doc %}
+  {% set migration = page.header.migration ?? {} %}
+  {% if migration.steps ?? [] %}
+    <section class="orb-prose orb-migration-note">
+      <h2>{{ 'ORB.STEPS'|t|e }}</h2>
+      <ol class="orb-steps">
+        {% for step in migration.steps %}
+          {% if step.title|default('') is not empty or step.body|default('') is not empty %}
+            <li>
+              {% if step.title|default('') is not empty %}<strong>{{ step.title|e }}</strong>{% endif %}
+              {% if step.body|default('') is not empty %}<p>{{ step.body|e }}</p>{% endif %}
+            </li>
+          {% endif %}
+        {% endfor %}
+      </ol>
+    </section>
+  {% endif %}
+  {% include 'partials/diff.html.twig' with {diff: page.header.diff ?? {}} only %}
+  {% for key,label in {verify: 'ORB.MIGRATION_VERIFY', rollback: 'ORB.MIGRATION_ROLLBACK'} %}
+    {% if migration[key]|default('') is not empty %}
+      <section class="orb-prose orb-migration-note">
+        <h2>{{ label|t|e }}</h2>
+        <p>{{ migration[key]|e }}</p>
+      </section>
+    {% endif %}
+  {% endfor %}
+{% endblock %}

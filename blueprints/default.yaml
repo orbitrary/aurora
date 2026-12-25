@@ -20,7 +20,7 @@ form:
             header.orb.search: {"type":"select","label":"ORB.UI.SHOW_SEARCH_CONTROL","default":"","options":{"0":"ORB.UI.NO","1":"ORB.UI.YES","":"ORB.UI.INHERIT"}}
             header.orb.breadcrumbs: {"type":"select","label":"ORB.UI.SHOW_BREADCRUMBS","default":"","options":{"0":"ORB.UI.NO","1":"ORB.UI.YES","":"ORB.UI.INHERIT"}}
             header.orb.comments.enabled: {"type":"select","label":"ORB.UI.SHOW_THEME_COMMENT_AREA","default":"","options":{"0":"ORB.UI.NO","1":"ORB.UI.YES","":"ORB.UI.INHERIT"}}
-            header.hero.art: {"type":"select","label":"Panorama","default":"","options":{"":"ORB.UI.AUTOMATIC","-off":"ORB.UI.HIDE_HERO","-text":"ORB.UI.TEXT_ONLY","-media":"ORB.UI.PAGE_IMAGE"},"@data-options":"Grav\\Theme\\Aurora::heroOptions"}
+            header.hero.art: {"type":"select","label":"Panorama","default":"","options":{"":"ORB.UI.AUTOMATIC","-off":"ORB.UI.HIDE_HERO","-text":"ORB.UI.TEXT_ONLY","-media":"ORB.UI.PAGE_IMAGE"},"provider":"orb_artwork.aurora.hero","@data-options":"Grav\\Theme\\Aurora::heroOptions"}
             header.hero.image: {"type":"filepicker","label":"ORB.UI.IMAGE_FROM_PAGE_MEDIA","folder":"self@","preview_images":true,"accept":[".jpg",".jpeg",".png",".webp",".avif",".svg"]}
             header.hero.alt: {"type":"text","label":"ORB.UI.IMAGE_DESCRIPTION","placeholder":""}
             header.hero.kicker: {"type":"text","label":"ORB.UI.EYEBROW","placeholder":""}
@@ -28,8 +28,8 @@ form:
             header.hero.body: {"type":"textarea","label":"ORB.UI.INTRODUCTION","rows":4}
             header.hero.action: {"type":"text","label":"ORB.UI.BUTTON_LABEL","placeholder":""}
             header.hero.url: {"type":"text","label":"ORB.UI.DESTINATION","placeholder":""}
-            header.orb.art: {"type":"select","label":"Illustration","default":"","options":{"":"–"},"@data-options":"Grav\\Theme\\Aurora::illustrationOptions"}
-            header.orb.state: {"type":"select","label":"ORB.UI.EMPTY_STATE","default":"","options":{"":"–"},"@data-options":"Grav\\Theme\\Aurora::stateOptions"}
+            header.orb.art: {"type":"select","label":"Illustration","default":"","options":{"":"–"},"provider":"orb_artwork.aurora.illustration","@data-options":"Grav\\Theme\\Aurora::illustrationOptions"}
+            header.orb.state: {"type":"select","label":"ORB.UI.EMPTY_STATE","default":"","options":{"":"–"},"provider":"orb_artwork.aurora.state","@data-options":"Grav\\Theme\\Aurora::stateOptions"}
             header.orb.style: {"type":"select","label":"ORB.UI.STYLE","default":"","options":{"":"ORB.UI.INHERIT","illustration":"Illustration"}}
             header.orb.state_title: {"type":"text","label":"ORB.UI.CUSTOM_TITLE","placeholder":""}
             header.orb.state_body: {"type":"textarea","label":"ORB.UI.DESCRIPTION","rows":4}

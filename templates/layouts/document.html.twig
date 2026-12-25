@@ -9,7 +9,7 @@
 {% set search_languages = is_results and cfg.show_languages ? orb_search_languages() : [] %}
 {% set language_plugin = cfg.show_languages and not search_languages and config.plugins.langswitcher.enabled and langswitcher.languages|length > 1 %}
 {% set translated = cfg.show_languages and not search_languages and grav.language.getLanguages|length > 1 ? page.translatedLanguages(true) : [] %}
-{% set fast_docs = cfg.docs_htmx and page.template in ['docs','chapter','doc','api-endpoint','api-collection'] %}
+{% set fast_docs = cfg.docs_htmx and page.template in ['docs','chapter','doc','api-endpoint','api-collection','migration','glossary','diff'] %}
 {% set finder = 'off' %}
 {% if visibility.header and visibility.search %}
 {% for engine,file in {'yeti':'partials/yetisearch-pro/modal.html.twig','simplesearch':'partials/simplesearch_searchbox.html.twig','tntsearch':'partials/tntsearch.html.twig'} %}
@@ -30,7 +30,10 @@
 {% if page.routable and page.template != 'error' and not is_results %}
   {% set canonical = page.url(true, true) %}
   <link rel="canonical" href="{{ canonical|e }}">
-  {% if cfg.sharing_metadata and page.template in ['default','item','blog','modular','course','lesson','doc','docs','chapter','api-endpoint','api-collection'] and not page.header.sheet.noindex %}
+  {% if cfg.sharing_metadata and page.template in [
+    'default','item','blog','modular','course','lesson','doc','docs','chapter','api-endpoint','api-collection',
+    'migration','glossary','diff','projects','project','releases','release','decision','status'
+  ] and not page.header.sheet.noindex %}
     {% include 'partials/sharing.html.twig' %}
   {% endif %}
 {% endif %}

@@ -28,7 +28,7 @@ $check = static function (int $exit, string ...$arguments) use ($argv, $root): s
     fclose($pipes[1]);
     fclose($pipes[2]);
     if (proc_close($process) !== $exit || ($exit !== 2 && $error !== '')) {
-        throw new RuntimeException("Unexpected status or error output: $error");
+        throw new RuntimeException("Unexpected status or error output: $error$output");
     }
     return $output;
 };
@@ -61,8 +61,38 @@ try {
 
     $write('themes/child/child.yaml', "streams: {schemes: {theme: {prefixes: {'': ['user://themes/aurora']}}}}");
     $write('themes/child/templates/extra.html.twig', '');
-    $write('pages/04.extra/extra.md', '');
+    $rules = '{--orb-primary:red;--orb-accent:blue;--orb-text-primary:black;--orb-background-primary:white}';
+    $write('themes/child/build/css/site.css', ":root[data-orb-theme=sternatlas]$rules"
+        . ":root[data-orb-theme=sternatlas].dark$rules");
+    $write('themes/child/assets/hero/local/ship-light.svg', '<svg/>');
+    $write('themes/child/assets/hero/local/ship-dark.svg', '<svg/>');
+    $write('themes/child/assets/illustrations/child-states/special.svg', '<svg/>');
+    $write('pages/04.extra/extra.md', "---\nhero: {art: local-ship}\norb: {state: special}\n---");
     $check(0, '--theme=child');
+    $write('pages/04.extra/extra.md', '');
+    $write('artwork/assets/illustrations/test/ship.svg', '<svg/>');
+    $write('pages/01.home/default.de-DE.md', "---\nhero: {art: '-off'}\norb: {art: test-ship, palette: default}\n---");
+    $write('pages/01.home/default.fr.md', "---\nhero: {art: '-text'}\norb: {state: 404, palette: sternatlas}\n---");
+    $write('pages/01.home/default.it.md', "---\nhero: {art: veil-lagoon}\n---");
+    $write('pages/01.home/default.pt.md', "---\norb: {set: 'aurora:icons', art: home}\n---");
+    $write('pages/13.package/release.md', "---\nrelease: {downloads: [{file: notes.zip}, {url: /download}]}\n---");
+    $write('pages/13.package/notes.zip', '');
+    $write('pages/14.log/01.first/decision.en.md', "---\ndecision: {id: ADR-1}\n---");
+    $write('pages/14.log/01.first/decision.de.md', "---\ndecision: {id: ADR-1}\n---");
+    $write('pages/14.log/02.latest/decision.en.md', "---\ndecision: {id: ADR-2, supersedes: ADR-1}\n---");
+    $write('pages/15.other/01.first/decision.en.md', "---\ndecision: {id: ADR-1}\n---");
+    $check(0, '--theme=child');
+
+    $write('artwork/assets/hero/veil/lagoon-light.svg', '<svg/>');
+    $write('artwork/assets/hero/local/probe-dark.svg', '<svg/>');
+    $write('pages/16.art/default.md', "---\nhero: {art: viel-lagoon}\norb: {palette: sternenatlas}\n---");
+    $write('pages/17.art/_pics/gallery.md', "---\ngallery: [{illustration: test-typo}]\n---");
+    $write('pages/18.art/_links/contact.md', "---\nlinks: [{icon: '{{ private-marker }}'}]\n---");
+    $write('pages/19.art/empty.md', "---\norb: {state: nonexistent}\n---");
+    $write('pages/15.other/02.latest/decision.en.md', "---\ndecision: {id: ADR-2, supersedes: ADR-3}\n---");
+    $write('pages/20.cycle/01.first/decision.md', "---\ndecision: {id: A, supersedes: B}\n---");
+    $write('pages/20.cycle/02.last/decision.md', "---\ndecision: {id: B, supersedes: A}\n---");
+    $write('pages/13.package/release.md', "---\nrelease: {downloads: [{file: missing.zip}]}\n---");
     $write('config/plugins/login.yaml', "enabled: false\n");
     $write('pages/05.unknown/post.en.md', '');
     $write('pages/06.notes/item.md', "---\ncover: absent.jpg\n---");
@@ -72,7 +102,7 @@ try {
     $write('pages/08.bad/default.md', "---\ntitle: [private-marker\n---");
     $write('pages/09.help/default.md', "---\norb: {widget: helpdesk}\n---");
     $write('pages/10.lesson/lesson.md', "---\nlesson: {video: absent.mp4, captions: absent.vtt}\n---");
-    $write('config/themes/aurora.yaml', "account_menu: true\nsearch: simplesearch\n");
+    $write('config/themes/aurora.yaml', "account_menu: true\nsearch: simplesearch\nhome_hero: wrong-id\n");
     $write('plugins/simplesearch/simplesearch.php', '<?php');
     $write('plugins/simplesearch/simplesearch.yaml', 'enabled: [private-marker');
     $write('pages/11.media/_photos/gallery.md', "---\ngallery: [{image: ../other.jpg}]\n---");
@@ -82,11 +112,13 @@ try {
     $issues = json_decode($report, true, flags: JSON_THROW_ON_ERROR);
     $counts = array_count_values(array_column($issues['findings'], 'code'));
     $expected = [
-        'unknown-template' => 2, 'missing-media' => 3, 'gallery-fields' => 1, 'hero-fields' => 1,
+        'unknown-template' => 2, 'missing-media' => 4, 'gallery-fields' => 1, 'hero-fields' => 1,
         'feature-fields' => 1, 'invalid-header' => 2, 'plugin-disabled' => 1, 'plugin-missing' => 1,
         'plugin-unknown' => 1, 'invalid-media' => 1,
+        'missing-artwork' => 4, 'missing-palette' => 1, 'artwork-unchecked' => 1,
+        'incomplete-panorama' => 2, 'decision-reference' => 3,
     ];
-    if ($counts != $expected || str_contains($report, 'private-marker')) {
+    if ($counts != $expected || str_contains($report, 'private-marker') || !str_contains($report, 'viel-lagoon')) {
         throw new RuntimeException("Unexpected findings or leaked YAML content: $report");
     }
     if (!str_contains($check(1), 'pages/05.unknown/post.en.md') || $check(1, '--json') !== $report) {

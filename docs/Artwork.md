@@ -26,6 +26,14 @@ orb:
 
 Replace `probe` in all three names with the same slug. Use lower-case ASCII letters, digits and single hyphens between words. Keep the slug when renaming a project for display. Follow the [panorama](Hero.md), [illustration](Illustrations.md) and [motion](Motion.md) guides for dimensions, drawing style and supported animation rules.
 
+## Browse previews in Admin 2
+
+Open **Browse artwork** below a panorama, illustration, icon or empty state selector on the active theme's page or settings form. Search by title, series or ID, filter by source and switch between light and dark previews. Select a tile with the keyboard or pointer. The regular list includes all choices, including automatic or hidden artwork. Save and reopen the page to verify the selected ID.
+
+The browser loads small groups of local SVG files only after you expand the picker. Previews display the source drawing in isolation. Use Grav's page preview to check the applied palette, motion and final crop. The source label identifies the winning site, child or parent drawing for each ID. If an image cannot load, you can still select its name.
+
+Aurora enhances the API's resolved field only for the active theme. Other editors, inactive theme settings and installations without Admin 2 retain the ordinary select fields. There is no separate picker plugin. Test with Admin 2.2.38 and API 1.1.43 or a compatible version that supports custom fields from themes.
+
 ## Add or override a translation
 
 Merge this example into `user/languages/en.yaml`. Do not add a language code at the top of a single-language file.

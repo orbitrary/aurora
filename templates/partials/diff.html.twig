@@ -1,0 +1,28 @@
+{% set before = diff.before ?? '' %}
+{% set after = diff.after ?? '' %}
+{% if before is not iterable and after is not iterable and (before is not empty or after is not empty) %}
+  {% set left = diff.before_label|default('ORB.DIFF_BEFORE'|t) %}
+  {% set right = diff.after_label|default('ORB.DIFF_AFTER'|t) %}
+  {% set rows = orb_diff(before ~ '', after ~ '') %}
+  {% if rows is null %}
+    {% for sample in [{title: left, text: before}, {title: right, text: after}] %}
+      <figure class="orb-diff">
+        <figcaption>{{ sample.title|e }}</figcaption>
+        <pre>{{ sample.text|e }}</pre>
+      </figure>
+    {% endfor %}
+  {% else %}
+    <figure class="orb-diff">
+      <figcaption><span>− {{ left|e }}</span><span>+ {{ right|e }}</span></figcaption>
+      {% for row in rows %}
+        {% if row.kind == 'removed' %}
+          <del><span>−</span><code>{{ row.text|e }}</code></del>
+        {% elseif row.kind == 'added' %}
+          <ins><span>+</span><code>{{ row.text|e }}</code></ins>
+        {% else %}
+          <div><span></span><code>{{ row.text|e }}</code></div>
+        {% endif %}
+      {% endfor %}
+    </figure>
+  {% endif %}
+{% endif %}

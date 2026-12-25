@@ -16,7 +16,7 @@ form:
             header.show_title: {"type":"toggle","label":"ORB.UI.SHOW_TITLE","highlight":1,"default":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
             header.kicker: {"type":"text","label":"ORB.UI.EYEBROW","placeholder":""}
             header.orb.profile: {"type":"select","label":"ORB.UI.TYPOGRAPHY","default":"","options":{"":"ORB.UI.INHERIT","standard":"Standard","compact":"ORB.UI.COMPACT","reading":"ORB.UI.READING"}}
-            header.icon: {"type":"select","label":"ORB.UI.ICON","default":"","options":{"":"–"},"@data-options":"Grav\\Theme\\Aurora::iconOptions"}
+            header.icon: {"type":"select","label":"ORB.UI.ICON","default":"","options":{"":"–"},"provider":"orb_artwork.aurora.icon","@data-options":"Grav\\Theme\\Aurora::iconOptions"}
             header.tone: {"type":"select","label":"ORB.UI.TONE","default":"info","options":{"info":"ORB.UI.NOTICE","warning":"ORB.UI.WARNING","plain":"Neutral"}}
             header.action: {"type":"text","label":"ORB.UI.LINK_LABEL","placeholder":""}
             header.url: {"type":"text","label":"ORB.UI.DESTINATION","placeholder":""}

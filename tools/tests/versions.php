@@ -27,8 +27,13 @@ require __DIR__ . '/../../src/DocEvents.php';
 require __DIR__ . '/MockDocPage.php';
 
 $tree = new ArrayObject();
-$add = static function (string $path, array $settings = [], bool $visible = true) use ($tree): Page {
-    return $tree[$path] = new MockDocPage($tree, $path, $settings, $visible);
+$add = static function (
+    string $path,
+    array $settings = [],
+    bool $visible = true,
+    string $type = 'docs'
+) use ($tree): Page {
+    return $tree[$path] = new MockDocPage($tree, $path, $settings, $visible, $type);
 };
 $check = static function (bool $ok, string $message): void {
     if (!$ok) {
@@ -37,7 +42,7 @@ $check = static function (bool $ok, string $message): void {
 };
 $guide = $add('/guide', ['auto_versions' => 1, 'redirect_unversioned' => 1]);
 $add('/guide/v2', [], false);
-$add('/guide/v11');
+$add('/guide/v11', type: 'blog');
 $add('/guide/v12');
 $add('/guide/v10');
 $chapter = $add('/guide/v10/setup');
@@ -76,6 +81,18 @@ $check($search->current()['route'] === '/guide/v2', 'Search uses full project an
 $check($search->scope($guide) === '/guide/v10', 'Landing page searches the latest version');
 $check($search->scope($nested) === '/guide/v2/other', 'Nested document scope');
 $check($search->scope($tree['/guide/v11']) === null, 'General content remains outside edition search');
+$add('/notebook', ['auto_versions' => 1]);
+$add('/notebook/v2');
+$add('/notebook/v10');
+foreach (['migration', 'glossary', 'diff'] as $type) {
+    foreach (['/guide', '/notebook'] as $root) {
+        $add("$root/v10/$type", type: $type);
+        $entry = $add("$root/v2/$type", type: $type);
+        $switch = Documentation::resolve($entry)['versions'][0];
+        $check($switch['url'] === "/de$root/v10/$type" && !$switch['fallback'], "$type chapter in $root");
+        $check($search->scope($entry) === "$root/v2", "$type edition scope in $root");
+    }
+}
 $grav['config']->set('theme.docs_scoped_search', false);
 $check($search->current() === null, 'Site-wide search setting');
 

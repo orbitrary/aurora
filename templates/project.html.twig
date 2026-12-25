@@ -1,0 +1,33 @@
+{% extends 'layouts/project.html.twig' %}
+
+{% block project_summary %}
+  {% include 'partials/projects/summary.html.twig' with {subject: page} only %}
+  {% set links %}
+    {% for field, label in {demo: 'ORB.PROJECT_DEMO', source: 'ORB.PROJECT_SOURCE', docs: 'ORB.PROJECT_DOCS'} %}
+      {% set value = page.header.project[field] ?? '' %}
+      {% set href = value is not iterable ? orb_url(value) : '' %}
+      {% if href %}<li><a href="{{ href|e }}">{{ label|t|e }}</a></li>{% endif %}
+    {% endfor %}
+    {% for index in orb_project_children(page, 'releases') %}
+      <li><a href="{{ index.url|e }}">{{ index.title|e }}</a></li>
+    {% endfor %}
+  {% endset %}
+  {% if links|trim %}<ul class="orb-project-links orb-label">{{ links|raw }}</ul>{% endif %}
+{% endblock %}
+
+{% block project_index %}
+  {% set decisions = orb_decisions(page) %}
+  {% if decisions %}
+    <section>
+      <h2 class="orb-section">{{ 'ORB.DECISIONS'|t|e }}</h2>
+      <ol class="orb-register">
+        {% for record in decisions %}
+          <li>
+            <a class="orb-subhead" href="{{ record.page.url|e }}">{{ record.page.title|e }}</a>
+            {% include 'partials/projects/decision.html.twig' with {subject: record.page, record: record} only %}
+          </li>
+        {% endfor %}
+      </ol>
+    </section>
+  {% endif %}
+{% endblock %}

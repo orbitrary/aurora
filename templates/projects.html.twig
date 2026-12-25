@@ -1,0 +1,17 @@
+{% extends 'layouts/project.html.twig' %}
+
+{% block project_index %}
+  {% set projects = orb_project_children(page, 'project') %}
+  {% if projects %}
+    <ul class="orb-project-grid">
+      {% for project in projects %}
+        <li>
+          <h2 class="orb-subhead"><a href="{{ project.url|e }}">{{ project.title|e }}</a></h2>
+          {% include 'partials/projects/summary.html.twig' with {subject: project} only %}
+        </li>
+      {% endfor %}
+    </ul>
+  {% else %}
+    <p>{{ 'ORB.PROJECTS_EMPTY'|t|e }}</p>
+  {% endif %}
+{% endblock %}

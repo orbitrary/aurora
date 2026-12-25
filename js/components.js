@@ -25,7 +25,7 @@
       do {
         tab.id = 'orb-tab-' + ++sequence
       } while (document.getElementById(tab.id) || document.getElementById(tab.id + '-panel'))
-      panel.id = tab.id + '-panel'
+      if (!panel.id) panel.id = tab.id + '-panel'
       panel.tabIndex = 0
       panel.setAttribute('role', 'tabpanel')
       panel.setAttribute('aria-labelledby', tab.id)
@@ -43,6 +43,10 @@
   document.addEventListener('click', event => {
     const tab = event.target.closest(selector)
     if (tab) activate(tab)
+    // Reopening the current fragment after switching tabs does not fire hashchange.
+    const link = event.target.closest('a[href^="#"]')
+    if (link && link.hash === location.hash && !event.defaultPrevented && !event.ctrlKey &&
+        !event.metaKey && !event.altKey && !event.shiftKey && !link.target) showTarget()
   })
   document.addEventListener('keydown', event => {
     const tab = event.target.closest(selector)
@@ -61,9 +65,22 @@
     next.focus()
   })
 
+  function fragment() {
+    const raw = location.hash.slice(1)
+    if (!raw) return null
+    // Keep literal percent signs in authored IDs. A malformed escape must not stop tab setup.
+    const exact = document.getElementById(raw)
+    if (exact) return exact
+    try {
+      return document.getElementById(decodeURIComponent(raw))
+    } catch {
+      return null
+    }
+  }
+
   function showTarget() {
-    if (!location.hash) return
-    const target = document.getElementById(location.hash.slice(1))
+    const target = fragment()
+    if (!target) return
     let changed = false
     for (let node = target; node; node = node.parentElement) {
       if (node.matches('[data-tabs-ready] > [data-orb-panel][hidden]')) {
@@ -85,6 +102,7 @@
   }
 
   document.addEventListener('orb:ready', initialise)
+  document.addEventListener('orb:outline', showTarget)
   window.addEventListener('hashchange', showTarget)
   initialise()
 })()

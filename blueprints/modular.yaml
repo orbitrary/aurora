@@ -19,7 +19,7 @@ form:
             header.orb.navigation: {"type":"select","label":"ORB.UI.SHOW_MAIN_MENU","default":"","options":{"0":"ORB.UI.NO","1":"ORB.UI.YES","":"ORB.UI.INHERIT"}}
             header.orb.search: {"type":"select","label":"ORB.UI.SHOW_SEARCH_CONTROL","default":"","options":{"0":"ORB.UI.NO","1":"ORB.UI.YES","":"ORB.UI.INHERIT"}}
             header.orb.breadcrumbs: {"type":"select","label":"ORB.UI.SHOW_BREADCRUMBS","default":"","options":{"0":"ORB.UI.NO","1":"ORB.UI.YES","":"ORB.UI.INHERIT"}}
-            header.hero.art: {"type":"select","label":"Panorama","default":"","options":{"":"ORB.UI.AUTOMATIC","-off":"ORB.UI.HIDE_HERO","-text":"ORB.UI.TEXT_ONLY","-media":"ORB.UI.PAGE_IMAGE"},"@data-options":"Grav\\Theme\\Aurora::heroOptions"}
+            header.hero.art: {"type":"select","label":"Panorama","default":"","options":{"":"ORB.UI.AUTOMATIC","-off":"ORB.UI.HIDE_HERO","-text":"ORB.UI.TEXT_ONLY","-media":"ORB.UI.PAGE_IMAGE"},"provider":"orb_artwork.aurora.hero","@data-options":"Grav\\Theme\\Aurora::heroOptions"}
             header.hero.image: {"type":"filepicker","label":"ORB.UI.IMAGE_FROM_PAGE_MEDIA","folder":"self@","preview_images":true,"accept":[".jpg",".jpeg",".png",".webp",".avif",".svg"]}
             header.hero.alt: {"type":"text","label":"ORB.UI.IMAGE_DESCRIPTION","placeholder":""}
             header.hero.kicker: {"type":"text","label":"ORB.UI.EYEBROW","placeholder":""}

@@ -61,6 +61,7 @@ for(const file of fontFiles.filter(x=>x.endsWith('.css'))){
 for(const file of ['components','course','docs-navigation','site','mode','svg-motion']){
  execFileSync(process.execPath,['--check','js/'+file+'.js'])
 }
+execFileSync(process.execPath, ['--check', 'admin-next/fields/orb-artwork.js'])
 assert(fs.existsSync('js/vendor/htmx.min.js'))
 const js=read('js/site.js')
 assert(js.includes("Alpine.data('navigation'")&&fs.existsSync('js/vendor/alpine.csp.min.js'))

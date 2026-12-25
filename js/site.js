@@ -82,12 +82,15 @@ document.addEventListener('alpine:init',()=>{
   if(!links.length)return
   let previous=-1,requested=false
   const update=()=>{
-   let current=0
-   headings.forEach((h,i)=>{if(h.getBoundingClientRect().top<=128)current=i})
-   if(window.scrollY>0 && window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-2)current=headings.length-1
+   let current=-1
+   const end=window.scrollY>0 && window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-2
+   headings.forEach((h,i)=>{
+    if(!h.getClientRects().length)return
+    if(current===-1||end||h.getBoundingClientRect().top<=128)current=i
+   })
    if(previous!==current){
     links[previous]?.removeAttribute('aria-current')
-    links[current].setAttribute('aria-current','location')
+    links[current]?.setAttribute('aria-current','location')
     previous=current
    }
    requested=false
@@ -96,12 +99,22 @@ document.addEventListener('alpine:init',()=>{
   const schedule=()=>{if(!requested){requested=true;requestAnimationFrame(update)}}
   window.addEventListener('scroll',schedule,{passive:true,signal})
   window.addEventListener('resize',schedule,{signal})
+  document.addEventListener('toggle',schedule,{capture:true,signal})
  }
 
  function contents(toc,signal){
   const depth=Number(toc.dataset.orbToc)
   const headings=all('.docs-main .orb-prose :is(h2,h3,h4,h5,h6)')
-   .filter(h=>h.textContent.trim() && !h.closest('[data-no-toc]') && Number(h.tagName[1])<=depth)
+   .filter(h=>h.textContent.trim() && !h.closest('[data-no-toc],pre,code,template,textarea,script,style') && Number(h.tagName[1])<=depth)
+  // Keep the server-rendered list intact unless a plugin or child changed the headings.
+  const existing=all('a[href]',toc)
+  if(existing.length===headings.length && existing.every((link,i)=>{
+   const h=headings[i]
+   return h.id && link.textContent===h.textContent.trim() && link.hash==='#'+encodeURIComponent(h.id)
+  })){
+   track(existing,headings,signal)
+   return
+  }
   toc.replaceChildren()
   const root=document.createElement('ol')
   const parents=[{level:1,items:root}]
@@ -129,6 +142,7 @@ document.addEventListener('alpine:init',()=>{
    return a
   })
   if(links.length)toc.append(root)
+  document.dispatchEvent(new Event('orb:outline'))
   track(links,headings,signal)
  }
  function copyControls(){

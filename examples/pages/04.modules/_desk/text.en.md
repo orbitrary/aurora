@@ -4,7 +4,7 @@ menu: Materials
 anchor: desk
 kicker: Before you start
 side: left
-illustration: studio-brush
+illustration: paper-field-foldout
 action: Open the field sheet
 url: /print
 ---

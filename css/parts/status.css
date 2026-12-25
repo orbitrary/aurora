@@ -1,0 +1,17 @@
+.orb-status { max-width: 52rem; overflow-wrap: anywhere; }
+.orb-status h2 { margin-block: 2rem .75rem; }
+.orb-status dl { margin-block-start: 1rem; }
+.orb-status dl > div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: .25rem 1rem;
+  padding-block: .75rem;
+  border-block-end: 1px solid var(--orb-border);
+}
+.orb-status dt, .orb-status [data-state="AFFECTED"] { font-weight: 800; }
+.orb-status [data-state="AFFECTED"] { color: var(--orb-text-accent); }
+.orb-status article { border-inline-start: .2rem solid var(--orb-border); padding-inline-start: 1.25rem; }
+.orb-status article + article { margin-block-start: 1.75rem; }
+.orb-status article p, .orb-status li { margin-block: .5rem; }
+.orb-status time { color: var(--orb-text-secondary); font-variant-numeric: tabular-nums; }

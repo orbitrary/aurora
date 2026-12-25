@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Grav\Theme\Aurora\Preflight;
 
+use Grav\Theme\Aurora\Decisions;
 use RuntimeException;
 
 /**
@@ -18,6 +19,9 @@ final class Site
     private array $plugins = [];
     /** @var array<string, true> */
     private array $layouts = [];
+    /** @var array<string, array<string, mixed>> Decision headers by sibling directory and locale. */
+    private array $decisions = [];
+    private ArtworkChecks $artwork;
     private int $files = 0;
     private int $matched = 0;
 
@@ -30,12 +34,23 @@ final class Site
     /** @return array{theme: string, files: int, matched: int, findings: list<Finding>} */
     public function scan(): array
     {
-        $this->loadLayouts(dirname(__DIR__, 2));
+        $target = dirname(__DIR__, 2);
+        $this->loadLayouts($target);
         if ($this->theme !== 'aurora') {
-            $this->loadLayouts($this->childRoot());
+            $target = $this->childRoot();
+            $this->loadLayouts($target);
+        }
+        $this->artwork = new ArtworkChecks($this->user, $this->theme, $target);
+        foreach ($this->artwork->incomplete() as $path => $message) {
+            $this->add($path, 'incomplete-panorama', $message);
         }
         $this->settings();
         $this->walk('pages');
+        foreach ($this->decisions as $group) {
+            foreach (Decisions::issues($group) as $path => $message) {
+                $this->add($path, 'decision-reference', $message);
+            }
+        }
         if (!$this->files) {
             $this->add('pages', 'no-pages', 'No Markdown files found. Check the user directory.');
         }
@@ -56,7 +71,7 @@ final class Site
         if (!is_array($paths) || !in_array('user://themes/aurora', $paths, true)) {
             throw new RuntimeException('Expected an installed Aurora child theme or a sibling checkout.');
         }
-        return $root;
+        return realpath($root) ?: $root;
     }
 
     private function loadLayouts(string $root): void
@@ -119,6 +134,13 @@ final class Site
         foreach ($page->fields() as $code => $message) {
             $this->add($path, $code, $message);
         }
+        foreach ($this->artwork->page($page->template, $header) as $code => $message) {
+            $this->add($path, $code, $message);
+        }
+        if ($page->template === 'decision') {
+            $group = dirname($path, 2) . '/' . $page->locale;
+            $this->decisions[$group][$path] = $header['decision'] ?? [];
+        }
         foreach ($page->plugins() as $plugin) {
             $this->request($path, $plugin);
         }
@@ -132,6 +154,9 @@ final class Site
         if ($config === null) {
             $this->add($path, 'invalid-settings', 'Cannot read theme settings. Check the YAML.');
             return;
+        }
+        foreach ($this->artwork->settings($config) as $code => $message) {
+            $this->add($path, $code, $message);
         }
         $search = $config['search'] ?? '';
         if (in_array($search, ['yeti', 'simplesearch', 'tntsearch'], true)) {

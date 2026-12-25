@@ -81,6 +81,7 @@ class Aurora extends Theme
         return [
             'onThemeInitialized' => ['onThemeInitialized', 100],
             'onEditorProShortcodeRegister' => ['onEditorProShortcodeRegister', 0],
+            'onApiBlueprintResolved' => ['onApiBlueprintResolved', 0],
             'onTwigExtensions' => ['onTwigExtensions', 0],
         ];
     }
@@ -97,6 +98,11 @@ class Aurora extends Theme
     public function onEditorProShortcodeRegister(Event $event): void
     {
         Aurora\Editor::shortcodes($this->grav, $event);
+    }
+
+    public function onApiBlueprintResolved(Event $event): void
+    {
+        Aurora\ArtworkPicker::prepare($this->grav, self::library(), static::OWNER, $event);
     }
 
     public function onTwigExtensions(): void
@@ -119,6 +125,12 @@ class Aurora extends Theme
         $twig->addFunction(new TwigFunction('orb_css', [Aurora\Presentation::class, 'css']));
         $twig->addFunction(new TwigFunction('orb_palette', static fn(PageInterface $page, string $default): string =>
             Aurora\Presentation::palette($page, self::library()->palettes(), $default)));
+        $twig->addFunction(new TwigFunction('orb_project_children', [Aurora\Projects::class, 'children']));
+        $twig->addFunction(new TwigFunction('orb_releases', [Aurora\Projects::class, 'releases']));
+        $twig->addFunction(new TwigFunction('orb_decisions', [Aurora\Decisions::class, 'resolve']));
+        $twig->addFunction(new TwigFunction('orb_outline', [Aurora\Outline::class, 'build']));
+        $twig->addFunction(new TwigFunction('orb_diff', [Aurora\LineDiff::class, 'compare']));
+        $twig->addFunction(new TwigFunction('orb_status', [new Aurora\ServiceStatus($this->grav), 'report']));
         $twig->addFunction(new TwigFunction('orb_docs', [Aurora\Documentation::class, 'resolve']));
         $twig->addFunction(new TwigFunction('orb_svg', [$this, 'svg']));
         $twig->addFunction(new TwigFunction('orb_entry', [$this, 'entry']));

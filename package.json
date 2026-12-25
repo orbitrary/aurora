@@ -3,14 +3,15 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "build": "tailwindcss -i css/site.css -o build/css/site.css --minify",
+    "build": "node tools/system/build-css.cjs",
+    "check:css": "node tools/system/build-css.cjs --check",
     "watch": "tailwindcss -i css/site.css -o build/css/site.css --watch",
     "palette": "node tools/palette/build.cjs",
     "blueprints": "node tools/system/blueprints.cjs",
     "check": "node tools/system/check.cjs && node tools/hero/check.cjs",
     "generate": "node tools/system/generate.cjs",
     "vendor": "node tools/dependencies/sync.cjs",
-    "build:child": "node tools/system/build-child.cjs"
+    "build:child": "node tools/system/build-css.cjs --child"
   },
   "devDependencies": {
     "@tailwindcss/cli": "4.3.5",

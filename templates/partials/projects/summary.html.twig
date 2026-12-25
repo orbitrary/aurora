@@ -1,0 +1,19 @@
+{% set spec = subject.header.project %}
+{% set stages = {
+  experimental: 'ORB.PROJECT_EXPERIMENTAL', preview: 'ORB.PROJECT_PREVIEW', stable: 'ORB.PROJECT_STABLE',
+  maintenance: 'ORB.PROJECT_MAINTENANCE', archived: 'ORB.PROJECT_ARCHIVED'
+} %}
+{% if spec.stage and spec.stage is not iterable and stages[spec.stage] is defined %}
+  <p class="orb-kicker">{{ stages[spec.stage]|t|e }}</p>
+{% endif %}
+{% if subject.header.orb.description %}<p>{{ subject.header.orb.description|e }}</p>{% endif %}
+{% if spec.license or spec.technologies %}
+  <dl class="orb-project-facts orb-caption">
+    {% if spec.license %}
+      <div><dt>{{ 'ORB.PROJECT_LICENSE'|t|e }}</dt><dd>{{ spec.license|e }}</dd></div>
+    {% endif %}
+    {% if spec.technologies and spec.technologies is iterable %}
+      <div><dt>{{ 'ORB.PROJECT_TECHNOLOGIES'|t|e }}</dt><dd>{{ spec.technologies|join(', ')|e }}</dd></div>
+    {% endif %}
+  </dl>
+{% endif %}

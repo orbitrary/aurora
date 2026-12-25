@@ -7,6 +7,7 @@ declare(strict_types=1);
 use Grav\Common\Config\Config;
 use Grav\Common\Grav;
 use Grav\Theme\Aurora\Editor;
+use Grav\Theme\Aurora\LineDiff;
 use Twig\Environment;
 use Twig\Loader\ArrayLoader;
 use Twig\Loader\ChainLoader;
@@ -21,6 +22,7 @@ if (PHP_SAPI !== 'cli' || $argc !== 2 || !is_file($argv[1] . '/vendor/autoload.p
 require __DIR__ . '/cli.php';
 require $argv[1] . '/vendor/autoload.php';
 require __DIR__ . '/../../src/Editor.php';
+require __DIR__ . '/../../src/LineDiff.php';
 
 $expect = static function (bool $ok, string $message): void {
     if (!$ok) {
@@ -38,6 +40,7 @@ $render = static function (bool $highlight) use ($templates): Environment {
     $twig = new Environment($loader, ['cache' => false, 'strict_variables' => true, 'autoescape' => 'html']);
     $twig->addFilter(new TwigFilter('t', static fn(string $key): string => $key));
     $twig->addFunction(new TwigFunction('orb_file_tree', [Editor::class, 'fileTree']));
+    $twig->addFunction(new TwigFunction('orb_diff', [LineDiff::class, 'compare']));
     $twig->addFunction(new TwigFunction('orb_has_filter', static fn(string $name): bool =>
         isset($twig->getFilters()[$name])));
     // Grav returns a pass-through filter for unknown names.
@@ -98,6 +101,29 @@ foreach (['api-sample', 'api-2'] as $anchor) {
 $expect(!str_contains($html, 'Draft'), 'Omit unpublished endpoints');
 $collection->header = ['api' => ['overview' => false]];
 $expect(!str_contains($twig->render('api-collection.html.twig', ['page' => $collection]), '<nav'), 'Hide overview');
+
+$reference = [
+    'content' => '<p>Introduction</p>',
+    'header' => [
+        'glossary' => ['terms' => [['term' => 'Term', 'definition' => '<value>'], ['term' => 'Incomplete']]],
+        'migration' => ['from' => '0', 'to' => '1', 'steps' => [['title' => 'Copy']], 'rollback' => 'Restore'],
+        'diff' => ['before' => "one\n<two>", 'after' => "one\n3"],
+    ],
+];
+$html = $twig->render('glossary.html.twig', ['page' => $reference]);
+$expect(str_contains($html, '<dfn>Term</dfn>') && str_contains($html, '&lt;value&gt;'), 'Plain glossary entries');
+$expect(!str_contains($html, 'Incomplete'), 'Omit partial glossary rows');
+foreach (['migration', 'diff'] as $name) {
+    $html = $twig->render("$name.html.twig", ['page' => $reference]);
+    $expect(substr_count($html, '<code>one</code>') === 1, 'Display shared lines once');
+    $expect(str_contains($html, '&lt;two&gt;') && str_contains($html, '<ins>'), 'Literal line changes');
+    if ($name === 'migration') {
+        $expect(str_contains($html, 'Restore') && str_contains($html, '<dd>0</dd>'), 'Rollback and version zero');
+    }
+}
+$reference['header']['diff']['after'] = str_repeat("value\n", 300);
+$html = $twig->render('diff.html.twig', ['page' => $reference]);
+$expect(substr_count($html, '<pre>') === 2 && substr_count($html, "value\n") === 300, 'Large inputs stay complete');
 
 $grav = new Grav(['config' => new Config()]);
 Editor::register($grav);

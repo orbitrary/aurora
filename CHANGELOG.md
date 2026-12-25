@@ -2,6 +2,20 @@
 
 ## [Unreleased]
 
+### Added
+
+- Publish projects, release histories with recommended downloads and linked architecture decisions.
+- Add migration guides, single-page glossaries and text comparisons to versioned manuals.
+- Show a service status page with optional incident history from Flex Objects.
+- Render a linked table of contents with the initial article and keep it in sync after navigation.
+- Browse local artwork in Admin 2 and check artwork references, release files and decision links before publishing.
+- Compare a local CSS build with the shipped stylesheet using an optional read-only command.
+
+### Fixed
+
+- Open the correct tabs and disclosures for encoded fragment links.
+- Let long Breadcrumbs plugin paths wrap without covering the page title.
+
 ### v0.1.1
 
 #### Added

@@ -92,3 +92,21 @@
   color: var(--orb-text-accent);
 }
 #grav-login .button.secondary:hover { text-decoration: underline; }
+
+/* The Breadcrumbs plugin ships unlayered rules with a fixed one-line height. */
+.orb-crumbs #breadcrumbs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .35rem .5rem;
+  height: auto;
+  padding: 1rem 0 0;
+  margin: 0;
+  color: var(--orb-text-secondary);
+  font-size: .94rem;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.orb-crumbs #breadcrumbs span { display: inline; padding: 0; }
+.orb-crumbs #breadcrumbs a { padding: 0; color: var(--orb-text-accent); }
+.orb-crumbs #breadcrumbs i:before { content: '›'; }

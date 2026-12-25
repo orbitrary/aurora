@@ -13,8 +13,8 @@ form:
             mode: {"type":"select","label":"ORB.UI.COLOUR_MODE","default":"system","options":{"system":"System","light":"ORB.UI.LIGHT","dark":"ORB.UI.DARK"}}
             allow_mode: {"type":"toggle","label":"ORB.UI.ALLOW_BRIGHTNESS_SWITCH","highlight":1,"default":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
             profile: {"type":"select","label":"ORB.UI.TYPOGRAPHY","default":"standard","options":{"standard":"Standard","compact":"ORB.UI.COMPACT","reading":"ORB.UI.READING"}}
-            home_hero: {"type":"select","label":"ORB.UI.HOME_PANORAMA","default":"","options":{"":"–"},"@data-options":"Grav\\Theme\\Aurora::heroOptions"}
-            default_art: {"type":"select","label":"ORB.UI.DEFAULT_PANORAMA","default":"veil-lagoon","@data-options":"Grav\\Theme\\Aurora::heroOptions"}
+            home_hero: {"type":"select","label":"ORB.UI.HOME_PANORAMA","default":"","options":{"":"–"},"provider":"orb_artwork.aurora.hero","@data-options":"Grav\\Theme\\Aurora::heroOptions"}
+            default_art: {"type":"select","label":"ORB.UI.DEFAULT_PANORAMA","default":"veil-lagoon","provider":"orb_artwork.aurora.hero","@data-options":"Grav\\Theme\\Aurora::heroOptions"}
             svg_motion: {"type":"toggle","label":"ORB.UI.ENABLE_SVG_ANIMATIONS","highlight":1,"default":0,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"},"help":"ORB.UI.LOOP_THEME_ARTWORK_AND_ALLOW_SUPPORTED_INLINE_SVG_ANIMATIONS_RESPECTS_REDUCED_MOTION"}
             empty_style: {"type":"select","label":"ORB.UI.EMPTY_STATES","default":"illustration","options":{"illustration":"Illustration"}}
             show_title: {"type":"toggle","label":"ORB.UI.SHOW_PAGE_TITLE","highlight":1,"default":0,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
@@ -59,7 +59,7 @@ form:
             footer.route: {"type":"text","label":"ORB.UI.PAGE_ROUTE","placeholder":"/footer"}
             footer.partial: {"type":"text","label":"ORB.UI.TWIG_PARTIAL","placeholder":"partials/credits.html.twig"}
             footer_links: {"type":"list","label":"Links","fields":{".title":{"type":"text","label":"ORB.UI.TITLE","placeholder":""},".url":{"type":"text","label":"URL","placeholder":""}}}
-            social_links: {"type":"list","label":"ORB.UI.SOCIAL_PROFILES","fields":{".title":{"type":"text","label":"ORB.UI.TITLE","placeholder":""},".url":{"type":"text","label":"URL","placeholder":""},".icon":{"type":"select","label":"ORB.UI.ICON","default":"","options":{"":"–"},"@data-options":"Grav\\Theme\\Aurora::iconOptions"}}}
+            social_links: {"type":"list","label":"ORB.UI.SOCIAL_PROFILES","fields":{".title":{"type":"text","label":"ORB.UI.TITLE","placeholder":""},".url":{"type":"text","label":"URL","placeholder":""},".icon":{"type":"select","label":"ORB.UI.ICON","default":"","options":{"":"–"},"provider":"orb_artwork.aurora.icon","@data-options":"Grav\\Theme\\Aurora::iconOptions"}}}
         group4:
           type: tab
           title: ORB.UI.DOCUMENTATION
