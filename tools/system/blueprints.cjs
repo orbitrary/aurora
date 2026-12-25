@@ -47,11 +47,13 @@ const select = (label, options, initial) => ({
 // Suffix syntax triggers a second API lookup that replaces the fixed choices.
 const picker = (label, collection, initial, fixed) => ({
   ...select(label, fixed, initial),
+  // The API keeps provider when serializing options. Only upgrade this theme's image selectors.
+  ...(collection !== 'palette' ? {provider: 'orb_artwork.' + theme.id + '.' + collection} : {}),
   '@data-options': 'Grav\\Theme\\' + theme.name + '::' + collection + 'Options'
 })
 
 const fields = {
-  translate, text, area, number, toggle, list, select, picker,
+  translate, text, area, number, toggle, list, select, picker, chapterEndLabel: theme.chapterEndLabel,
   links: label => list(label, {title: text('Title|Titel'), url: text('URL')}),
   profiles: {standard: 'Standard', compact: 'Compact|Kompakt', reading: 'Reading|Lesemodus'},
   styles: {illustration: 'Illustration', ...theme.styles},

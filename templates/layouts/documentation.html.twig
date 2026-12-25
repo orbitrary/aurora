@@ -14,10 +14,32 @@
 {% endif %}
 {% endmacro %}
 
+{% macro contents(entries) %}
+{% if entries %}
+<ol>
+  {% for entry in entries %}
+  <li>
+    <a href="#{{ entry.id|url_encode|e }}">{{ entry.label|e }}</a>
+    {{ _self.contents(entry.children) }}
+  </li>
+  {% endfor %}
+</ol>
+{% endif %}
+{% endmacro %}
+
 {% block content %}
 {% set handbook = orb_docs(page,cfg.docs_versions,cfg.docs_root,cfg.docs_auto_versions ?? false) %}
 {% set root = handbook.root %}
 {% set position = cfg.docs_toc_position in ['left','above'] ? cfg.docs_toc_position : 'right' %}
+{% set depth = cfg.docs_toc_depth|default(3) %}
+{% set article %}
+  {% block before_doc %}
+    {% if opts.description %}<p class="orb-lead">{{ opts.description|e }}</p>{% endif %}
+  {% endblock %}
+  {% block doc_content %}<article class="orb-prose" data-orb-profile="{{ opts.profile|default(cfg.profile)|e }}">{{ page.content|raw }}</article>{% endblock %}
+  {% block after_doc %}{% endblock %}
+{% endset %}
+{% set outline = visibility.toc ? orb_outline(article ~ '', depth) : {html: article} %}
 <div class="orb-wrap docs-layout" data-contents="{{ position|e }}" data-width="{{ cfg.docs_width|e }}">
   <aside class="docs-rail orb-no-print">
     {% if handbook.versions %}
@@ -43,7 +65,7 @@
   <aside class="doc-toc orb-no-print">
     <details class="doc-index" open>
       <summary class="orb-label">{{ 'ORB.TOC'|t }}</summary>
-      <nav data-orb-toc="{{ cfg.docs_toc_depth|default(3)|e }}" aria-label="{{ 'ORB.TOC'|t }}"></nav>
+      <nav data-orb-toc="{{ depth|e }}" aria-label="{{ 'ORB.TOC'|t }}">{{ _self.contents(outline.items) }}</nav>
     </details>
   </aside>
   {% endif %}
@@ -58,11 +80,7 @@
     </nav>
     {% endif %}
     <h1 class="orb-title">{{ page.title|e }}</h1>
-    {% block before_doc %}
-      {% if opts.description %}<p class="orb-lead">{{ opts.description|e }}</p>{% endif %}
-    {% endblock %}
-    {% block doc_content %}<article class="orb-prose" data-orb-profile="{{ opts.profile|default(cfg.profile)|e }}">{{ page.content|raw }}</article>{% endblock %}
-    {% block after_doc %}{% endblock %}
+    {{ outline.html|raw }}
     {% block doc_tools %}
       {% set edit = opts.edit|default('') %}
       {% if not edit and cfg.edit_url %}
@@ -73,6 +91,7 @@
         <a class="edit-link orb-label" href="{{ edit_url|e }}">{{ orb_svg('icons','edit')|raw }} {{ 'ORB.EDIT'|t }}</a>
       {% endif %}
     {% endblock %}
+    {% block chapter_end %}{% include 'partials/chapter-end.html.twig' ignore missing %}{% endblock %}
     {% if handbook.previous or handbook.next %}
     <nav class="doc-pager orb-no-print" aria-label="{{ 'ORB.NAV'|t }}">
       {% if handbook.previous %}<a rel="prev" href="{{ handbook.previous.url|e }}">← {{ handbook.previous.menu|e }}</a>{% endif %}

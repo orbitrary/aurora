@@ -1,0 +1,37 @@
+.orb-glossary dfn {font-style:normal}
+.orb-glossary p,.orb-migration-note p {white-space:pre-line}
+.orb-migration,.orb-migration > div {display:flex;flex-wrap:wrap;gap:.45rem;align-items:baseline}
+.orb-migration {margin-top:1rem;column-gap:1.75rem}
+.orb-migration dt {font-size:var(--orb-size-label);color:var(--orb-text-secondary)}
+.orb-migration dd {font-weight:750;overflow-wrap:anywhere}
+.orb-diff {
+  overflow-wrap:anywhere;
+  border:1px solid var(--orb-border);
+  border-radius:var(--orb-radius);
+  margin-block:1.75rem;
+  padding-block-end:.6rem;
+}
+.orb-diff figcaption {
+  display:flex;
+  flex-wrap:wrap;
+  gap:.25rem 1.5rem;
+  font-weight:750;
+  border-bottom:1px solid var(--orb-border);
+  padding:.65rem 1rem;
+  margin-bottom:.6rem;
+  break-after:avoid;
+}
+.orb-diff > :is(del,ins,div) {
+  display:grid;
+  grid-template-columns:2ch minmax(0,1fr);
+  padding:.15rem 1rem;
+  font:var(--orb-size-code)/var(--orb-leading-code) var(--orb-font-mono);
+  text-decoration:none;
+  break-inside:avoid;
+}
+.orb-diff del {background:color-mix(in srgb,var(--orb-error) 12%,transparent)}
+.orb-diff ins {background:color-mix(in srgb,var(--orb-success) 14%,transparent)}
+.orb-diff :is(code,pre) {white-space:pre-wrap;overflow-wrap:anywhere;font-family:var(--orb-font-mono)}
+.orb-diff code:empty::before {content:'\00a0'}
+.orb-diff pre {padding-inline:1rem}
+.orb-diff :is(del,ins) > span {font-weight:800}

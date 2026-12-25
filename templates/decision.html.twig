@@ -1,0 +1,16 @@
+{% extends 'layouts/project.html.twig' %}
+
+{% block project_summary %}
+  {% set register = parent_page.template == 'project' ? orb_decisions(parent_page) : {} %}
+  {% set record = register[page.route] ?? {} %}
+  {% include 'partials/projects/decision.html.twig' with {subject: page, record: record} only %}
+  {% if record.previous %}
+    <p>{{ 'ORB.DECISION_SUPERSEDES'|t|e }} <a href="{{ record.previous.url|e }}">{{ record.previous.title|e }}</a></p>
+  {% endif %}
+  {% if record.next %}
+    <p>
+      {{ 'ORB.DECISION_REPLACED_BY'|t|e }}
+      {% for successor in record.next %}<a href="{{ successor.url|e }}">{{ successor.title|e }}</a>{{ not loop.last ? ', ' }}{% endfor %}
+    </p>
+  {% endif %}
+{% endblock %}

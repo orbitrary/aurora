@@ -31,7 +31,7 @@ $settingsFields = static function (string $theme): array {
 
 /** Admin resolves keys in the editor locale after all options have been merged. */
 $checkLabel = static function (string $label): void {
-    if (!str_starts_with($label, 'ORB')) {
+    if (!str_starts_with($label, 'ORB') && !str_contains($label, '.')) {
         return;
     }
     foreach (['en', 'de'] as $locale) {
@@ -80,6 +80,15 @@ $pageNames = [
     'modular/api-endpoint' => ['api.path', 'api.method', 'api.parameters', 'anchor'],
     'course' => ['course.progress'],
     'lesson' => ['lesson.group', 'lesson.minutes', 'lesson.video', 'lesson.captions'],
+    'projects' => ['hero.art'],
+    'project' => ['project.stage', 'project.license', 'project.technologies', 'project.docs'],
+    'releases' => ['releases.recommended'],
+    'release' => ['release.version', 'release.channel', 'release.downloads'],
+    'decision' => ['decision.id', 'decision.status', 'decision.supersedes'],
+    'migration' => ['migration.from', 'migration.to', 'migration.steps', 'migration.verify', 'migration.rollback'],
+    'glossary' => ['glossary.terms'],
+    'diff' => ['diff.before', 'diff.after'],
+    'status' => ['status.services', 'status.checked', 'status.hours'],
     'blog' => ['sidebar'],
     'modular' => ['module_nav_position'],
     'modular/gallery' => ['gallery_lightbox'],
@@ -89,6 +98,13 @@ foreach ($pageNames as $template => $names) {
     foreach ($names as $name) {
         $checkLabel($fields["header.$name"]['label'] ?? throw new RuntimeException("Missing $template field $name"));
     }
+}
+$chapter = $pageFields('chapter');
+if ($child !== isset($chapter['header.orb.chapter_end'])) {
+    throw new RuntimeException('Unexpected chapter decoration field');
+}
+if ($child) {
+    $checkLabel($chapter['header.orb.chapter_end']['label']);
 }
 $checkPicker($settings['palette'], $theme, 'sternatlas');
 $checkPicker($settings['home_hero'], '', $example);

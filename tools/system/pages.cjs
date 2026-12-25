@@ -62,6 +62,7 @@ module.exports = function pages(fields) {
     'orb.edit': text('Edit link|Bearbeitungslink'),
     'orb.version': text('Version')
   }
+  if (fields.chapterEndLabel) documentation['orb.chapter_end'] = choice(fields.chapterEndLabel)
   const handbook = {...documentation, 'orb.description': area(summary)}
   const sheet = {
     ...appearance,
@@ -100,6 +101,16 @@ module.exports = function pages(fields) {
   const order = select('Direction|Richtung', {asc: 'Ascending|Aufsteigend', desc: 'Descending|Absteigend'}, 'desc')
 
   return {
+    ...require('./projects.cjs')({...fields, common, discussion, hero}),
+    ...require('./reference.cjs')({...fields, handbook}),
+    status: ['Service status|Dienststatus', {
+      ...common, ...discussion, ...hero,
+      'status.services': list('Services|Dienste', {
+        id: text('Service ID|Dienst-ID'), title: text(title)
+      }),
+      'status.checked': text('Last manual check in UTC|Letzte manuelle Prüfung in UTC', 'YYYY-MM-DD HH:MM'),
+      'status.hours': {...number('Check valid for hours|Prüfung gültig in Stunden', 1, 720), default: 24}
+    }],
     default: ['Standard', {
       ...common, ...discussion, ...hero, 'orb.art': illustration, ...state,
       'orb.widget': select('Integration', {...blank, helpdesk: 'Helpdesk Pro', downloads: 'Downloads Pro'}, '')

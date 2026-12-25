@@ -15,7 +15,8 @@ final class MockDocPage extends Page
         private ArrayObject $tree,
         private string $key,
         private array $options,
-        private bool $listed
+        private bool $listed,
+        private string $pageType = 'docs'
     ) {
     }
 
@@ -80,6 +81,6 @@ final class MockDocPage extends Page
 
     public function template($var = null): string
     {
-        return $this->key === '/guide/v11' ? 'blog' : 'docs';
+        return $this->pageType;
     }
 }

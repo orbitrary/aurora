@@ -13,6 +13,8 @@ php tools/tests/inline-svg.php
 php tools/tests/motion.php
 ~~~
 
+After `npm ci`, run `npm run check:css` to compare a temporary Tailwind build with the shipped stylesheet. For a sibling child checkout, run `npm run check:css -- --child` from Aurora. The commands keep automatic source discovery and leave the working tree unchanged. They run only when requested. If the check reports drift, run `npm run build` or `npm run build:child` and review the diff before committing.
+
 The file checks cover identifiers, asset paths, SVG structure, local font references, translations, generated fields and motion rules. The inline SVG test checks repeated IDs, internal references, accessible labels and decorative artwork.
 
 Use `npm run generate -- --check` to check only the generated files. The check fails on missing or stale outputs and leaves them untouched. The export test rebuilds in a temporary directory, verifies that manual drawings survive, checks for redundant writes and exercises a build without release metadata. With a sibling Comet checkout, run `node tools/system/generate.cjs --child --check` and `node tools/tests/exports.cjs --child` to check the child.
@@ -35,7 +37,7 @@ For a child integration test, include its entry point and source directory in th
 Use ESLint’s recommended rules with Node.js globals for `tools/**/*.cjs` and browser globals for the scripts directly under `js/`. Exclude the bundled third-party scripts in `js/vendor/`. Keep the flat configuration, packages and caches in the external tooling directory. With that configuration in place, run the following command from Aurora.
 
 ~~~sh
-eslint --config /path/to/tooling/eslint.config.mjs 'js/*.js' 'tools/**/*.cjs'
+eslint --config /path/to/tooling/eslint.config.mjs 'js/*.js' 'admin-next/fields/*.js' 'tools/**/*.cjs'
 ~~~
 
 ## Maintain the forms
@@ -66,6 +68,11 @@ php tools/tests/courses.php /path/to/grav
 php tools/tests/layouts.php /path/to/grav
 php tools/tests/metadata.php /path/to/grav
 php tools/tests/preflight.php /path/to/grav
+php tools/tests/reference.php /path/to/grav
+php tools/tests/projects.php /path/to/grav
+php tools/tests/status.php /path/to/grav
+php tools/tests/artwork-picker.php /path/to/grav
+php tools/tests/chapter-end.php /path/to/grav
 php tools/tests/editor.php /path/to/grav
 ~~~
 
@@ -76,9 +83,11 @@ php tools/tests/editor.php /path/to/grav
 - The version check compares project boundaries, chapter links, search filters and redirects. The components check renders API pages and shortcodes with synthetic input.
 - The navigation, publishing and course checks exercise menu events, scoped notices, language links, journal filters, gallery media, captions and invalid durations.
 - The layout check covers inherited visibility and Twig overrides. The metadata check covers sharing defaults, escaping, JSON-LD and language URLs. The preflight check scans synthetic pages and configuration.
+- The reference check covers heading targets and line comparisons. The project checks cover public child pages, release recommendations, downloads and decision relationships. The status check covers publication and the expiry of a manual check.
+- The artwork picker check simulates an Admin 2 blueprint response. Verify search, preview, saving and reopening separately in Admin. The chapter-end test checks inherited decoration settings and standalone output.
 - The optional editor check calls the Editor Pro controller in both languages with an unsaved account. It skips when Editor Pro or the API plugin is missing.
 
-Append `--child` to the artwork, blueprint, presentation, navigation, publishing, course, layout and editor commands when testing a child installation. The child blueprint check also covers inactive Aurora settings.
+Append `--child` to the artwork, blueprint, presentation, navigation, publishing, course, layout, project, chapter-end, artwork picker and editor commands when testing a child installation. The child blueprint check also covers inactive Aurora settings.
 
 Test selection and saving separately in Admin on a disposable site.
 

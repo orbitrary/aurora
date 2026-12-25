@@ -110,19 +110,31 @@ final class Artwork
 
     /**
      * Collect each ID once, in the same site, child, parent order as lookup().
-     * @return array<array-key, string>
+     * @return array<array-key, string> Effective owner by ID.
      */
-    public function options(string $set): array
+    private function owners(string $set): array
     {
-        if (isset($this->options[$set])) {
-            return $this->options[$set];
-        }
         $owners = [];
         foreach (array_keys($this->roots) as $owner) {
             foreach ($this->index->collections[$owner][$set] ?? [] as $id => $row) {
                 $owners[$id] ??= $owner;
             }
         }
-        return $this->options[$set] = $this->text->options($this->theme, $set, $owners);
+        return $owners;
+    }
+
+    /** @return array<array-key, string> Editor translation keys by ID. */
+    public function options(string $set): array
+    {
+        return $this->options[$set] ??= $this->text->options($this->theme, $set, $this->owners($set));
+    }
+
+    /** @return iterable<array-key, array{string, string, ?string}> Owner, drawing and optional dark variant. */
+    public function previews(string $set): iterable
+    {
+        foreach ($this->owners($set) as $id => $owner) {
+            $row = $this->index->collections[$owner][$set][$id];
+            yield $id => [$owner, $row['path'], $row['dark'] ?? null];
+        }
     }
 }

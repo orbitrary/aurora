@@ -13,7 +13,7 @@ use Grav\Common\Page\Interfaces\PageInterface;
  */
 final class DocEditions
 {
-    private const TYPES = ['doc', 'docs', 'chapter', 'api-collection', 'api-endpoint'];
+    private const TYPES = ['doc', 'docs', 'chapter', 'api-collection', 'api-endpoint', 'migration', 'glossary', 'diff'];
 
     /** @param Versions $list */
     private function __construct(

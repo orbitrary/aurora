@@ -1,0 +1,51 @@
+{% extends 'layouts/project.html.twig' %}
+
+{% macro timestamp(value) %}
+  <time datetime="{{ value|replace({' ': 'T'})|e }}Z">{{ value|e }} UTC</time>
+{% endmacro %}
+
+{% block project_index %}
+  {% set report = orb_status(page.header.status ?? {}) %}
+  <section class="orb-status">
+    <h2 class="orb-section">{{ 'ORB.STATUS_SERVICES'|t|e }}</h2>
+    {% if not report.available or not report.services %}
+      <p>{{ 'ORB.STATUS_UNAVAILABLE'|t|e }}</p>
+    {% endif %}
+    {% if report.checked %}
+      <p>{{ 'ORB.STATUS_CHECKED'|t|e }} {{ _self.timestamp(report.checked) }}</p>
+    {% endif %}
+    {% if report.available and not report.fresh %}
+      <p>{{ 'ORB.STATUS_STALE'|t|e }}</p>
+    {% endif %}
+    {% if report.services %}
+      <dl>
+        {% for service in report.services %}
+          <div>
+            <dt>{{ service.title|e }}</dt>
+            <dd data-state="{{ service.state|e }}">{{ ('ORB.STATUS_' ~ service.state)|t|e }}</dd>
+          </div>
+        {% endfor %}
+      </dl>
+    {% endif %}
+    {% for group,heading in {active: 'ORB.STATUS_ACTIVE', history: 'ORB.STATUS_HISTORY'} %}
+      {% if report[group] %}
+        <h2 class="orb-section">{{ heading|t|e }}</h2>
+        {% for issue in report[group] %}
+          <article>
+            <p class="orb-kicker">{{ issue.service|e }}</p>
+            <h3 class="orb-subhead">{{ issue.title|e }}</h3>
+            <p>{{ _self.timestamp(issue.started) }}{% if issue.ended %} – {{ _self.timestamp(issue.ended) }}{% endif %}</p>
+            {% if issue.impact %}<p>{{ issue.impact|e }}</p>{% endif %}
+            {% if issue.updates %}
+              <ol>
+                {% for update in issue.updates %}
+                  <li>{{ _self.timestamp(update.at) }} {{ update.body|e }}</li>
+                {% endfor %}
+              </ol>
+            {% endif %}
+          </article>
+        {% endfor %}
+      {% endif %}
+    {% endfor %}
+  </section>
+{% endblock %}

@@ -1,0 +1,15 @@
+{% extends 'doc.html.twig' %}
+
+{% block after_doc %}
+  {% set terms = page.header.glossary.terms ?? [] %}
+  {% if terms %}
+    <div class="orb-prose orb-glossary">
+      {% for entry in terms %}
+        {% if entry.term|default('')|trim is not empty and entry.definition|default('')|trim is not empty %}
+          <h2><dfn>{{ entry.term|e }}</dfn></h2>
+          <p>{{ entry.definition|e }}</p>
+        {% endif %}
+      {% endfor %}
+    </div>
+  {% endif %}
+{% endblock %}

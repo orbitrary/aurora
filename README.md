@@ -53,8 +53,11 @@ The panorama stays still by default. To allow subtle loops across the site, enab
 | --- | --- | --- |
 | Standard page or landing page | `default.md`, `modular.md` | [Home](examples/pages/01.home/default.en.md) and [modules](examples/pages/04.modules/) |
 | Journal and articles | `blog.md`, `item.md` | [Journal](examples/pages/03.blog/) |
-| Empty or status page | `empty.md` | [Saved items](examples/pages/05.empty/empty.en.md) |
+| Empty state or message | `empty.md` | [Saved items](examples/pages/05.empty/empty.en.md) |
 | Versioned manual or API reference | `docs.md`, `chapter.md`, `doc.md`, `api-collection.md`, `api-endpoint.md` | [Field guide](examples/pages/02.docs/) |
+| [Projects, releases and decisions](docs/Projects.md) | `projects.md`, `project.md`, `releases.md`, `release.md`, `decision.md` | [Fieldbook](examples/pages/10.projects/) |
+| [Migration guides, glossary and line comparisons](docs/Reference.md) | `migration.md`, `glossary.md`, `diff.md` | [Upgrade](examples/pages/02.docs/04.migration/), [glossary](examples/pages/02.docs/06.glossary/) and [diff](examples/pages/02.docs/05.changes/) |
+| [Service status and incident history](docs/Status.md) | `status.md` | [Status bulletin](examples/pages/11.status/) |
 | Course and lessons | `course.md`, `lesson.md` | [Course](examples/pages/09.course/) |
 | Full-page HTML, print or redirect | `static.md`, `static-print.md`, `static-redirect.md` | [Full page](examples/pages/06.static/), [print](examples/pages/07.print/), [redirect](examples/pages/08.redirect/) |
 

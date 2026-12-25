@@ -47,6 +47,9 @@ if (!$user || !is_dir("$user/pages")) {
 
 require __DIR__ . '/preflight/cli.php';
 require "$root/vendor/autoload.php";
+require __DIR__ . '/../src/ArtworkIndex.php';
+require __DIR__ . '/../src/Decisions.php';
+require __DIR__ . '/preflight/ArtworkChecks.php';
 require __DIR__ . '/preflight/Input.php';
 require __DIR__ . '/preflight/Page.php';
 require __DIR__ . '/preflight/Site.php';

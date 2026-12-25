@@ -29,9 +29,6 @@ html[data-svg-motion="off"] :is(svg,svg *){animation:none!important;transition:n
 #content>h1{font-size:var(--orb-size-title);font-weight:800}
 #site-search .search-wrapper,#site-search .tntsearch-form{position:relative;width:100%;padding:0;margin:0}
 #site-search .tntsearch-results{max-height:46vh;overflow-y:auto;position:relative;background:var(--orb-background-primary);color:var(--orb-text-primary)}
-.orb-crumbs #breadcrumbs{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem;color:var(--orb-text-secondary);height:auto;padding:1rem 0 0;margin:0;font-size:.94rem;line-height:1.5}
-.orb-crumbs #breadcrumbs a{padding:0;color:var(--orb-text-accent)}
-.orb-crumbs #breadcrumbs i:before{content:'›'}
 .orb-widgets{display:flex;flex-wrap:wrap;gap:2rem;margin-block:1.75rem}
 .orb-widgets a,#grav-login a,.search-results a,.simplesearch a{color:var(--orb-text-accent);text-decoration:underline}
 .orb-widgets :is(.tags,.archives,.related-pages){display:flex;flex-wrap:wrap;gap:.75rem;margin-top:.7rem}

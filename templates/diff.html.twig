@@ -1,0 +1,5 @@
+{% extends 'doc.html.twig' %}
+
+{% block after_doc %}
+  {% include 'partials/diff.html.twig' with {diff: page.header.diff ?? {}} only %}
+{% endblock %}

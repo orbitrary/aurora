@@ -54,6 +54,28 @@ final readonly class ArtworkIndex
     }
 
     /**
+     * Preflight only. A complete pair in a different root cannot supply the missing variant here.
+     * @return iterable<string, string> Existing path mapped to the missing filename.
+     */
+    public static function incompleteHeroes(string $root): iterable
+    {
+        foreach (['-light.svg' => '-dark.svg', '-dark.svg' => '-light.svg'] as $suffix => $other) {
+            foreach (self::series($root, 'hero', $suffix) as [, $path]) {
+                $sibling = substr($path, 0, -strlen($suffix)) . $other;
+                if (!self::file($root, $sibling)) {
+                    yield $path => basename($sibling);
+                }
+            }
+        }
+    }
+
+    /** @return Drawings Child state illustrations discovered without loading the child's PHP. */
+    public static function stateDrawings(string $root, string $series): array
+    {
+        return self::slug($series) ? self::drawings($root, "assets/illustrations/$series") : [];
+    }
+
+    /**
      * Sorted paths make the first complete occurrence of a flattened ID deterministic.
      * @return iterable<array{string, string}>
      */
@@ -99,12 +121,12 @@ final readonly class ArtworkIndex
      */
     private static function states(string $root, array $character): array
     {
-        $states = self::drawings($root, 'assets/illustrations/states');
+        $states = self::stateDrawings($root, 'states');
         if (!$character) {
             return $states;
         }
         $role = $character['role'];
-        $states = self::drawings($root, 'assets/illustrations/' . $character['illustrations']) + $states;
+        $states = self::stateDrawings($root, $character['illustrations']) + $states;
         foreach ($states as $id => $state) {
             $loop = "assets/{$character['animated']}/$id.svg";
             $still = "assets/{$character['still']}/$id.svg";

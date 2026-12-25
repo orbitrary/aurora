@@ -1,0 +1,25 @@
+{% extends 'layouts/project.html.twig' %}
+
+{% block project_index %}
+  {% set releases = orb_releases(page) %}
+  {% if releases.recommended %}
+    <section class="orb-recommended">
+      <p class="orb-kicker">{{ 'ORB.RELEASE_RECOMMENDED'|t|e }}</p>
+      <h2 class="orb-subhead"><a href="{{ releases.recommended.url|e }}">{{ releases.recommended.title|e }}</a></h2>
+      {% include 'partials/projects/release.html.twig' with {subject: releases.recommended} only %}
+      {% include 'partials/projects/downloads.html.twig' with {subject: releases.recommended} only %}
+    </section>
+  {% endif %}
+  {% if releases.history %}
+    <ol class="orb-register">
+      {% for entry in releases.history %}
+        <li>
+          <a class="orb-subhead" href="{{ entry.url|e }}">{{ entry.title|e }}</a>
+          {% include 'partials/projects/release.html.twig' with {subject: entry} only %}
+        </li>
+      {% endfor %}
+    </ol>
+  {% else %}
+    <p>{{ 'ORB.RELEASES_EMPTY'|t|e }}</p>
+  {% endif %}
+{% endblock %}

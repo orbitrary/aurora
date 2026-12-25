@@ -16,7 +16,7 @@ form:
             header.show_title: {"type":"toggle","label":"ORB.UI.SHOW_TITLE","highlight":1,"default":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
             header.kicker: {"type":"text","label":"ORB.UI.EYEBROW","placeholder":""}
             header.orb.profile: {"type":"select","label":"ORB.UI.TYPOGRAPHY","default":"","options":{"":"ORB.UI.INHERIT","standard":"Standard","compact":"ORB.UI.COMPACT","reading":"ORB.UI.READING"}}
-            header.illustration: {"type":"select","label":"Illustration","default":"","options":{"":"–"},"@data-options":"Grav\\Theme\\Aurora::illustrationOptions"}
+            header.illustration: {"type":"select","label":"Illustration","default":"","options":{"":"–"},"provider":"orb_artwork.aurora.illustration","@data-options":"Grav\\Theme\\Aurora::illustrationOptions"}
             header.image: {"type":"text","label":"ORB.UI.LOCAL_IMAGE","placeholder":""}
             header.alt: {"type":"text","label":"ORB.UI.ALTERNATIVE_TEXT","placeholder":""}
             header.side: {"type":"select","label":"ORB.UI.IMAGE_POSITION","default":"right","options":{"left":"ORB.UI.LEFT","right":"ORB.UI.RIGHT"}}

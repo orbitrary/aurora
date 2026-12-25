@@ -8,17 +8,21 @@ namespace Grav\Theme\Aurora\Preflight;
 final class Page
 {
     public readonly string $template;
+    public readonly string $locale;
 
     /** @param array<array-key, mixed> $header */
     public function __construct(
         private readonly string $file,
         private readonly array $header
     ) {
-        $this->template = $this->resolveTemplate();
+        $name = pathinfo($file, PATHINFO_FILENAME);
+        preg_match('/\.([a-z]{2,3}(?:[-_][a-z0-9]+)*)$/iD', $name, $match);
+        $this->locale = $match[1] ?? '';
+        $this->template = $this->resolveTemplate($this->locale === '' ? $name : basename($name, ".$this->locale"));
     }
 
     /** Respect a template override verbatim. Grav prefixes only inferred module names. */
-    private function resolveTemplate(): string
+    private function resolveTemplate(string $name): string
     {
         $override = $this->header['template'] ?? '';
         if (!is_string($override) || trim($override) !== '') {
@@ -26,8 +30,7 @@ final class Page
         }
         $folder = basename(dirname($this->file));
         $prefix = preg_match('/^(?:[0-9]+\.)?_/', $folder) ? 'modular/' : '';
-        $name = pathinfo($this->file, PATHINFO_FILENAME);
-        return $prefix . preg_replace('/\.[a-z]{2,3}(?:[-_][a-z0-9]+)*$/iD', '', $name);
+        return $prefix . $name;
     }
 
     /** @return list<string> Plugins requested by a page setting or a dedicated layout. */
@@ -71,6 +74,12 @@ final class Page
                 if (isset($feature['header']) || isset($feature['text'])) {
                     yield 'feature-fields' => 'Check features[].header and .text against Aurora’s .title and .body.';
                     break;
+                }
+            }
+        } elseif ($layout === 'release') {
+            foreach (array_values((array)($header['release']['downloads'] ?? [])) as $index => $entry) {
+                if (!empty($entry['file'])) {
+                    yield from $this->media("release.downloads[$index].file", $entry['file']);
                 }
             }
         } elseif ($layout === 'lesson') {

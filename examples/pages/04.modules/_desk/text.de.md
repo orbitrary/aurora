@@ -4,7 +4,7 @@ menu: Material
 anchor: desk
 kicker: Vorbereitung
 side: left
-illustration: studio-brush
+illustration: paper-field-foldout
 action: Beobachtungsbogen öffnen
 url: /print
 ---

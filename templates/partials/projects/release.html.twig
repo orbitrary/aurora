@@ -1,0 +1,8 @@
+{% set release = subject.header.release %}
+{% set channels = {stable: 'ORB.PROJECT_STABLE', preview: 'ORB.PROJECT_PREVIEW', dev: 'ORB.RELEASE_DEV'} %}
+{% set channel = release.channel ?? 'stable' %}
+<div class="orb-project-facts orb-caption">
+  {% if release.version and release.version is not iterable %}<code>{{ release.version|e }}</code>{% endif %}
+  {% if channel is not iterable and channels[channel] is defined %}<span>{{ channels[channel]|t|e }}</span>{% endif %}
+  <time datetime="{{ subject.date|date('Y-m-d') }}">{{ subject.date|date('ORB.DATE_FORMAT'|t) }}</time>
+</div>

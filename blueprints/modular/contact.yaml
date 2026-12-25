@@ -16,4 +16,4 @@ form:
             header.show_title: {"type":"toggle","label":"ORB.UI.SHOW_TITLE","highlight":1,"default":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}}
             header.kicker: {"type":"text","label":"ORB.UI.EYEBROW","placeholder":""}
             header.orb.profile: {"type":"select","label":"ORB.UI.TYPOGRAPHY","default":"","options":{"":"ORB.UI.INHERIT","standard":"Standard","compact":"ORB.UI.COMPACT","reading":"ORB.UI.READING"}}
-            header.links: {"type":"list","label":"Links","fields":{".icon":{"type":"select","label":"ORB.UI.ICON","default":"","options":{"":"–"},"@data-options":"Grav\\Theme\\Aurora::iconOptions"},".title":{"type":"text","label":"ORB.UI.TITLE","placeholder":""},".url":{"type":"text","label":"ORB.UI.DESTINATION","placeholder":""}}}
+            header.links: {"type":"list","label":"Links","fields":{".icon":{"type":"select","label":"ORB.UI.ICON","default":"","options":{"":"–"},"provider":"orb_artwork.aurora.icon","@data-options":"Grav\\Theme\\Aurora::iconOptions"},".title":{"type":"text","label":"ORB.UI.TITLE","placeholder":""},".url":{"type":"text","label":"ORB.UI.DESTINATION","placeholder":""}}}

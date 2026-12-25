@@ -1,0 +1,12 @@
+{% set spec = subject.header.decision %}
+{% set states = {accepted: 'ORB.DECISION_ACCEPTED', proposed: 'ORB.DECISION_PROPOSED', rejected: 'ORB.DECISION_REJECTED'} %}
+{% set state = spec.status|default('proposed') %}
+<div class="orb-project-facts orb-caption">
+  {% if spec.id and spec.id is not iterable %}<code>{{ spec.id|e }}</code>{% endif %}
+  <time datetime="{{ subject.date|date('Y-m-d') }}">{{ subject.date|date('ORB.DATE_FORMAT'|t) }}</time>
+  {% if record.next %}
+    <span>{{ 'ORB.DECISION_SUPERSEDED'|t|e }}</span>
+  {% elseif state is not iterable and states[state] is defined %}
+    <span>{{ states[state]|t|e }}</span>
+  {% endif %}
+</div>

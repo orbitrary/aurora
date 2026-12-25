@@ -1,0 +1,15 @@
+{% extends 'layouts/project.html.twig' %}
+
+{% block project_summary %}
+  {% set release = page.header.release %}
+  {% include 'partials/projects/release.html.twig' with {subject: page} only %}
+  {% include 'partials/projects/downloads.html.twig' with {subject: page} only %}
+  {% set guide = release.migration is not iterable ? orb_url(release.migration|default('')) : '' %}
+  {% if release.upgrade or guide %}
+    <section class="orb-recommended">
+      <h2 class="orb-subhead">{{ 'ORB.RELEASE_UPGRADE'|t|e }}</h2>
+      {% if release.upgrade %}<p>{{ release.upgrade|e }}</p>{% endif %}
+      {% if guide %}<a href="{{ guide|e }}">{{ 'ORB.RELEASE_MIGRATION'|t|e }}</a>{% endif %}
+    </section>
+  {% endif %}
+{% endblock %}

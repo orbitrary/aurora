@@ -1,0 +1,18 @@
+{% set downloads %}
+  {% for item in subject.header.release.downloads %}
+    {% set url = '' %}
+    {% if item.file and item.file is not iterable %}
+      {# Limit lookup to this page's own files. Indexed Media can fall back to global media. #}
+      {% set url = subject.media.all[item.file].url ?? '' %}
+    {% elseif not item.file and item.url and item.url is not iterable %}
+      {% set url = orb_url(item.url) %}
+    {% endif %}
+    {% set label = item.title|default(item.file|default('')) %}
+    {% if url and label and label is not iterable %}
+      <li><a href="{{ url|e }}"{% if item.file %} download{% endif %}>{{ label|e }}</a></li>
+    {% endif %}
+  {% endfor %}
+{% endset %}
+{% if downloads|trim %}
+  <ul class="orb-project-links orb-label" aria-label="{{ 'ORB.RELEASE_DOWNLOADS'|t|e }}">{{ downloads|raw }}</ul>
+{% endif %}

@@ -20,7 +20,7 @@ form:
             header.orb.search: {"type":"select","label":"ORB.UI.SHOW_SEARCH_CONTROL","default":"","options":{"0":"ORB.UI.NO","1":"ORB.UI.YES","":"ORB.UI.INHERIT"}}
             header.orb.breadcrumbs: {"type":"select","label":"ORB.UI.SHOW_BREADCRUMBS","default":"","options":{"0":"ORB.UI.NO","1":"ORB.UI.YES","":"ORB.UI.INHERIT"}}
             header.orb.comments.enabled: {"type":"select","label":"ORB.UI.SHOW_THEME_COMMENT_AREA","default":"","options":{"0":"ORB.UI.NO","1":"ORB.UI.YES","":"ORB.UI.INHERIT"}}
-            header.orb.state: {"type":"select","label":"ORB.UI.EMPTY_STATE","default":"","options":{"":"–"},"@data-options":"Grav\\Theme\\Aurora::stateOptions"}
+            header.orb.state: {"type":"select","label":"ORB.UI.EMPTY_STATE","default":"","options":{"":"–"},"provider":"orb_artwork.aurora.state","@data-options":"Grav\\Theme\\Aurora::stateOptions"}
             header.orb.style: {"type":"select","label":"ORB.UI.STYLE","default":"","options":{"":"ORB.UI.INHERIT","illustration":"Illustration"}}
             header.orb.state_title: {"type":"text","label":"ORB.UI.CUSTOM_TITLE","placeholder":""}
             header.orb.state_body: {"type":"textarea","label":"ORB.UI.DESCRIPTION","rows":4}
