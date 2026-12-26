@@ -831,13 +831,13 @@ ORB_ART:
         CATEGORY: "Ferne Welten"
         ALT: "Häuser säumen den oberen Rand geschwungener Terrassen über einem Wasserbecken."
       "PLACES_TERRACE_OBSERVATORY":
-        TITLE: "Terrassenobservatorium"
+        TITLE: "Geysire auf dem Eismond"
         CATEGORY: "Ferne Welten"
-        ALT: "Ein Stufenweg führt zur Kuppel einer Sternwarte unter einer Mondsichel."
+        ALT: "Aus blauen Spalten eines Eismonds steigen Fontänen aus Eiskristallen vor einem Ringplaneten auf."
       "PLACES_TIDAL_STATION":
-        TITLE: "Gezeitenstation"
+        TITLE: "Wrack im Sternensand"
         CATEGORY: "Ferne Welten"
-        ALT: "Eine Station mit Dachantenne steht auf drei Stelzen über dem Wasser."
+        ALT: "Dünen wandern über ein zerbrochenes Raumschiff. Zwei Sonnen beleuchten die Kanzel und die freiliegenden Spanten."
       "PLACES_UMBRA_RAIL":
         TITLE: "Trasse im Kernschatten"
         CATEGORY: "Ferne Welten"
@@ -879,9 +879,9 @@ ORB_ART:
         CATEGORY: "Himmelsgärten"
         ALT: "Kantige Blütenblätter an einem gebogenen Stängel richten sich auf einen hellen Stern aus."
       "FLORA_VIOLET_CANOPY":
-        TITLE: "Violettes Blätterdach"
+        TITLE: "Kometenkelch"
         CATEGORY: "Himmelsgärten"
-        ALT: "Zwischen den breiten Blättern eines verzweigten Baums scheint eine Mondsichel hindurch."
+        ALT: "Eine leuchtende Blüte fängt Lichtkörner aus dem Schweif eines vorbeiziehenden Kometen auf."
       "FAUNA_CRANE_REFLECTION":
         TITLE: "Kranichspiegelung"
         CATEGORY: "Formen am Himmel"

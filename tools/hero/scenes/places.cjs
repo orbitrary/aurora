@@ -159,9 +159,9 @@ module.exports=({p,b,w,a,h,j,k,t,f,l,e,slate,teal,lilac,spark,ink,shade,steel,st
   glints(star(w,391,182,0.48)+star(w,452,155,0.51)+star(spark,499,146,0.4)+star(spark,551,143,0.45)+
    star(spark,529,181,0.52)+star(spark,464,203,0.36))),
 
- scene('terrace-observatory','Terrace observatory','Terrassenobservatorium',
-  'A stepped path leads to an observatory dome beneath a crescent moon.',
-  'Ein Stufenweg führt zur Kuppel einer Sternwarte unter einer Mondsichel.',11,
+ scene('terrace-observatory','Plumes of ice','Geysire auf dem Eismond',
+  'Plumes of ice crystals rise from blue fissures beneath a ringed planet.',
+  'Aus blauen Spalten eines Eismonds steigen Fontänen aus Eiskristallen vor einem Ringplaneten auf.',11,
   star(p,371,96,0.42)+e(p,433,48,1.4)+e(b,580,59,1)+
   f(a,'M0 187L169 192 267 179 355 159 406 124 471 127 515 90 600 74V220H0Z')+
   f(j,'M0 214L224 207 306 191 369 172 430 177 487 148 540 156 600 122V220H0Z')+
@@ -181,9 +181,9 @@ module.exports=({p,b,w,a,h,j,k,t,f,l,e,slate,teal,lilac,spark,ink,shade,steel,st
   glints(star(w,525,114,0.72)+star(w,532,148,0.56)+star(w,452,194,0.55)+star(w,414,207,0.39)+
    star(w,544,119,0.3)+star(spark,515,86,0.45))),
 
- scene('tidal-station','Tidal station','Gezeitenstation',
-  'A station with a rooftop antenna stands on three stilts above the water.',
-  'Eine Station mit Dachantenne steht auf drei Stelzen über dem Wasser.',14,
+ scene('tidal-station','Buried in stardust','Wrack im Sternensand',
+  'Windblown dunes cover a broken starship. Its cabin and exposed ribs catch the light of two suns.',
+  'Dünen wandern über ein zerbrochenes Raumschiff. Zwei Sonnen beleuchten die Kanzel und die freiliegenden Spanten.',14,
   star(p,353,80,0.42)+e(p,463,58,1.4)+e(b,576,77,1)+
   f(a,'M259 220Q424 161 600 92V220Z')+
   e(h,504,114,77)+

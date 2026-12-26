@@ -7,8 +7,9 @@ module.exports=['Energy','Energie',[
     l('M50 72V93M24 93H76',B,6)+m(8,i=>g(45*i,l('M28 0V6',V,3),28,22))+d(28,22,11)+p('M18 37H82L98 77H2Z')+w('M39 37L33 77M61 37L67 77M12 56H88',3)],
   ['hydro','Reservoir','Stausee',4,
     m(3,i=>t(0,i*11,l('M3 62Q14 53 24 62T46 62T68 62T92 62',B,6)))+p('M14 48L4 13H96L86 48Z')+w('M32 17V41M50 17V41M68 17V41')],
-  ['cycle','Material cycle','Wertstoffkreislauf',11,
-    m(3,i=>g(i*120,p('M7 56L31 16Q40 3 57 13L67 27L76 23L73 46L50 40L58 35L46 18L23 65Z',i===1?B:V),50,55))+s(50,55,10)],
+  ['cycle','Material cycle','Wertstoffkreislauf',4,
+    m(3,i=>g(i*120,p('M24 31L40 6Q50-7 60 6L70 23L78 18L74 43L49 35L56 31L50 20L38 39Z',i===1?B:V),50,55))+
+    s(50,55,11,B),-4,.995],
   ['battery','Charge level','Ladezustand',18,
     b(5,24,80,54,9)+b(87,37,9,28,4,B)+b(13,31,64,40,4,W)+b(18,36,32,30,3,B)+p('M63 27L38 53H51L43 76L69 47H56Z'),-19],
   ['plug','Power plug','Netzstecker',5,
@@ -45,10 +46,14 @@ module.exports=['Energy','Energie',[
     center(81,54.5,1.0795,l('M69 30H52Q44 30 44 42V64Q44 73 53 73H70M90 73H110Q119 73 119 64V41Q119 30 108 30H92',B,5)+
       p('M66 24H95V76L81 85L66 76Z')+u('M71 33H90V66L81 73L71 66Z')+l('M81 38V62M77 57L81 63L85 57',B,2.5)+
       v('M49 52L44 46L38 52M113 53L119 59L124 53',2.2)+d(81,78,2)),0,1.06],
-  ['solar-lens','Concentrated sunlight','Gebündeltes Sonnenlicht',16,
-    center(74.5,52.5,1.172,d(40,33,12,V)+l('M47 31L82 39L103 65M45 39L78 47L103 65',B,2)+
-      p('M82 27Q100 44 80 61Q72 50 82 27Z')+w('M83 32Q89 46 81 55',1.92)+q('M92 67L108 61L121 67L109 74Z')+
-      p('M92 67L109 74L121 67L121 76L109 84L92 77Z')+d(105,67,2.5,W))],
+  ['solar-lens','Concentrated sunlight','Gebündeltes Sonnenlicht',0,
+    d(11,50,17,V)+
+    m(5,i=>g(-45*i,l('M11 20V26',V,4),11,50))+
+    l('M25 31H49L90 50L49 69H25M34 50H92',B,4.7)+
+    p('M50 7Q28 50 50 93Q72 50 50 7Z')+
+    w('M49 32Q44 50 49 67',3.3)+
+    b(101,26,12,48,3)+
+    d(93,50,12,W)+s(93,50,11,V),23,.95],
   ['sunlight-vault','Rooftop light storage','Lichtspeicher auf dem Dach',5,
     d(25,19,10)+l('M25 4v-5',B,3)+m(7,i=>g(45+45*i,l('M25 4v-5',B,3),25,19))+l('M39 33L55 57M48 33L65 56',B,3)+
       p('M7 60H95L83 88H16Z')+q('M8 53L40 40L47 53ZM64 38L88 28L94 53H75Z')+w('M29 73H65')+d(78,73,4,W)],

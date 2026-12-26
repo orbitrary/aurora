@@ -188,9 +188,9 @@ module.exports=({dark,p,b,g,w,a,h,j,k,t,f,l,e,o,slate,teal,lilac,spark,ink,shade
   glints(star(w,486,134,0.85)+star(w,547,70,0.45)+star(spark,449,107,0.38)+star(w,563,66,1.16)+
    l(k,'M486 135L557 73M501 137L542 160 599 166',1.65))),
 
- scene('violet-canopy','Violet canopy','Violettes Blätterdach',
-  'A crescent moon peeks between the broad leaves of a branching tree.',
-  'Zwischen den breiten Blättern eines verzweigten Baums scheint eine Mondsichel hindurch.',13,
+ scene('violet-canopy','Comet cup','Kometenkelch',
+  'A luminous bloom catches grains of light from the tail of a passing comet.',
+  'Eine leuchtende Blüte fängt Lichtkörner aus dem Schweif eines vorbeiziehenden Kometen auf.',13,
   star(p,365,87,0.42)+e(p,429,46,1.4)+e(b,581,62,1)+
   f(a,'M0 200Q183 197 286 184L363 139 422 153 473 134 551 149 600 123V220H0Z')+
   f(j,'M0 214L192 214 294 194 363 176 414 181 475 153 530 160 600 141V220H0Z')+

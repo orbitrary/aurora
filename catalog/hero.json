@@ -2278,25 +2278,25 @@
   },
   {
     "id": "places-terrace-observatory",
-    "title": "Terrace observatory",
-    "title_de": "Terrassenobservatorium",
+    "title": "Plumes of ice",
+    "title_de": "Geysire auf dem Eismond",
     "category": "Distant worlds",
     "category_de": "Ferne Welten",
     "path": "assets/hero/places/terrace-observatory-light.svg",
     "dark": "assets/hero/places/terrace-observatory-dark.svg",
-    "alt": "A stepped path leads to an observatory dome beneath a crescent moon.",
-    "alt_de": "Ein Stufenweg führt zur Kuppel einer Sternwarte unter einer Mondsichel."
+    "alt": "Plumes of ice crystals rise from blue fissures beneath a ringed planet.",
+    "alt_de": "Aus blauen Spalten eines Eismonds steigen Fontänen aus Eiskristallen vor einem Ringplaneten auf."
   },
   {
     "id": "places-tidal-station",
-    "title": "Tidal station",
-    "title_de": "Gezeitenstation",
+    "title": "Buried in stardust",
+    "title_de": "Wrack im Sternensand",
     "category": "Distant worlds",
     "category_de": "Ferne Welten",
     "path": "assets/hero/places/tidal-station-light.svg",
     "dark": "assets/hero/places/tidal-station-dark.svg",
-    "alt": "A station with a rooftop antenna stands on three stilts above the water.",
-    "alt_de": "Eine Station mit Dachantenne steht auf drei Stelzen über dem Wasser."
+    "alt": "Windblown dunes cover a broken starship. Its cabin and exposed ribs catch the light of two suns.",
+    "alt_de": "Dünen wandern über ein zerbrochenes Raumschiff. Zwei Sonnen beleuchten die Kanzel und die freiliegenden Spanten."
   },
   {
     "id": "places-umbra-rail",
@@ -2410,14 +2410,14 @@
   },
   {
     "id": "flora-violet-canopy",
-    "title": "Violet canopy",
-    "title_de": "Violettes Blätterdach",
+    "title": "Comet cup",
+    "title_de": "Kometenkelch",
     "category": "Celestial gardens",
     "category_de": "Himmelsgärten",
     "path": "assets/hero/flora/violet-canopy-light.svg",
     "dark": "assets/hero/flora/violet-canopy-dark.svg",
-    "alt": "A crescent moon peeks between the broad leaves of a branching tree.",
-    "alt_de": "Zwischen den breiten Blättern eines verzweigten Baums scheint eine Mondsichel hindurch."
+    "alt": "A luminous bloom catches grains of light from the tail of a passing comet.",
+    "alt_de": "Eine leuchtende Blüte fängt Lichtkörner aus dem Schweif eines vorbeiziehenden Kometen auf."
   },
   {
     "id": "fauna-crane-reflection",

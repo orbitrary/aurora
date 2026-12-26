@@ -831,13 +831,13 @@ ORB_ART:
         CATEGORY: "Distant worlds"
         ALT: "Buildings line the upper rim of curved terraces above a pool."
       "PLACES_TERRACE_OBSERVATORY":
-        TITLE: "Terrace observatory"
+        TITLE: "Plumes of ice"
         CATEGORY: "Distant worlds"
-        ALT: "A stepped path leads to an observatory dome beneath a crescent moon."
+        ALT: "Plumes of ice crystals rise from blue fissures beneath a ringed planet."
       "PLACES_TIDAL_STATION":
-        TITLE: "Tidal station"
+        TITLE: "Buried in stardust"
         CATEGORY: "Distant worlds"
-        ALT: "A station with a rooftop antenna stands on three stilts above the water."
+        ALT: "Windblown dunes cover a broken starship. Its cabin and exposed ribs catch the light of two suns."
       "PLACES_UMBRA_RAIL":
         TITLE: "Umbra rail"
         CATEGORY: "Distant worlds"
@@ -879,9 +879,9 @@ ORB_ART:
         CATEGORY: "Celestial gardens"
         ALT: "Angular petals on a curved stem turn towards a bright star."
       "FLORA_VIOLET_CANOPY":
-        TITLE: "Violet canopy"
+        TITLE: "Comet cup"
         CATEGORY: "Celestial gardens"
-        ALT: "A crescent moon peeks between the broad leaves of a branching tree."
+        ALT: "A luminous bloom catches grains of light from the tail of a passing comet."
       "FAUNA_CRANE_REFLECTION":
         TITLE: "Crane reflection"
         CATEGORY: "Forms in the sky"

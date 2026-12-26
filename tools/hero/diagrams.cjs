@@ -180,21 +180,7 @@ charts.push(scene('peak','Winter triangle','Winterdreieck',
  field.push(scene('compass','The northern cape','Das Nordkap',
   'A compass rose rises out of a blue inlet. Its needle continues as the route to a single star.',
   'Eine Windrose erhebt sich über einer blauen Bucht. Die Nadel weist den Weg zu einem einzelnen Stern.',
-  stage(
-   ground(mist,'M0 366Q620 410 787 211Q944 31 1200 39'),
-   f(sky,'M582 344Q825 269 898 154Q967 48 1165 43Q1045 85 948 216L795 340Z'),
-   e(indigo,877,241,129)+e(violet,877,241,109),
-   o(p,877,241,132,132,3)+wheel(121,877,241,foam,36,10),
-   rep(4,i=>t(877,241,f(foam,'M0 -90L9 -10L0 0L-8 -10Z'),i*90)),
-   t(877,241,f(p,'M-27 0L0 -155L26 0L0 133Z')+f(b,'M0 -155L26 0L0 133Z')+f(w,'M-27 0L0 -155V0Z'),43)+
-    e(w,877,241,11)+e(slate,877,241,5),
-   l(b,'M987 123L1062 42',2,'3 6'),
-   layer(star(1062,42,27,p)+star(1062,42,11,w)+lights([1000,68,4,b],[1156,115,3,b],[723,156,6,p]),'north'),
-   ground(sea,'M0 373L526 333L666 308L766 325L919 314L1200 315'),
-   f(foam,'M869 314H928L844 324L900 326L779 338L841 343L692 376L752 355L691 352L794 330L781 323Z'),
-   ground(slate,'M0 389L414 364L655 311L752 330L576 377L810 412L1076 255L1200 244'),
-   ground(deep,'M0 387L512 377L784 440H876L1147 301L1200 314')
-  ),'pulse','north'))
+  require('./northern-cape.cjs')(ink(art)),'pulse','north'))
  field.push(scene('radar','The returning echo','Das Echo',
   'A scan from a station on the coast catches a small craft between two meteor trails.',
   'Der Suchstrahl einer Küstenstation erfasst ein Schiff zwischen zwei Meteorspuren.',

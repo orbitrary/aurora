@@ -2,6 +2,14 @@
 
 Each entry in the [panorama catalogue](../catalog/hero.json) has a stable `id`, a light drawing in `path` and a night drawing in `dark`. Titles, categories and alternative text are available in English and German. To add your own trusted pair without a Node.js build, follow [Site artwork](Artwork.md).
 
+Aurora includes 300 panoramas in 15 categories. The following three scenes have new subjects under their existing IDs. Pages that use these IDs show the new artwork automatically.
+
+| Scene | ID | Light and dark drawings |
+| --- | --- | --- |
+| Plumes of ice | `places-terrace-observatory` | [Light](../assets/hero/places/terrace-observatory-light.svg) · [Dark](../assets/hero/places/terrace-observatory-dark.svg) |
+| Buried in stardust | `places-tidal-station` | [Light](../assets/hero/places/tidal-station-light.svg) · [Dark](../assets/hero/places/tidal-station-dark.svg) |
+| Comet cup | `flora-violet-canopy` | [Light](../assets/hero/flora/violet-canopy-light.svg) · [Dark](../assets/hero/flora/violet-canopy-dark.svg) |
+
 ## Choose a panorama
 
 Use **Panorama** in the editor for a standard page, blog, article or hero module. The example below places live text over [Starlight lagoon](../assets/hero/veil/lagoon-light.svg). Aurora switches to the [night drawing](../assets/hero/veil/lagoon-dark.svg) when the mode changes.
@@ -54,10 +62,11 @@ Start with one visible relationship. The star and reflection in [Starlight lagoo
 
 ## Edit a bundled drawing
 
-Find the ID in the catalogue. The scene sources in [tools/hero](../tools/hero/) are grouped by subject.
+Find the ID in the catalogue and follow its `path`. For `assets/hero/veil/lagoon-light.svg`, look up `[lagoon v wash]` in [plates/veil.art](../tools/hero/plates/veil.art). A matching section determines the final layer order in both modes. The scene registration supplies the bilingual captions and any retained geometry. A scene without a matching section uses its registered drawing directly.
 
 | File | Subjects |
 | --- | --- |
+| [plates/](../tools/hero/plates/) | Final compositions on a 600 × 220 grid, grouped by the folder in the asset path |
 | `light.cjs` | Nebulae, light and seasons |
 | `voyage.cjs` | Flight, signals and places |
 | `wild.cjs` | Plants, animals and minerals |
@@ -65,9 +74,24 @@ Find the ID in the catalogue. The scene sources in [tools/hero](../tools/hero/) 
 | `horizons.cjs` | Worlds, weather and distances |
 | [scenes/](../tools/hero/scenes/) | Additional drawings for each of the fifteen categories, grouped by category ID |
 
-For example, find `relay-reflector-floe` in [scenes/relay.cjs](../tools/hero/scenes/relay.cjs). These files use a 600 × 220 grid. The [scene helpers](../tools/hero/glint-ink.cjs) scale the drawing to the full frame and group the moving details. Pass the loop duration in seconds to `scene`.
+For example, `relay-reflector-floe` combines [the registered scene](../tools/hero/scenes/relay.cjs) with the `reflector-floe` section in [relay.art](../tools/hero/plates/relay.art). Check both files before reordering groups.
+
+### Read a composition
+
+The header contains the slug, the palette key `v` and a motion preset. The [compositor](../tools/hero/plates/compose.cjs) reads marks in drawing order, one per line or separated by a vertical bar. The grid doubles to 1200 × 440 on export.
+
+| Example | Meaning |
+| --- | --- |
+| `=0:3`, `=3`, `=4:` | Keep the first three top-level shapes or groups, the fourth alone, or all from the fifth onwards. Indices start at zero and the upper bound is exclusive. The background is separate. |
+| `=6 10 -6 .97` | Move layer 6 by 10 units horizontally and −6 vertically, with a scale of 0.97. A final angle is optional. |
+| `pM350 150L380 140L400 170Z`, `p1M350 150L380 140` | Use a colour key and an SVG path for a surface, or insert a stroke width for a line. See [ink.cjs](../tools/hero/plates/ink.cjs). |
+| `@halo c 461 105 27 .17` | Call a [drawing helper](../tools/hero/plates/motifs.cjs) with colour keys or numbers. |
+| `?`, `!`, `^60 ` | Limit a mark to day or night, or set its opacity to 60%. |
+| `~`, `+` | Apply the header's motion to a mark or follow the first moving layer of the registered drawing. Join marks with `&` to group them. |
 
 Edit the source geometry and its English and German descriptions. Bind a motion preset from [output.cjs](../tools/hero/output.cjs) to a named group with no fixed transform. Keep the layer and timing consistent across modes. Follow the [loop checks](Motion.md#check-a-loop).
+
+### Export the drawing
 
 Run the following from the Aurora directory for a single existing scene. Substitute its ID for `veil-lagoon`.
 
@@ -76,9 +100,10 @@ node tools/hero/build.cjs --only veil-lagoon
 node tools/system/artwork.cjs
 node tools/hero/check.cjs
 php tools/tests/motion.php
+npm run build
 ~~~
 
-The targeted export updates the pair and its catalogue entry. To include a new scene from the source files, omit `--only veil-lagoon`. The artwork command exports the catalogue text as Grav translations. Append `--check` to either builder to compare outputs without writing. After installing the changes, run `php bin/grav clearcache` from the Grav root to refresh the editor choices.
+The targeted export updates the pair and its catalogue entry. Register a new scene in its category and omit `--only veil-lagoon` for the first export. An `.art` section alone does not create a catalogue entry. The artwork command exports the catalogue text as Grav translations. Append `--check` to either Node.js builder to compare outputs without writing. Rebuild CSS after changing catalogue text and review the result. After installation, run `php bin/grav clearcache` from the Grav root to refresh the editor choices.
 
 ## Use the artwork outside the theme
 

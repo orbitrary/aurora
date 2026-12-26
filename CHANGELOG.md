@@ -2,7 +2,9 @@
 
 ## [Unreleased]
 
-### Added
+### v0.1.2
+
+#### Added
 
 - Publish projects, release histories with recommended downloads and linked architecture decisions.
 - Add migration guides, single-page glossaries and text comparisons to versioned manuals.
@@ -11,7 +13,12 @@
 - Browse local artwork in Admin 2 and check artwork references, release files and decision links before publishing.
 - Compare a local CSS build with the shipped stylesheet using an optional read-only command.
 
-### Fixed
+#### Changed
+
+- Redraw 299 panorama pairs and 56 illustrations while keeping existing artwork IDs and paths. Plumes of ice, Buried in stardust and Comet cup replace three scenes under their original IDs.
+- Update the English and German panorama descriptions and document how to edit layered drawings and verify both brightness modes.
+
+#### Fixed
 
 - Open the correct tabs and disclosures for encoded fragment links.
 - Let long Breadcrumbs plugin paths wrap without covering the page title.
