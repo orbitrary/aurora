@@ -53,7 +53,7 @@ To check the optional plugin templates with Grav’s Twig parser, run `php tools
 
 ## Run the Grav integration tests
 
-Start with a clean site with Aurora installed and no artwork or translation overrides. Run these commands from Aurora, replacing `/path/to/grav` with the Grav root.
+Start with a clean site with Aurora installed and no artwork or translation overrides. Enable English and German as in the [demo configuration](../examples/config/system.yaml) before running the language switcher check. Grav sets up multilingual routing at startup. Run these commands from Aurora, replacing `/path/to/grav` with the Grav root.
 
 ~~~sh
 php tools/tests/artwork.php /path/to/grav
@@ -108,7 +108,7 @@ In another terminal, switch to the Aurora directory. Replace the example address
 node tools/tests/smoke.cjs http://127.0.0.1:8000
 ~~~
 
-The script checks 15 routes per language, including the field guide palette, API reference, course and static footer settings. It follows the asset URLs in the rendered pages to check the local stylesheet and deferred scripts.
+The script checks 24 routes per language, including the home panorama, field guide palette, project releases, service status, API reference, course and static footer settings. It follows the asset URLs in the rendered pages to check the local stylesheet and deferred scripts.
 
 Test first with separate files. Then enable Grav’s native pipelines in `user/config/system.yaml`, clear the cache and repeat the route and browser checks. Restore the original settings afterwards.
 

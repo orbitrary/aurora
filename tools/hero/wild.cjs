@@ -359,20 +359,7 @@ function facets({ink,shade,ridge,blue,ice,light,iris,slope,stars,plate,layer,p,b
    layer(rock(665,320,18,i,blue)+rock(732,314,26,b,shade)+rock(804,268,16,i,iris)+
     rock(874,247,45,p,iris)+rock(942,198,11,ice,b)+rock(1021,144,72,i,blue)+rock(1143,94,33,p,shade)+
     stars([705,299,5,p],[834,291,4],[939,180,4],[977,243,9],[1131,62,4]),'shards')
- const prism=stars([762,149,3],[1060,46,6],[874,58,2],[1141,291,4])+
-   slope(a,'M0 422L705 303L971 203L1200 84')+
-   slope(i,'M0 403L690 300L879 291L1200 84')+
-   slope(k,'M0 387L654 314L901 326L1200 185')+
-   f(iris,'M701 367L908 82L1084 359Z')+
-   f(b,'M908 82L1084 359L870 352Z')+
-   f(ice,'M908 82L745 322L880 281Z')+
-   f(shade,'M880 281L1025 347L753 346Z')+
-   f(p,'M981 202L1200 115V147L993 224Z')+
-   f(blue,'M994 224L1200 153V191L1007 244Z')+
-   f(ice,'M1008 244L1200 199V232L1021 264Z')+
-   layer(f(w,'M584 174L806 218L978 202L1020 263L802 228Z')+sp(606,181,22,w)+sp(809,225,17,w),'spectrum')+
-   slope(shade,'M0 416L579 358L715 349L857 324L992 351L1200 313')+
-   f(ink,'M634 440L764 378L889 360L857 393L1200 363V440Z')
+ const prism=require('./split-light.cjs')({ink,shade,ridge,blue,ice,light,iris,slope,stars,layer,p,b,w,a,h,i,j,f,l,e,sp})
  const cube=stars([735,122,6],[791,235,2],[1154,205,5,p])+
    slope(a,'M0 397L590 341L1200 87')+
    slope(j,'M0 420L778 338L1200 129')+

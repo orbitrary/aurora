@@ -20,6 +20,8 @@ An article or text module uses the top-level `illustration` key instead. A text 
 | Subject | ID | Source |
 | --- | --- | --- |
 | Shuttle | `flight-shuttlecraft` | [Spaceflight](../assets/illustrations/flight/shuttlecraft.svg) |
+| Branching silt delta | `earth-silt-delta` | [Landscapes](../assets/illustrations/earth/silt-delta.svg) |
+| Switching yard | `transit-switchyard` | [Transport](../assets/illustrations/transit/switchyard.svg) |
 | Owl | `fauna-owl` | [Wildlife](../assets/illustrations/fauna/owl.svg) |
 | Dashboard | `interface-dashboard` | [Interface](../assets/illustrations/interface/dashboard.svg) |
 | Headphones | `sound-phones` | [Music](../assets/illustrations/sound/phones.svg) |
@@ -60,7 +62,7 @@ Inline drawings inherit the page palette. External SVG images use the colours st
 
 Edit the appropriate numbered series file under [tools/illustrations](../tools/illustrations/). Follow [01-flight.cjs](../tools/illustrations/01-flight.cjs) and the [drawing primitives](../tools/illustrations/primitives.cjs). Each entry supplies a slug, English and German titles, a nebula index from 0 to 19, geometry, and optional rotation and scale. The filename after the number determines the directory and ID prefix. Keep that prefix and all published IDs stable.
 
-Use `center(x, y, scale, shape)` to place an asymmetric subject's visual centre at (50, 50). Use `soft(opacity, shape)` for translucent details.
+Use `center(x, y, scale, shape)` to place an asymmetric subject's visual centre at (50, 50). Use `soft(opacity, shape)` for translucent details. Check the gaps between branches in [the delta](../tools/illustrations/04-earth.cjs) and between rails in [the switching yard](../tools/illustrations/09-transit.cjs) at thumbnail size.
 
 ## Draw a matching icon
 
@@ -87,6 +89,6 @@ node tools/icons/build.cjs
 node tools/icons/build.cjs --check
 ~~~
 
-Run `node tools/system/artwork.cjs` to export the English and German text for Grav. Review the generated files alongside the source. Clear the Grav cache after installation to refresh the editor choices.
+Run `node tools/system/artwork.cjs` to export the English and German text for Grav, then `npm run build` to refresh CSS. Review the generated files alongside the source. Clear the Grav cache after installation to refresh the editor choices.
 
 [Panoramas](Hero.md) · [Empty states](States.md) · [Back to Aurora](../README.md)

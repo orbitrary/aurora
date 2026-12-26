@@ -1,6 +1,6 @@
 # SVG motion
 
-Open **Identity → Enable SVG animations** in Aurora’s settings, or set `svg_motion: true` in `user/config/themes/aurora.yaml`. The default is off. This single setting applies to all layouts, including static pages. Visitors who prefer reduced motion and readers printing a page see the still version of supported artwork.
+Open **Identity → Enable SVG animations** in Aurora’s settings, or set `svg_motion: true` in `user/config/themes/aurora.yaml`. The default is off. This single setting applies to all layouts, including static pages. Reduced motion keeps the drawing still. The print layout hides the decorative panorama and retains the heading and text. Other supported inline drawings print at rest.
 
 ## What the setting controls
 
