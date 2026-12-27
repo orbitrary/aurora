@@ -7,6 +7,7 @@ declare(strict_types=1);
 use Grav\Common\Config\Config;
 use Grav\Common\Grav;
 use Grav\Theme\Aurora\Editor;
+use Grav\Theme\Aurora\FontCatalog;
 use Grav\Theme\Aurora\LineDiff;
 use Twig\Environment;
 use Twig\Loader\ArrayLoader;
@@ -21,6 +22,7 @@ if (PHP_SAPI !== 'cli' || $argc !== 2 || !is_file($argv[1] . '/vendor/autoload.p
 }
 require __DIR__ . '/cli.php';
 require $argv[1] . '/vendor/autoload.php';
+require __DIR__ . '/../../src/FontCatalog.php';
 require __DIR__ . '/../../src/Editor.php';
 require __DIR__ . '/../../src/LineDiff.php';
 
@@ -40,6 +42,7 @@ $render = static function (bool $highlight) use ($templates): Environment {
     $twig = new Environment($loader, ['cache' => false, 'strict_variables' => true, 'autoescape' => 'html']);
     $twig->addFilter(new TwigFilter('t', static fn(string $key): string => $key));
     $twig->addFunction(new TwigFunction('orb_file_tree', [Editor::class, 'fileTree']));
+    $twig->addFunction(new TwigFunction('orb_font_slug', [FontCatalog::class, 'slug']));
     $twig->addFunction(new TwigFunction('orb_diff', [LineDiff::class, 'compare']));
     $twig->addFunction(new TwigFunction('orb_has_filter', static fn(string $name): bool =>
         isset($twig->getFilters()[$name])));
@@ -134,11 +137,56 @@ $grav['config']->set($setting, ['orb-icon' => ['output' => 'site']]);
 Editor::register($grav);
 Editor::register($grav);
 $definitions = $grav['config']->get($setting);
-$expect(count($definitions) === 11 && $definitions['orb-icon']['output'] === 'site', 'Keep site shortcodes');
+$expect(count($definitions) === 15 && $definitions['orb-icon']['output'] === 'site', 'Keep site shortcodes');
 foreach ($definitions as $item) {
     if (isset($item['template'])) {
         $expect(is_file("$templates/{$item['template']}"), 'Registered template exists');
     }
+}
+$shortcodes = array_column($definitions, 'template', 'name');
+$expect(!isset($shortcodes['color']), 'Leave the colour tag to Shortcode Core');
+$key = $twig->render($shortcodes['kbd'], ['content' => 'Ctrl']);
+$expect($key === '<kbd>Ctrl</kbd>', 'Keep punctuation adjacent to keyboard input');
+$unit = $twig->render($shortcodes['nowrap'], ['content' => '<em>12.5</em> km']);
+$expect($unit === '<span class="orb-nowrap"><em>12.5</em> km</span>', 'Keep formatted quantities together');
+$abbr = $shortcodes['abbr'];
+$meaning = 'Hypertext Markup Language';
+$html = $twig->render($abbr, ['content' => 'HTML', 'shortcode' => ['bbCode' => $meaning]]);
+$expect($html === "<abbr title=\"$meaning\">HTML</abbr>", 'Expand an abbreviation from BBCode');
+$html = $twig->render($abbr, ['content' => 'A', 'params' => ['title' => ' A "quote" & <tag> ']]);
+$expect($html === '<abbr title="A &quot;quote&quot; &amp; &lt;tag&gt;">A</abbr>', 'Escape a named expansion');
+foreach ([null, '   ', ['Invalid']] as $missing) {
+    $html = $twig->render($abbr, ['content' => 'HTML', 'params' => ['title' => $missing]]);
+    $expect($html === '<abbr>HTML</abbr>', 'Omit a missing or invalid expansion');
+}
+foreach (['kbd', 'nowrap', 'abbr'] as $name) {
+    $expect($twig->render($shortcodes[$name], ['content' => '']) === '', "Skip empty $name elements");
+}
+$font = $shortcodes['font'];
+$text = ' <em>Orbit</em> &amp; sky ';
+$body = ['content' => $text, 'params' => []];
+$bbCode = new class {
+    public function getBbCode(): string
+    {
+        return 'Sora';
+    }
+};
+$span = $twig->render($font, $body + ['shortcode' => $bbCode]);
+$expect($span === '<span data-orb-font="sora">' . $text . '</span>', 'Keep inline formatting in [font="Sora"]');
+foreach (FontCatalog::families() as $id => $family) {
+    $span = $twig->render($font, ['params' => ['family' => $family]] + $body);
+    $expect($span === "<span data-orb-font=\"$id\">$text</span>", "Resolve the Editor Pro family $family");
+}
+foreach (['%sans', '%heading', '%heading-hero', '%serif', '%mono'] as $role) {
+    $span = $twig->render($font, ['shortcode' => ['bbCode' => $role]] + $body);
+    $expect($span === "<span data-orb-font=\"$role\">$text</span>", "Preserve the theme role $role");
+    $named = $twig->render($font, ['params' => ['family' => $role]] + $body);
+    $expect($named === $span, "Resolve the Editor Pro role $role");
+}
+$invalidFonts = [null, '', 'Unknown', 'Noto Emoji', 'Sora" style="color:red', ['Sora'], 'mono', '%emoji', '%mono;'];
+foreach ($invalidFonts as $invalid) {
+    $plain = $twig->render($font, ['shortcode' => ['bbCode' => $invalid]] + $body);
+    $expect($plain === $text, 'Ignore missing, malformed and unsupported fonts without losing content');
 }
 $panel = $twig->render('shortcodes/orb-tab.html.twig', ['params' => ['title' => '<probe>'], 'content' => '<p>Hi</p>']);
 $tabs = $twig->render('shortcodes/orb-tabs.html.twig', ['content' => $panel]);

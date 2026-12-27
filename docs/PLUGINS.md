@@ -31,7 +31,7 @@ For [edition-specific searches](Versions.md#search-one-edition), keep `docs_scop
 
 ## Shortcode Core
 
-Enable **Shortcode Core 6** to insert [documentation components and artwork](Components.md) in Markdown. Aurora supplies eleven tags for tabs, steps, accordion panels, file trees and artwork. Site definitions with matching names take precedence. Keep Twig processing off in page content.
+Enable **Shortcode Core 6** to insert [documentation components and artwork](Components.md) in Markdown. Aurora supplies fifteen tags for tabs, steps, accordion panels, file trees, artwork and [inline typography](Components.md#format-part-of-a-paragraph). It extends the existing Core colour tag with theme roles. Site definitions with matching names take precedence. Keep Twig processing off in page content.
 
 **Editor Pro** adds these entries to its shortcode picker when Shortcode Core is active. The four artwork fields use the same translated choices as the page editor. **CodeSh** optionally highlights the JSON and HTTP examples on API pages. The API templates also work without any of these plugins.
 
@@ -101,7 +101,7 @@ These packages have a named template, filter, component or configuration entry i
 | [`pagination`](https://github.com/getgrav/grav-plugin-pagination) | [`blog`](../templates/blog.html.twig) | Enable pagination in the blog collection. Test the first, intermediate and last pages as well as an empty collection. |
 | [`readingtime`](https://github.com/getgrav/grav-plugin-readingtime) | [`item`](../templates/item.html.twig) | Enable `widgets.readingtime` for the guarded readingtime filter on articles. Confirm translated units. |
 | [`relatedpages`](https://github.com/getgrav/grav-plugin-relatedpages) | [`partials/integrations/widgets`](../templates/partials/integrations/widgets.html.twig) | Enable `widgets.related`. Configure the plugin to supply `related_pages` on the intended page types. |
-| [`shortcode-core`](https://github.com/getgrav/grav-plugin-shortcode-core) | [`src/Editor.php`](../src/Editor.php) | Enable Shortcode Core 6 with its stack parser. Aurora registers eleven templates and preserves site definitions. |
+| [`shortcode-core`](https://github.com/getgrav/grav-plugin-shortcode-core) | [`src/Editor.php`](../src/Editor.php) | Enable Shortcode Core 6 with its stack parser. Aurora registers fifteen templates and preserves site definitions. |
 | [`simplesearch`](https://github.com/getgrav/grav-plugin-simplesearch) | [`partials/search/simple`](../templates/partials/search/simple.html.twig) | Set `search: simplesearch`. Test scoped and site-wide queries, language changes and the results page. Choose a separate route from TNTSearch. |
 | [`tailwind4`](https://github.com/trilbymedia/grav-plugin-tailwind4) | [`aurora.yaml`](../aurora.yaml) | Review `input`, `output`, `sources` and `safelist_files` under `tailwind4`. Rebuild and verify dynamic classes, including plugin templates. |
 | [`taxonomylist`](https://github.com/getgrav/grav-plugin-taxonomylist) | [`partials/integrations/widgets`](../templates/partials/integrations/widgets.html.twig) | Enable `widgets.taxonomy` on blog pages. Add tag values and verify filtered links. |

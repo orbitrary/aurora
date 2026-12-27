@@ -9,15 +9,20 @@ for(const id in deps)if(JSON.parse(read('node_modules/'+id+'/package.json')).ver
 copy('node_modules/@alpinejs/csp/dist/cdn.min.js','js/vendor/alpine.csp.min.js')
 copy('node_modules/htmx.org/dist/htmx.min.js','js/vendor/htmx.min.js')
 const dest='assets/fonts/'
-const packages={'NunitoSans':['nunito-sans'],'SpaceGrotesk':['space-grotesk'],'Sora':['sora'],'Noto':['noto-sans','noto-serif','noto-emoji','noto-color-emoji'],'IBMPlexMono':['ibm-plex-mono'],'BricolageGrotesque':['bricolage-grotesque'],'CormorantGaramond':['cormorant-garamond'],'Silkscreen':['silkscreen']}
+const {packages,standalone,emojiRange}=require('./fonts.cjs')
 let imports=''
 for(const [folder,items] of Object.entries(packages)){
  const target=dest+folder+'/'
  let css=''
  for(const slug of items){
   const prefix=Object.keys(deps).find(id=>id.endsWith('/'+slug))
+  if(!prefix)throw Error('Missing Fontsource package: '+slug)
   const src='node_modules/'+prefix+'/'
-  const selections=prefix.includes('variable')?['wght','wght-italic']:['400','400-italic','700','700-italic']
+  if(JSON.parse(read(src+'package.json')).license!=='OFL-1.1')throw Error('Expected OFL-1.1: '+slug)
+  // Fontsource 5.3.4 subsets contain only SVG glyphs. The complete face also includes COLRv1.
+  const color=slug==='noto-color-emoji'
+  const styles=prefix.includes('variable')?['wght','wght-italic']:['400','400-italic','700','700-italic']
+  const selections=color?['emoji-400']:styles
   copy(src+'LICENSE',target+slug+'.LICENSE.txt')
   for(const name of selections){
    const file=src+name+'.css'
@@ -26,13 +31,27 @@ for(const [folder,items] of Object.entries(packages)){
     const match=block.match(/url\((?:['"])?\.\/files\/([a-z0-9-]+\.woff2)/)
     if(!match||(!slug.includes('emoji')&&!match[1].includes('-latin-')))continue
     copy(src+'files/'+match[1],target+match[1])
-    css+=block.replaceAll(" Variable'","'").replace(/src:[^;]+;/,'src: url("./'+match[1]+'") format("woff2");')+'\n'
+    const face=block.replaceAll(" Variable'","'").replace(/src:[^;]+;/,'src: url("./'+match[1]+'") format("woff2");')
+    css+=(color?face.replace('}', '  unicode-range: '+emojiRange+';\n}'):face)+'\n'
    }
   }
   if(!css.includes(slug+'-'))throw Error(slug)
  }
  write(target+folder+'.css',css)
  imports+="@import './"+folder+"/"+folder+".css';\n"
+}
+for(const {family,folder} of standalone){
+ const sheet=`${folder}/${folder}.css`
+ write(dest+sheet,`@font-face {
+  font-family: '${family}';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url("./${folder}.woff2") format("woff2");
+  unicode-range: ${emojiRange};
+}
+`)
+ imports+="@import './"+sheet+"';\n"
 }
 const tabler='node_modules/@tabler/icons-webfont/'
 const sheet=read(tabler+'dist/tabler-icons.min.css').replace(/\/\*# sourceMappingURL=[^*]*\*\//g,'')

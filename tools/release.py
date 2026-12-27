@@ -20,6 +20,9 @@ FOLDERS = ('artwork/', 'assets/', 'blueprints/', 'catalog/', 'css/', 'forms/', '
 AURORA = {
     'admin-next/fields/orb-artwork.js', 'editor.yaml', 'js/vendor/alpine.csp.min.js', 'js/vendor/htmx.min.js',
     'templates/default.html.twig', 'templates/partials/base.html.twig',
+    'catalog/fonts.json', 'catalog/color-roles.json', 'admin-next/editor-color.js',
+    'templates/shortcodes/font.html.twig', 'templates/shortcodes/kbd.html.twig',
+    'templates/shortcodes/abbr.html.twig', 'templates/shortcodes/nowrap.html.twig',
     'assets/fonts/core.css', 'assets/fonts/fonts.css', 'tools/preflight.php',
     'tools/preflight/cli.php', 'tools/preflight/Input.php', 'tools/preflight/Page.php',
     'tools/preflight/Site.php',

@@ -58,10 +58,30 @@ for(const file of fontFiles.filter(x=>x.endsWith('.css'))){
   assert(fs.existsSync(path.resolve(path.dirname(p),asset)),p+' '+asset)
  }
 }
+const {text,emoji,standalone}=require('../dependencies/fonts.cjs')
+const core=read('assets/fonts/core.css')
+assert(read('assets/fonts/fonts.css').startsWith(core),'Inconsistent font imports with Tabler enabled')
+const faces=new Set()
+for(const [,file] of core.matchAll(/@import '\.\/([^']+)'/g)){
+ const sheet=read('assets/fonts/'+file)
+ assert(/SIL Open Font License[^\n]*1\.1/i.test(read('assets/fonts/'+path.dirname(file)+'/OFL.txt')),file)
+ for(const [,name] of sheet.matchAll(/font-family: '([^']+)'/g))faces.add(name)
+}
+assert.deepEqual(faces,new Set([...Object.values(text),...Object.values(emoji)]))
+for(const file of fontFiles.filter(file=>file.endsWith('.woff2'))){
+ const bytes=fs.readFileSync(path.join('assets/fonts',file))
+ assert.equal(bytes.toString('ascii',0,4),'wOF2',file)
+}
+for(const {folder,sha256} of standalone){
+ const file=path.join('assets/fonts',folder,folder+'.woff2')
+ const digest=require('node:crypto').createHash('sha256').update(fs.readFileSync(file)).digest('hex')
+ assert.equal(digest,sha256,file)
+}
 for(const file of ['components','course','docs-navigation','site','mode','svg-motion']){
  execFileSync(process.execPath,['--check','js/'+file+'.js'])
 }
 execFileSync(process.execPath, ['--check', 'admin-next/fields/orb-artwork.js'])
+execFileSync(process.execPath, ['--check', 'admin-next/editor-color.js'])
 assert(fs.existsSync('js/vendor/htmx.min.js'))
 const js=read('js/site.js')
 assert(js.includes("Alpine.data('navigation'")&&fs.existsSync('js/vendor/alpine.csp.min.js'))

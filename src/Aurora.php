@@ -80,7 +80,9 @@ class Aurora extends Theme
     {
         return [
             'onThemeInitialized' => ['onThemeInitialized', 100],
-            'onEditorProShortcodeRegister' => ['onEditorProShortcodeRegister', 0],
+            'onShortcodeHandlers' => ['onShortcodeHandlers', -10],
+            'onEditorProShortcodeRegister' => ['onEditorProShortcodeRegister', -10],
+            'registerEditorProPlugin' => ['registerEditorProPlugin', 0],
             'onApiBlueprintResolved' => ['onApiBlueprintResolved', 0],
             'onTwigExtensions' => ['onTwigExtensions', 0],
         ];
@@ -100,6 +102,20 @@ class Aurora extends Theme
         Aurora\Editor::shortcodes($this->grav, $event);
     }
 
+    public function registerEditorProPlugin(Event $event): void
+    {
+        if (Aurora\ColorShortcode::enabled($this->grav)) {
+            $plugins = $event['plugins'];
+            $plugins['js'][] = 'theme://admin-next/editor-color.js';
+            $event['plugins'] = $plugins;
+        }
+    }
+
+    public function onShortcodeHandlers(): void
+    {
+        Aurora\ColorShortcode::register($this->grav);
+    }
+
     public function onApiBlueprintResolved(Event $event): void
     {
         Aurora\ArtworkPicker::prepare($this->grav, self::library(), static::OWNER, $event);
@@ -113,6 +129,7 @@ class Aurora extends Theme
         $twig->addFunction(new TwigFunction('orb_search_languages', [$navigation, 'searchLanguages']));
         $twig->addFunction(new TwigFunction('orb_search_scope', [new Aurora\DocSearch($this->grav), 'current']));
         $twig->addFunction(new TwigFunction('orb_file_tree', [Aurora\Editor::class, 'fileTree']));
+        $twig->addFunction(new TwigFunction('orb_font_slug', [Aurora\FontCatalog::class, 'slug']));
         $twig->addFunction(new TwigFunction('orb_thumbnail', [Aurora\Publishing::class, 'thumbnail']));
         $twig->addFunction(new TwigFunction('orb_video', [Aurora\Publishing::class, 'video']));
         $twig->addFunction(new TwigFunction('orb_blog_tags', [Aurora\Publishing::class, 'tags']));

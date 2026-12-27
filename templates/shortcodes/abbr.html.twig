@@ -1,0 +1,5 @@
+{%- if content is not empty -%}
+  {%- set title = params.title ?? shortcode.bbCode ?? '' -%}
+  {%- set title = title is iterable ? '' : title|trim -%}
+  <abbr{% if title != '' %} title="{{ title|e }}"{% endif %}>{{ content|raw }}</abbr>
+{%- endif -%}

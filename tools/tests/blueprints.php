@@ -6,6 +6,7 @@ declare(strict_types=1);
 
 use Grav\Common\Data\Blueprint;
 use Grav\Common\Grav;
+use Grav\Theme\Aurora\FontCatalog;
 
 require __DIR__ . '/bootstrap.php';
 
@@ -66,6 +67,36 @@ $panorama = $child ? 'quiet-orbit' : 'veil-lagoon';
 $example = $child ? 'project-asterism' : $panorama;
 $illustration = $child ? $example : 'flight-shuttlecraft';
 $settings = $settingsFields($theme);
+$families = FontCatalog::families();
+foreach (['logo', 'sans', 'heading', 'heading-hero', 'serif', 'mono'] as $role) {
+    $key = $role === 'logo' ? 'brand_font' : "overrides.fonts.$role";
+    $custom = $role === 'logo' ? 'brand_font_custom' : "overrides.custom_fonts.$role";
+    $selector = $settings[$key];
+    $wrapper = $settings["custom_font_$role"];
+    $expected = $role === 'logo' ? $families : array_combine($families, $families);
+    $options = $selector['options'];
+    if (
+        $selector['type'] !== 'select' || $selector['default'] !== '' || !isset($options[''], $options[':custom'])
+        || array_diff_assoc($expected, $options) || count($options) !== count($expected) + ($role === 'logo' ? 3 : 2)
+        || $wrapper['type'] !== 'conditional' || $wrapper['condition'] !== "$key == ':custom'"
+        || $wrapper['fields'][$custom]['type'] !== 'text'
+    ) {
+        throw new RuntimeException("Invalid font controls for $key");
+    }
+    foreach ([$selector['label'], $options[''], $options[':custom'], $wrapper['fields'][$custom]['label']] as $label) {
+        $checkLabel($label);
+    }
+}
+$emoji = $settings['emoji_font'];
+$emojiOptions = [
+    'color' => 'Noto Color Emoji', 'noto' => 'Noto Emoji',
+    'sav' => 'SavEmojis Color', 'mona' => 'Mona12 Color Emoji',
+];
+if ($emoji['default'] !== 'color' || $emoji['options'] !== $emojiOptions) {
+    throw new RuntimeException('Incorrect emoji options');
+}
+$checkLabel($emoji['label']);
+$checkLabel($emoji['help']);
 $settingNames = [
     'sharing_metadata', 'announcements', 'menu_links', 'secondary_links', 'social_links', 'account_menu',
     'docs_toc_depth', 'docs_toc_position', 'docs_width', 'docs_auto_versions',

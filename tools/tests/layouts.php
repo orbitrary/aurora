@@ -83,6 +83,13 @@ $context = [
 ];
 $hidden = new MockDocPage($tree, '/hidden', ['search' => false], true);
 $html = $standard->render(['page' => $hidden] + $context);
+$expect(str_contains($html, 'data-orb-emoji="color"'), 'default colour emoji without a site preference');
+foreach (['noto', 'sav', 'mona'] as $face) {
+    $custom = $context;
+    $custom['config']['theme']['emoji_font'] = $face;
+    $pageHtml = $standard->render(['page' => $hidden] + $custom);
+    $expect(str_contains($pageHtml, 'data-orb-emoji="' . $face . '"'), "explicit emoji preference $face");
+}
 $expect(!str_contains($html, 'site-search') && str_contains($html, 'PrimaryLink'), 'page without a search control');
 $html = $standard->render(['page' => $root] + $context);
 foreach (['site-header', 'HeaderAction', 'site-search', 'FooterExtra', 'FreeComment'] as $marker) {

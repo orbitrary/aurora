@@ -2,6 +2,18 @@
 
 ## [Unreleased]
 
+### v0.1.3
+
+#### Added
+
+- Select local fonts or a custom family for text styles and the logo. Add Atkinson Hyperlegible Next, Carlito, JetBrains Mono, Literata and Source Sans 3.
+- Use Noto Color Emoji by default. Choose monochrome Noto Emoji, SavEmojis Color or pixel-style Mona12 Color Emoji independently of the text font.
+- Add inline font, keyboard key, abbreviation and keep-together shortcodes to Editor Pro. Resolve theme roles in font and Shortcode Core colour tags.
+
+#### Fixed
+
+- Serve Noto Color Emoji with both COLRv1 and SVG glyphs to prevent blank characters in Chromium.
+
 ### v0.1.2
 
 #### Added

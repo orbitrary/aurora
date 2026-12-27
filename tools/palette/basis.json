@@ -119,11 +119,11 @@
     }
   },
   "font": {
-    "sans": "\"Nunito Sans\", system-ui, sans-serif",
-    "serif": "\"Cormorant Garamond\", Georgia, serif",
-    "mono": "\"IBM Plex Mono\", ui-monospace, monospace",
+    "sans": "\"Nunito Sans\", var(--orb-font-emoji), system-ui, sans-serif",
+    "serif": "\"Cormorant Garamond\", var(--orb-font-emoji), Georgia, serif",
+    "mono": "\"IBM Plex Mono\", var(--orb-font-emoji), ui-monospace, monospace",
     "heading": "var(--orb-font-sans)",
-    "heading-hero": "\"Space Grotesk\", var(--orb-font-heading)"
+    "heading-hero": "\"Space Grotesk\", var(--orb-font-emoji), var(--orb-font-heading)"
   },
   "type": {
     "hero": {

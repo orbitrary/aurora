@@ -1,6 +1,7 @@
 // Edit basis.json and palettes.json. Use --check to compare the bundled exports.
 const output = require('../output.cjs')
 const {palette, roles, font, type, layout} = require('./basis.json')
+const {text: families, emoji, emojiFaces} = require('../dependencies/fonts.cjs')
 const all = {...palette, ...roles}
 const banner = '/* Aurora · generated from tools/palette · put overrides in a separate file. */\n'
 const write = (file, content) => output('css/'+file, banner+content+'\n')
@@ -47,7 +48,7 @@ function scale(mode){
  }
  return t
 }
-const shared={}
+const shared={'orb-font-emoji':JSON.stringify(emoji.noto)}
 for(const [key,val] of Object.entries(font))shared['orb-font-'+key]=val
 for(const [key,val] of Object.entries(layout))shared['orb-'+key]=val
 const aliases={}
@@ -56,7 +57,15 @@ for(const key of Object.keys(all))for(const suffix of (key in palette?['','-ligh
 for(const k in font)aliases['font-'+k]='var(--orb-font-'+k+')'
 const textRoles={primary:'body',secondary:'label',tertiary:'caption',accent:'lead',special:'hero',prose:'prose'}
 for(const [k,id] of Object.entries(textRoles))aliases['text-'+k]='var(--orb-size-'+id+')'
-write('parts/tokens.css',select(':root',{...shared,...scale('web'),...aliases})+
+// The primary text face keeps ordinary digits. Emoji precede system and generic fallbacks.
+let emojiRules=''
+for(const [id,{family,formats}] of Object.entries(emojiFaces)){
+ if(!formats)continue
+ const test=formats.map(format=>'font-tech(color-'+format+')').join(' or ')
+ const rule=select(':root[data-orb-emoji="'+id+'"]',{'orb-font-emoji':'"'+family+'", "'+emoji.noto+'"'})
+ emojiRules+='@supports '+test+' {\n'+rule+'}\n'
+}
+write('parts/tokens.css',select(':root',{...shared,...scale('web'),...aliases})+emojiRules+
  '@media (prefers-reduced-motion: reduce) { :root { --orb-duration:0ms; } }')
 write('parts/paper.css','@media print {\n'+select(':root[data-orb-theme].dark, :root[data-orb-theme], :root.dark, :root',{...colors('print'),...scale('print'),'orb-flow':'.85em','orb-measure':'75ch','orb-duration':'0ms'})+'}')
 const short={'text-primary':'ink','text-secondary':'muted','text-tertiary':'subtle','text-accent':'link','background-primary':'canvas','background-secondary':'surface','background-tertiary':'inset','background-accent':'highlight'}
@@ -80,6 +89,21 @@ for(const [name,role] of Object.entries(type)){
  let sel='.orb-'+name
  if(name in tags)sel+=',\n.orb-prose :where('+tags[name]+'):not(:where(.not-prose,.not-prose *))'
  text+=sel+' {\n  font-family: var(--orb-font-'+role.font+');\n  font-size: var(--orb-size-'+name+');\n  line-height: var(--orb-leading-'+name+');\n  font-weight: var(--orb-weight-'+name+');\n  letter-spacing: var(--orb-tracking-'+name+');\n}\n'
+}
+for(const [id,family] of Object.entries(families)){
+ const generic=['mono','jetbrains','pixels'].includes(id)?'monospace':
+   ['noto-serif','serif','literata'].includes(id)?'serif':'sans-serif'
+ const stack='"'+family+'", var(--orb-font-emoji), '+generic
+ text+=select('.brand[data-logo-font="'+id+'"]',{'brand-face':stack})
+ text+='[data-orb-font="'+id+'"] { font-family: '+stack+'; }\n'
+}
+for(const role of Object.keys(font)){
+ text+='[data-orb-font="%'+role+'"] { font-family: var(--orb-font-'+role+'); }\n'
+}
+const colorsForText=Object.keys(aliases).filter(key=>key.startsWith('color-')).map(key=>key.slice(6))
+output('catalog/color-roles.json',JSON.stringify(colorsForText,null,2)+'\n')
+for(const role of colorsForText){
+ text+='[data-orb-color="'+role+'"] { color: var(--color-'+role+'); }\n'
 }
 write('parts/type.css',text)
 

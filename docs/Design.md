@@ -57,7 +57,37 @@ Use quoted six-digit hex values. When you change a fill, check its corresponding
 
 Aurora uses Nunito Sans for body text and headings, Space Grotesk for hero titles, Cormorant Garamond for quotations and IBM Plex Mono for code. Use the `standard`, `reading` or `compact` profile to adjust article spacing and size. For custom templates, apply `orb-prose` to the article and use `not-prose` around components with independent styling.
 
-The [font directory](../assets/fonts/) includes desktop and web fonts. The [paper palette](../css/parts/paper.css) and [print styles](../css/parts/print.css) keep printed pages independent of the screen mode. Preview the output at the intended paper size. The artwork uses RGB colours.
+### Choose local fonts
+
+In **Customisation**, choose a family separately for body text, headings, hero titles, quotations and code. **Theme default** restores the original stack. Default headings follow the body font. **Logos and icons → Logo font** offers the same families plus **Theme heading**. An image wordmark keeps its own lettering.
+
+| Use | Bundled families |
+| --- | --- |
+| Body and interface text | Atkinson Hyperlegible Next, Carlito, Noto Sans, Nunito Sans, Source Sans 3 |
+| Display and headings | Bricolage Grotesque, Silkscreen, Sora, Space Grotesk |
+| Serif text | Cormorant Garamond, Literata, Noto Serif |
+| Code | IBM Plex Mono, JetBrains Mono |
+
+Carlito is metrically compatible with Calibri. Each selector offers the full list. **Custom** reveals a field for one family name, up to 72 letters, digits, spaces, hyphens or underscores. Supply the face in your own local CSS or use an installed font. The theme never fetches a font by name. Switching back to a preset ignores a saved custom name.
+
+In YAML, use family names directly under `overrides.fonts`. For a custom logo set `brand_font: ':custom'` and `brand_font_custom: Example Sans`. For an inline change in Markdown, see [Format part of a paragraph](Components.md#format-part-of-a-paragraph).
+
+### Choose the emoji face
+
+**Customisation → Emoji font** applies independently to the text styles, logo text and inline font changes. The selected face comes after the preferred text face and before generic system fallbacks. Ordinary numbers stay in the text face. The browser may use system glyphs for some emoji sequences.
+
+| `emoji_font` | Face | Loading behaviour |
+| --- | --- | --- |
+| `color` | Noto Color Emoji | Default. One 5.79 MB WOFF2 with COLRv1 and OpenType SVG |
+| `noto` | Noto Emoji | Monochrome subsets loaded as needed |
+| `sav` | SavEmojis Color | One 1.12 MB WOFF2 with COLR and OpenType SVG |
+| `mona` | Mona12 Color Emoji | One 187 KB WOFF2 with COLRv0. Pixel art is sharpest at multiples of 12 px |
+
+The colour options fall back to Noto Emoji when the browser lacks a supported colour format. The [font directory](../assets/fonts/) contains local WOFF2 files and licence notices. All bundled text and emoji families use the SIL Open Font License 1.1. Tabler is a separate optional MIT-licensed icon font.
+
+### Print
+
+The [paper palette](../css/parts/paper.css) and [print styles](../css/parts/print.css) keep printed pages independent of the screen mode. Preview the output at the intended paper size. The artwork uses RGB colours.
 
 ## Use CSS variables or Tailwind utilities
 

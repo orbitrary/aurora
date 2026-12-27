@@ -8,7 +8,9 @@ brand: Aurora
 brand_wordmark: true
 brand_layout: auto
 brand_text: ''
-brand_font: space
+brand_font: ''
+brand_font_custom: ''
+emoji_font: sav
 brand_height: 34
 brand_files:
   logo: {}
@@ -25,7 +27,7 @@ breadcrumbs: true
 show_title: false
 sharing_metadata: false
 home_hero: ''
-svg_motion: false
+svg_motion: true
 empty_style: illustration
 comments: auto
 announcements: []
@@ -65,6 +67,7 @@ overrides:
   light: {}
   dark: {}
   fonts: {}
+  custom_fonts: {}
   radius: null
   width: null
   scale: null

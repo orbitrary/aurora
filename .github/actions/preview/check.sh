@@ -28,7 +28,7 @@ unzip -q "$packages/aurora.zip" -d "$grav/user/themes"
 unzip -q "$packages/aurora-demo.zip" -d "$work"
 
 php_sources=(aurora.php src tools/preflight.php tools/preflight)
-js_sources=('aurora/admin-next/fields/*.js' 'aurora/js/*.js' 'aurora/tools/**/*.cjs')
+js_sources=('aurora/admin-next/**/*.js' 'aurora/js/*.js' 'aurora/tools/**/*.cjs')
 themes=(aurora)
 if [[ "$CHILD" == true ]]; then
   npm run build:child

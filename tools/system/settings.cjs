@@ -1,5 +1,32 @@
 'use strict'
 
+const {text: families, emoji} = require('../dependencies/fonts.cjs')
+const sorted = Object.entries(families).sort((a, b) => a[1].localeCompare(b[1], 'en'))
+
+// Logo settings store stable IDs. Text roles store CSS family names, including site-defined names in YAML.
+function fontFields({select, text, translate}, role, label) {
+  const logo = role === 'logo'
+  const field = logo ? 'brand_font' : 'overrides.fonts.' + role
+  const custom = logo ? 'brand_font_custom' : 'overrides.custom_fonts.' + role
+  const options = {'': 'Theme default|Theme-Standard'}
+  if (logo) options.heading = 'Theme heading|Überschrift des Themes'
+  for (const [id, family] of sorted) options[logo ? id : family] = family
+  options[':custom'] = 'Custom|Benutzerdefiniert'
+  return {
+    [field]: select(label, options, ''),
+    ['custom_font_' + role]: {
+      type: 'conditional', condition: field + " == ':custom'",
+      fields: {
+        [custom]: {
+          ...text('Custom font family|Eigene Schriftfamilie'),
+          help: translate('Enter one family name without quotes. Provide the font locally or in Additional CSS.'
+            + '|Einen Familiennamen ohne Anführungszeichen eingeben. Die Schrift muss lokal oder über zusätzliches CSS verfügbar sein.')
+        }
+      }
+    }
+  }
+}
+
 function brandFiles(id, translate) {
   const slots = {
     logo: 'Logo',
@@ -33,7 +60,6 @@ function colors(text, mode, roles) {
 
 module.exports = function settings(fields, theme, roles) {
   const {translate, text, area, number, toggle, select, picker, list, links, blank, profiles, styles} = fields
-  const fonts = ['sans', 'heading', 'heading-hero', 'serif', 'mono']
   return {
     'Identity|Identität': {
       brand: text('Site label|Markenname'),
@@ -58,11 +84,7 @@ module.exports = function settings(fields, theme, roles) {
         help: translate('Appears to the right of the logo. Leave empty to use the site label.'
           + '|Steht rechts neben dem Logo. Leer lassen für den Markennamen.')
       },
-      brand_font: select('Logo font|Schrift für den Logotext', {
-        heading: 'Theme heading|Überschrift des Themes', space: 'Space Grotesk', nunito: 'Nunito Sans',
-        sora: 'Sora', bricolage: 'Bricolage Grotesque', serif: 'Cormorant Garamond',
-        noto: 'Noto Sans', mono: 'IBM Plex Mono', pixels: 'Silkscreen'
-      }, 'space'),
+      ...fontFields(fields, 'logo', 'Logo font|Schrift für den Logotext'),
       brand_layout: select('Header branding|Marke in der Kopfzeile', {
         auto: 'Automatic|Automatisch', logo: 'Logo', wordmark: 'Wordmark|Wortmarke',
         both: 'Logo and wordmark|Logo und Wortmarke', label: 'Logo and text|Logo und Text', text: 'Text'
@@ -137,7 +159,16 @@ module.exports = function settings(fields, theme, roles) {
       'overrides.width': number('Content width in rem|Inhaltsbreite in rem', 35, 112),
       'overrides.scale': number('Type scale in percent|Schriftgröße in Prozent', 85, 140),
       'overrides.radius': number('Corner radius in px|Eckenradius in px', 0, 48),
-      ...Object.fromEntries(fonts.map(font => ['overrides.fonts.' + font, text('Font ' + font + '|Schrift ' + font)]))
+      ...fontFields(fields, 'sans', 'Body text|Fließtext'),
+      ...fontFields(fields, 'heading', 'Headings|Überschriften'),
+      ...fontFields(fields, 'heading-hero', 'Hero titles|Hero-Überschriften'),
+      ...fontFields(fields, 'serif', 'Quotations|Zitate'),
+      ...fontFields(fields, 'mono', 'Code font|Schrift für Code'),
+      emoji_font: {
+        ...select('Emoji font|Emoji-Schrift', emoji, 'color'),
+        help: translate('Applies across all text styles, including inline font changes.'
+          + '|Gilt für alle Textstile und auch bei Schriftwechseln im Text.')
+      }
     },
     'Light|Hell': colors(text, 'light', roles.light),
     'Dark|Dunkel': colors(text, 'dark', roles.dark)

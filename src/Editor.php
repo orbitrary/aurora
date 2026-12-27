@@ -24,6 +24,27 @@ final class Editor
         'orb-accordion' => ['ORB.ACCORDION', 'orb-panel', 'ORB.DISCLOSURE'],
     ];
 
+    private const INLINE = [
+        'kbd' => [
+            'type' => 'inline',
+            'title' => 'ORB.KEYBOARD_KEY',
+            'description' => 'ORB.KEYBOARD_KEY_DESCRIPTION',
+        ],
+        'abbr' => [
+            'type' => 'inline',
+            'title' => 'ORB.ABBREVIATION',
+            'description' => 'ORB.ABBREVIATION_DESCRIPTION',
+            'bbcodeAttribute' => 'title',
+            'titleBarAttributes' => ['title'],
+            'attributes' => ['title' => ['type' => 'text', 'title' => 'ORB.FULL_FORM', 'required' => true]],
+        ],
+        'nowrap' => [
+            'type' => 'inline',
+            'title' => 'ORB.NO_WRAP',
+            'description' => 'ORB.NO_WRAP_DESCRIPTION',
+        ],
+    ];
+
     /**
      * Supply request-local defaults before Shortcode Core builds handlers.
      * An explicit site definition wins, including keyed Shortcode Builder maps.
@@ -41,7 +62,8 @@ final class Editor
             array_keys(self::ART),
             array_keys(self::GROUPS),
             array_column(self::GROUPS, 1),
-            ['orb-files']
+            array_keys(self::INLINE),
+            ['orb-files', 'font']
         );
         foreach ($definitions as $index => $definition) {
             $name = $definition['name'] ?? $index;
@@ -61,6 +83,9 @@ final class Editor
             return;
         }
         $items = (array)$event['shortcodes'];
+        if (ColorShortcode::enabled($grav)) {
+            ColorShortcode::extendField($items);
+        }
         $registered = array_column($items, 'name');
         $definitions = self::components() + self::artwork($grav['theme']);
         foreach ($definitions as $name => $definition) {
@@ -80,7 +105,11 @@ final class Editor
     /** @return array<string,array<string,mixed>> */
     private static function components(): array
     {
-        $items = ['orb-files' => ['title' => 'ORB.FILE_TREE', 'description' => 'ORB.FILE_PATHS']];
+        $items = [
+            'orb-files' => ['title' => 'ORB.FILE_TREE', 'description' => 'ORB.FILE_PATHS'],
+            ...self::INLINE,
+            'font' => self::font(),
+        ];
         foreach (self::GROUPS as $name => [$title, $child, $childTitle]) {
             $items[$name] = [
                 'title' => $title,
@@ -99,6 +128,29 @@ final class Editor
             ];
         }
         return $items;
+    }
+
+    /** @return array<string,mixed> */
+    private static function font(): array
+    {
+        $roles = array_map(static fn(string $role): string => '%' . $role, array_keys(FontCatalog::ROLES));
+        $families = FontCatalog::families();
+        sort($families);
+
+        return [
+            'title' => 'ORB.FONT',
+            'description' => 'ORB.FONT_DESCRIPTION',
+            'type' => 'inline',
+            'bbcodeAttribute' => 'family',
+            'titleBarAttributes' => ['family'],
+            // Editor Pro omits default values when writing a new tag.
+            'attributes' => ['family' => [
+                'type' => 'select',
+                'title' => 'ORB.FONT',
+                'required' => true,
+                'options' => [...$roles, ...$families],
+            ]],
+        ];
     }
 
     /** @return array<string,array<string,mixed>> */

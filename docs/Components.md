@@ -4,6 +4,25 @@ Use [API pages](#publish-an-api-on-one-page) with Grav alone. For tabs, ordered 
 
 With **Editor Pro** enabled, choose **Aurora** in the shortcode picker. Add a child to a tabs, steps or accordion group using its add button. Artwork selectors use the same localised choices as the page editor. The following examples also work in a plain Markdown editor. Place block tags on separate lines and leave a blank line around their content.
 
+## Format part of a paragraph
+
+Enable Shortcode Core with the stack parser. In Editor Pro, open **Aurora → Font** to select a [bundled family](../catalog/fonts.json) or a theme role. **Keyboard key**, **Abbreviation** and **Keep together** are in the same group. For text colour, use the existing **Color** entry in Shortcode Core. Its field accepts a role, a CSS colour name or a hex value. The colour picker writes a six-digit hex value.
+
+~~~markdown
+Use [font="Sora"]Sora[/font] or [font=%mono]the site's code font[/font].
+Choose [color=%accent]the palette accent[/color] or [color=#000099]a fixed blue[/color].
+Combine [color=%text-accent][font=%heading]two roles[/font][/color].
+Press [kbd]Ctrl[/kbd] + [kbd]P[/kbd] to print.
+A [abbr="Portable Document Format"]PDF[/abbr] is available.
+The station is [nowrap]12.5 km[/nowrap] away.
+~~~
+
+- A leading `%` follows the active theme and its overrides. Use `%sans`, `%heading`, `%heading-hero`, `%serif` or `%mono` for text. A family name such as `IBM Plex Mono` stays fixed. A custom site family is available through the role that uses it.
+- A [colour role](../catalog/color-roles.json) such as `%accent` uses `--color-accent`. For prose prefer `%text-accent`, which is tuned for legibility across palettes. Check fixed colours in both brightness modes and in print. Unknown roles and unknown font names leave the text unstyled.
+- Shortcode Core owns `color`. Keep its default shortcodes enabled and leave `color` out of the exclusion list. The optional Markdown Color plugin handles its separate `{c:red}red text{/c}` notation.
+- Editor Pro can write named attributes such as `[font family="Source Sans 3"]`, `[color color="%accent"]` and `[abbr title="Portable Document Format"]`. Both forms work with the stack parser. Prefer named attributes when editing quoted values repeatedly. Editor Pro 2.0.29 can add an unused `icon` attribute to a quoted shorthand on edit.
+- Explain unfamiliar abbreviations in the surrounding text as well. A tooltip may be unavailable on touch screens. Keep together is intended for short units. Groups wider than the column can still break to fit.
+
 ## Show alternatives
 
 ~~~markdown

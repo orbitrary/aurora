@@ -8,7 +8,7 @@
 {% set style = cfg.brand_layout|default('auto') %}
 {% set text = cfg.brand_text|default('')|trim %}
 {% set label = text is not empty ? text : (cfg.brand ?: site.title) %}
-{% set font = cfg.brand_font in ['heading','space','nunito','sora','bricolage','serif','noto','mono','pixels'] ? cfg.brand_font : 'space' %}
+{% set font = cfg.brand_font|default('space') %}
 {% if style == 'auto' %}
   {% set style = has_word ? (has_mark ? 'both' : 'wordmark') : 'label' %}
 {% endif %}

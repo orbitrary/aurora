@@ -15,6 +15,8 @@ brand_font: space
 brand_height: 34
 ~~~
 
+Use a [font catalogue](../catalog/fonts.json) key such as `space` for a fixed face, or `heading` to follow the site heading font. See [Choose local fonts](Design.md#choose-local-fonts) for text roles, emoji and custom families.
+
 The image height accepts 16–64 px. The available layout values are `auto`, `label`, `logo`, `text`, `wordmark` and `both`. Automatic mode displays the logo to the left of live text unless you upload a wordmark. An uploaded wordmark appears alone or next to your uploaded logo. Choose `label` to keep live text even with a wordmark on file.
 
 | Upload | Accepted formats | Use |

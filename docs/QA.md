@@ -37,8 +37,20 @@ For a child integration test, include its entry point and source directory in th
 Use ESLint’s recommended rules with Node.js globals for `tools/**/*.cjs` and browser globals for the scripts directly under `js/`. Exclude the bundled third-party scripts in `js/vendor/`. Keep the flat configuration, packages and caches in the external tooling directory. With that configuration in place, run the following command from Aurora.
 
 ~~~sh
-eslint --config /path/to/tooling/eslint.config.mjs 'js/*.js' 'admin-next/fields/*.js' 'tools/**/*.cjs'
+eslint --config /path/to/tooling/eslint.config.mjs 'js/*.js' 'admin-next/**/*.js' 'tools/**/*.cjs'
 ~~~
+
+## Verify local typography
+
+The [text family catalogue](../catalog/fonts.json) supplies the Admin choices, inline selectors, logo IDs and Editor Pro list. Keep the existing IDs stable. After a change, run `npm run vendor`, `npm run palette`, `npm run blueprints` and `npm run build`. Review the generated colour roles, font stylesheets and translation changes. Refresh child forms and CSS when publishing both themes.
+
+Fontsource packages are pinned in the lockfile. Use the complete Noto Color Emoji face. Its numbered subsets in Fontsource 5.3.4 are SVG-only and can render blank in Chromium.
+For standalone WOFF2 releases, verify the upstream file and update its SHA-256 and supported colour formats in [the font definitions](../tools/dependencies/fonts.cjs). Keep the original font and licence together.
+
+- [SavEmojis Color 1.3.4](https://github.com/Sav22999/savemojis-color/releases/tag/1.3.4) uses the [font licence](https://github.com/Sav22999/savemojis-color/blob/1.3.4/LICENSING.md). The separate drawings are outside the theme.
+- [Mona12 Color Emoji 2026.10.09](https://github.com/MonadABXY/mona-font/tree/2026.10.09) ships as `web/Mona12ColorEmoji.woff2` with `OFL.txt`. Its Noto palette and flag notice matches [the bundled Noto licence](../assets/fonts/Noto/OFL-notoemoji.txt).
+
+In Admin, save a custom font, switch to a preset and reopen the form. Test a page with ordinary digits, a flag, a keycap and a joined emoji in each emoji face. Check that glyphs are visible even when all font requests report success. Verify inline roles with both brightness modes and ensure long keep-together groups fit a narrow column.
 
 ## Maintain the forms
 
@@ -74,6 +86,7 @@ php tools/tests/status.php /path/to/grav
 php tools/tests/artwork-picker.php /path/to/grav
 php tools/tests/chapter-end.php /path/to/grav
 php tools/tests/editor.php /path/to/grav
+php tools/tests/typography.php /path/to/grav
 ~~~
 
 - The artwork check compares discovered IDs, paths and English and German text with the public exports. It also checks missing records, language fallback and motion.
@@ -85,9 +98,10 @@ php tools/tests/editor.php /path/to/grav
 - The layout check covers inherited visibility and Twig overrides. The metadata check covers sharing defaults, escaping, JSON-LD and language URLs. The preflight check scans synthetic pages and configuration.
 - The reference check covers heading targets and line comparisons. The project checks cover public child pages, release recommendations, downloads and decision relationships. The status check covers publication and the expiry of a manual check.
 - The artwork picker check simulates an Admin 2 blueprint response. Verify search, preview, saving and reopening separately in Admin. The chapter-end test checks inherited decoration settings and standalone output.
+- The optional typography check uses the installed Shortcode Core stack parser and exercises named and shorthand attributes, nested roles, literal colours and disabled tags.
 - The optional editor check calls the Editor Pro controller in both languages with an unsaved account. It skips when Editor Pro or the API plugin is missing.
 
-Append `--child` to the artwork, blueprint, presentation, navigation, publishing, course, layout, project, chapter-end, artwork picker and editor commands when testing a child installation. The child blueprint check also covers inactive Aurora settings.
+Append `--child` to the artwork, blueprint, presentation, navigation, publishing, course, layout, project, chapter-end, artwork picker, typography and editor commands when testing a child installation. The child blueprint check also covers inactive Aurora settings.
 
 Test selection and saving separately in Admin on a disposable site.
 

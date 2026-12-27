@@ -56,9 +56,26 @@ $css = Presentation::css([
     'fonts' => ['heading' => 'invalid;', 'mono' => 'Test Mono'],
 ]);
 $expected = '@media screen{:root[data-orb-theme]{--orb-max-width:65rem;--orb-radius:0px;'
-    . '--orb-scale:140%;--orb-font-mono:"Test Mono",monospace;}}';
+    . '--orb-scale:140%;--orb-font-mono:"Test Mono",var(--orb-font-emoji),monospace;}}';
 if ($css !== $expected) {
     throw new RuntimeException("Unexpected CSS overrides: $css");
+}
+
+$fonts = Presentation::css([
+    'fonts' => ['sans' => 'Carlito', 'heading-hero' => ':custom', 'script' => 'Unknown'],
+    'custom_fonts' => ['sans' => 'Stale', 'heading-hero' => '  Site Type  '],
+], 'Example Logo');
+$expected = '@media screen{:root[data-orb-theme]{--orb-font-sans:"Carlito",var(--orb-font-emoji),sans-serif;'
+    . '--orb-font-heading-hero:"Site Type",var(--orb-font-emoji),sans-serif;'
+    . '--brand-face:"Example Logo",var(--orb-font-emoji),sans-serif;}}';
+if ($fonts !== $expected) {
+    throw new RuntimeException("Unexpected custom fonts: $fonts");
+}
+foreach (['', ' ', ':custom', ['Sora'], 'Test",serif', '</style>', str_repeat('x', 73)] as $invalid) {
+    $values = ['fonts' => ['mono' => ':custom', 'serif' => $invalid], 'custom_fonts' => ['mono' => $invalid]];
+    if (Presentation::css($values, $invalid) !== '') {
+        throw new RuntimeException('Invalid font produced CSS');
+    }
 }
 
 // A rejected destination must hide the link completely, even when a label is present.

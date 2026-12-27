@@ -1,10 +1,11 @@
 /* Aurora · generated from tools/palette · put overrides in a separate file. */
 :root {
-  --orb-font-sans: "Nunito Sans", system-ui, sans-serif;
-  --orb-font-serif: "Cormorant Garamond", Georgia, serif;
-  --orb-font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --orb-font-emoji: "Noto Emoji";
+  --orb-font-sans: "Nunito Sans", var(--orb-font-emoji), system-ui, sans-serif;
+  --orb-font-serif: "Cormorant Garamond", var(--orb-font-emoji), Georgia, serif;
+  --orb-font-mono: "IBM Plex Mono", var(--orb-font-emoji), ui-monospace, monospace;
   --orb-font-heading: var(--orb-font-sans);
-  --orb-font-heading-hero: "Space Grotesk", var(--orb-font-heading);
+  --orb-font-heading-hero: "Space Grotesk", var(--orb-font-emoji), var(--orb-font-heading);
   --orb-measure: 65ch;
   --orb-flow: 1em;
   --orb-unit: 0.25rem;
@@ -115,5 +116,20 @@
   --text-accent: var(--orb-size-lead);
   --text-special: var(--orb-size-hero);
   --text-prose: var(--orb-size-prose);
+}
+@supports font-tech(color-COLRv1) or font-tech(color-SVG) {
+:root[data-orb-emoji="color"] {
+  --orb-font-emoji: "Noto Color Emoji", "Noto Emoji";
+}
+}
+@supports font-tech(color-COLRv1) or font-tech(color-SVG) or font-tech(color-COLRv0) {
+:root[data-orb-emoji="sav"] {
+  --orb-font-emoji: "SavEmojis Color", "Noto Emoji";
+}
+}
+@supports font-tech(color-COLRv0) {
+:root[data-orb-emoji="mona"] {
+  --orb-font-emoji: "Mona12 Color Emoji", "Noto Emoji";
+}
 }
 @media (prefers-reduced-motion: reduce) { :root { --orb-duration:0ms; } }

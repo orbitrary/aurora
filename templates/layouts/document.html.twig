@@ -20,7 +20,7 @@
 {% endif %}
 {% set yes_crumbs = visibility.breadcrumbs and config.plugins.breadcrumbs.enabled and breadcrumbs is defined and not page.home %}
 <!DOCTYPE html>
-<html lang="{{ lang|e }}" data-orb-theme="{{ palette|e }}" data-svg-motion="{{ cfg.svg_motion ? 'on' : 'off' }}" data-mode-switch="{{ cfg.allow_mode ? 'yes' : 'no' }}" data-mode="{{ mode|e }}" class="{{ mode == 'dark' ? 'dark' : '' }}{{ cfg.svg_motion ? ' hero-motion' : '' }}">
+<html lang="{{ lang|e }}" data-orb-theme="{{ palette|e }}" data-orb-emoji="{{ cfg.emoji_font|default('color')|e }}" data-svg-motion="{{ cfg.svg_motion ? 'on' : 'off' }}" data-mode-switch="{{ cfg.allow_mode ? 'yes' : 'no' }}" data-mode="{{ mode|e }}" class="{{ mode == 'dark' ? 'dark' : '' }}{{ cfg.svg_motion ? ' hero-motion' : '' }}">
 <head>
 {% block head %}
 <meta charset="utf-8">
@@ -62,7 +62,8 @@
 {% block assets deferred %}
 {{ assets.css()|raw }}
 {{ assets.js()|raw }}
-{% if cfg.overrides %}<style>{{ orb_css(cfg.overrides)|raw }}</style>{% endif %}
+{% set css_overrides = orb_css(cfg.overrides, cfg.brand_font == ':custom' ? cfg.brand_font_custom : null) %}
+{% if css_overrides %}<style>{{ css_overrides|raw }}</style>{% endif %}
 {% endblock %}
 {% if (page.header.sheet.noindex or is_results) and page.metadata.robots is not defined %}<meta name="robots" content="noindex">{% endif %}
 {% block extra_head %}{% endblock %}

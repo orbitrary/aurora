@@ -17,14 +17,6 @@ final class Presentation
         'scale' => [85, 140, '%', 'scale'],
     ];
 
-    private const FONTS = [
-        'sans' => 'sans-serif',
-        'heading' => 'sans-serif',
-        'heading-hero' => 'sans-serif',
-        'serif' => 'serif',
-        'mono' => 'monospace',
-    ];
-
     private const COLOR_ROLE = '/^(?:(?:text-|background-|on-)?(?:primary|secondary|tertiary|accent)'
         . '|control|border|focus|info|success|warning|error)$/D';
 
@@ -104,11 +96,11 @@ final class Presentation
     }
 
     /** Emit only supported screen overrides. Hand-written settings bypass the editor's range checks. */
-    public static function css(mixed $overrides): string
+    public static function css(mixed $overrides, mixed $logoFont = null): string
     {
         $overrides = (array)$overrides;
         $base = ':root[data-orb-theme]';
-        $declarations = self::layout($overrides);
+        $declarations = self::layout($overrides) . self::font('brand-face', $logoFont, 'sans-serif');
         $rules = $declarations ? $base . '{' . $declarations . '}' : '';
         foreach (['light' => ':not(.dark)', 'dark' => '.dark'] as $mode => $selector) {
             $colors = '';
@@ -137,12 +129,26 @@ final class Presentation
                 $css .= "--orb-$key:" . max($min, min($max, (float)$value)) . $unit . ';';
             }
         }
-        foreach ((array)($overrides['fonts'] ?? []) as $role => $family) {
-            if (isset(self::FONTS[$role]) && is_string($family) && preg_match('~^[\p{L}0-9 _-]{1,72}$~uD', $family)) {
-                $css .= "--orb-font-$role:\"$family\"," . self::FONTS[$role] . ';';
+        $fonts = (array)($overrides['fonts'] ?? []);
+        $custom = (array)($overrides['custom_fonts'] ?? []);
+        foreach (FontCatalog::ROLES as $role => $fallback) {
+            $family = $fonts[$role] ?? null;
+            if ($family === ':custom') {
+                $family = $custom[$role] ?? null;
             }
+            $css .= self::font("orb-font-$role", $family, $fallback);
         }
         return $css;
+    }
+
+    /** Accept one literal family name, never a CSS expression or an external URL. */
+    private static function font(string $property, mixed $family, string $fallback): string
+    {
+        $family = is_string($family) ? trim($family) : '';
+        if (!preg_match('~^[\p{L}0-9 _-]{1,72}$~uD', $family)) {
+            return '';
+        }
+        return "--$property:\"$family\",var(--orb-font-emoji),$fallback;";
     }
 
     // Only the trusted theme configuration supplies the template. No Grav object or extension globals.
