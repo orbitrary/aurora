@@ -1,4 +1,4 @@
-/* Aurora · generated from tools/palette · put overrides in a separate file. */
+/* Aurora · generated from dev/palette · put overrides in a separate file. */
 @custom-variant glacier (&:where([data-orb-theme="glacier"], [data-orb-theme="glacier"] *));
 :root[data-orb-theme="glacier"] {
   --orb-primary: #0065B5;

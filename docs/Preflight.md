@@ -1,20 +1,22 @@
 # Check an existing site before switching themes
 
-Run the read-only check from a checkout or unpacked copy of Aurora. Pass the root of the installed Grav site. You can leave the current theme active throughout the check.
+Keep your current theme active. Once you have placed Aurora in `user/themes/aurora/`, run this command from the Grav root, the folder containing `bin/grav`.
 
 ~~~sh
-php tools/preflight.php /path/to/grav
+php user/themes/aurora/tools/preflight.php .
 ~~~
+
+To check a new build before replacing the installed theme, open a terminal in the unpacked `aurora/` folder and run `php tools/preflight.php /path/to/grav`. Replace `/path/to/grav` with the full path to your site.
 
 Use PHP CLI with the site's usual PHP version and extensions. The command loads Grav's installed Composer autoloader for YAML parsing. It does not initialise the site, run plugins, render Twig, clear caches, contact remote services or change any files.
 
 ## Choose a target
 
-The default compares `user/pages/` against the Aurora copy containing the command. Add `--theme=slug` to include a child theme's layouts. The checker looks for the child under the selected user directory's `themes/` first, then beside Aurora. The child's theme stream must include `user://themes/aurora`.
+The default compares `user/pages/` against the Aurora copy containing the command. Add `--theme=slug` to include a child theme's layouts. The checker looks for the child under the selected user directory's `themes/` first, then beside Aurora. The child's theme stream must include `user://themes/aurora`. Run these examples from the Grav root.
 
 ~~~sh
-php tools/preflight.php /path/to/grav --theme=comet
-php tools/preflight.php /path/to/grav --user=/path/to/site/user --json
+php user/themes/aurora/tools/preflight.php . --theme=comet
+php user/themes/aurora/tools/preflight.php . --user=/path/to/site/user --json
 ~~~
 
 For multisite installations, repeat the check for each physical user directory. Pass the directory containing `pages/`, `config/` and `plugins/`. Shared streams and environment-specific configuration can change the live result.
@@ -29,10 +31,12 @@ pages/01.home/_photos/gallery.en.md [gallery-fields] Use a list under gallery. M
 pages/02.news/post.en.md [unknown-template] No matching theme layout. Check for a plugin or site template.
 ~~~
 
+In this example, Aurora recognises the gallery layout but expects a different list of images. Open the gallery page on staging and compare its header with the [module examples](examples/pages/04.modules/). For the post, first check whether a plugin supplies the layout. If it was specific to your old theme, try the [article layout](Publishing.md) on a copy. Run the check again after making changes.
+
 | Finding | What to check |
 | --- | --- |
 | `unknown-template` | Check whether a plugin supplies the page type. Compare the page header with the [available layouts](../README.md#choose-a-layout) before changing any filenames. |
-| `gallery-fields`, `feature-fields`, `hero-fields` | Review nested galleries, older feature labels and top-level hero image fields. Compare a copy of the page with the [module examples](../examples/pages/04.modules/). |
+| `gallery-fields`, `feature-fields`, `hero-fields` | Review nested galleries, older feature labels and top-level hero image fields. Compare a copy of the page with the [module examples](examples/pages/04.modules/). |
 | `missing-media`, `invalid-media` | Check local filenames for hero images, covers, text modules, gallery images and videos, lesson videos, captions and release downloads. Check case on the target filesystem. |
 | `decision-reference` | Supply unique decision IDs among sibling pages of the same language. Check for missing targets, duplicate IDs and cycles in `decision.supersedes`. |
 | `missing-artwork`, `missing-palette` | Check the field and saved ID against the [artwork directories](Artwork.md#how-discovery-works) and the target theme's compiled colours. |
@@ -60,4 +64,4 @@ Use `--json` for one object with `theme`, `files`, `matched` and `findings`. Eac
 | 1 | Review findings, including any skipped content |
 | 2 | Check the arguments, installation paths or child theme |
 
-From a source checkout, run `php tools/tests/preflight.php /path/to/grav` to test the command with temporary synthetic pages and configuration.
+From a source checkout, run `php dev/tests/preflight.php /path/to/grav` to test the command with temporary synthetic pages and configuration.

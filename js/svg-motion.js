@@ -11,7 +11,7 @@
 
  function syncSvg(svg) {
    if (!svg || svg.ownerSVGElement || typeof svg.pauseAnimations !== 'function') return
-   if (allowed()) {
+   if (allowed() && svg.dataset.svgMotion !== 'off') {
      if (managed.delete(svg)) svg.unpauseAnimations()
      return
    }

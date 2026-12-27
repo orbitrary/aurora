@@ -1,4 +1,4 @@
-/* Aurora · generated from tools/palette · put overrides in a separate file. */
+/* Aurora · generated from dev/palette · put overrides in a separate file. */
 :root {
   --orb-font-emoji: "Noto Emoji";
   --orb-font-sans: "Nunito Sans", var(--orb-font-emoji), system-ui, sans-serif;

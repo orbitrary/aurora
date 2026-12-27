@@ -24,7 +24,7 @@ final class FontCatalog
             return $families;
         }
 
-        $file = __DIR__ . '/../catalog/fonts.json';
+        $file = __DIR__ . '/../assets/fonts/families.json';
         $catalog = is_readable($file) ? json_decode((string)file_get_contents($file), true) : null;
         $families = [];
         foreach (is_array($catalog) ? $catalog : [] as $id => $family) {

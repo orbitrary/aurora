@@ -1,6 +1,6 @@
 # Publish a course
 
-Create a course landing page and one child page per lesson. The [example course](../examples/pages/09.course/) includes two lessons in English and German.
+Create a course landing page and one child page per lesson. The [example course](examples/pages/09.course/) includes two lessons in English and German.
 
 ## Create the course
 
@@ -29,7 +29,11 @@ lesson:
 Mark the date and draw a line for the horizon.
 ~~~
 
-Add a second lesson in `03.course/02.record/lesson.md`. The course index and previous and next links follow Grav's order for visible, published and routable direct children using the lesson template. Use the same `lesson.group` on consecutive pages to group them under one heading. Each optional duration accepts whole minutes from 1 to 1440. The course page shows the sum of valid durations.
+Add a second lesson in `03.course/02.record/lesson.md`. Open `/course` and choose **Start course**. Mark the first lesson as complete, then return to the course page. **Continue course** should now open the second lesson.
+
+- If a lesson is missing from the list, check that its file is named `lesson.md`, its folder sits directly under the course and the page is visible, published and routable.
+- To group lessons, give consecutive pages the same `lesson.group`. Keep them in separate sibling folders. The index and previous and next links follow Grav’s page order.
+- To show the total time, enter `lesson.minutes` on each lesson. The course adds valid durations from 1 to 1440 whole minutes and ignores missing or invalid values.
 
 ## Add a video
 
@@ -54,7 +58,7 @@ Check the video and the captions in the browser. Serve the caption file as `text
 
 ## Manage progress
 
-Progress is enabled by default. Set `course.progress: false` on the course to disable it. With JavaScript, readers can mark lessons complete, resume at the first unfinished lesson and reset the course after confirmation.
+Progress is enabled by default. To disable it, set `progress: false` under `course` in `course.md`. With JavaScript, readers can mark lessons complete, resume at the first unfinished lesson and reset the course after confirmation. Without JavaScript, they can still use the lesson list and previous and next links.
 
 The browser stores completed lesson routes in local storage under `aurora.course:` followed by the course route. Translations sharing the same routes share progress. Changing routes can lose the association. Clearing site data removes it. If storage is unavailable, the controls work for the current page only.
 

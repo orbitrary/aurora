@@ -1,4 +1,4 @@
-/* Aurora · generated from tools/palette · put overrides in a separate file. */
+/* Aurora · generated from dev/palette · put overrides in a separate file. */
 @media print {
 :root[data-orb-theme].dark, :root[data-orb-theme], :root.dark, :root {
   --orb-primary: #7045DA;

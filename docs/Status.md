@@ -1,6 +1,8 @@
 # Publish a service status page
 
-A `status.md` page lists the services you want to show. The optional Flex Objects directory stores public incident notices and their updates independently of the page. A person confirms normal operation. The theme never polls a service or closes a notice automatically.
+Use `status.md` for a bulletin that your team updates by hand. Keep the service list on the page and publish incidents in Flex Objects. Aurora never polls your services or closes a notice automatically.
+
+**Enable the incident directory before publishing the page.** If the directory is missing or unreadable, readers see **Status data unavailable** even when you entered a recent check time.
 
 ## Enable the incident directory
 
@@ -36,9 +38,18 @@ All timestamps use UTC in the form `YYYY-MM-DD HH:MM`. After checking all listed
 
 ## Verify the result
 
-- Without the directory, the page reports unavailable data. Without a current check, unaffected services remain unconfirmed.
-- Publish a notice for `api`. An open incident takes precedence over a fresh check. A draft or a notice for a different service stays out of the list.
-- Add an update and an end time. The notice moves to the history. Invalid or future end times keep it open. Published notices need a title and a valid start time.
-- Run `php tools/tests/status.php /path/to/grav` from the Aurora source checkout to check publication, ordering and expiry with synthetic records.
+Try the following on a test site before publishing your first bulletin.
 
-[Demo pages](../examples/pages/11.status/) · [Back to Aurora](../README.md)
+| Action | What readers should see |
+| --- | --- |
+| Leave the manual check blank or let it expire. | Services without open incidents show **Unconfirmed**. |
+| Confirm both services now and save the current UTC time. | Each service shows **Operational at last check**. |
+| Save an incident for `api` as a draft. | The bulletin stays unchanged. |
+| Publish the incident. | Data API shows **Incident reported** and the notice appears under **Open incidents**. |
+| Enter a valid end time after the start and no later than now. | The notice moves to **Resolved incidents**. |
+
+If a published incident is missing, check its service ID, title and start time. An invalid record can leave a service unconfirmed even after a recent check. Use a start time no later than the current UTC time. A missing, invalid or future end time keeps a valid incident open.
+
+From the Aurora source checkout, run `php dev/tests/status.php /path/to/grav` to check publication, ordering and expiry with synthetic records.
+
+[Demo pages](examples/pages/11.status/) · [Back to Aurora](../README.md)

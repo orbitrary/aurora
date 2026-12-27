@@ -44,3 +44,7 @@
 @source "../templates";
 @source "../js";
 @source "../available-classes.md";
+@source not "../dev";
+@source not "../docs";
+@source not "../.github";
+@source not "../AGENTS.md";

@@ -1,6 +1,8 @@
 # Configure navigation and announcements
 
-Add these settings to the active theme's configuration file under `user/config/themes/`. The page tree still supplies the main menu. Use the extra lists for destinations outside that tree.
+Aurora builds the main menu from visible pages in Grav. Use `menu` in a page’s front matter to shorten its link label without changing its title. If a link already appears in the page tree, adding it to `menu_links` will list it twice.
+
+Copy the settings you need into the active theme’s configuration file, for example `user/config/themes/aurora.yaml`. Replace the sample destinations with your own.
 
 ~~~yaml
 menu_links:
@@ -44,6 +46,8 @@ Supply plain string titles and destinations. Aurora escapes labels and checks de
 
 ## Set up the documentation reader
 
+Start with these defaults in your theme configuration. They show second- and third-level headings to the right of each article.
+
 ~~~yaml
 docs_toc: true
 docs_toc_depth: 3
@@ -56,7 +60,7 @@ Aurora builds the contents list from article headings starting at H2. Choose the
 
 Aurora renders a single list on the server and keeps explicit heading IDs, including those supplied by Page TOC. Skip a heading or group with `data-no-toc`. Code examples are excluded. The reader reuses the list when the page loads and after navigation. It rebuilds the list only if the headings or links differ. If you embed another contents list in the body, disable the theme list on that page.
 
-Copy a heading link to share a section, including a heading inside a tab or accordion. The reader opens the enclosing controls when it follows the link. Test a heading with an explicit ID such as `Größen` using `#Gr%C3%B6%C3%9Fen`. Switch tabs and follow the same link again, then check Back and Forward.
+To share a section inside a [tab or accordion](Components.md#show-alternatives), add a Markdown heading to its content. Copy the heading’s link from the contents list and open it in a new tab. The reader expands the enclosing controls and scrolls to the heading. Recheck the link if you rename the heading.
 
 Set `docs_htmx: true` to let HTMX replace the reading area on compatible documentation links. Aurora reuses an existing HTMX 2 installation or loads the bundled script locally. The page links work without JavaScript. External links, language changes, redirects and changes to the search scope or asset list use normal navigation. Content with forms, embedded scripts or CodeSh blocks can also trigger a full load. Back and forward navigation reload the page from Grav. Aurora stores no local history snapshots of the article.
 

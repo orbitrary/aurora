@@ -1,10 +1,20 @@
 # Publish projects, releases and architecture decisions
 
-The [bilingual Fieldbook example](../examples/pages/10.projects/) shows one project, two releases and a pair of linked decisions. These page types need no plugin. Choose the corresponding page template in Admin or use the filenames below. Fields for each type appear in the theme tab. Put the long-form content in the regular Markdown editor.
+Start with a single `project.md` page. Add a parent index for several projects, a download history or a record of technical decisions as needed. All five page types work with Grav alone.
+
+In Admin, choose the page template, fill in the theme tab and write the full text in the Markdown editor. If you work with files, use these paths under `user/pages/`. The [Fieldbook example](examples/pages/10.projects/) adds language suffixes for English and German.
+
+| What the reader sees | Example file |
+| --- | --- |
+| All projects | `10.projects/projects.md` |
+| Fieldbook overview | `10.projects/01.fieldbook/project.md` |
+| [Download history](#publish-a-release) | `10.projects/01.fieldbook/01.releases/releases.md` |
+| One release and its files | `10.projects/01.fieldbook/01.releases/01.stable/release.md` |
+| [One design decision](#keep-a-decision-register) | `10.projects/01.fieldbook/02.plain-text/decision.md` |
 
 ## List projects
 
-Create a `projects.md` page with a title and optional introduction. Each direct `project.md` child supplies its own summary, stage, license and technology list. For example, put this page in `user/pages/10.projects/01.fieldbook/project.md`.
+Create a `projects.md` page with a title and optional introduction. Each direct `project.md` child supplies its own summary, stage, licence and technology list. Put the following in the Fieldbook overview.
 
 ~~~markdown
 ---
@@ -55,9 +65,9 @@ release:
 Each entry now records the time with its UTC offset.
 ~~~
 
-- Put the [example file](../examples/pages/10.projects/01.fieldbook/01.releases/01.stable/fieldbook.xml) beside the release page. Use filenames recognized by Grav's media settings. A local file uses its filename as the default label. Missing files are omitted.
+- Put the [example file](examples/pages/10.projects/01.fieldbook/01.releases/01.stable/fieldbook.xml) beside the release page. Use filenames recognised by Grav’s media settings. A local file uses its filename as the default label. Missing files are omitted.
 - For a hosted download, supply a `title` and `url` instead of `file`. A filename takes precedence, even if it is missing. The theme links existing files and never distributes updates automatically.
-- Add a `release.migration` URL to link an upgrade guide. The text in `release.upgrade` can also stand alone.
+- Add a `release.migration` URL to link an [upgrade guide](Reference.md#guide-readers-through-a-change). The text in `release.upgrade` can also stand alone.
 - Choose `stable` (the default), `preview` or `dev` as the channel. The history shows all listed releases, newest first by page date. Set dates explicitly so edits do not change the order.
 - Quote version strings in YAML. The index highlights a release with its downloads only when exactly one listed stable entry matches `releases.recommended` verbatim. Omit the recommendation for a plain history. A newer preview never takes the stable slot.
 
@@ -65,7 +75,7 @@ Each entry now records the time with its UTC offset.
 
 Place each `decision.md` directly under its project. Give it a unique, case-sensitive ID using ASCII letters, digits, dots, underscores or hyphens. Keep IDs consistent across translations. Use the page date and put context, alternatives and consequences in the body.
 
-For example, the [first decision](../examples/pages/10.projects/01.fieldbook/02.plain-text/decision.en.md) is `ADR-001`. Add a [second decision](../examples/pages/10.projects/01.fieldbook/03.structured-data/decision.en.md) replacing it.
+For example, the [first decision](examples/pages/10.projects/01.fieldbook/02.plain-text/decision.en.md) is `ADR-001`. Add a [second decision](examples/pages/10.projects/01.fieldbook/03.structured-data/decision.en.md) replacing it.
 
 ~~~markdown
 ---

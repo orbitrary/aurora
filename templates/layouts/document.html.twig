@@ -20,7 +20,7 @@
 {% endif %}
 {% set yes_crumbs = visibility.breadcrumbs and config.plugins.breadcrumbs.enabled and breadcrumbs is defined and not page.home %}
 <!DOCTYPE html>
-<html lang="{{ lang|e }}" data-orb-theme="{{ palette|e }}" data-orb-emoji="{{ cfg.emoji_font|default('color')|e }}" data-svg-motion="{{ cfg.svg_motion ? 'on' : 'off' }}" data-mode-switch="{{ cfg.allow_mode ? 'yes' : 'no' }}" data-mode="{{ mode|e }}" class="{{ mode == 'dark' ? 'dark' : '' }}{{ cfg.svg_motion ? ' hero-motion' : '' }}">
+<html lang="{{ lang|e }}" data-orb-theme="{{ palette|e }}" data-orb-emoji="{{ cfg.emoji_font|e }}" data-svg-motion="{{ cfg.svg_motion ? 'on' : 'off' }}" data-mode-switch="{{ cfg.allow_mode ? 'yes' : 'no' }}" data-mode="{{ mode|e }}" class="{{ mode == 'dark' ? 'dark' : '' }}{{ cfg.svg_motion ? ' hero-motion' : '' }}">
 <head>
 {% block head %}
 <meta charset="utf-8">
@@ -45,7 +45,7 @@
 {% endif %}
 {% include 'partials/alternates.html.twig' %}
 {% block stylesheets %}
-{% do assets.addCss(cfg.tabler ? 'theme://assets/fonts/fonts.css' : 'theme://assets/fonts/core.css', 110) %}
+{% do assets.addCss('theme://assets/fonts/fonts.css', 110) %}
 {% do assets.addCss('theme://build/css/site.css', 100) %}
 {% if cfg.custom_css and cfg.custom_css starts with 'user://' %}{% do assets.addCss(cfg.custom_css, -100) %}{% endif %}
 {% endblock %}

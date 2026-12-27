@@ -1,4 +1,4 @@
-/* Aurora · generated from tools/palette · put overrides in a separate file. */
+/* Aurora · generated from dev/palette · put overrides in a separate file. */
 @custom-variant polarlicht (&:where([data-orb-theme="polarlicht"], [data-orb-theme="polarlicht"] *));
 :root[data-orb-theme="polarlicht"] {
   --orb-primary: #007668;

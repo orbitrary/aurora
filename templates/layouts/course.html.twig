@@ -50,7 +50,7 @@
     <div class="course-body">
       <h1 class="orb-title">{{ page.title|e }}</h1>
       {% if not lesson %}{% set minutes = total %}{% endif %}
-      {% if minutes > 0 %}<p class="orb-caption">{{ minutes|e }} {{ 'ORB.MINUTES'|t }}</p>{% endif %}
+      {% if minutes > 0 %}<p class="orb-caption">{{ minutes|e }} {{ (minutes == 1 ? 'ORB.MINUTE' : 'ORB.MINUTES')|t|e }}</p>{% endif %}
       {% if opts.description %}<p class="orb-lead">{{ opts.description|e }}</p>{% endif %}
       {% if lesson %}
         {% set video = page.media.videos[page.header.lesson.video|default('')] ?? null %}

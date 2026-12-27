@@ -1,0 +1,162 @@
+form:
+  validation: loose
+  fields:
+    tabs:
+      type: tabs
+      fields:
+        group0:
+          type: tab
+          title: ORB.UI.IDENTITY
+          fields:
+            brand: {"type":"text","label":"ORB.UI.SITE_LABEL","placeholder":""}
+            palette: {"type":"select","label":"ORB.UI.PALETTE","@data-options":"Grav\\Theme\\Aurora::paletteOptions","config-default@":"themes.aurora.palette"}
+            mode: {"type":"select","label":"ORB.UI.COLOUR_MODE","options":{"system":"ORB.UI.SYSTEM","light":"ORB.UI.LIGHT","dark":"ORB.UI.DARK"},"config-default@":"themes.aurora.mode"}
+            allow_mode: {"type":"toggle","label":"ORB.UI.ALLOW_BRIGHTNESS_SWITCH","highlight":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"},"config-default@":"themes.aurora.allow_mode"}
+            profile: {"type":"select","label":"ORB.UI.TYPOGRAPHY","options":{"standard":"ORB.UI.STANDARD","compact":"ORB.UI.COMPACT","reading":"ORB.UI.READING"},"config-default@":"themes.aurora.profile"}
+            home_hero: {"type":"select","label":"ORB.UI.HOME_PANORAMA","options":{"":"–"},"provider":"orb_artwork.aurora.hero","@data-options":"Grav\\Theme\\Aurora::heroOptions","config-default@":"themes.aurora.home_hero"}
+            default_art: {"type":"select","label":"ORB.UI.DEFAULT_PANORAMA","provider":"orb_artwork.aurora.hero","@data-options":"Grav\\Theme\\Aurora::heroOptions","config-default@":"themes.aurora.default_art"}
+            svg_motion: {"type":"toggle","label":"ORB.UI.ENABLE_SVG_ANIMATIONS","highlight":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"},"help":"ORB.UI.LOOP_THEME_ARTWORK_AND_ALLOW_SUPPORTED_INLINE_SVG_ANIMATIONS_RESPECTS_REDUCED_MOTION","config-default@":"themes.aurora.svg_motion"}
+            empty_style: {"type":"select","label":"ORB.UI.EMPTY_STATES","options":{"illustration":"ORB.ART"},"config-default@":"themes.aurora.empty_style"}
+            show_title: {"type":"toggle","label":"ORB.UI.SHOW_PAGE_TITLE","highlight":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"},"config-default@":"themes.aurora.show_title"}
+            sharing_metadata: {"type":"toggle","label":"ORB.UI.SOCIAL_PREVIEWS_AND_STRUCTURED_DATA","highlight":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"},"config-default@":"themes.aurora.sharing_metadata"}
+        group1:
+          type: tab
+          title: ORB.UI.LOGOS_AND_ICONS
+          fields:
+            brand_text: {"type":"text","label":"ORB.UI.LOGO_TEXT","placeholder":"","help":"ORB.UI.APPEARS_TO_THE_RIGHT_OF_THE_LOGO_LEAVE_EMPTY_TO_USE_THE_SITE_LABEL"}
+            brand_font: {"type":"select","label":"ORB.UI.LOGO_FONT","options":{"":"ORB.UI.THEME_DEFAULT","heading":"ORB.UI.THEME_HEADING","atkinson":"Atkinson Hyperlegible Next","bricolage":"Bricolage Grotesque","carlito":"Carlito","serif":"Cormorant Garamond","mono":"IBM Plex Mono","jetbrains":"JetBrains Mono","literata":"Literata","noto":"Noto Sans","noto-serif":"Noto Serif","nunito":"Nunito Sans","pixels":"Silkscreen","sora":"Sora","source-sans-3":"Source Sans 3","space":"Space Grotesk",":custom":"ORB.UI.CUSTOM"},"config-default@":"themes.aurora.brand_font"}
+            custom_font_logo: {"type":"conditional","condition":"brand_font == ':custom'","fields":{"brand_font_custom":{"type":"text","label":"ORB.UI.CUSTOM_FONT_FAMILY","placeholder":"","help":"ORB.UI.ENTER_ONE_FAMILY_NAME_WITHOUT_QUOTES_PROVIDE_THE_FONT_LOCALLY_OR_IN_ADDITIONAL_CSS"}}}
+            brand_layout: {"type":"select","label":"ORB.UI.HEADER_BRANDING","options":{"auto":"ORB.UI.AUTOMATIC","logo":"ORB.UI.LOGO","wordmark":"ORB.UI.WORDMARK","both":"ORB.UI.LOGO_AND_WORDMARK","label":"ORB.UI.LOGO_AND_TEXT","text":"ORB.UI.TEXT"},"config-default@":"themes.aurora.brand_layout"}
+            brand_height: {"type":"number","label":"ORB.UI.IMAGE_HEIGHT_IN_PX","validate":{"type":"int","min":16,"max":64,"required":false},"config-default@":"themes.aurora.brand_height"}
+            brand_files.logo: {"type":"file","label":"ORB.UI.LOGO","destination":"user://images/aurora/brand/logo","multiple":false,"avoid_overwriting":true,"filesize":2,"accept":[".svg",".png",".webp",".jpg",".jpeg"]}
+            brand_files.wordmark: {"type":"file","label":"ORB.UI.WORDMARK","destination":"user://images/aurora/brand/wordmark","multiple":false,"avoid_overwriting":true,"filesize":2,"accept":[".svg",".png",".webp",".jpg",".jpeg"]}
+            brand_files.logo_dark: {"type":"file","label":"ORB.UI.LOGO_IN_DARK_MODE","destination":"user://images/aurora/brand/logo_dark","multiple":false,"avoid_overwriting":true,"filesize":2,"accept":[".svg",".png",".webp",".jpg",".jpeg"]}
+            brand_files.wordmark_dark: {"type":"file","label":"ORB.UI.WORDMARK_IN_DARK_MODE","destination":"user://images/aurora/brand/wordmark_dark","multiple":false,"avoid_overwriting":true,"filesize":2,"accept":[".svg",".png",".webp",".jpg",".jpeg"]}
+            brand_files.favicon: {"type":"file","label":"ORB.UI.FAVICON","destination":"user://images/aurora/brand/favicon","multiple":false,"avoid_overwriting":true,"filesize":2,"accept":[".svg",".png",".ico"]}
+            brand_files.apple_touch: {"type":"file","label":"ORB.UI.APPLE_TOUCH_ICON","destination":"user://images/aurora/brand/apple_touch","multiple":false,"avoid_overwriting":true,"filesize":2,"accept":[".png"]}
+            brand_wordmark: {"type":"toggle","label":"ORB.UI.USE_BUILT_IN_WORDMARK_AS_FALLBACK","highlight":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"},"config-default@":"themes.aurora.brand_wordmark"}
+        group2:
+          type: tab
+          title: ORB.UI.NAVIGATION
+          fields:
+            announcements: {"type":"list","label":"ORB.UI.ANNOUNCEMENTS","fields":{".enabled":{"type":"toggle","label":"ORB.UI.ENABLED","highlight":1,"default":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}},".text":{"type":"text","label":"ORB.UI.MESSAGE","placeholder":""},".tone":{"type":"select","label":"ORB.UI.TONE","default":"info","options":{"info":"ORB.UI.NOTICE","warning":"ORB.UI.WARNING","plain":"ORB.UI.NEUTRAL"}},".route":{"type":"text","label":"ORB.UI.PAGE_ROUTE","placeholder":"/docs"},".descendants":{"type":"toggle","label":"ORB.UI.INCLUDE_DESCENDANTS","highlight":1,"default":0,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"}},".action":{"type":"text","label":"ORB.UI.LINK_LABEL","placeholder":""},".url":{"type":"text","label":"ORB.UI.DESTINATION","placeholder":""}}}
+            menu_links: {"type":"list","label":"ORB.UI.EXTRA_MENU_LINKS","fields":{".title":{"type":"text","label":"ORB.UI.TITLE","placeholder":""},".url":{"type":"text","label":"URL","placeholder":""}}}
+            secondary_links: {"type":"list","label":"ORB.UI.SECONDARY_NAVIGATION","fields":{".title":{"type":"text","label":"ORB.UI.TITLE","placeholder":""},".url":{"type":"text","label":"URL","placeholder":""}}}
+            account_menu: {"type":"toggle","label":"ORB.UI.SHOW_ACCOUNT_MENU","highlight":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"},"config-default@":"themes.aurora.account_menu"}
+            header_sticky: {"type":"toggle","label":"ORB.UI.STICKY_HEADER","highlight":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"},"config-default@":"themes.aurora.header_sticky"}
+            nav_depth: {"type":"select","label":"ORB.UI.DEPTH","options":{"1":"1","2":"2","3":"3","4":"4","5":"5"},"config-default@":"themes.aurora.nav_depth"}
+            hover_menu: {"type":"toggle","label":"ORB.UI.EXPAND_ON_HOVER","highlight":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"},"config-default@":"themes.aurora.hover_menu"}
+            show_languages: {"type":"toggle","label":"ORB.UI.LANGUAGE_MENU","highlight":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"},"config-default@":"themes.aurora.show_languages"}
+            search: {"type":"select","label":"ORB.UI.SEARCH","options":{"auto":"ORB.UI.AUTOMATIC","yeti":"YetiSearch Pro","simplesearch":"SimpleSearch","tntsearch":"TNTSearch","local":"ORB.UI.NAVIGATION","off":"ORB.UI.OFF"},"config-default@":"themes.aurora.search"}
+            breadcrumbs: {"type":"toggle","label":"ORB.UI.BREADCRUMBS","highlight":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"},"config-default@":"themes.aurora.breadcrumbs"}
+        group3:
+          type: tab
+          title: ORB.UI.FOOTER
+          fields:
+            footer.enabled: {"type":"toggle","label":"ORB.UI.ENABLE_FOOTER","highlight":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"},"config-default@":"themes.aurora.footer.enabled"}
+            footer.since: {"type":"number","label":"ORB.UI.FIRST_YEAR","validate":{"type":"int","min":1,"max":9999,"required":false},"config-default@":"themes.aurora.footer.since"}
+            footer.content: {"type":"textarea","label":"ORB.UI.CONTENT_WITH_TWIG_VARIABLES","rows":4}
+            footer.format: {"type":"select","label":"ORB.UI.FORMAT","options":{"markdown":"Markdown","html":"HTML"},"config-default@":"themes.aurora.footer.format"}
+            footer.route: {"type":"text","label":"ORB.UI.PAGE_ROUTE","placeholder":"/footer"}
+            footer.partial: {"type":"text","label":"ORB.UI.TWIG_PARTIAL","placeholder":"partials/credits.html.twig"}
+            footer_links: {"type":"list","label":"ORB.UI.LINKS","fields":{".title":{"type":"text","label":"ORB.UI.TITLE","placeholder":""},".url":{"type":"text","label":"URL","placeholder":""}}}
+            social_links: {"type":"list","label":"ORB.UI.SOCIAL_PROFILES","fields":{".title":{"type":"text","label":"ORB.UI.TITLE","placeholder":""},".url":{"type":"text","label":"URL","placeholder":""},".icon":{"type":"select","label":"ORB.UI.ICON","default":"","options":{"":"–"},"provider":"orb_artwork.aurora.icon","@data-options":"Grav\\Theme\\Aurora::iconOptions"}}}
+        group4:
+          type: tab
+          title: ORB.UI.DOCUMENTATION
+          fields:
+            docs_root: {"type":"text","label":"ORB.UI.ROOT_ROUTE","placeholder":""}
+            docs_toc: {"type":"toggle","label":"ORB.UI.TABLE_OF_CONTENTS","highlight":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"},"config-default@":"themes.aurora.docs_toc"}
+            docs_toc_depth: {"type":"select","label":"ORB.UI.DEEPEST_HEADING","options":{"2":"H2","3":"H3","4":"H4","5":"H5","6":"H6"},"config-default@":"themes.aurora.docs_toc_depth"}
+            docs_toc_position: {"type":"select","label":"ORB.UI.CONTENTS_POSITION","options":{"right":"ORB.UI.RIGHT","left":"ORB.UI.LEFT","above":"ORB.UI.ABOVE_ARTICLE"},"config-default@":"themes.aurora.docs_toc_position"}
+            docs_width: {"type":"select","label":"ORB.UI.ARTICLE_WIDTH","options":{"compact":"ORB.UI.COMPACT","standard":"ORB.UI.STANDARD","wide":"ORB.UI.WIDE"},"config-default@":"themes.aurora.docs_width"}
+            docs_auto_versions: {"type":"toggle","label":"ORB.UI.DISCOVER_VERSION_FOLDERS","highlight":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"},"config-default@":"themes.aurora.docs_auto_versions"}
+            docs_redirect: {"type":"toggle","label":"ORB.UI.REDIRECT_UNVERSIONED_PATHS","highlight":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"},"config-default@":"themes.aurora.docs_redirect"}
+            docs_scoped_search: {"type":"toggle","label":"ORB.UI.SEARCH_THE_CURRENT_MANUAL_AND_VERSION","highlight":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"},"config-default@":"themes.aurora.docs_scoped_search"}
+            docs_htmx: {"type":"toggle","label":"ORB.UI.USE_HTMX_FOR_DOCUMENTATION_NAVIGATION","highlight":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"},"config-default@":"themes.aurora.docs_htmx"}
+            docs_versions: {"type":"list","label":"ORB.UI.VERSIONS","fields":{".title":{"type":"text","label":"ORB.UI.TITLE","placeholder":""},".url":{"type":"text","label":"URL","placeholder":""}}}
+            edit_url: {"type":"text","label":"ORB.UI.EDIT_BASE_URL","placeholder":""}
+            copy_code: {"type":"toggle","label":"ORB.UI.COPY_CODE","highlight":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"},"config-default@":"themes.aurora.copy_code"}
+        group5:
+          type: tab
+          title: ORB.UI.PLUGINS
+          fields:
+            comments: {"type":"select","label":"ORB.UI.COMMENTS","options":{"auto":"ORB.UI.AUTOMATIC","manual":"Comments Pro","free":"Comments"},"config-default@":"themes.aurora.comments"}
+            widgets.archives: {"type":"toggle","label":"ORB.UI.ARCHIVES","highlight":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"},"config-default@":"themes.aurora.widgets.archives"}
+            widgets.taxonomy: {"type":"toggle","label":"ORB.UI.TAGS","highlight":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"},"config-default@":"themes.aurora.widgets.taxonomy"}
+            widgets.related: {"type":"toggle","label":"ORB.UI.RELATED_PAGES","highlight":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"},"config-default@":"themes.aurora.widgets.related"}
+            widgets.readingtime: {"type":"toggle","label":"ORB.UI.READING_TIME","highlight":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"},"config-default@":"themes.aurora.widgets.readingtime"}
+            widgets.feeds: {"type":"toggle","label":"ORB.UI.RSS_DISCOVERY","highlight":1,"options":{"0":"ORB.UI.NO","1":"ORB.UI.YES"},"validate":{"type":"bool"},"config-default@":"themes.aurora.widgets.feeds"}
+            custom_css: {"type":"text","label":"ORB.UI.ADDITIONAL_CSS","placeholder":"user://assets/custom.css"}
+        group6:
+          type: tab
+          title: ORB.UI.CUSTOMISATION
+          fields:
+            overrides.width: {"type":"number","label":"ORB.UI.CONTENT_WIDTH_IN_REM","validate":{"type":"int","min":35,"max":112,"required":false},"config-default@":"themes.aurora.overrides.width"}
+            overrides.scale: {"type":"number","label":"ORB.UI.TYPE_SCALE_IN_PERCENT","validate":{"type":"int","min":85,"max":140,"required":false},"config-default@":"themes.aurora.overrides.scale"}
+            overrides.radius: {"type":"number","label":"ORB.UI.CORNER_RADIUS_IN_PX","validate":{"type":"int","min":0,"max":48,"required":false},"config-default@":"themes.aurora.overrides.radius"}
+            overrides.fonts.sans: {"type":"select","label":"ORB.UI.BODY_TEXT","options":{"":"ORB.UI.THEME_DEFAULT","Atkinson Hyperlegible Next":"Atkinson Hyperlegible Next","Bricolage Grotesque":"Bricolage Grotesque","Carlito":"Carlito","Cormorant Garamond":"Cormorant Garamond","IBM Plex Mono":"IBM Plex Mono","JetBrains Mono":"JetBrains Mono","Literata":"Literata","Noto Sans":"Noto Sans","Noto Serif":"Noto Serif","Nunito Sans":"Nunito Sans","Silkscreen":"Silkscreen","Sora":"Sora","Source Sans 3":"Source Sans 3","Space Grotesk":"Space Grotesk",":custom":"ORB.UI.CUSTOM"},"config-default@":"themes.aurora.overrides.fonts.sans"}
+            custom_font_sans: {"type":"conditional","condition":"overrides.fonts.sans == ':custom'","fields":{"overrides.custom_fonts.sans":{"type":"text","label":"ORB.UI.CUSTOM_FONT_FAMILY","placeholder":"","help":"ORB.UI.ENTER_ONE_FAMILY_NAME_WITHOUT_QUOTES_PROVIDE_THE_FONT_LOCALLY_OR_IN_ADDITIONAL_CSS"}}}
+            overrides.fonts.heading: {"type":"select","label":"ORB.UI.HEADINGS","options":{"":"ORB.UI.THEME_DEFAULT","Atkinson Hyperlegible Next":"Atkinson Hyperlegible Next","Bricolage Grotesque":"Bricolage Grotesque","Carlito":"Carlito","Cormorant Garamond":"Cormorant Garamond","IBM Plex Mono":"IBM Plex Mono","JetBrains Mono":"JetBrains Mono","Literata":"Literata","Noto Sans":"Noto Sans","Noto Serif":"Noto Serif","Nunito Sans":"Nunito Sans","Silkscreen":"Silkscreen","Sora":"Sora","Source Sans 3":"Source Sans 3","Space Grotesk":"Space Grotesk",":custom":"ORB.UI.CUSTOM"},"config-default@":"themes.aurora.overrides.fonts.heading"}
+            custom_font_heading: {"type":"conditional","condition":"overrides.fonts.heading == ':custom'","fields":{"overrides.custom_fonts.heading":{"type":"text","label":"ORB.UI.CUSTOM_FONT_FAMILY","placeholder":"","help":"ORB.UI.ENTER_ONE_FAMILY_NAME_WITHOUT_QUOTES_PROVIDE_THE_FONT_LOCALLY_OR_IN_ADDITIONAL_CSS"}}}
+            overrides.fonts.heading-hero: {"type":"select","label":"ORB.UI.HERO_TITLES","options":{"":"ORB.UI.THEME_DEFAULT","Atkinson Hyperlegible Next":"Atkinson Hyperlegible Next","Bricolage Grotesque":"Bricolage Grotesque","Carlito":"Carlito","Cormorant Garamond":"Cormorant Garamond","IBM Plex Mono":"IBM Plex Mono","JetBrains Mono":"JetBrains Mono","Literata":"Literata","Noto Sans":"Noto Sans","Noto Serif":"Noto Serif","Nunito Sans":"Nunito Sans","Silkscreen":"Silkscreen","Sora":"Sora","Source Sans 3":"Source Sans 3","Space Grotesk":"Space Grotesk",":custom":"ORB.UI.CUSTOM"},"config-default@":"themes.aurora.overrides.fonts.heading-hero"}
+            custom_font_heading-hero: {"type":"conditional","condition":"overrides.fonts.heading-hero == ':custom'","fields":{"overrides.custom_fonts.heading-hero":{"type":"text","label":"ORB.UI.CUSTOM_FONT_FAMILY","placeholder":"","help":"ORB.UI.ENTER_ONE_FAMILY_NAME_WITHOUT_QUOTES_PROVIDE_THE_FONT_LOCALLY_OR_IN_ADDITIONAL_CSS"}}}
+            overrides.fonts.serif: {"type":"select","label":"ORB.UI.QUOTATIONS","options":{"":"ORB.UI.THEME_DEFAULT","Atkinson Hyperlegible Next":"Atkinson Hyperlegible Next","Bricolage Grotesque":"Bricolage Grotesque","Carlito":"Carlito","Cormorant Garamond":"Cormorant Garamond","IBM Plex Mono":"IBM Plex Mono","JetBrains Mono":"JetBrains Mono","Literata":"Literata","Noto Sans":"Noto Sans","Noto Serif":"Noto Serif","Nunito Sans":"Nunito Sans","Silkscreen":"Silkscreen","Sora":"Sora","Source Sans 3":"Source Sans 3","Space Grotesk":"Space Grotesk",":custom":"ORB.UI.CUSTOM"},"config-default@":"themes.aurora.overrides.fonts.serif"}
+            custom_font_serif: {"type":"conditional","condition":"overrides.fonts.serif == ':custom'","fields":{"overrides.custom_fonts.serif":{"type":"text","label":"ORB.UI.CUSTOM_FONT_FAMILY","placeholder":"","help":"ORB.UI.ENTER_ONE_FAMILY_NAME_WITHOUT_QUOTES_PROVIDE_THE_FONT_LOCALLY_OR_IN_ADDITIONAL_CSS"}}}
+            overrides.fonts.mono: {"type":"select","label":"ORB.UI.CODE_FONT","options":{"":"ORB.UI.THEME_DEFAULT","Atkinson Hyperlegible Next":"Atkinson Hyperlegible Next","Bricolage Grotesque":"Bricolage Grotesque","Carlito":"Carlito","Cormorant Garamond":"Cormorant Garamond","IBM Plex Mono":"IBM Plex Mono","JetBrains Mono":"JetBrains Mono","Literata":"Literata","Noto Sans":"Noto Sans","Noto Serif":"Noto Serif","Nunito Sans":"Nunito Sans","Silkscreen":"Silkscreen","Sora":"Sora","Source Sans 3":"Source Sans 3","Space Grotesk":"Space Grotesk",":custom":"ORB.UI.CUSTOM"},"config-default@":"themes.aurora.overrides.fonts.mono"}
+            custom_font_mono: {"type":"conditional","condition":"overrides.fonts.mono == ':custom'","fields":{"overrides.custom_fonts.mono":{"type":"text","label":"ORB.UI.CUSTOM_FONT_FAMILY","placeholder":"","help":"ORB.UI.ENTER_ONE_FAMILY_NAME_WITHOUT_QUOTES_PROVIDE_THE_FONT_LOCALLY_OR_IN_ADDITIONAL_CSS"}}}
+            emoji_font: {"type":"select","label":"ORB.UI.EMOJI_FONT","options":{"color":"Noto Color Emoji","noto":"Noto Emoji","sav":"SavEmojis Color","mona":"Mona12 Color Emoji"},"help":"ORB.UI.APPLIES_ACROSS_ALL_TEXT_STYLES_INCLUDING_INLINE_FONT_CHANGES","config-default@":"themes.aurora.emoji_font"}
+        group7:
+          type: tab
+          title: ORB.UI.LIGHT
+          fields:
+            overrides.light.primary: {"type":"text","label":"--color-primary","placeholder":"#RRGGBB"}
+            overrides.light.secondary: {"type":"text","label":"--color-secondary","placeholder":"#RRGGBB"}
+            overrides.light.tertiary: {"type":"text","label":"--color-tertiary","placeholder":"#RRGGBB"}
+            overrides.light.accent: {"type":"text","label":"--color-accent","placeholder":"#RRGGBB"}
+            overrides.light.text-primary: {"type":"text","label":"--color-text-primary","placeholder":"#RRGGBB"}
+            overrides.light.text-secondary: {"type":"text","label":"--color-text-secondary","placeholder":"#RRGGBB"}
+            overrides.light.text-tertiary: {"type":"text","label":"--color-text-tertiary","placeholder":"#RRGGBB"}
+            overrides.light.text-accent: {"type":"text","label":"--color-text-accent","placeholder":"#RRGGBB"}
+            overrides.light.background-primary: {"type":"text","label":"--color-background-primary","placeholder":"#RRGGBB"}
+            overrides.light.background-secondary: {"type":"text","label":"--color-background-secondary","placeholder":"#RRGGBB"}
+            overrides.light.background-tertiary: {"type":"text","label":"--color-background-tertiary","placeholder":"#RRGGBB"}
+            overrides.light.background-accent: {"type":"text","label":"--color-background-accent","placeholder":"#RRGGBB"}
+            overrides.light.on-primary: {"type":"text","label":"--color-on-primary","placeholder":"#RRGGBB"}
+            overrides.light.on-secondary: {"type":"text","label":"--color-on-secondary","placeholder":"#RRGGBB"}
+            overrides.light.on-tertiary: {"type":"text","label":"--color-on-tertiary","placeholder":"#RRGGBB"}
+            overrides.light.on-accent: {"type":"text","label":"--color-on-accent","placeholder":"#RRGGBB"}
+            overrides.light.border: {"type":"text","label":"--color-border","placeholder":"#RRGGBB"}
+            overrides.light.control: {"type":"text","label":"--color-control","placeholder":"#RRGGBB"}
+            overrides.light.focus: {"type":"text","label":"--color-focus","placeholder":"#RRGGBB"}
+            overrides.light.info: {"type":"text","label":"--color-info","placeholder":"#RRGGBB"}
+            overrides.light.success: {"type":"text","label":"--color-success","placeholder":"#RRGGBB"}
+            overrides.light.warning: {"type":"text","label":"--color-warning","placeholder":"#RRGGBB"}
+            overrides.light.error: {"type":"text","label":"--color-error","placeholder":"#RRGGBB"}
+        group8:
+          type: tab
+          title: ORB.UI.DARK
+          fields:
+            overrides.dark.primary: {"type":"text","label":"--color-primary","placeholder":"#RRGGBB"}
+            overrides.dark.secondary: {"type":"text","label":"--color-secondary","placeholder":"#RRGGBB"}
+            overrides.dark.tertiary: {"type":"text","label":"--color-tertiary","placeholder":"#RRGGBB"}
+            overrides.dark.accent: {"type":"text","label":"--color-accent","placeholder":"#RRGGBB"}
+            overrides.dark.text-primary: {"type":"text","label":"--color-text-primary","placeholder":"#RRGGBB"}
+            overrides.dark.text-secondary: {"type":"text","label":"--color-text-secondary","placeholder":"#RRGGBB"}
+            overrides.dark.text-tertiary: {"type":"text","label":"--color-text-tertiary","placeholder":"#RRGGBB"}
+            overrides.dark.text-accent: {"type":"text","label":"--color-text-accent","placeholder":"#RRGGBB"}
+            overrides.dark.background-primary: {"type":"text","label":"--color-background-primary","placeholder":"#RRGGBB"}
+            overrides.dark.background-secondary: {"type":"text","label":"--color-background-secondary","placeholder":"#RRGGBB"}
+            overrides.dark.background-tertiary: {"type":"text","label":"--color-background-tertiary","placeholder":"#RRGGBB"}
+            overrides.dark.background-accent: {"type":"text","label":"--color-background-accent","placeholder":"#RRGGBB"}
+            overrides.dark.on-primary: {"type":"text","label":"--color-on-primary","placeholder":"#RRGGBB"}
+            overrides.dark.on-secondary: {"type":"text","label":"--color-on-secondary","placeholder":"#RRGGBB"}
+            overrides.dark.on-tertiary: {"type":"text","label":"--color-on-tertiary","placeholder":"#RRGGBB"}
+            overrides.dark.on-accent: {"type":"text","label":"--color-on-accent","placeholder":"#RRGGBB"}
+            overrides.dark.border: {"type":"text","label":"--color-border","placeholder":"#RRGGBB"}
+            overrides.dark.control: {"type":"text","label":"--color-control","placeholder":"#RRGGBB"}
+            overrides.dark.focus: {"type":"text","label":"--color-focus","placeholder":"#RRGGBB"}
+            overrides.dark.info: {"type":"text","label":"--color-info","placeholder":"#RRGGBB"}
+            overrides.dark.success: {"type":"text","label":"--color-success","placeholder":"#RRGGBB"}
+            overrides.dark.warning: {"type":"text","label":"--color-warning","placeholder":"#RRGGBB"}
+            overrides.dark.error: {"type":"text","label":"--color-error","placeholder":"#RRGGBB"}

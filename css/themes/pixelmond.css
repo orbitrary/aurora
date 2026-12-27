@@ -1,4 +1,4 @@
-/* Aurora · generated from tools/palette · put overrides in a separate file. */
+/* Aurora · generated from dev/palette · put overrides in a separate file. */
 @custom-variant pixelmond (&:where([data-orb-theme="pixelmond"], [data-orb-theme="pixelmond"] *));
 :root[data-orb-theme="pixelmond"] {
   --orb-primary: #6535BC;

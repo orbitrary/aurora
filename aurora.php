@@ -17,6 +17,7 @@ require_once __DIR__ . '/src/DocSearch.php';
 require_once __DIR__ . '/src/DocEvents.php';
 require_once __DIR__ . '/src/ColorShortcode.php';
 require_once __DIR__ . '/src/FontCatalog.php';
+require_once __DIR__ . '/src/TablerIcons.php';
 require_once __DIR__ . '/src/Editor.php';
 require_once __DIR__ . '/src/Navigation.php';
 require_once __DIR__ . '/src/ServiceStatus.php';

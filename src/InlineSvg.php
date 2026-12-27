@@ -14,9 +14,9 @@ use DOMXPath;
 final class InlineSvg
 {
     /** Null preserves the authored label. An empty label marks the graphic as decorative. */
-    public static function render(string $svg, ?string $label): string
+    public static function render(string $svg, ?string $label, bool $still = false): string
     {
-        $simple = self::simpleLabel($svg, $label);
+        $simple = $still ? null : self::simpleLabel($svg, $label);
         if ($simple !== null) {
             return $simple;
         }
@@ -29,6 +29,10 @@ final class InlineSvg
         }
         $document->encoding = 'UTF-8';
         $root = $document->documentElement;
+        if ($still) {
+            // An animated copy elsewhere in the document may target the same classes.
+            $root->setAttribute('data-svg-motion', 'off');
+        }
         self::label($root, $label);
         self::scope(new DOMXPath($document));
         return $document->saveXML($root) ?: '';

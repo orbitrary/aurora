@@ -43,6 +43,7 @@ body.orb-body {color:var(--orb-text-primary);background:var(--orb-background-pri
  .panorama-art {position:relative;order:2;width:122%;margin-left:-22%}
 }
 .orb-inline-icon {display:inline-flex;vertical-align:-.16em}
+.orb-inline-icon.ti {font-size:1.15em;vertical-align:-.14em}
 .orb-inline-icon svg {width:1.15em;height:1.15em}
 .orb-short-art,.orb-short-hero {display:block;margin-inline:auto;max-width:100%}
 .orb-short-art {width:20rem}

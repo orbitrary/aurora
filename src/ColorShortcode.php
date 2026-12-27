@@ -33,7 +33,7 @@ final class ColorShortcode
     {
         static $roles = null;
         if ($roles === null) {
-            $file = __DIR__ . '/../catalog/color-roles.json';
+            $file = __DIR__ . '/../css/color-roles.json';
             $keys = is_readable($file) ? json_decode((string)file_get_contents($file), true) : null;
             $roles = [];
             foreach (is_array($keys) ? $keys : [] as $key) {

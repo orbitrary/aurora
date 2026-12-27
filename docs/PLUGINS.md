@@ -1,6 +1,14 @@
 # Plugin integrations
 
-Aurora runs on Grav 2.x with or without the optional plugins below. Install each plugin and its required dependencies separately. The theme supplies page layouts, selected controls and places for plugin output. Plugins manage their own routes, indexes, permissions and external services.
+You can publish pages, run a journal and maintain versioned manuals with Aurora alone. Add plugins for the features you need. Install each plugin and its dependencies separately.
+
+| What do you want to do? | Where to start |
+| --- | --- |
+| Find a menu entry or search page content | [Choose a search provider](#choose-a-search-provider) |
+| Add comments, breadcrumbs, pagination or a lightbox | [Common page features](#common-page-features) |
+| Insert tabs, icons or inline text styles in Markdown | [Shortcode Core](#shortcode-core) |
+| Embed a support form or download list | [Optional Pro plugins](#optional-pro-plugins) |
+| Check a particular plugin before enabling it | [Plugin directory](#plugin-directory) |
 
 ## Choose a search provider
 
@@ -15,14 +23,14 @@ Set `search` in `user/config/themes/aurora.yaml` or choose **Navigation → Sear
 | `local` | Filters the labels of links in the navigation. Page bodies are outside this search. |
 | `'off'` | Hides the search control. |
 
-If a selected provider is unavailable, the header falls back to navigation search. Choose distinct result routes if you enable multiple search plugins. The setting controls the visible search field. Check the index and results in the plugin itself.
+**Search only finds menu links?** Aurora falls back to navigation search when the requested provider or its template is unavailable. This fallback requires the main menu. Check the [page visibility settings](Extensions.md#set-visibility-for-a-section) if the search control is missing. To search page content, enable a provider and check its index and results route. Choose distinct routes if you enable multiple search plugins.
 
 For [edition-specific searches](Versions.md#search-one-edition), keep `docs_scoped_search` enabled. Rebuild the YetiSearch Pro pages index with the theme active after changing edition routes or membership. SimpleSearch filters its collection during the request.
 
 ## Common page features
 
 - **Breadcrumbs.** Enable the plugin and set `breadcrumbs: true` in the theme. Check a page below the home page.
-- **Pagination.** Enable the plugin and set `content.pagination: true` with a collection limit on the blog. See the [journal](../examples/pages/03.blog/blog.en.md).
+- **Pagination.** Enable the plugin and set `content.pagination: true` with a collection limit on the blog. See the [journal](examples/pages/03.blog/blog.en.md).
 - **Language menu.** Enable `show_languages` and supply translated pages. LangSwitcher supplies the menu when available. Aurora builds alternate links from published Grav translations, including sites using absolute URLs or a subdirectory. This avoids [duplicated origins in the plugin partial](https://github.com/getgrav/grav-plugin-langswitcher/issues/77).
 - **Comments.** Choose `comments: free` for the Comments plugin and enable the desired routes in that plugin. Set `comments: false` in page front matter to suppress Aurora’s comments section for the page.
 - **Contents lists.** Set `docs_toc: false` when a plugin already supplies the full navigation for headings.
@@ -31,7 +39,9 @@ For [edition-specific searches](Versions.md#search-one-edition), keep `docs_scop
 
 ## Shortcode Core
 
-Enable **Shortcode Core 6** to insert [documentation components and artwork](Components.md) in Markdown. Aurora supplies fifteen tags for tabs, steps, accordion panels, file trees, artwork and [inline typography](Components.md#format-part-of-a-paragraph). It extends the existing Core colour tag with theme roles. Site definitions with matching names take precedence. Keep Twig processing off in page content.
+Enable **Shortcode Core 6** to insert [documentation components and artwork](Components.md) in Markdown. Aurora supplies tags for tabs, steps, accordion panels, file trees, [inline icons](Components.md#insert-icons-in-text), artwork and [inline typography](Components.md#format-part-of-a-paragraph). It extends the existing Core colour tag with theme roles. Site definitions with matching names take precedence. Keep Twig processing off in page content.
+
+To test your setup, put `[ti=home]` in a paragraph and open the page. If you see the literal brackets, check that Shortcode Core is enabled for the page and uses its stack parser.
 
 **Editor Pro** adds these entries to its shortcode picker when Shortcode Core is active. The four artwork fields use the same translated choices as the page editor. **CodeSh** optionally highlights the JSON and HTTP examples on API pages. The API templates also work without any of these plugins.
 
@@ -70,18 +80,17 @@ orb:
 
 ## Plugin directory
 
-The [catalogue](../catalog/plugins.json) lists 107 packages from the getgrav and trilbymedia repositories that declare Grav 2.0 compatibility and have no premium marker in the package inventory. It records source-level integration points, plugin templates and dependencies. A package may require a separate account, another plugin or a particular Grav release. Check the package requirements before installation and [test the features you enable](QA.md).
+Start with the [features Aurora handles directly](#explicit-aurora-integration). The remaining tables describe checks for plugins that provide their own views, assets or services. A listing here does not guarantee compatibility with a particular release. Check the plugin’s requirements and [test the features you enable](QA.md#review-the-change-in-a-browser).
 
-| Integration | Packages |
-| --- | ---: |
-| [Explicit Aurora integration](#explicit-aurora-integration) | 17 |
-| [Plugin views and fields](#plugin-views-and-fields) | 10 |
-| [Special requirements](#special-requirements) | 5 |
-| [Content, media and asset hooks](#content-media-and-asset-hooks) | 22 |
-| [Optional Twig helpers and counters](#optional-twig-helpers-and-counters) | 10 |
-| [Services, responses and processing](#services-responses-and-processing) | 18 |
-| [Email transports](#email-transports) | 13 |
-| [Administration and development](#administration-and-development) | 12 |
+| Area | See |
+| --- | --- |
+| Forms, account screens or plugin pages | [Plugin views and fields](#plugin-views-and-fields) |
+| Dependencies or conflicts with another theme or framework | [Special requirements](#special-requirements) |
+| Image handling, embeds, headings or code highlighting | [Content, media and asset hooks](#content-media-and-asset-hooks) |
+| Template filters, ratings or page views | [Optional Twig helpers and counters](#optional-twig-helpers-and-counters) |
+| Caching, authentication or response headers | [Services, responses and processing](#services-responses-and-processing) |
+| Outgoing mail | [Email transports](#email-transports) |
+| Editing and debugging | [Administration and development](#administration-and-development) |
 
 ## Explicit Aurora integration
 
@@ -96,12 +105,12 @@ These packages have a named template, filter, component or configuration entry i
 | [`error`](https://github.com/getgrav/grav-plugin-error) | [`error`](../templates/error.html.twig) | The theme renders the HTML error status and illustration. Verify the response status and non-HTML requests separately. |
 | [`feed`](https://github.com/getgrav/grav-plugin-feed) | [`layouts/document`](../templates/layouts/document.html.twig) | Enable `widgets.feeds` for RSS and Atom links on blog pages. Check both feed routes and the collection. |
 | [`form`](https://github.com/getgrav/grav-plugin-form) | [`modular/contact`](../templates/modular/contact.html.twig) | The contact module includes the configured form. The plugin also supplies its own form page. Check validation, process actions and redirects. |
-| [`langswitcher`](https://github.com/getgrav/grav-plugin-langswitcher) | [`partials/languages`](../templates/partials/languages.html.twig) | Enable show_languages and configure multiple languages. Verify translated routes and the hreflang links in the document head. |
+| [`langswitcher`](https://github.com/getgrav/grav-plugin-langswitcher) | [`partials/languages`](../templates/partials/languages.html.twig) | Enable `show_languages` and configure multiple languages. Verify translated routes and the hreflang links in the document head. |
 | [`login`](https://github.com/getgrav/grav-plugin-login) | [`partials/account`](../templates/partials/account.html.twig) | Enable `account_menu` for the sign-in link and login status. Login supplies account views and actions. |
 | [`pagination`](https://github.com/getgrav/grav-plugin-pagination) | [`blog`](../templates/blog.html.twig) | Enable pagination in the blog collection. Test the first, intermediate and last pages as well as an empty collection. |
 | [`readingtime`](https://github.com/getgrav/grav-plugin-readingtime) | [`item`](../templates/item.html.twig) | Enable `widgets.readingtime` for the guarded readingtime filter on articles. Confirm translated units. |
 | [`relatedpages`](https://github.com/getgrav/grav-plugin-relatedpages) | [`partials/integrations/widgets`](../templates/partials/integrations/widgets.html.twig) | Enable `widgets.related`. Configure the plugin to supply `related_pages` on the intended page types. |
-| [`shortcode-core`](https://github.com/getgrav/grav-plugin-shortcode-core) | [`src/Editor.php`](../src/Editor.php) | Enable Shortcode Core 6 with its stack parser. Aurora registers fifteen templates and preserves site definitions. |
+| [`shortcode-core`](https://github.com/getgrav/grav-plugin-shortcode-core) | [`src/Editor.php`](../src/Editor.php) | Enable Shortcode Core 6 with its stack parser. Aurora registers its templates and preserves site definitions. |
 | [`simplesearch`](https://github.com/getgrav/grav-plugin-simplesearch) | [`partials/search/simple`](../templates/partials/search/simple.html.twig) | Set `search: simplesearch`. Test scoped and site-wide queries, language changes and the results page. Choose a separate route from TNTSearch. |
 | [`tailwind4`](https://github.com/trilbymedia/grav-plugin-tailwind4) | [`aurora.yaml`](../aurora.yaml) | Review `input`, `output`, `sources` and `safelist_files` under `tailwind4`. Rebuild and verify dynamic classes, including plugin templates. |
 | [`taxonomylist`](https://github.com/getgrav/grav-plugin-taxonomylist) | [`partials/integrations/widgets`](../templates/partials/integrations/widgets.html.twig) | Enable `widgets.taxonomy` on blog pages. Add tag values and verify filtered links. |

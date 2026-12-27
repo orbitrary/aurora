@@ -1,6 +1,8 @@
 # Colours and typography
 
-Select **Identity → Palette** in Aurora’s settings. The [colour catalogue](../catalog/colors.json) lists 21 palettes, each with a light and a dark set of colours. The site owner selects the palette. Visitors can choose brightness when `allow_mode` is enabled.
+Choose **Identity → Palette** in Aurora’s settings, save and open a page in both light and dark modes. Each of the [21 palettes](../dev/catalog/colors.json) supplies both sets of colours. Visitors can change brightness when `allow_mode` is enabled.
+
+Choose [local fonts](#choose-local-fonts) separately for body text, headings and code. To give one part of the site a different look, [set the palette on a section](#give-a-section-its-own-colours). Use [individual overrides](#adjust-individual-settings) for colours and sizes that should apply everywhere.
 
 ## Set a site default
 
@@ -33,7 +35,7 @@ Descendants use the nearest inherited palette. Use `inherit_palette: false` to c
 
 ## Adjust individual settings
 
-The example below belongs in the theme configuration. It changes the primary colour, sets two fonts and adjusts the content width and corners. These screen overrides apply across palettes. Omit a key to keep the value supplied by the active palette or type scale.
+Merge the keys you want into the existing `overrides` block in `user/config/themes/aurora.yaml`. These settings affect every palette on screen. For example, if you only want a different hero font, keep `overrides.fonts.heading-hero` and leave out the colour, width, radius and scale settings.
 
 ~~~yaml
 overrides:
@@ -78,12 +80,12 @@ In YAML, use family names directly under `overrides.fonts`. For a custom logo se
 
 | `emoji_font` | Face | Loading behaviour |
 | --- | --- | --- |
-| `color` | Noto Color Emoji | Default. One 5.79 MB WOFF2 with COLRv1 and OpenType SVG |
+| `sav` | SavEmojis Color | Default. One 1.12 MB WOFF2 with COLR and OpenType SVG |
+| `color` | Noto Color Emoji | The browser selects one WOFF2, either COLRv1 (2.00 MB) or OpenType SVG (3.78 MB) |
 | `noto` | Noto Emoji | Monochrome subsets loaded as needed |
-| `sav` | SavEmojis Color | One 1.12 MB WOFF2 with COLR and OpenType SVG |
 | `mona` | Mona12 Color Emoji | One 187 KB WOFF2 with COLRv0. Pixel art is sharpest at multiples of 12 px |
 
-The colour options fall back to Noto Emoji when the browser lacks a supported colour format. The [font directory](../assets/fonts/) contains local WOFF2 files and licence notices. All bundled text and emoji families use the SIL Open Font License 1.1. Tabler is a separate optional MIT-licensed icon font.
+Choosing an emoji font in settings is enough. You can keep your preferred body font. Browsers request a font when they need a character in its declared range. Some symbols, including a check mark, can trigger that request even in plain text. The colour options fall back to Noto Emoji when the browser lacks a supported colour format. The [font directory](../assets/fonts/) contains local WOFF2 files and licence notices. All bundled text and emoji families use the SIL Open Font License 1.1. The separate MIT-licensed Tabler webfont is always available. Its local WOFF2 subsets load as icons are used. See [inline icons](Components.md#insert-icons-in-text).
 
 ### Print
 
@@ -120,6 +122,10 @@ Aurora includes [compiled CSS](../build/css/site.css). Changing site settings re
 
 With the Tailwind4 plugin installed, run `php bin/plugin tailwind4 compile aurora` in the Grav root. The [theme configuration](../aurora.yaml) defines the sources and [dynamic class list](../available-classes.md).
 
-For a local Node.js build, run `npm ci` followed by `npm run build` in the Aurora directory. Use `npm run watch` while editing. For changes to the design system itself, edit [basis.json](../tools/palette/basis.json) or [palettes.json](../tools/palette/palettes.json), then run `npm run palette` before compiling. Check the generated CSS and catalogue alongside your source changes.
+For a local Node.js build, run `npm ci` followed by `npm run build` in the Aurora directory. Use `npm run watch` while editing on a system with file event support. The same commands apply to the extracted theme and a source checkout.
+
+If the watcher stops with `Error starting FSEvents stream` on macOS, run `npm run build` after saving your changes. The single build works without a file watcher. Refresh the page to check the new stylesheet.
+
+To change the design system itself, use a source checkout. Edit [basis.json](../dev/palette/basis.json) or [palettes.json](../dev/palette/palettes.json), then run `npm run palette` before compiling. Check the generated CSS and catalogue alongside your source changes.
 
 [Back to Aurora](../README.md)

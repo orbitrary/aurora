@@ -61,7 +61,6 @@ docs_htmx: false
 docs_versions: []
 edit_url: ''
 copy_code: true
-tabler: false
 custom_css: ''
 overrides:
   light: {}

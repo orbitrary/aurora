@@ -1,18 +1,18 @@
 # Panoramas
 
-Each entry in the [panorama catalogue](../catalog/hero.json) has a stable `id`, a light drawing in `path` and a night drawing in `dark`. Titles, categories and alternative text are available in English and German. To add your own trusted pair without a Node.js build, follow [Site artwork](Artwork.md).
+For an illustrated page heading, choose **Panorama → Browse artwork** in [Admin 2](Artwork.md#browse-previews-in-admin-2). Preview both modes, then check the crop on a narrow screen. To use your own image, [upload a photograph](#use-a-photograph-or-custom-svg) or [install a trusted pair of SVGs](Artwork.md).
 
-Aurora includes 300 panoramas in 15 categories. The following three scenes have new subjects under their existing IDs. Pages that use these IDs show the new artwork automatically.
+Aurora includes 300 panoramas in 15 categories. Here are three examples from the [catalogue](../dev/catalog/hero.json). Use the same ID for both drawings.
 
 | Scene | ID | Light and dark drawings |
 | --- | --- | --- |
-| Plumes of ice | `places-terrace-observatory` | [Light](../assets/hero/places/terrace-observatory-light.svg) · [Dark](../assets/hero/places/terrace-observatory-dark.svg) |
-| Buried in stardust | `places-tidal-station` | [Light](../assets/hero/places/tidal-station-light.svg) · [Dark](../assets/hero/places/tidal-station-dark.svg) |
-| Comet cup | `flora-violet-canopy` | [Light](../assets/hero/flora/violet-canopy-light.svg) · [Dark](../assets/hero/flora/violet-canopy-dark.svg) |
+| Plumes of ice | `places-terrace-observatory` | [Light](../images/hero/places/terrace-observatory-light.svg) · [Dark](../images/hero/places/terrace-observatory-dark.svg) |
+| Buried in stardust | `places-tidal-station` | [Light](../images/hero/places/tidal-station-light.svg) · [Dark](../images/hero/places/tidal-station-dark.svg) |
+| Comet cup | `flora-violet-canopy` | [Light](../images/hero/flora/violet-canopy-light.svg) · [Dark](../images/hero/flora/violet-canopy-dark.svg) |
 
 ## Choose a panorama
 
-Use **Panorama** in the editor for a standard page, blog, article or hero module. The example below places live text over [Starlight lagoon](../assets/hero/veil/lagoon-light.svg). Aurora switches to the [night drawing](../assets/hero/veil/lagoon-dark.svg) when the mode changes.
+Set `hero` in the front matter of a standard page, blog, article or hero module. The example below places live text over [Starlight lagoon](../images/hero/veil/lagoon-light.svg). Aurora switches to the [night drawing](../images/hero/veil/lagoon-dark.svg) when the mode changes.
 
 ~~~yaml
 ---
@@ -35,7 +35,7 @@ hero:
 | Page image | `-media` | Loads `hero.image` from page media. A missing file leaves a text hero. |
 | Hide hero | `-off` | Removes the entire section. |
 
-On a standard page, blog or article, supply an image choice, title, description or eyebrow to display a hero. A configured home panorama also activates the hero on the home page. The action appears when both its label and URL are present.
+If **Automatic** leaves the page without a hero, enter a title, description or kicker. Setting `default_art` chooses the drawing when a hero appears. Setting `home_hero` also displays a hero on the home page. An action needs both a label and a URL, and cannot activate a hero on its own.
 
 ## Use a photograph or custom SVG
 
@@ -52,7 +52,7 @@ Page media loads through an `img` element. It retains its own colours. See [SVG 
 
 ## Design a scene
 
-Start with one visible relationship. The star and reflection in [Starlight lagoon](../assets/hero/veil/lagoon-light.svg) connect the sky to the water. In [The crossing](../assets/hero/flight/gate-dark.svg), a wake leads the eye through the gate. In [Sailing the Milky Way](../assets/hero/charts/ship-dark.svg), the bow cuts a furrow into the nebula. Give each new panorama a similarly specific composition.
+Start with one visible relationship. The star and reflection in [Starlight lagoon](../images/hero/veil/lagoon-light.svg) connect the sky to the water. In [The crossing](../images/hero/flight/gate-dark.svg), a wake leads the eye through the gate. In [Sailing the Milky Way](../images/hero/charts/ship-dark.svg), the bow cuts a furrow into the nebula. Give each new panorama a similarly specific composition.
 
 - Draw the entire 1200 × 440 frame. Keep the area from the top left to `(580, 315)` quiet for a two-line heading. Keep text in the page markup.
 - Use the horizon, foreground, light and negative space to connect the subject to its setting. Draw the scene around its subject. Avoid placing interchangeable icons on a repeated background.
@@ -62,44 +62,44 @@ Start with one visible relationship. The star and reflection in [Starlight lagoo
 
 ## Edit a bundled drawing
 
-Find the ID in the catalogue and follow its `path`. For `assets/hero/veil/lagoon-light.svg`, look up `[lagoon v wash]` in [plates/veil.art](../tools/hero/plates/veil.art). A matching section determines the final layer order in both modes. The scene registration supplies the bilingual captions and any retained geometry. A scene without a matching section uses its registered drawing directly.
+Find the ID in the catalogue and follow its `path`. For `images/hero/veil/lagoon-light.svg`, look up `[lagoon v wash]` in [plates/veil.art](../dev/hero/plates/veil.art). A matching section determines the final layer order in both modes. The scene registration supplies the bilingual captions and any retained geometry. A scene without a matching section uses its registered drawing directly.
 
 | File | Subjects |
 | --- | --- |
-| [plates/](../tools/hero/plates/) | Final compositions on a 600 × 220 grid, grouped by the folder in the asset path |
+| [plates/](../dev/hero/plates/) | Final compositions on a 600 × 220 grid, grouped by the folder in the asset path |
 | `light.cjs` | Nebulae, light and seasons |
 | `voyage.cjs` | Flight, signals and places |
 | `wild.cjs` | Plants, animals and minerals |
 | `diagrams.cjs` | Sky charts, instruments and waves |
 | `horizons.cjs` | Worlds, weather and distances |
-| [scenes/](../tools/hero/scenes/) | Additional drawings for each of the fifteen categories, grouped by category ID |
+| [scenes/](../dev/hero/scenes/) | Additional drawings for each of the fifteen categories, grouped by category ID |
 
-For example, `relay-reflector-floe` combines [the registered scene](../tools/hero/scenes/relay.cjs) with the `reflector-floe` section in [relay.art](../tools/hero/plates/relay.art). Check both files before reordering groups.
+For example, `relay-reflector-floe` combines [the registered scene](../dev/hero/scenes/relay.cjs) with the `reflector-floe` section in [relay.art](../dev/hero/plates/relay.art). Check both files before reordering groups.
 
 ### Read a composition
 
-The header contains the slug, the palette key `v` and a motion preset. The [compositor](../tools/hero/plates/compose.cjs) reads marks in drawing order, one per line or separated by a vertical bar. The grid doubles to 1200 × 440 on export.
+The header contains the slug, the palette key `v` and a motion preset. The [compositor](../dev/hero/plates/compose.cjs) reads marks in drawing order, one per line or separated by a vertical bar. The grid doubles to 1200 × 440 on export.
 
 | Example | Meaning |
 | --- | --- |
 | `=0:3`, `=3`, `=4:` | Keep the first three top-level shapes or groups, the fourth alone, or all from the fifth onwards. Indices start at zero and the upper bound is exclusive. The background is separate. |
 | `=6 10 -6 .97` | Move layer 6 by 10 units horizontally and −6 vertically, with a scale of 0.97. A final angle is optional. |
-| `pM350 150L380 140L400 170Z`, `p1M350 150L380 140` | Use a colour key and an SVG path for a surface, or insert a stroke width for a line. See [ink.cjs](../tools/hero/plates/ink.cjs). |
-| `@halo c 461 105 27 .17` | Call a [drawing helper](../tools/hero/plates/motifs.cjs) with colour keys or numbers. |
+| `pM350 150L380 140L400 170Z`, `p1M350 150L380 140` | Use a colour key and an SVG path for a surface, or insert a stroke width for a line. See [ink.cjs](../dev/hero/plates/ink.cjs). |
+| `@halo c 461 105 27 .17` | Call a [drawing helper](../dev/hero/plates/motifs.cjs) with colour keys or numbers. |
 | `?`, `!`, `^60 ` | Limit a mark to day or night, or set its opacity to 60%. |
 | `~`, `+` | Apply the header's motion to a mark or follow the first moving layer of the registered drawing. Join marks with `&` to group them. |
 
-Edit the source geometry and its English and German descriptions. Bind a motion preset from [output.cjs](../tools/hero/output.cjs) to a named group with no fixed transform. Keep the layer and timing consistent across modes. Follow the [loop checks](Motion.md#check-a-loop).
+Edit the source geometry and its English and German descriptions. Bind a motion preset from [output.cjs](../dev/hero/output.cjs) to a named group with no fixed transform. Keep the layer and timing consistent across modes. Follow the [loop checks](Motion.md#check-a-loop).
 
 ### Export the drawing
 
 Run the following from the Aurora directory for a single existing scene. Substitute its ID for `veil-lagoon`.
 
 ~~~sh
-node tools/hero/build.cjs --only veil-lagoon
-node tools/system/artwork.cjs
-node tools/hero/check.cjs
-php tools/tests/motion.php
+node dev/hero/build.cjs --only veil-lagoon
+node dev/system/artwork.cjs
+node dev/hero/check.cjs
+php dev/tests/motion.php
 npm run build
 ~~~
 

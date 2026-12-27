@@ -1,4 +1,4 @@
-/* Aurora · generated from tools/palette · put overrides in a separate file. */
+/* Aurora · generated from dev/palette · put overrides in a separate file. */
 @custom-variant ember (&:where([data-orb-theme="ember"], [data-orb-theme="ember"] *));
 :root[data-orb-theme="ember"] {
   --orb-primary: #A71D40;

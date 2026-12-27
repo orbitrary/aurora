@@ -33,7 +33,7 @@ final class Artwork
     ) {
         $this->roots = ['site' => "$user/artwork", $theme => $root, 'aurora' => dirname(__DIR__)];
         $cache = $grav['cache'];
-        $key = 'orb-art-v3-' . hash('sha256', serialize([$this->roots, $character]));
+        $key = 'orb-art-v4-' . hash('sha256', serialize([$this->roots, $character]));
         $index = $cache->fetch($key);
         if (!$index instanceof ArtworkIndex) {
             $index = $this->discover($user, $character);
@@ -53,9 +53,13 @@ final class Artwork
         $locales = ['en' => true];
         $folders = ["$user/languages"];
         foreach ($this->roots as $owner => $root) {
-            $collections[$owner] = ArtworkIndex::scan($root, $owner === 'aurora' ? [] : $character);
+            $collections[$owner] = ArtworkIndex::scan(
+                $root,
+                $owner === 'aurora' ? [] : $character,
+                site: $owner === 'site'
+            );
             if ($owner !== 'site') {
-                $folders[] = "$root/artwork";
+                $folders[] = "$root/languages/artwork";
             }
         }
         foreach ($folders as $folder) {
