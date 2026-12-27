@@ -22,18 +22,129 @@ Use **Grav 2.2.43 or later in the 2.x series**. Aurora runs on its own. The them
 3. Activate **Aurora** in Grav Admin or set `theme: aurora` under the existing `pages` key in `user/config/system.yaml`.
 4. Run `php bin/grav clearcache` from the Grav root. Open your home page and check the header and navigation.
 
-## Make it yours
+## Configuration
 
-In **Themes → Aurora → Identity**, change **Site label** and **Home panorama**. Alternatively, create or edit `user/config/themes/aurora.yaml`. Copy only the keys you want to change from the [theme defaults](aurora.yaml). This example adds a lagoon to a standard home page and lets readers switch between light and dark.
+Open **Themes → Aurora** in Grav Admin or edit `user/config/themes/aurora.yaml`. Keep only the settings you want to change in this file. For example, to give the home page a panorama and let readers switch between light and dark, use these settings.
 
 ~~~yaml
-brand: Field notes
-home_hero: veil-lagoon
-mode: system
-allow_mode: true
+brand: Field notes       # Site label next to the logo
+home_hero: veil-lagoon   # Show this panorama on the home page
+mode: system             # Start with the visitor's colour scheme
+allow_mode: true         # Show the light and dark mode switch
 ~~~
 
-If the page already sets `hero.art`, its choice wins. You can disable animations under **Identity → Enable SVG animations**. The theme also respects reduced motion and keeps the panorama still in print.
+A page’s `hero.art` takes precedence over `home_hero`. To keep the artwork still, set `svg_motion: false` or turn off **Identity → Enable SVG animations**. The theme also respects reduced motion and keeps panoramas still in print.
+
+<details>
+<summary>All aurora.yaml defaults with inline comments</summary>
+
+Use the [bundled configuration](aurora.yaml) as a reference. When you override a nested value, keep its parent keys and indentation. For example, place `since` under `footer`. Leave uploaded file records to Grav Admin.
+
+~~~yaml
+# Appearance and artwork
+enabled: true             # Enable the theme
+palette: aurora           # Palette ID, e.g. sternatlas
+mode: system              # Initial colour scheme: system, light or dark
+allow_mode: true          # Let readers switch modes and save their choice
+profile: standard         # Article typography: standard, compact or reading
+emoji_font: sav           # sav, color (Noto Color), noto (monochrome) or mona
+home_hero: ''             # Optional home panorama ID, e.g. veil-lagoon
+default_art: veil-lagoon  # Fallback when a hero has no usable panorama ID
+svg_motion: true          # Animate supported SVGs unless reduced motion applies
+empty_style: illustration # Drawing used on empty pages
+show_title: false         # Show the title on standard pages without a hero
+sharing_metadata: false   # Add social previews and structured data
+
+# Header and uploaded images
+brand: Aurora             # Site label
+brand_layout: auto        # auto, logo, wordmark, both, label (logo + text) or text
+brand_wordmark: true      # Use the built-in wordmark as a fallback in wordmark mode
+brand_text: ''            # Override the site label beside the logo
+brand_font: ''            # Logo font ID (e.g. sora), heading or ':custom'
+brand_font_custom: ''     # Family name when brand_font is ':custom'
+brand_height: 34          # Image height in pixels, 16–64
+brand_files:
+  logo: {}                # Main logo
+  logo_dark: {}           # Optional dark mode logo
+  wordmark: {}            # Image containing the site name
+  wordmark_dark: {}       # Optional dark mode wordmark
+  favicon: {}             # Browser icon (SVG, PNG or ICO)
+  apple_touch: {}         # Apple touch icon (PNG)
+
+# Navigation
+header_sticky: true       # Keep the header visible while scrolling
+nav_depth: 3              # Number of menu levels, 1–5
+hover_menu: true          # Open submenus on pointer hover
+show_languages: true      # Offer available translations
+search: auto              # auto, yeti, simplesearch, tntsearch, local (menu) or 'off'
+breadcrumbs: true         # Show the trail from the Breadcrumbs plugin
+account_menu: false       # Show account controls with the Login plugin
+announcements: []         # Notices, e.g. [{text: New guide, route: /docs}]
+menu_links: []            # Extra links, e.g. [{title: Help, url: /help}]
+secondary_links: []       # Links above the main menu, also with title and url
+
+# Footer
+footer:
+  enabled: true           # Display the footer
+  since: null             # First copyright year, e.g. 2024
+  content: ''             # Custom text in place of the default copyright
+  format: markdown        # Interpret content as markdown or html
+  route: ''               # Public page overriding content, e.g. /footer
+  partial: ''             # Twig partial taking priority over route and content
+footer_links: []          # Links with title and url
+social_links: []          # Profiles with title, absolute url and optional icon ID
+
+# Manuals and editions
+docs_root: ''             # Manual root route, e.g. /guide
+docs_toc: true            # Show the table of contents
+docs_toc_depth: 3         # Deepest heading level to include, 2–6
+docs_toc_position: right  # right, left or above the article
+docs_width: standard      # Article width: compact, standard or wide
+docs_auto_versions: false # Discover edition folders under the manual root
+docs_versions: []         # Editions with title and url, current edition first
+docs_redirect: false      # Redirect missing unversioned paths to a matching page
+docs_scoped_search: true  # Limit SimpleSearch or YetiSearch Pro to this edition
+docs_htmx: false          # Load documentation links with HTMX
+edit_url: ''              # Base URL for edit links, followed by the page file path
+copy_code: true           # Offer a copy button on code blocks
+
+# Optional plugin integrations
+comments: auto            # auto (plugin), manual (Comments Pro) or free (Comments)
+widgets:
+  archives: false         # Post archives
+  taxonomy: false         # Taxonomy list
+  related: true           # Related pages
+  readingtime: true       # Estimated reading time
+  feeds: true             # Feed links and discovery
+
+# Site-wide style overrides
+custom_css: ''            # Extra stylesheet, e.g. user://assets/custom.css
+overrides:
+  light: {}               # Light colours, e.g. {primary: '#6943CE'}
+  dark: {}                # Dark colours, e.g. {primary: '#B89FFF'}
+  fonts: {}               # Family names, e.g. {sans: Carlito, heading: Sora}
+  custom_fonts: {}        # Family names for roles set to ':custom' in fonts
+  radius: null            # Corner radius in pixels, 0–48
+  width: null             # Content width in rem, 35–112
+  scale: null             # Type scale in percent, 85–140
+
+# Tailwind4 plugin settings for rebuilding CSS
+tailwind4:
+  input: css/site.css     # Source stylesheet
+  output: build/css/site.css  # Compiled stylesheet served by the theme
+  sources:                # Locations to scan for utility classes
+    - templates
+    - js
+    - blueprints
+    - 'user://pages'
+    - 'user://config'
+    - plugin-templates
+  safelist_files: [available-classes.md]  # Extra classes to include
+~~~
+
+See [navigation](https://github.com/orbitrary/aurora/blob/preview/docs/Navigation.md), [manual editions](https://github.com/orbitrary/aurora/blob/preview/docs/Versions.md) and [colours and fonts](https://github.com/orbitrary/aurora/blob/preview/docs/Design.md) for examples of lists and nested settings.
+
+</details>
 
 ## Publish a page
 
