@@ -1,6 +1,8 @@
 # Illustrations and icons
 
-Use an illustration to explain a subject and an icon to label an action. The bundled [illustrations](../catalog/illustrations.json) and [icons](../catalog/icons.json) have stable IDs, relative file paths and titles and categories in English and German. Follow [Site artwork](Artwork.md) to add your own trusted SVGs without a build.
+To place a drawing above the text, use the page’s **Illustration** field. To place it in a specific paragraph, use `[orb-art id="flight-shuttlecraft" /]` with [Shortcode Core](Components.md#include-artwork). For an action such as a Home link, use an [inline icon](Components.md#insert-icons-in-text) beside the label.
+
+Find IDs with [Browse artwork](Artwork.md#browse-previews-in-admin-2) or in the [illustration](../dev/catalog/illustrations.json) and [icon](../dev/catalog/icons.json) catalogues. You can also [add your own trusted SVGs](Artwork.md) without a build.
 
 ## Place a drawing
 
@@ -15,7 +17,7 @@ orb:
 ---
 ~~~
 
-An article or text module uses the top-level `illustration` key instead. A text module can use `side: left` or `side: right` and a descriptive `alt` value. Page media in `image` takes precedence there. A features module uses `icon` in each feature entry.
+On an article (`item.md`), set `illustration` at the top level. A hero or a valid cover takes priority on the article page. In a [text module](examples/pages/04.modules/_desk/text.en.md), set `illustration`, choose `side: left` or `side: right` and describe meaningful artwork with `alt`. A valid page image in `image` takes priority there. In a features module, set `icon` on each feature.
 
 | Subject | ID | Source |
 | --- | --- | --- |
@@ -26,7 +28,7 @@ An article or text module uses the top-level `illustration` key instead. A text 
 | Dashboard | `interface-dashboard` | [Interface](../assets/illustrations/interface/dashboard.svg) |
 | Headphones | `sound-phones` | [Music](../assets/illustrations/sound/phones.svg) |
 
-For a template, use `orb_entry` to look up translated metadata and `orb_svg` to embed trusted artwork. In Markdown, [Shortcode Builder](PLUGINS.md#shortcode-builder) provides another way to place artwork.
+For a template, use `orb_entry` to look up translated metadata and `orb_svg` to embed trusted artwork. In Markdown, use [inline icons](Components.md#insert-icons-in-text) or [artwork shortcodes](Components.md#include-artwork) with Shortcode Core.
 
 ~~~twig
 {{ orb_svg('illustrations', 'flight-shuttlecraft')|raw }}
@@ -60,13 +62,13 @@ Inline drawings inherit the page palette. External SVG images use the colours st
 3. Frame the subject on a transparent 320 × 200 canvas. Choose a nebula whose movement supports the silhouette. Leave space around the focal detail. The layers are `nebula`, `stars` and `subject`. Hide the first two to check the silhouette on its own.
 4. Check light and dark surfaces, a card, a small preview and a print proof. Preserve explicit fill and stroke attributes for standalone use.
 
-Edit the appropriate numbered series file under [tools/illustrations](../tools/illustrations/). Follow [01-flight.cjs](../tools/illustrations/01-flight.cjs) and the [drawing primitives](../tools/illustrations/primitives.cjs). Each entry supplies a slug, English and German titles, a nebula index from 0 to 19, geometry, and optional rotation and scale. The filename after the number determines the directory and ID prefix. Keep that prefix and all published IDs stable.
+Edit the appropriate numbered series file under [dev/illustrations](../dev/illustrations/). Follow [01-flight.cjs](../dev/illustrations/01-flight.cjs) and the [drawing primitives](../dev/illustrations/primitives.cjs). Each entry supplies a slug, English and German titles, a nebula index from 0 to 19, geometry, and optional rotation and scale. The filename after the number determines the directory and ID prefix. Keep that prefix and all published IDs stable.
 
-Use `center(x, y, scale, shape)` to place an asymmetric subject's visual centre at (50, 50). Use `soft(opacity, shape)` for translucent details. Check the gaps between branches in [the delta](../tools/illustrations/04-earth.cjs) and between rails in [the switching yard](../tools/illustrations/09-transit.cjs) at thumbnail size.
+Use `center(x, y, scale, shape)` to place an asymmetric subject's visual centre at (50, 50). Use `soft(opacity, shape)` for translucent details. Check the gaps between branches in [the delta](../dev/illustrations/04-earth.cjs) and between rails in [the switching yard](../dev/illustrations/09-transit.cjs) at thumbnail size.
 
 ## Draw a matching icon
 
-Use a 24 × 24 grid, a 1.8-unit stroke, rounded ends and consistent margins. Check recognition at small sizes. Add an entry to [icons.txt](../tools/icons/icons.txt) in the appropriate category. Separate ID, English title, German title and geometry with vertical bars. Separate individual shapes with semicolons. Use SVG paths beginning with `M` or these shortcuts.
+Use a 24 × 24 grid, a 1.8-unit stroke, rounded ends and consistent margins. Check recognition at small sizes. Add an entry to [icons.txt](../dev/icons/icons.txt) in the appropriate category. Separate ID, English title, German title and geometry with vertical bars. Separate individual shapes with semicolons. Use SVG paths beginning with `M` or these shortcuts.
 
 | Syntax | Geometry |
 | --- | --- |
@@ -80,15 +82,15 @@ Use a 24 × 24 grid, a 1.8-unit stroke, rounded ends and consistent margins. Che
 Run the builder for the collection you changed in the Aurora directory. The first command in each pair writes the SVGs and catalogue. The second compares them without writing.
 
 ~~~sh
-node tools/illustrations/build.cjs
-node tools/illustrations/build.cjs --check
+node dev/illustrations/build.cjs
+node dev/illustrations/build.cjs --check
 ~~~
 
 ~~~sh
-node tools/icons/build.cjs
-node tools/icons/build.cjs --check
+node dev/icons/build.cjs
+node dev/icons/build.cjs --check
 ~~~
 
-Run `node tools/system/artwork.cjs` to export the English and German text for Grav, then `npm run build` to refresh CSS. Review the generated files alongside the source. Clear the Grav cache after installation to refresh the editor choices.
+Run `node dev/system/artwork.cjs` to export the English and German text for Grav, then `npm run build` to refresh CSS. Review the generated files alongside the source. Clear the Grav cache after installation to refresh the editor choices.
 
 [Panoramas](Hero.md) · [Empty states](States.md) · [Back to Aurora](../README.md)

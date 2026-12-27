@@ -19,7 +19,8 @@ final class ArtworkChecks
     {
         $roots = ['artwork' => "$user/artwork", "themes/$theme" => $target, 'themes/aurora' => dirname(__DIR__, 2)];
         foreach ($roots as $folder => $root) {
-            $sets = ArtworkIndex::scan($root);
+            $site = $folder === 'artwork';
+            $sets = ArtworkIndex::scan($root, site: $site);
             if ($theme !== 'aurora' && $folder !== 'themes/aurora') {
                 $sets['states'] += ArtworkIndex::stateDrawings($root, "$theme-states");
             }
@@ -30,7 +31,7 @@ final class ArtworkChecks
                     $this->available["aurora:$set"] = $ids;
                 }
             }
-            foreach (ArtworkIndex::incompleteHeroes($root) as $path => $missing) {
+            foreach (ArtworkIndex::incompleteHeroes($root, $site) as $path => $missing) {
                 $this->incomplete["$folder/$path"] = "Add $missing beside this panorama.";
             }
         }

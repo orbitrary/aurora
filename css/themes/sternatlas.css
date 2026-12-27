@@ -1,4 +1,4 @@
-/* Aurora · generated from tools/palette · put overrides in a separate file. */
+/* Aurora · generated from dev/palette · put overrides in a separate file. */
 @custom-variant sternatlas (&:where([data-orb-theme="sternatlas"], [data-orb-theme="sternatlas"] *));
 :root[data-orb-theme="sternatlas"] {
   --orb-primary: #982F47;

@@ -1,6 +1,8 @@
 # Publish multiple manuals and editions
 
-A project owns its own version menu. Give each manual a documentation root and keep matching chapters at the same relative routes across editions. Readers can switch editions without losing their place. An unavailable chapter links to the target edition's start page with a visible fallback label.
+For a single manual, start with `docs.md` and a `doc.md` child for each article. Add a version menu when you publish a second edition. Each manual can have its own set of editions.
+
+Keep the same chapter URL below each edition, even if you change the page title. For example, `/guide/v1/setup` can switch directly to `/guide/v2/setup`. If you rename the second path to `/guide/v2/install`, the link tells readers the chapter is unavailable and opens the start page of v2.
 
 ## Choose a version layout
 
@@ -20,7 +22,7 @@ orb:
 Choose a release from the version menu.
 ~~~
 
-Add the following files with titles and content. In a translated site, add the language suffix before `.md`.
+Add the following files below `user/pages/`, each with a title and content. For a translated site, add the language suffix before `.md`, for example `doc.de.md`.
 
 | Page | Purpose |
 | --- | --- |
@@ -61,6 +63,8 @@ Aurora uses the complete route of the edition root as its search scope. For exam
 
 ## Verify the behaviour
 
-From the Aurora directory, run `php tools/tests/versions.php /path/to/grav`. The test uses synthetic manuals and Grav's event dispatcher. It leaves the installation untouched.
+Open `/guide/v1/setup` and choose `v2`. You should land at `/guide/v2/setup`. Open `/guide/setup` directly to check the optional redirect.
 
 To check the active provider, put a unique test phrase in both setup pages and in a second project. Search from each edition and then from the home page. Check the version links and the search results in both languages. Verify that a missing path such as `/guide/v1/unknown` still returns a 404.
+
+From an Aurora source checkout, run `php dev/tests/versions.php /path/to/grav` to check edition matching and redirects with synthetic manuals.

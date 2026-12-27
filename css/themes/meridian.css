@@ -1,4 +1,4 @@
-/* Aurora · generated from tools/palette · put overrides in a separate file. */
+/* Aurora · generated from dev/palette · put overrides in a separate file. */
 @custom-variant meridian (&:where([data-orb-theme="meridian"], [data-orb-theme="meridian"] *));
 :root[data-orb-theme="meridian"] {
   --orb-primary: #153D65;

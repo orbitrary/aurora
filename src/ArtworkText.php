@@ -5,9 +5,9 @@ declare(strict_types=1);
 namespace Grav\Theme\Aurora;
 
 use Grav\Common\Config\Languages;
+use Grav\Common\File\CompiledYamlFile;
 use Grav\Common\Grav;
 use Grav\Common\Service\ConfigServiceProvider;
-use Grav\Common\File\CompiledYamlFile;
 
 /** Install shipped copy as Grav defaults, preserving site translations and explicit empty strings. */
 final class ArtworkText
@@ -36,10 +36,13 @@ final class ArtworkText
     public static function registerEditor(Grav $grav): void
     {
         $load = static function (Languages $languages): void {
-            $defaults = CompiledYamlFile::instance(dirname(__DIR__) . '/editor.yaml')->content();
-            foreach ($defaults as $locale => $values) {
-                $key = "$locale.ORB";
-                $languages->set($key, array_replace_recursive($values['ORB'], (array)$languages->get($key)));
+            foreach (glob(dirname(__DIR__) . '/languages/editor/*.yaml') ?: [] as $file) {
+                $locale = basename($file, '.yaml');
+                $languages->mergeLanguageLazy($locale, static function () use ($languages, $locale, $file): array {
+                    $defaults = CompiledYamlFile::instance($file)->content()['ORB'] ?? [];
+                    $overrides = (array)$languages->get("$locale.ORB");
+                    return ['ORB' => array_replace_recursive($defaults, $overrides)];
+                });
             }
         };
         if ($grav->initialized('languages')) {
@@ -59,7 +62,7 @@ final class ArtworkText
             if ($owner === 'site' || !isset($this->locales[$locale])) {
                 continue;
             }
-            $file = "$root/artwork/$locale.yaml";
+            $file = "$root/languages/artwork/$locale.yaml";
             if (is_file($file)) {
                 $name = strtoupper($owner);
                 $key = "$locale.ORB_ART.$name";

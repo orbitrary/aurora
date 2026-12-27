@@ -1,7 +1,7 @@
 name: Aurora
 slug: aurora
 type: theme
-version: 0.1.2
+version: 0.2.0
 description: Responsive publishing, documentation and full-page layouts for Grav 2.
 icon: rocket
 author:
@@ -14,4 +14,4 @@ dependencies:
   - { name: grav, version: ">=2.2.43 <3.0.0" }
 extends@:
   type: settings
-  context: themes://aurora/forms
+  context: themes://aurora/blueprints

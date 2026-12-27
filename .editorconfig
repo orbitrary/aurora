@@ -49,6 +49,3 @@ insert_final_newline = false
 
 [/build/css/site.css]
 insert_final_newline = false
-
-[/catalog/dependencies.json]
-insert_final_newline = false

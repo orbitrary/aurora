@@ -63,6 +63,14 @@
 .orb-prose :where(:not(pre) > code,kbd,samp):not(:where(.not-prose,.not-prose *)) {
   padding: .07em .29em; font-size: .88em; border-radius: .26em; background: var(--orb-background-tertiary);
 }
+.orb-prose :where(kbd):not(:where(.not-prose,.not-prose *)) {
+  border: 1px solid var(--orb-border); border-block-end-width: 2px; font-weight: 600;
+}
+.orb-prose :where(abbr[title]):not(:where(.not-prose,.not-prose *)) {
+  cursor: help; text-decoration: underline dotted; text-underline-offset: .15em;
+}
+/* Keep short groups together. Allow oversized groups to wrap within narrow columns. */
+.orb-nowrap { display: inline-block; max-inline-size: 100%; overflow-wrap: anywhere; }
 .orb-prose :where(pre):not(:where(.not-prose,.not-prose *,[class*="language-"],.shiki)) {
   overflow-x: auto; padding: 1em; background: var(--orb-background-secondary); border: 1px solid var(--orb-border);
 }

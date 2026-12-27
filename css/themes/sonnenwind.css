@@ -1,4 +1,4 @@
-/* Aurora · generated from tools/palette · put overrides in a separate file. */
+/* Aurora · generated from dev/palette · put overrides in a separate file. */
 @custom-variant sonnenwind (&:where([data-orb-theme="sonnenwind"], [data-orb-theme="sonnenwind"] *));
 :root[data-orb-theme="sonnenwind"] {
   --orb-primary: #E44212;

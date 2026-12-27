@@ -1,0 +1,140 @@
+ORB:
+  PROJECT_EXPERIMENTAL: "Experimentell"
+  PROJECT_STABLE: "Stabil"
+  PROJECT_PREVIEW: "Vorschau"
+  PROJECT_MAINTENANCE: "Wartung"
+  PROJECT_ARCHIVED: "Archiviert"
+  PROJECT_LICENSE: "Lizenz"
+  PROJECT_TECHNOLOGIES: "Technologien"
+  PROJECT_DEMO: "Demo"
+  PROJECT_SOURCE: "Quellcode"
+  PROJECT_DOCS: "Dokumentation"
+  PROJECTS_EMPTY: "Noch keine Projekte."
+  RELEASES_EMPTY: "Noch keine Veröffentlichungen."
+  RELEASE_RECOMMENDED: "Empfohlene stabile Ausgabe"
+  RELEASE_UPGRADE: "Umstiegshinweis"
+  RELEASE_MIGRATION: "Umstiegsanleitung"
+  RELEASE_DOWNLOADS: "Downloads"
+  RELEASE_DEV: "Entwicklung"
+  DECISIONS: "Architekturentscheidungen"
+  DECISION_ACCEPTED: "Angenommen"
+  DECISION_REJECTED: "Abgelehnt"
+  DECISION_PROPOSED: "Vorgeschlagen"
+  DECISION_SUPERSEDED: "Abgelöst"
+  DECISION_SUPERSEDES: "Ersetzt"
+  DECISION_REPLACED_BY: "Abgelöst durch"
+  MIGRATION_FROM: "Von"
+  MIGRATION_TO: "Nach"
+  MIGRATION_REQUIREMENTS: "Voraussetzungen"
+  MIGRATION_VERIFY: "Änderung überprüfen"
+  MIGRATION_ROLLBACK: "Änderung rückgängig machen"
+  DIFF_BEFORE: "Vorher"
+  DIFF_AFTER: "Nachher"
+  STATUS_SERVICES: "Dienste"
+  STATUS_CHECKED: "Letzte manuelle Prüfung"
+  STATUS_DATE_FORMAT: "Y-m-d H:i T"
+  STATUS_STALE: "Keine aktuelle Bestätigung."
+  STATUS_UNAVAILABLE: "Statusdaten nicht verfügbar."
+  STATUS_CONFIRMED: "Bei letzter Prüfung betriebsbereit"
+  STATUS_AFFECTED: "Störung gemeldet"
+  STATUS_UNKNOWN: "Unbestätigt"
+  STATUS_ACTIVE: "Offene Störungen"
+  STATUS_HISTORY: "Behobene Störungen"
+  STATUS_INCIDENTS: "Dienststörungen"
+  STATUS_PUBLIC: "Auf der Statusseite veröffentlichen"
+  STATUS_TITLE: "Titel der Störung"
+  STATUS_SERVICE: "Dienst-ID"
+  STATUS_STARTED: "Beginn (UTC)"
+  STATUS_ENDED: "Ende (UTC)"
+  STATUS_IMPACT: "Auswirkungen"
+  STATUS_UPDATES: "Aktualisierungen"
+  STATUS_UPDATE: "Nachricht"
+  STATUS_AT: "Zeitpunkt (UTC)"
+  FEEDS: "Feeds"
+  PLAY_VIDEO: "Video abspielen"
+  VIEW_IMAGE: "Bild ansehen"
+  ALL_POSTS: "Alle Beiträge"
+  SEARCH_SCOPE: "Suchen in %s"
+  SEARCH_ALL: "Gesamte Website durchsuchen"
+  API_OVERVIEW: "Endpunkte"
+  EXAMPLES: "Beispiele"
+  TABS: "Registerkarten"
+  TAB: "Registerkarte"
+  STEPS: "Schritte"
+  STEP: "Schritt"
+  ACCORDION: "Akkordeon"
+  DISCLOSURE: "Abschnitt"
+  FILE_TREE: "Dateibaum"
+  FILE_PATHS: "Ein Pfad pro Zeile"
+  TABLER_ICON: "Tabler-Symbol"
+  ICON_LABEL: "Barrierefreie Beschriftung"
+  ICON_LABEL_HELP: "Bei einem dekorativen Symbol neben Text leer lassen."
+  KEYBOARD_KEY: "Taste"
+  KEYBOARD_KEY_DESCRIPTION: "Eine Taste in einer Tastenkombination kennzeichnen."
+  ABBREVIATION: "Abkürzung"
+  ABBREVIATION_DESCRIPTION: "Die Langform einer Abkürzung angeben."
+  FULL_FORM: "Langform"
+  NO_WRAP: "Zusammenhalten"
+  NO_WRAP_DESCRIPTION: "Einen kurzen Ausdruck oder eine Zahl mit Einheit in einer Zeile halten."
+  FONT: "Schriftart"
+  FONT_DESCRIPTION: "Einen Textabschnitt mit einer Theme-Schriftrolle oder einer mitgelieferten Schriftart gestalten."
+  COLOR_DESCRIPTION: "Eine Theme-Farbe wie %accent auswählen oder einen CSS-Farbnamen oder Hexwert eingeben."
+  COLOR_PICKER: "Eigene Farbe auswählen"
+  PANEL_OPEN: "Anfangs geöffnet"
+  SECONDARY: "Weitere Links"
+  SIGN_IN: "Anmelden"
+  SOCIAL: "Soziale Profile"
+  LESSONS: "Lektionen"
+  COURSE: "Kurs"
+  PROGRESS: "Dein Fortschritt"
+  MARK_DONE: "Als erledigt markieren"
+  DONE: "Erledigt"
+  RESUME: "Kurs fortsetzen"
+  START: "Kurs beginnen"
+  MINUTE: "Minute"
+  MINUTES: "Minuten"
+  RESET: "Fortschritt zurücksetzen"
+  CONFIRM_RESET: "Alle abgeschlossenen Lektionen dieses Kurses zurücksetzen?"
+  LOCAL_PROGRESS: "Dein Fortschritt wird in diesem Browser gespeichert."
+  TEMP_PROGRESS: "Speicher nicht verfügbar. Dein Fortschritt gilt nur für diese Seite."
+  NAV: Navigation
+  SKIP: Zum Inhalt
+  TOP: Nach oben
+  HOME: Zur Startseite
+  SEARCH: Suchen
+  FIND: Navigation durchsuchen
+  NONE: Kein passender Menüeintrag.
+  CLOSE: Schließen
+  LANG: Sprache
+  LOOK: Darstellung
+  MODE: Helligkeit
+  SYSTEM: System
+  LIGHT: Hell
+  DARK: Dunkel
+  PALETTE: Farbwelt
+  TOC: Auf dieser Seite
+  PAGES: Kapitel
+  EDIT: Seite bearbeiten
+  VERSION: Version
+  ROOT: Übersicht
+  ARCHIVE: Du liest eine ältere Ausgabe.
+  LATEST: Zur Version
+  PREV: Zurück
+  NEXT: Weiter
+  BLOG_EMPTY: Noch keine Beiträge veröffentlicht.
+  PARAMETERS: Parameter
+  REQUIRED: Erforderlich
+  DATE_FORMAT: d.m.Y
+  VISITORS: Gästebuch
+  MORE: Weitere Einträge
+  AGAIN: Laden fehlgeschlagen. Bitte erneut versuchen.
+  REQUEST: Beispielanfrage
+  RESPONSE: Beispielantwort
+  RESPONSES: Antworten
+  BREADCRUMBS: Seitenpfad
+  ARCHIVES: Archiv
+  TAGS: Stichwörter
+  RELATED: Verwandte Seiten
+  COPY: Kopieren
+  COPIED: Kopiert
+  COPY_MANUALLY: Bitte manuell kopieren

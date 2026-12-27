@@ -16,7 +16,7 @@ use Twig\TwigFunction;
 
 class Aurora extends Theme
 {
-    protected const BRAND = 'assets/brand';
+    protected const BRAND = 'images';
     protected const SOURCE = __DIR__;
     protected const OWNER = 'aurora';
     protected const CHARACTER = [];
@@ -80,7 +80,9 @@ class Aurora extends Theme
     {
         return [
             'onThemeInitialized' => ['onThemeInitialized', 100],
-            'onEditorProShortcodeRegister' => ['onEditorProShortcodeRegister', 0],
+            'onShortcodeHandlers' => ['onShortcodeHandlers', -10],
+            'onEditorProShortcodeRegister' => ['onEditorProShortcodeRegister', -10],
+            'registerEditorProPlugin' => ['registerEditorProPlugin', 0],
             'onApiBlueprintResolved' => ['onApiBlueprintResolved', 0],
             'onTwigExtensions' => ['onTwigExtensions', 0],
         ];
@@ -100,6 +102,25 @@ class Aurora extends Theme
         Aurora\Editor::shortcodes($this->grav, $event);
     }
 
+    public function registerEditorProPlugin(Event $event): void
+    {
+        $config = $this->grav['config'];
+        if (!$config->get('plugins.shortcode-core.enabled') || !$config->get('plugins.shortcode-core.active', true)) {
+            return;
+        }
+        $plugins = $event['plugins'];
+        $plugins['js'][] = 'theme://js/editor-tabler.js';
+        if (Aurora\ColorShortcode::enabled($this->grav)) {
+            $plugins['js'][] = 'theme://js/editor-color.js';
+        }
+        $event['plugins'] = $plugins;
+    }
+
+    public function onShortcodeHandlers(): void
+    {
+        Aurora\ColorShortcode::register($this->grav);
+    }
+
     public function onApiBlueprintResolved(Event $event): void
     {
         Aurora\ArtworkPicker::prepare($this->grav, self::library(), static::OWNER, $event);
@@ -113,6 +134,7 @@ class Aurora extends Theme
         $twig->addFunction(new TwigFunction('orb_search_languages', [$navigation, 'searchLanguages']));
         $twig->addFunction(new TwigFunction('orb_search_scope', [new Aurora\DocSearch($this->grav), 'current']));
         $twig->addFunction(new TwigFunction('orb_file_tree', [Aurora\Editor::class, 'fileTree']));
+        $twig->addFunction(new TwigFunction('orb_font_slug', [Aurora\FontCatalog::class, 'slug']));
         $twig->addFunction(new TwigFunction('orb_thumbnail', [Aurora\Publishing::class, 'thumbnail']));
         $twig->addFunction(new TwigFunction('orb_video', [Aurora\Publishing::class, 'video']));
         $twig->addFunction(new TwigFunction('orb_blog_tags', [Aurora\Publishing::class, 'tags']));
@@ -132,6 +154,8 @@ class Aurora extends Theme
         $twig->addFunction(new TwigFunction('orb_diff', [Aurora\LineDiff::class, 'compare']));
         $twig->addFunction(new TwigFunction('orb_status', [new Aurora\ServiceStatus($this->grav), 'report']));
         $twig->addFunction(new TwigFunction('orb_docs', [Aurora\Documentation::class, 'resolve']));
+        $twig->addFunction(new TwigFunction('orb_icon_label', [Aurora\Editor::class, 'iconLabel']));
+        $twig->addFunction(new TwigFunction('orb_tabler_icon', [Aurora\TablerIcons::class, 'has']));
         $twig->addFunction(new TwigFunction('orb_svg', [$this, 'svg']));
         $twig->addFunction(new TwigFunction('orb_entry', [$this, 'entry']));
         $twig->addFunction(new TwigFunction('orb_url', [$this, 'link']));
@@ -175,13 +199,13 @@ class Aurora extends Theme
         }
         [$root, $row, $label] = self::library()->lookup($set, $id);
         $mascot = $row['mascot'] ?? null;
-        if (!in_array($style, ['path', 'dark', 'static', $mascot], true)) {
-            return '';
+        // A still selects the same mascot or pose, with its own motion disabled.
+        $motion = $style !== 'static' && ($this->config()['svg_motion'] ?? false);
+        if ($style === 'static') {
+            $style = $mascot ?? ($set === 'poses' ? 'path' : '');
         }
-        $motion = (bool)($this->config()['svg_motion'] ?? false);
-        $pose = $style === 'path' && str_ends_with($set, 'poses');
-        if (!$motion && isset($row['static']) && ($style === $mascot || $pose)) {
-            $style = 'static';
+        if (!in_array($style, ['path', 'dark', $mascot], true)) {
+            return '';
         }
         $path = $root ? ArtworkIndex::file($root, $row[$style] ?? '') : null;
         if (!$path) {
@@ -192,7 +216,8 @@ class Aurora extends Theme
             // State alt text describes the mascot. The neutral drawing represents the heading.
             $label = $row['title'];
         }
-        return Aurora\InlineSvg::render($svg, $label);
+        $still = !$motion && ($style === $mascot || $set === 'poses');
+        return Aurora\InlineSvg::render($svg, $label, $still);
     }
 
     public function link(?string $value, bool $localize = true): string

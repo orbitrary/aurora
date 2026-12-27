@@ -1,4 +1,4 @@
-/* Aurora · generated from tools/palette · put overrides in a separate file. */
+/* Aurora · generated from dev/palette · put overrides in a separate file. */
 @custom-variant lichen (&:where([data-orb-theme="lichen"], [data-orb-theme="lichen"] *));
 :root[data-orb-theme="lichen"] {
   --orb-primary: #58690A;

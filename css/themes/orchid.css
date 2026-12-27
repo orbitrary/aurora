@@ -1,4 +1,4 @@
-/* Aurora · generated from tools/palette · put overrides in a separate file. */
+/* Aurora · generated from dev/palette · put overrides in a separate file. */
 @custom-variant orchid (&:where([data-orb-theme="orchid"], [data-orb-theme="orchid"] *));
 :root[data-orb-theme="orchid"] {
   --orb-primary: #AD286F;

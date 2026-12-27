@@ -1,0 +1,6 @@
+{%- set font = orb_font_slug(params.family ?? shortcode.bbCode ?? null) -%}
+{%- if font -%}
+  <span data-orb-font="{{ font|e }}">{{ content|raw }}</span>
+{%- else -%}
+  {{ content|raw }}
+{%- endif -%}

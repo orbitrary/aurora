@@ -1,4 +1,4 @@
-/* Aurora · generated from tools/palette · put overrides in a separate file. */
+/* Aurora · generated from dev/palette · put overrides in a separate file. */
 @custom-variant cobalt (&:where([data-orb-theme="cobalt"], [data-orb-theme="cobalt"] *));
 :root[data-orb-theme="cobalt"] {
   --orb-primary: #244DD6;

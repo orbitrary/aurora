@@ -1,7 +1,8 @@
 {% extends 'layouts/project.html.twig' %}
 
 {% macro timestamp(value) %}
-  <time datetime="{{ value|replace({' ': 'T'})|e }}Z">{{ value|e }} UTC</time>
+  {% set instant = value|replace({' ': 'T'}) ~ 'Z' %}
+  <time datetime="{{ instant|e }}">{{ instant|date('ORB.STATUS_DATE_FORMAT'|t, 'UTC')|e }}</time>
 {% endmacro %}
 
 {% block project_index %}

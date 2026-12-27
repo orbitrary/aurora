@@ -1,0 +1,7 @@
+{
+  "id": "aurora",
+  "name": "Aurora",
+  "styles": {},
+  "collections": ["hero", "illustrations", "states", "icons"],
+  "builders": ["palette", "icons", "illustrations", "hero", "states"]
+}

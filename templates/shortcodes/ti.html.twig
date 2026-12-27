@@ -1,0 +1,5 @@
+{%- set id = params.id ?? shortcode.bbCode ?? '' -%}
+{%- if orb_tabler_icon(id) -%}
+  {%- set label = orb_icon_label(params.label ?? null) -%}
+  <span class="orb-inline-icon ti ti-{{ id|e }}" {% if label != '' %}role="img" aria-label="{{ label|e }}"{% else %}aria-hidden="true"{% endif %}></span>
+{%- endif -%}

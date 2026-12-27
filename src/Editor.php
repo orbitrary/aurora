@@ -12,9 +12,8 @@ use RocketTheme\Toolbox\Event\Event;
 final class Editor
 {
     private const ART = [
-        'orb-icon' => ['ORB.UI.ICON', 'iconOptions'],
         'orb-art' => ['ORB.ART', 'illustrationOptions'],
-        'orb-hero' => ['Panorama', 'heroOptions'],
+        'orb-hero' => ['ORB.UI.PANORAMA', 'heroOptions'],
         'orb-state' => ['ORB.UI.EMPTY_STATE', 'stateOptions'],
     ];
 
@@ -22,6 +21,27 @@ final class Editor
         'orb-tabs' => ['ORB.TABS', 'orb-tab', 'ORB.TAB'],
         'orb-steps' => ['ORB.STEPS', 'orb-step', 'ORB.STEP'],
         'orb-accordion' => ['ORB.ACCORDION', 'orb-panel', 'ORB.DISCLOSURE'],
+    ];
+
+    private const INLINE = [
+        'kbd' => [
+            'type' => 'inline',
+            'title' => 'ORB.KEYBOARD_KEY',
+            'description' => 'ORB.KEYBOARD_KEY_DESCRIPTION',
+        ],
+        'abbr' => [
+            'type' => 'inline',
+            'title' => 'ORB.ABBREVIATION',
+            'description' => 'ORB.ABBREVIATION_DESCRIPTION',
+            'bbcodeAttribute' => 'title',
+            'titleBarAttributes' => ['title'],
+            'attributes' => ['title' => ['type' => 'text', 'title' => 'ORB.FULL_FORM', 'required' => true]],
+        ],
+        'nowrap' => [
+            'type' => 'inline',
+            'title' => 'ORB.NO_WRAP',
+            'description' => 'ORB.NO_WRAP_DESCRIPTION',
+        ],
     ];
 
     /**
@@ -41,7 +61,8 @@ final class Editor
             array_keys(self::ART),
             array_keys(self::GROUPS),
             array_column(self::GROUPS, 1),
-            ['orb-files']
+            array_keys(self::INLINE),
+            ['orb-files', 'font', 'orb-icon', 'ti']
         );
         foreach ($definitions as $index => $definition) {
             $name = $definition['name'] ?? $index;
@@ -61,8 +82,11 @@ final class Editor
             return;
         }
         $items = (array)$event['shortcodes'];
+        if (ColorShortcode::enabled($grav)) {
+            ColorShortcode::extendField($items);
+        }
         $registered = array_column($items, 'name');
-        $definitions = self::components() + self::artwork($grav['theme']);
+        $definitions = self::components() + self::icons($grav) + self::artwork($grav['theme']);
         foreach ($definitions as $name => $definition) {
             if (!in_array($name, $registered, true)) {
                 $items[] = $definition + [
@@ -80,7 +104,11 @@ final class Editor
     /** @return array<string,array<string,mixed>> */
     private static function components(): array
     {
-        $items = ['orb-files' => ['title' => 'ORB.FILE_TREE', 'description' => 'ORB.FILE_PATHS']];
+        $items = [
+            'orb-files' => ['title' => 'ORB.FILE_TREE', 'description' => 'ORB.FILE_PATHS'],
+            ...self::INLINE,
+            'font' => self::font(),
+        ];
         foreach (self::GROUPS as $name => [$title, $child, $childTitle]) {
             $items[$name] = [
                 'title' => $title,
@@ -101,6 +129,63 @@ final class Editor
         return $items;
     }
 
+    /** @return array<string,mixed> */
+    private static function font(): array
+    {
+        $roles = array_map(static fn(string $role): string => '%' . $role, array_keys(FontCatalog::ROLES));
+        $families = FontCatalog::families();
+        sort($families);
+
+        return [
+            'title' => 'ORB.FONT',
+            'description' => 'ORB.FONT_DESCRIPTION',
+            'type' => 'inline',
+            'bbcodeAttribute' => 'family',
+            'titleBarAttributes' => ['family'],
+            // Editor Pro omits default values when writing a new tag.
+            'attributes' => ['family' => [
+                'type' => 'select',
+                'title' => 'ORB.FONT',
+                'required' => true,
+                'options' => [...$roles, ...$families],
+            ]],
+        ];
+    }
+
+    /** Parsedown can already have encoded an attribute. Twig escapes the plain label for HTML. */
+    public static function iconLabel(mixed $label): string
+    {
+        return is_string($label) ? trim(html_entity_decode($label, ENT_QUOTES | ENT_HTML5, 'UTF-8')) : '';
+    }
+
+    /** @return array<string,array<string,mixed>> */
+    private static function icons(Grav $grav): array
+    {
+        $theme = $grav['theme'];
+        $fields = [
+            'orb-icon' => ['type' => 'select', 'title' => 'ORB.UI.ICON', 'options' => $theme::iconOptions()],
+            'ti' => [
+                'type' => 'aurora-tabler', 'title' => 'ORB.TABLER_ICON',
+                'sheet' => TablerIcons::stylesheet($grav),
+            ],
+        ];
+        $items = [];
+        foreach ($fields as $name => $field) {
+            $items[$name] = [
+                'title' => $field['title'],
+                'type' => 'inline',
+                'hasContent' => false,
+                'bbcodeAttribute' => 'id',
+                'titleBarAttributes' => ['id'],
+                'attributes' => [
+                    'id' => $field + ['required' => true],
+                    'label' => ['type' => 'text', 'title' => 'ORB.ICON_LABEL', 'description' => 'ORB.ICON_LABEL_HELP'],
+                ],
+            ];
+        }
+        return $items;
+    }
+
     /** @return array<string,array<string,mixed>> */
     private static function artwork(Aurora $theme): array
     {
@@ -115,7 +200,6 @@ final class Editor
             $id = ['type' => 'select', 'title' => $title, 'required' => true, 'options' => $theme::$provider()];
             $items[$name] = [
                 'title' => $title,
-                'type' => $name === 'orb-icon' ? 'inline' : 'block',
                 'hasContent' => false,
                 'titleBarAttributes' => ['id'],
                 'attributes' => ['id' => $id] + ($name === 'orb-state' ? $state : []),

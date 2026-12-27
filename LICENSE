@@ -5,16 +5,23 @@ Vue shared and reactivity modules – Copyright (c) 2018-present Yuxi (Evan) You
 Tabler Icons Webfont – Copyright (c) 2020-2026 Paweł Kuna, licensed under MIT
 Tailwind CSS – Copyright (c) Tailwind Labs, Inc., licensed under MIT
 TailwindPHP – Copyright (c) Dennis Josek, licensed under MIT
-Nunito Sans – Copyright 2016 The Nunito Sans Project Authors (https://github.com/Fonthausen/NunitoSans), licensed under SIL Open Font License 1.1
-Space Grotesk – Copyright 2020 The Space Grotesk Project Authors (https://github.com/floriankarsten/space-grotesk), licensed under SIL Open Font License 1.1
-Cormorant Garamond – Copyright 2015 The Cormorant Project Authors (github.com/CatharsisFonts/Cormorant), licensed under SIL Open Font License 1.1
+Nunito Sans – Copyright 2016 The Nunito Sans Project Authors, licensed under SIL Open Font License 1.1
+Space Grotesk – Copyright 2020 The Space Grotesk Project Authors, licensed under SIL Open Font License 1.1
+Cormorant Garamond – Copyright 2015 The Cormorant Project Authors, licensed under SIL Open Font License 1.1
 IBM Plex Mono – Copyright © 2017 IBM Corp. with Reserved Font Name "Plex", licensed under SIL Open Font License 1.1
-Bricolage Grotesque – Copyright 2022 The Bricolage Grotesque Project Authors (https://github.com/ateliertriay/bricolage), licensed under SIL Open Font License 1.1
-Silkscreen – Copyright 2001 The Silkscreen Project Authors (https://github.com/googlefonts/silkscreen), licensed under SIL Open Font License 1.1
-Sora – Copyright 2019 The Sora Project Authors (https://github.com/sora-xor/sora-font), licensed under SIL Open Font License 1.1
-Noto Sans – Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic), licensed under SIL Open Font License 1.1
-Noto Serif – Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic), licensed under SIL Open Font License 1.1
-Noto Color Emoji – Copyright 2021 Google Inc. All Rights Reserved., licensed under SIL Open Font License 1.1
+Bricolage Grotesque – Copyright 2022 The Bricolage Grotesque Project Authors, licensed under SIL Open Font License 1.1
+Silkscreen – Copyright 2001 The Silkscreen Project Authors, licensed under SIL Open Font License 1.1
+Sora – Copyright 2019 The Sora Project Authors, licensed under SIL Open Font License 1.1
+Noto Sans – Copyright 2022 The Noto Project Authors, licensed under SIL Open Font License 1.1
+Noto Serif – Copyright 2022 The Noto Project Authors, licensed under SIL Open Font License 1.1
+Noto Color Emoji – Copyright 2021 Google Inc., licensed under SIL Open Font License 1.1
+Atkinson Hyperlegible Next – Copyright 2020-2024 The Atkinson Hyperlegible Next Project Authors, licensed under SIL Open Font License 1.1
+Carlito – Copyright 2013 The Carlito Project Authors, with Reserved Font Name "Carlito", licensed under SIL Open Font License 1.1
+JetBrains Mono – Copyright 2020 The JetBrains Mono Project Authors, licensed under SIL Open Font License 1.1
+Literata – Copyright 2017 The Literata Project Authors, licensed under SIL Open Font License 1.1
+Source Sans 3 – Copyright 2010-2020 Adobe, with Reserved Font Name 'Source'. All Rights Reserved. Licensed under SIL Open Font License 1.1
+SavEmojis Color – Copyright 2026 Saverio Morelli and the SavEmojis contributors, licensed under SIL Open Font License 1.1
+Mona12 Color Emoji – Copyright (c) 2025, Monad ABXY, with Reserved Font Name "Mona". Licensed under SIL Open Font License 1.1
 Noto Emoji – Copyright 2013 Google LLC, licensed under SIL Open Font License 1.1
 
 -----------------------------------------------------------
@@ -126,9 +133,9 @@ DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 
-htmx
-Zero-Clause BSD
-=============
+-----------------------------------------------------------
+Zero-Clause BSD (0BSD)
+-----------------------------------------------------------
 
 Permission to use, copy, modify, and/or distribute this software for
 any purpose with or without fee is hereby granted.

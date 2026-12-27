@@ -1,12 +1,18 @@
 # Configure Aurora
 
-After [installing Aurora](../README.md#install-the-theme), open its settings in Grav Admin. The controls are available in English and German. If you prefer YAML, put site settings in `user/config/themes/aurora.yaml`. Page settings belong between the `---` lines at the start of the corresponding Markdown file.
+After [installing Aurora](../README.md#install-the-theme), open **Themes → Aurora** in Grav Admin. The controls are available in English and German. You can also edit the same settings in YAML.
 
-Before activating Aurora on an existing site, run the [compatibility check](Preflight.md) and follow the [preview guide](Release.md). Use the [bilingual demo](../examples/README.md) on an empty test site.
+| What do you want to change? | Where to edit |
+| --- | --- |
+| Site name in the header, [colours and fonts](Design.md), navigation or footer | `user/config/themes/aurora.yaml`. Include only the settings you want to override. |
+| The [panorama](Hero.md), title or content of a page | The page editor or the Markdown file in `user/pages/`. Page settings go between the two `---` lines at the top. |
+| Which pages show the header, footer or table of contents | [Section and page settings](Extensions.md) under `orb` in the page header. |
+
+Keep changes outside `user/themes/aurora/` so they survive a theme update. After editing YAML, run `php bin/grav clearcache` from the Grav root and reload the page. If a setting already exists, change its value in place. Keep related keys together under a single heading such as `footer`.
 
 ## Add a logo and site name
 
-Set **Identity → Site label** to the name visitors should hear when they follow the home link. In **Logos and icons**, select **Logo and text**, upload your mark and set **Logo font**. Leave **Logo text** empty to use the site label. When both text fields are empty, Aurora uses the Grav site title.
+Enter your site name in **Identity → Site label**. In **Logos and icons**, choose **Logo and text**, upload your mark and select a **Logo font**. These settings also work with the built-in mark.
 
 ~~~yaml
 brand: Field notes
@@ -14,6 +20,10 @@ brand_layout: label
 brand_font: space
 brand_height: 34
 ~~~
+
+If the header still shows the previous name, check **Logo text**. Aurora uses that text for the home link when present, then the site label, then the Grav site title. A wordmark drawn as an image keeps its own lettering.
+
+Use a [font catalogue](../assets/fonts/families.json) key such as `space` for a fixed face, or `heading` to follow the site heading font. See [Choose local fonts](Design.md#choose-local-fonts) for text roles, emoji and custom families.
 
 The image height accepts 16–64 px. The available layout values are `auto`, `label`, `logo`, `text`, `wordmark` and `both`. Automatic mode displays the logo to the left of live text unless you upload a wordmark. An uploaded wordmark appears alone or next to your uploaded logo. Choose `label` to keep live text even with a wordmark on file.
 
@@ -44,6 +54,8 @@ The theme leaves the image choice to you. It uses a large-image card when `og:im
 
 ## Navigation and language
 
+To show translated pages in the menu, first enable the languages in Grav and publish a translation of the page. These theme settings keep the header in view and show up to three menu levels.
+
 ~~~yaml
 header_sticky: true
 nav_depth: 3
@@ -53,7 +65,7 @@ search: auto
 breadcrumbs: true
 ~~~
 
-Choose a menu depth from 1 to 5. On narrow screens the page tree stays visible until Alpine initialises the menu toggle. On wide screens, a mouse can open a submenu on hover. The adjacent arrow also opens it by keyboard or touch. The language menu uses LangSwitcher when available, otherwise the page’s translated routes. Make translations available in Grav before testing the menu. The [plugin guide](PLUGINS.md) explains search providers and breadcrumbs.
+Choose a menu depth from 1 to 5. On narrow screens the page tree stays visible until Alpine initialises the menu toggle. On wide screens, a mouse can open a submenu on hover. The adjacent arrow also opens it by keyboard or touch. The language menu uses LangSwitcher when available, otherwise the page’s translated routes. The [plugin guide](PLUGINS.md) explains search providers and breadcrumbs.
 
 See [Navigation](Navigation.md) for additional menu links, the account control, social profiles and route-specific notices. Use [page visibility settings and Twig blocks](Extensions.md) to customise a section or a child theme.
 
@@ -82,11 +94,23 @@ Use `footer.enabled: false` in theme settings to turn the footer off everywhere.
 
 ## Standard pages, journals and modules
 
-On a `default.md` page, set `orb.show_title: true` to display the page title when there is no hero. A [panorama](Hero.md) supplies its own heading. You can add an [illustration](Illustrations.md) above the text and a [state](States.md) below it.
+A [panorama](Hero.md) supplies its own heading. To show a plain heading instead, add the following settings to a `default.md` page. This also overrides a home panorama set in the theme.
 
-Use `blog.md` for an article collection and `item.md` for its children. Set `layout: grid` or `layout: rows` on the collection. By default, the journal lists children in descending date order. The [journal example](../examples/pages/03.blog/blog.en.md) limits each page to two articles when Pagination is available. An article can use a hero, a `cover` from page media with `cover_alt` and `cover_caption`, or an `illustration` ID. The hero takes precedence, followed by the cover.
+~~~yaml
+---
+title: Field notes
+hero:
+  art: '-off'
+orb:
+  show_title: true
+---
+~~~
 
-For a landing page, create `modular.md` and place the modules in child folders beginning with `_`. Available modules are `hero`, `text`, `features`, `columns`, `gallery`, `notice` and `contact`. See the [module order and page files](../examples/pages/04.modules/). The contact module requires the Form plugin.
+You can add an [illustration](Illustrations.md) above the text and a [state](States.md) below it.
+
+Use `blog.md` for an article collection and `item.md` for its children. Set `layout: grid` or `layout: rows` on the collection. By default, the journal lists children in descending date order. The [journal example](examples/pages/03.blog/blog.en.md) limits each page to two articles when Pagination is available. An article can use a hero, a `cover` from page media with `cover_alt` and `cover_caption`, or an `illustration` ID. The hero takes precedence, followed by the cover.
+
+For a landing page, create `modular.md` and place the modules in child folders beginning with `_`. Available modules are `hero`, `text`, `features`, `columns`, `gallery`, `notice` and `contact`. See the [module order and page files](examples/pages/04.modules/). The contact module requires the Form plugin.
 
 Set `cols` to 2, 3 or 4 to choose the number of columns on wide screens. The `columns` module defaults to two, while `features` and `gallery` default to three.
 
@@ -94,7 +118,7 @@ See [Publishing](Publishing.md) for tag filters, sidebars, section menus and vid
 
 ## Version a manual
 
-Use `docs.md` for each edition root. Add `chapter.md` or `doc.md` pages beneath it. A separate manual can define its own version list. The [field guide](../examples/pages/02.docs/) includes two editions and an API reference.
+Use `docs.md` for each edition root. Add `chapter.md` or `doc.md` pages beneath it. A separate manual can define its own version list. The [field guide](examples/pages/02.docs/) includes two editions and an API reference.
 
 ~~~yaml
 ---
@@ -119,7 +143,7 @@ See [Manuals and editions](Versions.md) to discover numbered version folders, re
 
 ## Publish an API reference
 
-Group `api-endpoint.md` pages beneath `api-collection.md` or `chapter.md`. In each [endpoint page](../examples/pages/02.docs/03.api/01.observations/api-endpoint.en.md), keep all endpoint fields under `api`. The chapter cards and the endpoint use the same `api.description` and `api.method`. The method defaults to `GET`.
+Group `api-endpoint.md` pages beneath `api-collection.md` or `chapter.md`. In each [endpoint page](examples/pages/02.docs/03.api/01.observations/api-endpoint.en.md), keep all endpoint fields under `api`. The chapter cards and the endpoint use the same `api.description` and `api.method`. The method defaults to `GET`.
 
 ~~~yaml
 api:

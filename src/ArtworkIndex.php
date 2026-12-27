@@ -7,8 +7,7 @@ namespace Grav\Theme\Aurora;
 /**
  * Discover complete records in one trusted root. Paths stay relative to that root.
  *
- * @phpstan-type Character array{role:string, illustrations:string, animated:string, still:string,
- *     poses:string, poseStills:string, prefix:string}
+ * @phpstan-type Character array{role:string, illustrations:string, states:string, poses:string}
  * @phpstan-type Drawings array<array-key, array<string, string>>
  */
 final readonly class ArtworkIndex
@@ -26,22 +25,23 @@ final readonly class ArtworkIndex
      * @param array{}|Character $character Theme-owned directories below assets/.
      * @return array<string, Drawings> Collection, ID, then file roles.
      */
-    public static function scan(string $root, array $character = []): array
+    public static function scan(string $root, array $character = [], bool $site = false): array
     {
+        $heroDir = self::heroDirectory($site);
         $sets = [];
-        foreach (self::series($root, 'hero', '-light.svg') as [$id, $path]) {
+        foreach (self::series($root, $heroDir, '-light.svg') as [$id, $path]) {
             $dark = substr($path, 0, -strlen('-light.svg')) . '-dark.svg';
             if (self::file($root, $dark)) {
                 $sets['hero'][$id] ??= compact('id', 'path', 'dark');
             }
         }
-        foreach (self::series($root, 'illustrations', '.svg') as [$id, $path]) {
+        foreach (self::series($root, 'assets/illustrations', '.svg') as [$id, $path]) {
             $sets['illustrations'][$id] ??= compact('id', 'path');
         }
         foreach ($sets['hero'] ?? [] as $id => $hero) {
             $illustration = $sets['illustrations'][$id]['path'] ?? '';
             if (
-                str_starts_with($hero['path'], 'assets/hero/project/')
+                str_starts_with($hero['path'], "$heroDir/project/")
                 && str_starts_with($illustration, 'assets/illustrations/project/')
             ) {
                 $sets['identities'][$id] = $hero + ['illustration' => $illustration];
@@ -49,7 +49,7 @@ final readonly class ArtworkIndex
         }
         $sets['icons'] = self::drawings($root, 'assets/icons');
         $sets['states'] = self::states($root, $character);
-        $sets['poses'] = $character ? self::poses($root, $character) : [];
+        $sets['poses'] = $character ? self::drawings($root, 'assets/' . $character['poses']) : [];
         return $sets;
     }
 
@@ -57,16 +57,23 @@ final readonly class ArtworkIndex
      * Preflight only. A complete pair in a different root cannot supply the missing variant here.
      * @return iterable<string, string> Existing path mapped to the missing filename.
      */
-    public static function incompleteHeroes(string $root): iterable
+    public static function incompleteHeroes(string $root, bool $site = false): iterable
     {
+        $heroDir = self::heroDirectory($site);
         foreach (['-light.svg' => '-dark.svg', '-dark.svg' => '-light.svg'] as $suffix => $other) {
-            foreach (self::series($root, 'hero', $suffix) as [, $path]) {
+            foreach (self::series($root, $heroDir, $suffix) as [, $path]) {
                 $sibling = substr($path, 0, -strlen($suffix)) . $other;
                 if (!self::file($root, $sibling)) {
                     yield $path => basename($sibling);
                 }
             }
         }
+    }
+
+    /** Site artwork stays in the user stream's existing assets tree. */
+    private static function heroDirectory(bool $site): string
+    {
+        return $site ? 'assets/hero' : 'images/hero';
     }
 
     /** @return Drawings Child state illustrations discovered without loading the child's PHP. */
@@ -79,12 +86,11 @@ final readonly class ArtworkIndex
      * Sorted paths make the first complete occurrence of a flattened ID deterministic.
      * @return iterable<array{string, string}>
      */
-    private static function series(string $root, string $set, string $suffix): iterable
+    private static function series(string $root, string $base, string $suffix): iterable
     {
-        $base = "assets/$set";
         foreach (self::children($root, $base) as $series) {
             $reserved = $series === 'states' || str_ends_with($series, '-states');
-            if (!self::slug($series) || ($set === 'illustrations' && $reserved)) {
+            if (!self::slug($series) || ($base === 'assets/illustrations' && $reserved)) {
                 continue;
             }
             foreach (self::children($root, "$base/$series") as $file) {
@@ -115,7 +121,7 @@ final readonly class ArtworkIndex
     }
 
     /**
-     * The neutral drawing works alone. A mascot needs both a loop and a still.
+     * The neutral drawing works alone. A matching mascot supplies both motion modes.
      * @param array{}|Character $character
      * @return Drawings
      */
@@ -127,37 +133,13 @@ final readonly class ArtworkIndex
         }
         $role = $character['role'];
         $states = self::stateDrawings($root, $character['illustrations']) + $states;
-        foreach ($states as $id => $state) {
-            $loop = "assets/{$character['animated']}/$id.svg";
-            $still = "assets/{$character['still']}/$id.svg";
-            if (self::file($root, $loop) && self::file($root, $still)) {
-                $states[$id] += ['mascot' => $role, $role => $loop, 'static' => $still];
+        foreach (array_keys($states) as $id) {
+            $file = "assets/{$character['states']}/$id.svg";
+            if (self::file($root, $file)) {
+                $states[$id] += ['mascot' => $role, $role => $file];
             }
         }
         return $states;
-    }
-
-    /**
-     * Pose filenames can retain a brand prefix and capitalisation without changing saved IDs.
-     * @param Character $character
-     * @return Drawings
-     */
-    private static function poses(string $root, array $character): array
-    {
-        $poses = [];
-        $prefix = $character['prefix'];
-        foreach (self::children($root, 'assets/' . $character['poses']) as $file) {
-            if (!str_starts_with($file, $prefix) || !str_ends_with($file, '.svg')) {
-                continue;
-            }
-            $id = strtolower(substr($file, strlen($prefix), -4));
-            $path = "assets/{$character['poses']}/$file";
-            $still = "assets/{$character['poseStills']}/$file";
-            if (self::slug($id) && self::file($root, $path) && self::file($root, $still)) {
-                $poses[$id] ??= compact('id', 'path') + ['static' => $still];
-            }
-        }
-        return $poses;
     }
 
     /**
@@ -218,7 +200,8 @@ final readonly class ArtworkIndex
     public static function file(string $root, string $relative): ?string
     {
         $path = "$root/$relative";
-        return str_starts_with($relative, 'assets/') && str_ends_with($relative, '.svg')
+        $allowed = str_starts_with($relative, 'assets/') || str_starts_with($relative, 'images/');
+        return $allowed && str_ends_with($relative, '.svg')
             && realpath($path) === $path && is_file($path) && is_readable($path) ? $path : null;
     }
 }

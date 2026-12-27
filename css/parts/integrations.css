@@ -9,7 +9,8 @@ body[data-layout="print"]>.site-footer{margin-top:auto}
 .footer-copy p{margin:0}
 .search-key{cursor:pointer;display:grid;place-items:center;min-height:2.55rem;min-width:2.55rem;border-radius:100%}
 .search-key:hover{background:var(--orb-background-tertiary)}
-html[data-svg-motion="off"] :is(svg,svg *){animation:none!important;transition:none!important}
+html[data-svg-motion="off"] :is(svg,svg *),
+svg[data-svg-motion="off"],svg[data-svg-motion="off"] *{animation:none!important;transition:none!important}
 @media (prefers-reduced-motion:reduce),print{
  :is(svg,svg *){animation:none!important;transition:none!important}
 }
@@ -53,13 +54,5 @@ html[data-svg-motion="off"] :is(svg,svg *){animation:none!important;transition:n
 
 .brand .brand-name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-family:var(--brand-face,var(--orb-font-heading-hero));font-size:clamp(1.02rem,calc(var(--brand-height,34px)*.68),2.6rem);font-weight:700;letter-spacing:-.03em}
 .brand[data-logo-font=heading]{--brand-face:var(--orb-font-heading)}
-.brand[data-logo-font=space]{--brand-face:'Space Grotesk',sans-serif}
-.brand[data-logo-font=nunito]{--brand-face:'Nunito Sans',sans-serif}
-.brand[data-logo-font=sora]{--brand-face:Sora,sans-serif}
-.brand[data-logo-font=bricolage]{--brand-face:'Bricolage Grotesque',sans-serif}
-.brand[data-logo-font=serif]{--brand-face:'Cormorant Garamond',serif}
-.brand[data-logo-font=noto]{--brand-face:'Noto Sans',sans-serif}
-.brand[data-logo-font=mono]{--brand-face:'IBM Plex Mono',monospace}
-.brand[data-logo-font=pixels]{--brand-face:Silkscreen,monospace}
 .brand svg[viewBox="0 0 100 100"]{width:var(--brand-height,34px);height:auto;max-height:4rem;flex:none}
 @media(max-width:40rem){.brand svg[viewBox="0 0 100 100"]{max-width:2.2rem}.brand .brand-name{font-size:min(1.34rem,calc(var(--brand-height,34px)*.68))}}

@@ -2,6 +2,40 @@
 
 ## [Unreleased]
 
+### v0.2.0
+
+Install this preview in a clean theme directory. If you linked to bundled images or extended a page blueprint by path, check the [upgrade guide](https://github.com/orbitrary/aurora/blob/preview/docs/Release.md) before switching. Existing page artwork IDs still work.
+
+#### Added
+
+- Insert Tabler icons with `[ti=home]` and theme SVGs with `[orb-icon=home]`. Both accept an accessible label. Editor Pro offers a Tabler name search and preview.
+
+#### Changed
+
+- Include Tabler Icons 3.62.0 on every page. The old font toggle is no longer needed.
+- Use SavEmojis Color by default.
+- Split Noto Color Emoji into local COLRv1 and OpenType SVG files so browsers download just the format they use.
+- SVG animations are now active by default.
+- Read form defaults from Grav configuration and maintain shared editor translations in `languages/editor/`. Changes to values or wording no longer require a blueprint export.
+- Group generated forms under `blueprints/settings.yaml` and `blueprints/pages/`. The package manifest remains in `blueprints.yaml`.
+- Use the Admin language catalogue for the artwork picker and the site language catalogue for course durations and status timestamps.
+- Group translations by language under `languages/`. Move bundled panoramas to `images/hero/` and brand files to `images/`. Existing artwork IDs and site panorama paths stay the same.
+- Render child theme poses and state mascots from one SVG per drawing. The inline renderer can show the same file with or without motion.
+- Keep generators, tests and source catalogues under `dev/`. Ship the npm manifests for local CSS builds and keep the bilingual demo in a separate archive.
+- Start with a sample page in the README and use the guides to check an existing site, try the demo or troubleshoot a change.
+
+### v0.1.3
+
+#### Added
+
+- Select local fonts or a custom family for text styles and the logo. Add Atkinson Hyperlegible Next, Carlito, JetBrains Mono, Literata and Source Sans 3.
+- Use Noto Color Emoji by default. Choose monochrome Noto Emoji, SavEmojis Color or pixel-style Mona12 Color Emoji independently of the text font.
+- Add inline font, keyboard key, abbreviation and keep-together shortcodes to Editor Pro. Resolve theme roles in font and Shortcode Core colour tags.
+
+#### Fixed
+
+- Serve Noto Color Emoji with both COLRv1 and SVG glyphs to prevent blank characters in Chromium.
+
 ### v0.1.2
 
 #### Added

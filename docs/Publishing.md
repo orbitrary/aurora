@@ -1,10 +1,12 @@
 # Publish a journal or a landing page
 
-The standard and modular templates work without optional plugins. See the [journal](../examples/pages/03.blog/) and [workshop](../examples/pages/04.modules/) for complete examples in English and German.
+Choose a [journal](#journal) when each article needs its own URL. Choose a [modular landing page](#section-navigation) when readers should scroll through several sections on one page. Both layouts work with Grav alone.
+
+The examples use paths relative to `user/pages/`. Pick unused folder numbers and replace the example filenames with your own media. For a multilingual site, see the [journal](examples/pages/03.blog/) and [workshop](examples/pages/04.modules/) in English and German.
 
 ## Journal
 
-Create a `blog.md` page with `item.md` children. For example, put the following header in `user/pages/02.notes/blog.md`.
+Create `02.notes/blog.md`. This header lists the newest posts first.
 
 ~~~yaml
 ---
@@ -39,7 +41,9 @@ teaser: How the ridge changes before sunrise.
 I watched the sun rise from the same window for a week.
 ~~~
 
-Put the cover next to the post. The article displays the full image and the journal uses a preview. Add `cover_caption` to caption the full image. A hero takes precedence over the full image. An `illustration` ID can stand in for a missing cover.
+Put `sunrise.jpg` beside `item.md`. Open `/notes` to see the teaser and preview, then follow the title to `/notes/first-light` for the full article. Omit `teaser` to use the article summary.
+
+Add `cover_caption` to caption the full image. A [hero](Hero.md) replaces the cover on the article page. The journal still shows the cover preview. An [illustration ID](Illustrations.md) can stand in for a missing cover.
 
 Tag links use the journal URL, the current language and Grav's configured parameter separator. With the default separator, `/notes/tag:Sketches` selects the matching articles. **All posts** clears the filter. Tags appear as plain text when `tag` is absent from `site.taxonomies` or `system.pages.url_taxonomy_filters` is disabled. A collection can override the latter with `content.url_taxonomy_filters`.
 
@@ -49,12 +53,29 @@ The theme's `widgets` settings control the optional Archives, TaxonomyList, Rela
 
 ## Section navigation
 
-Add these fields to a [modular page](../examples/pages/04.modules/modular.en.md).
+Create `04.workshop/modular.md`. This example gives the workshop a menu of its own.
 
 ~~~yaml
+---
+title: Drawing workshop
 module_nav: true
 module_nav_position: header
+---
 ~~~
+
+Add `04.workshop/_materials/text.md`. The leading underscore makes this a section of the workshop. Its menu link takes readers to `/workshop#orb-materials`.
+
+~~~markdown
+---
+title: What to bring
+menu: Materials
+anchor: materials
+---
+
+Bring a soft pencil and a sheet of paper.
+~~~
+
+Add a [gallery](#gallery) as a second section. To choose the order yourself, see the [workshop’s custom order](examples/pages/04.modules/modular.en.md).
 
 `header` replaces the main menu on this page. The default `inline` position keeps the main menu and adds a row of links above the sections. Both layouts mark the active section as the reader scrolls. Without JavaScript the links still target the section IDs.
 
@@ -62,7 +83,7 @@ Use `menu` on a module for a shorter link label and `anchor: details` for a stab
 
 ## Gallery
 
-Create `_photos/gallery.md` inside a modular page. Include `_photos` in the custom module order if the page uses one. Place media in the module directory.
+Create `_photos/gallery.md` inside the modular page, for example `04.workshop/_photos/gallery.md`. Put `bridge.jpg`, `preview.webp` and `crossing.mp4` beside `gallery.md`. Include `_photos` in the custom module order if the page uses one.
 
 ~~~yaml
 ---
@@ -87,3 +108,5 @@ Omit the `gallery` list to show the module's page images automatically. Use an e
 - Page SVGs stay in image elements. They are never inlined or opened as documents. Use a trusted illustration ID for inline artwork.
 - Videos accept a local MP4, WebM or OGV filename, an HTTPS YouTube watch or short link with a video ID, or an HTTPS Vimeo link with a numeric ID. Use the plain video URL without tracking parameters. A poster is optional.
 - With **Lightbox Gallery** enabled and active, photos and videos open as a group for each module. Keep its default selector and asset loading enabled. Aurora uses the plugin's full-size image URL for watermarks. Set `gallery_lightbox: false` on a module to use ordinary links instead. If the plugin is missing, the photos and videos remain accessible through links.
+
+[Page settings](Setup.md#standard-pages-journals-and-modules) · [Navigation](Navigation.md) · [Back to Aurora](../README.md)

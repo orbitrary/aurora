@@ -1,0 +1,140 @@
+ORB:
+  PROJECT_EXPERIMENTAL: "Experimental"
+  PROJECT_STABLE: "Stable"
+  PROJECT_PREVIEW: "Preview"
+  PROJECT_MAINTENANCE: "Maintenance"
+  PROJECT_ARCHIVED: "Archived"
+  PROJECT_LICENSE: "License"
+  PROJECT_TECHNOLOGIES: "Technologies"
+  PROJECT_DEMO: "Demo"
+  PROJECT_SOURCE: "Source code"
+  PROJECT_DOCS: "Documentation"
+  PROJECTS_EMPTY: "No projects yet."
+  RELEASES_EMPTY: "No releases yet."
+  RELEASE_RECOMMENDED: "Recommended stable release"
+  RELEASE_UPGRADE: "Upgrade note"
+  RELEASE_MIGRATION: "Migration guide"
+  RELEASE_DOWNLOADS: "Downloads"
+  RELEASE_DEV: "Development"
+  DECISIONS: "Architecture decisions"
+  DECISION_ACCEPTED: "Accepted"
+  DECISION_REJECTED: "Rejected"
+  DECISION_PROPOSED: "Proposed"
+  DECISION_SUPERSEDED: "Superseded"
+  DECISION_SUPERSEDES: "Supersedes"
+  DECISION_REPLACED_BY: "Superseded by"
+  MIGRATION_FROM: "From"
+  MIGRATION_TO: "To"
+  MIGRATION_REQUIREMENTS: "Prerequisites"
+  MIGRATION_VERIFY: "Verify the change"
+  MIGRATION_ROLLBACK: "Roll back"
+  DIFF_BEFORE: "Before"
+  DIFF_AFTER: "After"
+  STATUS_SERVICES: "Services"
+  STATUS_CHECKED: "Last manual check"
+  STATUS_DATE_FORMAT: "Y-m-d H:i T"
+  STATUS_STALE: "No recent confirmation."
+  STATUS_UNAVAILABLE: "Status data unavailable."
+  STATUS_CONFIRMED: "Operational at last check"
+  STATUS_AFFECTED: "Incident reported"
+  STATUS_UNKNOWN: "Unconfirmed"
+  STATUS_ACTIVE: "Open incidents"
+  STATUS_HISTORY: "Resolved incidents"
+  STATUS_INCIDENTS: "Service incidents"
+  STATUS_PUBLIC: "Publish on the status page"
+  STATUS_TITLE: "Incident title"
+  STATUS_SERVICE: "Service ID"
+  STATUS_STARTED: "Start (UTC)"
+  STATUS_ENDED: "End (UTC)"
+  STATUS_IMPACT: "Impact"
+  STATUS_UPDATES: "Updates"
+  STATUS_UPDATE: "Message"
+  STATUS_AT: "Time (UTC)"
+  FEEDS: "Feeds"
+  PLAY_VIDEO: "Play video"
+  VIEW_IMAGE: "View image"
+  ALL_POSTS: "All posts"
+  SEARCH_SCOPE: "Search in %s"
+  SEARCH_ALL: "Search the entire site"
+  API_OVERVIEW: "Endpoints"
+  EXAMPLES: "Examples"
+  TABS: "Tabs"
+  TAB: "Tab"
+  STEPS: "Steps"
+  STEP: "Step"
+  ACCORDION: "Accordion"
+  DISCLOSURE: "Section"
+  FILE_TREE: "File tree"
+  FILE_PATHS: "One path per line"
+  TABLER_ICON: "Tabler icon"
+  ICON_LABEL: "Accessible label"
+  ICON_LABEL_HELP: "Leave blank for a decorative icon next to text."
+  KEYBOARD_KEY: "Keyboard key"
+  KEYBOARD_KEY_DESCRIPTION: "Mark a key in a keyboard shortcut."
+  ABBREVIATION: "Abbreviation"
+  ABBREVIATION_DESCRIPTION: "Provide the full form of an abbreviation."
+  FULL_FORM: "Full form"
+  NO_WRAP: "Keep together"
+  NO_WRAP_DESCRIPTION: "Keep a short phrase or a number and its unit on one line."
+  FONT: "Font"
+  FONT_DESCRIPTION: "Use a theme font role or a bundled family for part of a paragraph."
+  COLOR_DESCRIPTION: "Choose a theme colour such as %accent or enter a CSS colour name or hex value."
+  COLOR_PICKER: "Pick a custom colour"
+  PANEL_OPEN: "Initially open"
+  SECONDARY: "More links"
+  SIGN_IN: "Sign in"
+  SOCIAL: "Social profiles"
+  LESSONS: "Lessons"
+  COURSE: "Course"
+  PROGRESS: "Your progress"
+  MARK_DONE: "Mark as complete"
+  DONE: "Completed"
+  RESUME: "Continue course"
+  START: "Start course"
+  MINUTE: "minute"
+  MINUTES: "minutes"
+  RESET: "Reset progress"
+  CONFIRM_RESET: "Clear all completed lessons for this course?"
+  LOCAL_PROGRESS: "Progress is saved in this browser."
+  TEMP_PROGRESS: "Storage unavailable. Progress lasts until you leave the page."
+  NAV: Navigation
+  SKIP: Skip to content
+  TOP: Back to top
+  HOME: Go home
+  SEARCH: Search
+  FIND: Search navigation
+  NONE: No matching menu item.
+  CLOSE: Close
+  LANG: Language
+  LOOK: Appearance
+  MODE: Brightness
+  SYSTEM: System
+  LIGHT: Light
+  DARK: Dark
+  PALETTE: Palette
+  TOC: On this page
+  PAGES: Chapters
+  EDIT: Edit page
+  VERSION: Version
+  ROOT: Overview
+  ARCHIVE: You are reading an earlier edition.
+  LATEST: Go to version
+  PREV: Previous
+  NEXT: Next
+  BLOG_EMPTY: No posts yet.
+  PARAMETERS: Parameters
+  REQUIRED: Required
+  DATE_FORMAT: Y-m-d
+  VISITORS: Guestbook
+  MORE: More entries
+  AGAIN: Could not load entries. Please try again.
+  REQUEST: Request example
+  RESPONSE: Response example
+  RESPONSES: Responses
+  BREADCRUMBS: Breadcrumbs
+  ARCHIVES: Archives
+  TAGS: Tags
+  RELATED: Related pages
+  COPY: Copy
+  COPIED: Copied
+  COPY_MANUALLY: Copy manually

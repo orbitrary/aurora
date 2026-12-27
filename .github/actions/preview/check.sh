@@ -20,32 +20,32 @@ npm ci --no-fund --no-audit
 npm run vendor
 npm run build
 npm run check
-node tools/tests/exports.cjs
-php tools/tests/motion.php
-php tools/tests/inline-svg.php
-python3 tools/release.py "$packages"
+node dev/tests/exports.cjs
+php dev/tests/motion.php
+php dev/tests/inline-svg.php
+python3 dev/release.py "$packages"
 unzip -q "$packages/aurora.zip" -d "$grav/user/themes"
 unzip -q "$packages/aurora-demo.zip" -d "$work"
 
 php_sources=(aurora.php src tools/preflight.php tools/preflight)
-js_sources=('aurora/admin-next/fields/*.js' 'aurora/js/*.js' 'aurora/tools/**/*.cjs')
+js_sources=('aurora/admin-next/**/*.js' 'aurora/js/*.js' 'aurora/dev/**/*.cjs')
 themes=(aurora)
 if [[ "$CHILD" == true ]]; then
   npm run build:child
-  node tools/system/check.cjs --child
-  node tools/tests/exports.cjs --child
-  php tools/tests/motion.php --child
-  python3 tools/release.py --child "$packages"
+  node dev/system/check.cjs --child
+  node dev/tests/exports.cjs --child
+  php dev/tests/motion.php --child
+  python3 dev/release.py --child "$packages"
   unzip -q "$packages/comet.zip" -d "$grav/user/themes"
   php_sources+=(../comet/comet.php ../comet/src)
-  js_sources+=('comet/tools/**/*.cjs' comet/tools/atlas/atlas.js)
+  js_sources+=('comet/dev/**/*.cjs')
   themes+=(comet)
 fi
 
 # Build a second time from the same revisions and compare the complete delivery.
-python3 tools/release.py "$work/recheck"
+python3 dev/release.py "$work/recheck"
 if [[ "$CHILD" == true ]]; then
-  python3 tools/release.py --child "$work/recheck"
+  python3 dev/release.py --child "$work/recheck"
 fi
 diff -qr "$packages" "$work/recheck"
 
@@ -58,7 +58,7 @@ mv "$work/aurora-demo/pages" "$grav/user/pages"
 cp "$work/aurora-demo/config/system.yaml" "$grav/user/config/system.yaml"
 
 # All analysers and caches live outside the checkouts.
-phpcs --standard=PSR12 --extensions=php "${php_sources[@]}" tools/tests
+phpcs --standard=PSR12 --extensions=php "${php_sources[@]}" dev/tests
 phpstan analyse --level=8 --no-progress --memory-limit=768M \
   --autoload-file="$grav/vendor/autoload.php" "${php_sources[@]}"
 npm install --prefix "$work" --ignore-scripts --no-fund --no-audit eslint@10.17.0 @eslint/js@10.0.1 globals@17.15.1
@@ -76,14 +76,14 @@ JS
   "$work/node_modules/.bin/eslint" --config "$work/eslint.config.mjs" "${js_sources[@]}"
 )
 
-php tools/tests/plugins.php . "$grav"
+php dev/tests/plugins.php . "$grav"
 for test in discovery versions components metadata preflight reference status; do
-  php "tools/tests/$test.php" "$grav"
+  php "dev/tests/$test.php" "$grav"
 done
 for theme in "${themes[@]}"; do
   args=("$grav")
   if [[ "$theme" != aurora ]]; then args+=(--child); fi
   for test in artwork artwork-picker blueprints presentation publishing navigation courses layouts projects chapter-end; do
-    php "tools/tests/$test.php" "${args[@]}"
+    php "dev/tests/$test.php" "${args[@]}"
   done
 done

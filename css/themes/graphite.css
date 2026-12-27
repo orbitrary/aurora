@@ -1,4 +1,4 @@
-/* Aurora · generated from tools/palette · put overrides in a separate file. */
+/* Aurora · generated from dev/palette · put overrides in a separate file. */
 @custom-variant graphite (&:where([data-orb-theme="graphite"], [data-orb-theme="graphite"] *));
 :root[data-orb-theme="graphite"] {
   --orb-primary: #343434;

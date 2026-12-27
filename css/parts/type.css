@@ -1,4 +1,4 @@
-/* Aurora · generated from tools/palette · put overrides in a separate file. */
+/* Aurora · generated from dev/palette · put overrides in a separate file. */
 .orb-hero {
   font-family: var(--orb-font-heading-hero);
   font-size: var(--orb-size-hero);
@@ -83,4 +83,112 @@
   font-weight: var(--orb-weight-code);
   letter-spacing: var(--orb-tracking-code);
 }
+.brand[data-logo-font="nunito"] {
+  --brand-face: "Nunito Sans", var(--orb-font-emoji), sans-serif;
+}
+[data-orb-font="nunito"] { font-family: "Nunito Sans", var(--orb-font-emoji), sans-serif; }
+.brand[data-logo-font="space"] {
+  --brand-face: "Space Grotesk", var(--orb-font-emoji), sans-serif;
+}
+[data-orb-font="space"] { font-family: "Space Grotesk", var(--orb-font-emoji), sans-serif; }
+.brand[data-logo-font="sora"] {
+  --brand-face: "Sora", var(--orb-font-emoji), sans-serif;
+}
+[data-orb-font="sora"] { font-family: "Sora", var(--orb-font-emoji), sans-serif; }
+.brand[data-logo-font="noto"] {
+  --brand-face: "Noto Sans", var(--orb-font-emoji), sans-serif;
+}
+[data-orb-font="noto"] { font-family: "Noto Sans", var(--orb-font-emoji), sans-serif; }
+.brand[data-logo-font="noto-serif"] {
+  --brand-face: "Noto Serif", var(--orb-font-emoji), serif;
+}
+[data-orb-font="noto-serif"] { font-family: "Noto Serif", var(--orb-font-emoji), serif; }
+.brand[data-logo-font="mono"] {
+  --brand-face: "IBM Plex Mono", var(--orb-font-emoji), monospace;
+}
+[data-orb-font="mono"] { font-family: "IBM Plex Mono", var(--orb-font-emoji), monospace; }
+.brand[data-logo-font="bricolage"] {
+  --brand-face: "Bricolage Grotesque", var(--orb-font-emoji), sans-serif;
+}
+[data-orb-font="bricolage"] { font-family: "Bricolage Grotesque", var(--orb-font-emoji), sans-serif; }
+.brand[data-logo-font="serif"] {
+  --brand-face: "Cormorant Garamond", var(--orb-font-emoji), serif;
+}
+[data-orb-font="serif"] { font-family: "Cormorant Garamond", var(--orb-font-emoji), serif; }
+.brand[data-logo-font="pixels"] {
+  --brand-face: "Silkscreen", var(--orb-font-emoji), monospace;
+}
+[data-orb-font="pixels"] { font-family: "Silkscreen", var(--orb-font-emoji), monospace; }
+.brand[data-logo-font="atkinson"] {
+  --brand-face: "Atkinson Hyperlegible Next", var(--orb-font-emoji), sans-serif;
+}
+[data-orb-font="atkinson"] { font-family: "Atkinson Hyperlegible Next", var(--orb-font-emoji), sans-serif; }
+.brand[data-logo-font="carlito"] {
+  --brand-face: "Carlito", var(--orb-font-emoji), sans-serif;
+}
+[data-orb-font="carlito"] { font-family: "Carlito", var(--orb-font-emoji), sans-serif; }
+.brand[data-logo-font="jetbrains"] {
+  --brand-face: "JetBrains Mono", var(--orb-font-emoji), monospace;
+}
+[data-orb-font="jetbrains"] { font-family: "JetBrains Mono", var(--orb-font-emoji), monospace; }
+.brand[data-logo-font="literata"] {
+  --brand-face: "Literata", var(--orb-font-emoji), serif;
+}
+[data-orb-font="literata"] { font-family: "Literata", var(--orb-font-emoji), serif; }
+.brand[data-logo-font="source-sans-3"] {
+  --brand-face: "Source Sans 3", var(--orb-font-emoji), sans-serif;
+}
+[data-orb-font="source-sans-3"] { font-family: "Source Sans 3", var(--orb-font-emoji), sans-serif; }
+[data-orb-font="%sans"] { font-family: var(--orb-font-sans); }
+[data-orb-font="%serif"] { font-family: var(--orb-font-serif); }
+[data-orb-font="%mono"] { font-family: var(--orb-font-mono); }
+[data-orb-font="%heading"] { font-family: var(--orb-font-heading); }
+[data-orb-font="%heading-hero"] { font-family: var(--orb-font-heading-hero); }
+[data-orb-color="primary"] { color: var(--color-primary); }
+[data-orb-color="primary-lighter"] { color: var(--color-primary-lighter); }
+[data-orb-color="primary-darker"] { color: var(--color-primary-darker); }
+[data-orb-color="secondary"] { color: var(--color-secondary); }
+[data-orb-color="secondary-lighter"] { color: var(--color-secondary-lighter); }
+[data-orb-color="secondary-darker"] { color: var(--color-secondary-darker); }
+[data-orb-color="tertiary"] { color: var(--color-tertiary); }
+[data-orb-color="tertiary-lighter"] { color: var(--color-tertiary-lighter); }
+[data-orb-color="tertiary-darker"] { color: var(--color-tertiary-darker); }
+[data-orb-color="accent"] { color: var(--color-accent); }
+[data-orb-color="accent-lighter"] { color: var(--color-accent-lighter); }
+[data-orb-color="accent-darker"] { color: var(--color-accent-darker); }
+[data-orb-color="text-primary"] { color: var(--color-text-primary); }
+[data-orb-color="text-primary-lighter"] { color: var(--color-text-primary-lighter); }
+[data-orb-color="text-primary-darker"] { color: var(--color-text-primary-darker); }
+[data-orb-color="text-secondary"] { color: var(--color-text-secondary); }
+[data-orb-color="text-secondary-lighter"] { color: var(--color-text-secondary-lighter); }
+[data-orb-color="text-secondary-darker"] { color: var(--color-text-secondary-darker); }
+[data-orb-color="text-tertiary"] { color: var(--color-text-tertiary); }
+[data-orb-color="text-tertiary-lighter"] { color: var(--color-text-tertiary-lighter); }
+[data-orb-color="text-tertiary-darker"] { color: var(--color-text-tertiary-darker); }
+[data-orb-color="text-accent"] { color: var(--color-text-accent); }
+[data-orb-color="text-accent-lighter"] { color: var(--color-text-accent-lighter); }
+[data-orb-color="text-accent-darker"] { color: var(--color-text-accent-darker); }
+[data-orb-color="background-primary"] { color: var(--color-background-primary); }
+[data-orb-color="background-primary-lighter"] { color: var(--color-background-primary-lighter); }
+[data-orb-color="background-primary-darker"] { color: var(--color-background-primary-darker); }
+[data-orb-color="background-secondary"] { color: var(--color-background-secondary); }
+[data-orb-color="background-secondary-lighter"] { color: var(--color-background-secondary-lighter); }
+[data-orb-color="background-secondary-darker"] { color: var(--color-background-secondary-darker); }
+[data-orb-color="background-tertiary"] { color: var(--color-background-tertiary); }
+[data-orb-color="background-tertiary-lighter"] { color: var(--color-background-tertiary-lighter); }
+[data-orb-color="background-tertiary-darker"] { color: var(--color-background-tertiary-darker); }
+[data-orb-color="background-accent"] { color: var(--color-background-accent); }
+[data-orb-color="background-accent-lighter"] { color: var(--color-background-accent-lighter); }
+[data-orb-color="background-accent-darker"] { color: var(--color-background-accent-darker); }
+[data-orb-color="on-primary"] { color: var(--color-on-primary); }
+[data-orb-color="on-secondary"] { color: var(--color-on-secondary); }
+[data-orb-color="on-tertiary"] { color: var(--color-on-tertiary); }
+[data-orb-color="on-accent"] { color: var(--color-on-accent); }
+[data-orb-color="border"] { color: var(--color-border); }
+[data-orb-color="control"] { color: var(--color-control); }
+[data-orb-color="focus"] { color: var(--color-focus); }
+[data-orb-color="info"] { color: var(--color-info); }
+[data-orb-color="success"] { color: var(--color-success); }
+[data-orb-color="warning"] { color: var(--color-warning); }
+[data-orb-color="error"] { color: var(--color-error); }
 

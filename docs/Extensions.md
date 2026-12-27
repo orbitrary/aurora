@@ -1,5 +1,7 @@
 # Control page elements and extend layouts
 
+To hide a header, footer or menu, start with [page settings](#set-visibility-for-a-section). For additional links, use [navigation settings](Navigation.md). For custom markup, [extend the layout in a child theme](#extend-a-child-theme).
+
 ## Set visibility for a section
 
 Choose **Inherit**, **Yes** or **No** in the active theme's page tab. Each setting follows the nearest explicit choice in the parent tree. An empty field inherits. In Markdown use booleans inside the `orb` block.
@@ -76,6 +78,6 @@ To add a tool just below the documentation article, create `templates/doc.html.t
 
 Aurora imports the header and widget partials as Twig block traits. Overriding a block preserves the surrounding visibility checks. A replacement for either entire partial must keep its block structure. Static pages extend the document layout directly and skip the standard page blocks.
 
-Run `php bin/grav clearcache` after adding templates. Test the parent page, an inheriting child and a child with explicit choices. From Aurora, run `php tools/tests/layouts.php /path/to/grav` for the built-in overrides. Append `--child` to test the installed child theme.
+Run `php bin/grav clearcache` after adding templates. Test the parent page, an inheriting child and a child with explicit choices. From an Aurora source checkout, run `php dev/tests/layouts.php /path/to/grav` for the built-in overrides. Append `--child` to test the installed child theme.
 
 [Setup](Setup.md) · [Navigation](Navigation.md) · [Back to Aurora](../README.md)

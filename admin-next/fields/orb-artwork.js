@@ -3,14 +3,7 @@
   const tag = window.__GRAV_FIELD_TAG
   if (!tag || customElements.get(tag)) return
 
-  const en = {
-    browse: 'Browse artwork', search: 'Search by title or ID', sources: 'All sources',
-    dark: 'Dark previews', more: 'Show more', empty: 'No matching artwork', site: 'Site artwork'
-  }
-  const de = {
-    browse: 'Motive ansehen', search: 'Titel oder ID suchen', sources: 'Alle Quellen',
-    dark: 'Dunkle Vorschau', more: 'Mehr anzeigen', empty: 'Keine passenden Motive', site: 'Eigene Motive'
-  }
+  const i18n = window.__GRAV_I18N
 
   function element(name, text) {
     const node = document.createElement(name)
@@ -22,13 +15,15 @@
     #field
     #value
     #select = element('select')
+    #summary = element('summary')
     #search = element('input')
     #source = element('select')
     #dark = element('input')
+    #darkLabel = document.createTextNode('')
     #grid = element('div')
     #more = element('button')
     #limit = 12
-    #strings
+    #unsubscribe
 
     set field(field) {
       this.#field = field
@@ -45,50 +40,64 @@
     }
 
     connectedCallback() {
-      if (this.shadowRoot) return
+      if (!this.shadowRoot) this.#mount()
+      this.#unsubscribe = i18n?.subscribe?.(() => this.#refresh())
+      this.#refresh()
+    }
+
+    disconnectedCallback() {
+      this.#unsubscribe?.()
+    }
+
+    #mount() {
       const root = this.attachShadow({mode: 'open'})
-      const language = window.__GRAV_I18N?.locale || document.documentElement.lang
-      this.#strings = language.startsWith('de') ? de : en
       const panel = element('details')
       const controls = element('div')
       const theme = element('label')
       this.#search.type = 'search'
-      this.#search.placeholder = this.#strings.search
-      this.#search.setAttribute('aria-label', this.#strings.search)
-      this.#source.setAttribute('aria-label', this.#strings.sources)
       this.#dark.type = 'checkbox'
-      theme.append(this.#dark, this.#strings.dark)
+      theme.append(this.#dark, this.#darkLabel)
       controls.append(this.#search, this.#source, theme)
       this.#more.type = 'button'
-      this.#more.textContent = this.#strings.more
       this.#grid.className = 'grid'
-      panel.append(element('summary', this.#strings.browse), controls, this.#grid, this.#more)
+      panel.append(this.#summary, controls, this.#grid, this.#more)
       root.append(element('style', styles), this.#select, panel)
       this.#select.onchange = () => this.#choose(this.#select.value)
       this.#search.oninput = this.#source.onchange = () => this.#draw(12)
       this.#dark.onchange = () => this.#draw()
       panel.ontoggle = () => panel.open ? this.#draw() : this.#grid.replaceChildren()
       this.#more.onclick = () => this.#draw(this.#limit + 12)
-      this.#refresh()
     }
 
     #refresh() {
       if (!this.shadowRoot || !this.#field) return
       const {options, label, artwork, disabled, readonly} = this.#field
+      const browse = i18n?.t('ORB.UI.BROWSE_ARTWORK')
       this.#select.disabled = Boolean(disabled || readonly)
-      this.#select.setAttribute('aria-label', label || this.#strings.browse)
+      this.#select.setAttribute('aria-label', label || browse || '')
       this.#select.replaceChildren(...options.map(item => new Option(item.label, item.value)))
-      const sources = [...new Set(Object.values(artwork).map(entry => entry.owner))]
-      this.#source.replaceChildren(new Option(this.#strings.sources, ''),
-        ...sources.map(source => new Option(this.#caption(source), source)))
-      this.#source.hidden = sources.length < 2
-      this.#grid.closest('details').hidden = this.#select.disabled
       this.#sync()
-      if (this.#grid.closest('details').open) this.#draw()
+      const panel = this.#grid.closest('details')
+      panel.hidden = this.#select.disabled || !i18n
+      if (panel.hidden) return
+      this.#summary.textContent = browse
+      this.#search.placeholder = i18n.t('ORB.UI.SEARCH_ARTWORK')
+      this.#search.setAttribute('aria-label', this.#search.placeholder)
+      const all = i18n.t('ORB.UI.ALL_SOURCES')
+      this.#source.setAttribute('aria-label', all)
+      this.#darkLabel.textContent = i18n.t('ORB.UI.DARK_PREVIEWS')
+      this.#more.textContent = i18n.t('ORB.UI.SHOW_MORE')
+      const selected = this.#source.value
+      const sources = [...new Set(Object.values(artwork).map(entry => entry.owner))]
+      this.#source.replaceChildren(new Option(all, ''),
+        ...sources.map(source => new Option(this.#caption(source), source)))
+      if (sources.includes(selected)) this.#source.value = selected
+      this.#source.hidden = sources.length < 2
+      if (panel.open) this.#draw()
     }
 
     #caption(source) {
-      return source === 'site' ? this.#strings.site : source
+      return source === 'site' ? i18n.t('ORB.UI.SITE_ARTWORK') : source
     }
 
     #sync() {
@@ -126,7 +135,7 @@
       this.#grid.classList.toggle('dark', this.#dark.checked)
       this.#grid.replaceChildren(...matches.slice(0, limit).map(item => this.#tile(item)))
       this.#more.hidden = matches.length <= limit
-      if (!matches.length) this.#grid.textContent = this.#strings.empty
+      if (!matches.length) this.#grid.textContent = i18n.t('ORB.UI.NO_MATCHING_ARTWORK')
       this.#sync()
     }
 

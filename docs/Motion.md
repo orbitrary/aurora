@@ -1,6 +1,8 @@
 # SVG motion
 
-Open **Identity → Enable SVG animations** in Aurora’s settings, or set `svg_motion: true` in `user/config/themes/aurora.yaml`. The default is off. This single setting applies to all layouts, including static pages. Reduced motion keeps the drawing still. The print layout hides the decorative panorama and retains the heading and text. Other supported inline drawings print at rest.
+SVG animations are enabled by default. To disable them, turn off **Identity → Enable SVG animations** in Aurora’s settings or set `svg_motion: false` in `user/config/themes/aurora.yaml`. This single setting applies to all layouts, including static pages. Reduced motion keeps the drawing still. The print layout hides the decorative panorama and retains the heading and text. Other supported inline drawings print at rest.
+
+If an image still moves after you turn animations off, check how the page includes it. A file selected from page media loads in its own image element. Use a still file there or [pair it explicitly with an animated SVG](#pair-an-external-svg-with-a-still) in a template.
 
 ## What the setting controls
 
@@ -37,6 +39,6 @@ In Twig, `config.theme.svg_motion` supplies the site choice. In the browser, che
 1. View the still in light and dark modes. The scene should be legible before the animation starts.
 2. Isolate the moving layer from any fixed transform. Check the pivot and edges at maximum displacement. Extend shapes beyond the frame where movement could reveal a gap.
 3. Watch a full cycle and the next start. Match the first and last position, scale and opacity. Ease into direction changes. The panorama builder uses a midpoint keyframe at 50% and returns to the drawing’s original values.
-4. Run `php tools/tests/motion.php` from Aurora. Inspect the result in a browser with motion enabled, then disabled after reloading. Check reduced motion and print preview separately.
+4. Run `php dev/tests/motion.php` from an Aurora source checkout. Inspect the result in a browser with motion enabled, then disabled after reloading. Check reduced motion and print preview separately.
 
 [Panorama design](Hero.md) · [Testing](QA.md) · [Back to Aurora](../README.md)

@@ -1,4 +1,4 @@
-/* Aurora · generated from tools/palette · put overrides in a separate file. */
+/* Aurora · generated from dev/palette · put overrides in a separate file. */
 @custom-variant papyrus (&:where([data-orb-theme="papyrus"], [data-orb-theme="papyrus"] *));
 :root[data-orb-theme="papyrus"] {
   --orb-primary: #775333;
